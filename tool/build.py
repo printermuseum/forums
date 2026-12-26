@@ -2,6 +2,8 @@
 """Static site from one or more forum folders (see FORMAT.md). Plain HTML, relative links only.
 
 usage: python3 -I build.py --museum MUSEUM_REPO --out OUT FORUMDIR [FORUMDIR ...]
+       python3 -I build.py --museum MUSEUM_REPO --out OUT --all DIR     (every DIR/<forum>/forum.json,
+                                                                         and DIR/elsewhere.json)
 
 Topics are read one at a time. Held in memory: one short line per topic, and the post
 numbers of topics longer than a page. Search words go through files on disk.
@@ -10,6 +12,7 @@ import argparse, datetime as dt, html, json, os, re, shutil, sys, tempfile, unic
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PER_PAGE, PER_LIST, DOCS_PER_FILE = 100, 200, 1000
+COMPACT_AT = 50000     # posts; a bigger forum names each saved page once per topic page, not under every post
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 STOP = set('the and for you that this with have are was but not can will your from they them its it\'s has had been one out about would there their what when which who how all any some more just get got then than also into over only very'.split())
 ACTIVE = re.compile(r'\.(x?html?|xht|svgz?|js|mjs|xml|xsl|mht|mhtml|swf|pdf\.html)$', re.I)
@@ -110,6 +113,7 @@ class ForumBuild:
             if len(posts) > PER_PAGE:
                 for i, p in enumerate(posts):
                     self.postpage[p['id']] = i // PER_PAGE + 1
+        self.compact = sum(x[4] for x in self.topics.values()) > COMPACT_AT
 
     def topic_path(self, t, page=1):
         return f'{self.id}/t/{int(t) // 1000}/{int(t)}{"" if page == 1 else "-" + str(page)}.html'
@@ -156,6 +160,10 @@ class ForumBuild:
         pic = pic or '<span class="fpic">file</span>'
         return f'<li>{pic}<div>{name}<small>{esc(note)}</small></div></li>'
 
+    def source(self, s):
+        url = s.get('archive') or s.get('url')
+        return f'<p class="source">Saved from <a href="{esc(url)}">{esc(s["url"])}</a>, {day(s["captured"])}</p>' if url else ''
+
     def topic_pages(self, t):
         board = self.boards.get(t['board'], {'id': t['board'], 'name': 'Board'})
         posts, missing = t['posts'], t['missing']['count']
@@ -177,7 +185,7 @@ class ForumBuild:
             if pages > 1:
                 pager = '<nav class="pages" aria-label="Pages">' + ''.join(
                     f'<a href="../../../{self.topic_path(t["id"], n)}"{" aria-current=page" if n == page else ""}>{n}</a>' for n in range(1, pages + 1)) + '</nav>'
-            items = []
+            items, sources = [], {}
             for p in posts[(page - 1) * PER_PAGE: page * PER_PAGE]:
                 s = p['source']
                 atts = [self.attachment(a) for a in p['attachments'] if not a.get('inline')]
@@ -187,16 +195,16 @@ class ForumBuild:
                 if inline:
                     listed += '<p class="inlinefiles">' + ' '.join(
                         f'<a href="../../files/{esc(served(a["file"][6:]))}" download>{esc(a["name"])}</a> <small>{size(a["size"])}</small>' for a in inline) + '</p>'
-                source = ''
-                if s.get('archive'):
-                    source = f'<p class="source">Saved from <a href="{esc(s["archive"])}">{esc(s["url"])}</a>, {day(s["captured"])}</p>'
-                elif s.get('url'):
-                    source = f'<p class="source">Saved from <a href="{esc(s["url"])}">{esc(s["url"])}</a>, {day(s["captured"])}</p>'
+                source = self.source(s)
+                if self.compact:
+                    if source:
+                        sources[source] = None
+                    source = ''
                 items.append(f'<article class="post" id="p{p["id"]}"><header><b>{esc(p["author"])}</b><a href="#p{p["id"]}">{when(p["date"], True)}</a></header>'
                              f'<div><div class="body">{body}</div>{listed}{source}</div></article>')
             title = t['title'] + (f', page {page}' if page > 1 else '')
             count = f'<p class="quiet">{plural(len(posts), "post")} · times are UTC</p>' if posts else ''
-            self.site.page(path, title, f'{head}<h1 class="topic">{esc(t["title"])}</h1>{count}{note}{pager}{"".join(items)}{pager}')
+            self.site.page(path, title, f'{head}<h1 class="topic">{esc(t["title"])}</h1>{count}{note}{pager}{"".join(items)}{"".join(sources)}{pager}')
 
     def add_search(self, t, doc):
         title = words(t['title'])
@@ -207,7 +215,7 @@ class ForumBuild:
             for a in p['attachments']:
                 rest |= words(a['name'])
         rest |= words(t['author'] or '')
-        for w in title | rest:
+        for w in sorted(title | rest):     # a fixed order, so two builds give the same files
             if w not in STOP:
                 self.search.add(w, doc * 2 + (w in title))
 
@@ -220,9 +228,16 @@ class ForumBuild:
         self.board_pages()
         self.forum_page()
 
+    def by_board(self):
+        found = {}
+        for t, v in self.topics.items():
+            found.setdefault(v[0], []).append(t)
+        return found
+
     def board_pages(self):
+        of = self.by_board()
         for bid, board in self.boards.items():
-            rows = sorted(((v[3], t) for t, v in self.topics.items() if v[0] == bid), reverse=True)
+            rows = sorted(((self.topics[t][3], t) for t in of.get(bid, ())), reverse=True)
             if not rows:
                 continue
             pages = max(1, (len(rows) + PER_LIST - 1) // PER_LIST)
@@ -260,11 +275,12 @@ class ForumBuild:
         for b in (b for b in self.boards.values() if b['id'] in self.used):
             groups.setdefault(b.get('category') or '', []).append(b)
         rows = []
+        of = self.by_board()
         for cat, boards in groups.items():
             if cat and len(groups) > 1 and [b['name'] for b in boards] != [cat]:
                 rows.append(f'<tr class="cat"><th colspan="4" scope="colgroup">{esc(cat)}</th></tr>')
             for b in boards:
-                mine = [x for x in self.topics.values() if x[0] == b['id']]
+                mine = [self.topics[t] for t in of[b['id']]]
                 desc = f'<small>{esc(b["description"])}</small>' if b.get('description') else ''
                 rows.append(f'<tr><th scope="row"><a href="b/{b["id"]}.html">{esc(b["name"])}</a>{desc}</th><td class="n" data-label="Topics">{len(mine):,}</td><td class="n" data-label="Posts">{sum(x[4] for x in mine):,}</td><td class="date">{self.span(mine)}</td></tr>')
         saved = f'{plural(have, "post")} saved'
@@ -318,12 +334,49 @@ class Search:
             site.write(f'search/s/{key}.js', f'S({json.dumps(key)},{json.dumps(out, separators=(",", ":"), ensure_ascii=False)})\n')
 
 
+def web_address(url):
+    return url if re.match(r'https?://[^\s"<>]+$', str(url)) else ''
+
+
+def elsewhere(path):
+    """Communities that others already saved: [{intro, communities: [{name, url, note, since, topics, counted}]}]."""
+    if not path or not os.path.exists(path):
+        return '', []
+    out, entries = [], []
+    for i, group in enumerate(load(path)):
+        rows = []
+        for c in group['communities']:
+            url = web_address(c['url'])
+            if not url:
+                continue
+            since = str(c.get('since') or '')[:4]
+            number = lambda k: f'{c[k]:,}' if isinstance(c.get(k), int) else ''
+            note = f'<small>{esc(c["note"])}</small>' if c.get('note') else ''
+            counted = day(c['counted']) if c.get('counted') else ''
+            rows.append(f'<tr><th scope="row"><a href="{esc(url)}">{esc(c["name"])}</a>{note}</th><td class="n" data-label="Topics">{number("topics")}</td>'
+                        f'<td class="date since">{since}</td><td class="date counted">{counted}</td></tr>')
+            entries.append((c['name'], url, c.get('note', '')))
+        if rows:
+            heading = '<h2 class="elsewhere">Kept elsewhere</h2>' if not out else ''
+            out.append(f'{heading}<p>{esc(group.get("intro", ""))}</p><table class="boards kept"><thead><tr><th scope="col">Community</th><th scope="col">Topics</th><th scope="col">Since</th>'
+                       f'<th scope="col">Counted</th></tr></thead><tbody>{"".join(rows)}</tbody></table>')
+    return ''.join(out), entries
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--museum', required=True, help='museum checkout: its site/static gives the style')
     ap.add_argument('--out', required=True)
-    ap.add_argument('forums', nargs='+')
+    ap.add_argument('--all', help='build every forum folder found in this folder')
+    ap.add_argument('--elsewhere', help='list of communities kept elsewhere (default: DIR/elsewhere.json with --all)')
+    ap.add_argument('forums', nargs='*')
     a = ap.parse_args()
+    if a.all:
+        a.forums += sorted(os.path.join(a.all, n) for n in os.listdir(a.all) if os.path.isfile(os.path.join(a.all, n, 'forum.json')))
+        a.elsewhere = a.elsewhere or os.path.join(a.all, 'elsewhere.json')
+    if not a.forums:
+        sys.exit('no forum folder given or found')
+    kept, others = elsewhere(a.elsewhere)
     marker = os.path.join(a.out, '.forum-build')
     if os.path.isdir(a.out) and os.listdir(a.out):
         if not os.path.exists(marker):
@@ -345,26 +398,33 @@ def main():
         order = sorted((v[3], f.id, t) for f in forums for t, v in f.topics.items())
         docs = {(fid, t): i for i, (_, fid, t) in enumerate(order)}
         by = {f.id: f for f in forums}
-        for start in range(0, len(order), DOCS_PER_FILE):
+        total = len(order) + len(others)
+        for start in range(0, total, DOCS_PER_FILE):
             chunk = []
             for _, fid, t in order[start:start + DOCS_PER_FILE]:
                 f = by[fid]
                 board, title, author, date, have, _ = f.topics[t]
                 chunk.append([title, f.topic_path(t), author, day(date), have, f.meta['name'], f.boards.get(board, {}).get('name', '')])
+            for i in range(max(start, len(order)), min(start + DOCS_PER_FILE, total)):
+                name, url, note = others[i - len(order)]     # found by its name
+                chunk.append([name, url, '', '', None, 'Kept elsewhere', note])
+                for w in sorted(words(name)):
+                    search.add(w, i * 2 + 1)
             n = start // DOCS_PER_FILE
             site.write(f'search/d/{n}.js', f'D({n},{json.dumps(chunk, separators=(",", ":"), ensure_ascii=False)})\n')
         for f in forums:
             f.build(docs)
-        search.finish(site, len(docs))
+        search.finish(site, len(docs) + len(others))
     rows = []
     for f in forums:
         n, have, missing = f.counts()
         years = f.meta.get('years')
         rows.append(f'<tr><th scope="row"><a href="{f.id}/index.html">{esc(f.meta["name"])}</a><small>{esc(f.meta.get("about", ""))}</small></th><td class="n" data-label="Topics">{n:,}</td><td class="n" data-label="Posts">{have:,}</td><td class="date">{f"{years[0]} to {years[1]}" if years else ""}</td></tr>')
-    site.page('index.html', '', f'<h1>Forums</h1><p>Saved copies of forums that have closed.</p><table class="boards"><thead><tr><th scope="col">Forum</th><th scope="col">Topics</th><th scope="col">Posts</th><th scope="col">Years</th></tr></thead><tbody>{"".join(rows)}</tbody></table>')
+    site.page('index.html', '', f'<h1>Forums</h1><p>Saved copies of forums that have closed.</p><table class="boards"><thead><tr><th scope="col">Forum</th><th scope="col">Topics</th><th scope="col">Posts</th><th scope="col">Years</th></tr></thead><tbody>{"".join(rows)}</tbody></table>{kept}')
     site.page('search/index.html', 'Search', '<h1>Search</h1><form class="bigsearch" role="search"><input type="search" name="q" id="q" placeholder="Words in a title, post, name or file" aria-label="Search the forums"></form>'
               '<p class="quiet" id="count" aria-live="polite"></p><noscript><p>Search needs JavaScript. The boards list every topic.</p></noscript><ul class="results" id="results"></ul><p><button type="button" class="btn" id="more" hidden>More</button></p>', scripts=('search.js',))
     print(f'{len(forums)} forum(s), {len(order)} topics -> {a.out}')
 
 
-main()
+if __name__ == "__main__":
+    main()

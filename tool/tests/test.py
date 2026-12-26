@@ -3,9 +3,9 @@
 import gzip, json, os, re, subprocess, sys, tempfile, unittest
 
 TOOL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path[:0] = [TOOL, os.path.join(TOOL, 'readers')]
+sys.path.insert(0, TOOL)
 import forumlib as F
-import phpbb
+from readers import base
 
 
 def clean(source, **kw):
@@ -70,26 +70,26 @@ def copy_of(via, ts, text, atts=()):
 
 class Merging(unittest.TestCase):
     def test_longer_feed_beats_short_page(self):
-        self.assertEqual(phpbb.merge(copy_of('page', '2', 'one two'), copy_of('feed', '3', 'one two ' * 20))['via'], 'feed')
+        self.assertEqual(base.merge(copy_of('page', '2', 'one two'), copy_of('feed', '3', 'one two ' * 20))['via'], 'feed')
 
     def test_page_wins_a_tie(self):
-        self.assertEqual(phpbb.merge(copy_of('feed', '3', 'a b c'), copy_of('page', '2', 'a b c'))['via'], 'page')
+        self.assertEqual(base.merge(copy_of('feed', '3', 'a b c'), copy_of('page', '2', 'a b c'))['via'], 'page')
 
     def test_later_edit_wins_unless_cut(self):
-        self.assertEqual(phpbb.merge(copy_of('page', '2', 'a b c d'), copy_of('page', '3', 'a b c e'))['ts'], '3')
-        self.assertEqual(phpbb.merge(copy_of('page', '3', 'gone'), copy_of('page', '2', 'a b c d e f'))['ts'], '2')
+        self.assertEqual(base.merge(copy_of('page', '2', 'a b c d'), copy_of('page', '3', 'a b c e'))['ts'], '3')
+        self.assertEqual(base.merge(copy_of('page', '3', 'gone'), copy_of('page', '2', 'a b c d e f'))['ts'], '2')
 
     def test_attachments_are_joined(self):
-        m = phpbb.merge(copy_of('page', '2', 'a', [1]), copy_of('feed', '3', 'a', [1, 2]))
+        m = base.merge(copy_of('page', '2', 'a', [1]), copy_of('feed', '3', 'a', [1, 2]))
         self.assertEqual([a['id'] for a in m['atts']], [1, 2])
 
 
 class WaybackLinks(unittest.TestCase):
     def test_exact_capture_in_the_link_and_no_link_without_one(self):
-        base = 'http://forum.example.org/'
+        site = 'http://forum.example.org/'
         sid = '0123456789abcdef0123456789abcdef'
-        url = f'{base}viewtopic.php?f=1&t=5&sid={sid}'
-        other = f'{base}viewforum.php?f=9&sid={sid}'
+        url = f'{site}viewtopic.php?f=1&t=5&sid={sid}'
+        other = f'{site}viewforum.php?f=9&sid={sid}'
         page = f'''<h2><a href="./viewtopic.php?f=1&amp;t=5">Belts</a></h2>
 <div id="p7" class="post bg2"><p class="author">by <strong>Ann</strong> &raquo; Tue Dec 10, 2013 2:00 am</p>
 <div class="content"><a href="./viewforum.php?f=9">board nine</a>, <a href="./faq.php?sid={sid}">the rules</a></div>
@@ -99,7 +99,7 @@ class WaybackLinks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             os.mkdir(f'{d}/raw')
             rows = 'file\turl\ttimestamp\tsize\tsha256\ttype\n'
-            for name, address, ts, text in (('a', url, '20160704001739', page), ('b', f'{base}viewforum.php?f=1', '20160101000000', listing)):
+            for name, address, ts, text in (('a', url, '20160704001739', page), ('b', f'{site}viewforum.php?f=1', '20160101000000', listing)):
                 with open(f'{d}/raw/{name}', 'w') as f:
                     f.write(text)
                 rows += f'{name}\t{address}\t{ts}\t1\t-\ttext/html\n'
@@ -107,13 +107,16 @@ class WaybackLinks(unittest.TestCase):
                 f.write(rows)
             with open(f'{d}/cdx-full.txt', 'w') as f:
                 f.write(f'20150101000000 {other} 200 text/html X 1\n')
-            with open(f'{d}/c.json', 'w') as f:
-                json.dump({'id': 'x', 'name': 'X', 'address': base, 'platform': 'phpBB 3'}, f)
+            os.rename(f'{d}/raw', f'{d}/x/raw') if os.makedirs(f'{d}/x') is None else None
+            os.rename(f'{d}/index.tsv', f'{d}/x/index.tsv')
+            os.rename(f'{d}/cdx-full.txt', f'{d}/x/cdx-full.txt')
+            with open(f'{d}/x/config.json', 'w') as f:
+                json.dump({'id': 'x', 'name': 'X', 'address': site, 'reader': 'phpbb'}, f)
             museum = f'{d}/museum/site/static'
             os.makedirs(museum)
             for n in ('site.css', 'archivo.woff2', 'archivo-LICENSE.txt', 'icon.svg'):
                 open(f'{museum}/{n}', 'w').close()
-            for cmd in ([f'{TOOL}/readers/phpbb.py', d, f'{d}/c.json'], [f'{TOOL}/build.py', '--museum', f'{d}/museum', '--out', f'{d}/out', f'{d}/forum']):
+            for cmd in ([f'{TOOL}/forum.py', 'read', 'x', '--data', d], [f'{TOOL}/build.py', '--museum', f'{d}/museum', '--out', f'{d}/out', f'{d}/x/forum']):
                 subprocess.run([sys.executable, '-I', *cmd], check=True, capture_output=True)
             with open(f'{d}/out/x/t/0/5.html') as f:
                 topic = f.read()
@@ -124,29 +127,29 @@ class WaybackLinks(unittest.TestCase):
         self.assertIn(f'https://web.archive.org/web/20150101000000/{other}'.replace('&', '&amp;'), hrefs)
         self.assertNotIn('sid', re.sub(r'<[^>]+>', '', topic))
         self.assertFalse([h for h in hrefs if 'file.php' in h or 'faq.php' in h or '/web/2016/' in h])
-        self.assertIn(f'{base}download/file.php?id=462', topic)
-        self.assertIn(f'the rules ({base}faq.php)', topic)
+        self.assertIn(f'{site}download/file.php?id=462', topic)
+        self.assertIn(f'the rules ({site}faq.php)', topic)
         self.assertNotIn('web.archive.org', lost)
-        self.assertIn(f'It was at {base}viewtopic.php?f=1&amp;t=6', lost)
+        self.assertIn(f'It was at {site}viewtopic.php?f=1&amp;t=6', lost)
 
 
 class Phorum(unittest.TestCase):
     def test_reader_on_a_made_up_topic(self):
-        base = 'https://forum.example.org/forum/'
-        msg = lambda m, who, body: f'''<a name="msg-{m}"></a><div class="message"><div class="generic"><table><tr><td><div class="message-author icon-user"><a href="{base}profile.php?1,5">{who}</a></div>
-<small><strong><a href="{base}read.php?1,10,{m}#msg-{m}">Re: Belts</a></strong><br />July 09, 2014 01:05PM</small></td><td class="message-user-info">Registered: 1 year ago<br />IP: 81.2.69.142</td></tr></table></div>
+        site = 'https://forum.example.org/forum/'
+        msg = lambda m, who, body: f'''<a name="msg-{m}"></a><div class="message"><div class="generic"><table><tr><td><div class="message-author icon-user"><a href="{site}profile.php?1,5">{who}</a></div>
+<small><strong><a href="{site}read.php?1,10,{m}#msg-{m}">Re: Belts</a></strong><br />July 09, 2014 01:05PM</small></td><td class="message-user-info">Registered: 1 year ago<br />IP: 81.2.69.142</td></tr></table></div>
 <div class="message-body">{body}<div class="message-options"><a href="x">Reply</a></div></div></div>'''
         page = '<html><body><div id="phorum">' + msg(10, 'Ann', 'First<br />\n<br />\nme@example.org') + msg(11, 'Bo', '<blockquote class="bbcode">Quote<div><strong>Ann</strong><br />\nFirst</div></blockquote>Yes<br />\n<br />\n--<br />\nmy signature') + '</div></body></html>'
         with tempfile.TemporaryDirectory() as d:
-            os.mkdir(f'{d}/warc')
+            os.makedirs(f'{d}/x/warc')
             http = b'HTTP/1.1 200 OK\r\nContent-Type: text/html\r\n\r\n' + page.encode()
-            head = f'WARC/1.0\r\nWARC-Type: response\r\nWARC-Date: 2026-12-26T00:00:00Z\r\nWARC-Target-URI: <{base}read.php?1,10>\r\nContent-Length: {len(http)}\r\n\r\n'.encode()
-            with gzip.open(f'{d}/warc/a.warc.gz', 'wb') as f:
+            head = f'WARC/1.0\r\nWARC-Type: response\r\nWARC-Date: 2026-12-26T00:00:00Z\r\nWARC-Target-URI: <{site}read.php?1,10>\r\nContent-Length: {len(http)}\r\n\r\n'.encode()
+            with gzip.open(f'{d}/x/warc/a.warc.gz', 'wb') as f:
                 f.write(head + http + b'\r\n\r\n')
-            with open(f'{d}/c.json', 'w') as f:
-                json.dump({'id': 'x', 'name': 'X', 'address': base, 'platform': 'Phorum'}, f)
-            subprocess.run([sys.executable, '-I', f'{TOOL}/readers/phorum.py', d, f'{d}/c.json'], check=True, capture_output=True)
-            with open(f'{d}/forum/topics/10.json') as f:
+            with open(f'{d}/x/config.json', 'w') as f:
+                json.dump({'id': 'x', 'name': 'X', 'address': site, 'reader': 'phorum'}, f)
+            subprocess.run([sys.executable, '-I', f'{TOOL}/forum.py', 'read', 'x', '--data', d], check=True, capture_output=True)
+            with open(f'{d}/x/forum/topics/10.json') as f:
                 t = json.load(f)
         self.assertEqual(t['title'], 'Belts')
         self.assertEqual([p['author'] for p in t['posts']], ['Ann', 'Bo'])

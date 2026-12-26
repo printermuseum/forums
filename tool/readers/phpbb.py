@@ -1,42 +1,18 @@
-#!/usr/bin/python3 -I
-"""phpBB 3 reader: saved viewtopic/viewforum/index pages and Atom feeds -> the format of FORMAT.md.
+"""phpBB 3 (prosilver): viewtopic, viewforum and index pages, and Atom feeds."""
+import copy, datetime as dt, re, urllib.parse as U
 
-usage: python3 -I readers/phpbb.py DATADIR CONFIG.json
-DATADIR holds index.tsv and raw/ (see fetch_wayback_phpbb.py); the result goes to DATADIR/forum/.
-"""
-import copy, datetime as dt, json, os, re, sys, urllib.parse as U
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import forumlib as F
+from readers.base import Platform, num, split
 
-WB = 'https://web.archive.org/web/'
 UTC = dt.timezone.utc
 
 
-def num(v):
-    m = re.match(r'\d+', v or '')
-    return int(m[0]) if m else None
-
-
 def q_of(url):
-    u = U.urlsplit(url)
-    return re.sub(r'^/forum(?=/)', '', u.path) or '/', dict(U.parse_qsl(u.query))
+    path, q = split(url)
+    return re.sub(r'^/forum(?=/)', '', path) or '/', q
 
 
-def wayback(ts, url):
-    """The capture's own address, session id and all: the archive does not find it without (long dead, so harmless)."""
-    if not re.match(r'https?://[^\s"<>]+$', url) or F.has_email(U.unquote(url)):
-        return None
-    return f'{WB}{ts}/{url}'
-
-
-def same_page(url):
-    """What makes two addresses of the forum the same page: path and query, without the session id."""
-    where, q = q_of(url)
-    q.pop('sid', None)
-    return where, tuple(sorted(q.items()))
-
-
-def captured(ts):
+def day(ts):
     return f'{ts[:4]}-{ts[4:6]}-{ts[6:8]}'
 
 
@@ -59,90 +35,78 @@ def offset_of(page):
     return (-h if m[1] == '-' else h) + (1 if m[4] else 0)
 
 
-class Forum:
-    def __init__(self, data, config):
-        self.data, self.cfg = data, config
-        self.out = os.path.join(data, 'forum')
-        self.base = config['address']
-        self.topics = {}      # id -> dict
-        self.boards = {}      # id -> dict
-        self.stats = None
-        self.board_posts = {}   # capture day -> {board: posts its front page listed}
-        self.files = {}       # attachment id -> (path, ts, url, kind)
-        self.pics = {}        # picture address -> path
-        self.thumbs = set()
-        self.used_files = set()
-        self.p_topic = {}     # post id -> topic id
-        self.captures = {}    # page -> (capture time, exact address)
+class PhpBB(Platform):
+    key, name = 'phpbb', 'phpBB 3'
+    probes = ('index.php', 'viewforum.php', 'viewtopic.php')
 
-    def topic(self, t):
-        return self.topics.setdefault(t, {'id': t, 'board': None, 'title': '', 'author': None, 'date': None, 'posts': {}, 'expected': 0, 'ids': set()})
+    @classmethod
+    def detect(cls, page):
+        return bool(re.search(r'viewforum\.php|viewtopic\.php', page)) and ('phpBB' in page or 'id="phpbb"' in page)
 
-    def board(self, f, **kw):
-        b = self.boards.setdefault(f, {'id': f, 'name': '', 'description': '', 'category': '', 'order': 1000 + f})
-        for k, v in kw.items():
-            if v:
-                b[k] = v
+    def classify(self, path, q):
+        t, p, f, start = num(q.get('t')), num(q.get('p')), num(q.get('f')), num(q.get('start')) or 0
+        if path == 'viewtopic.php':
+            if q.get('view') == 'print' and t:
+                return 'print', (t, start)
+            if t and not (p and 'start' not in q):
+                return 'topic', (t, start)
+            return ('post', p) if p else None
+        if path == 'viewforum.php':
+            return ('board', (f, start)) if f else None
+        if path in ('index.php', ''):
+            return None if q else ('index', None)
+        if path == 'download/file.php':
+            return ('attachment', num(q['id'])) if num(q.get('id')) and 'avatar' not in q else ('skip', None) if 'avatar' in q else None
+        if path == 'feed.php':
+            return 'feed', (q.get('f'), q.get('t'))
+        if path in ('memberlist.php', 'ucp.php', 'posting.php', 'search.php', 'mcp.php', 'report.php'):
+            return 'skip', None
+        return None
 
-    # ---- reading
-    def read(self):
-        rows = []
-        with open(os.path.join(self.data, 'index.tsv'), encoding='utf-8') as f:
-            next(f)
-            for line in f:
-                file, url, ts, size, sha, mime = line.rstrip('\n').split('\t')
-                rows.append((ts, url, os.path.join(self.data, 'raw', os.path.basename(file)), mime))
-        rows.sort()   # oldest first, so later captures win
-        self.find_captures(rows)
-        for ts, url, path, mime in rows:
-            where, q = q_of(url)
-            if where == '/download/file.php':
-                i = num(q.get('id'))
-                if i and mime != 'text/html' and 'avatar' not in q:
-                    if 't' in q and i in self.files and i not in self.thumbs:
-                        continue
-                    self.thumbs.add(i) if 't' in q else self.thumbs.discard(i)
-                    self.files[i] = (path, ts, url, F.image_kind(path))
-                continue
-            if mime.startswith('image/') and not url.startswith(self.base + 'viewtopic'):
-                if F.image_kind(path):
-                    self.pics[F.clean_url(url)] = path
-                continue
-            with open(path, 'rb') as fh:
-                page = fh.read().decode('utf-8', 'replace')
-            if where == '/viewtopic.php':
-                self.topic_page(page, url, ts, q)
-            elif where == '/viewforum.php':
-                self.list_page(page, url, ts, q)
-            elif where in ('/index.php', '/'):
-                self.index_page(page, ts)
-            elif where == '/feed.php':
-                self.feed(page, url, ts, q)
+    def topic_of(self, url):
+        return num(split(url)[1].get('t'))
 
-    def find_captures(self, rows):
-        """Where a link into the dead forum can go: what the archive lists, and before that what we fetched ourselves."""
-        listed = os.path.join(self.data, 'cdx-full.txt')
-        unusable = os.path.join(self.data, 'unusable.txt')
-        bad = set(open(unusable).read().splitlines()) if os.path.exists(unusable) else set()
-        found = []
-        if os.path.exists(listed):
-            with open(listed, errors='replace') as f:
-                found = sorted((p[0], p[1]) for p in map(str.split, f) if len(p) == 6 and p[2] == '200' and f'{p[0]} {p[1]}' not in bad)
-        for ts, url in found + [(ts, url) for ts, url, _, mime in rows if not url.startswith('pic ')]:
-            if F.host(url) == F.host(self.base) or F.host(url) in self.cfg.get('other_hosts', []):
-                self.captures[same_page(url)] = (ts, url)
+    def is_thumbnail(self, url):
+        return 't' in split(url)[1]
 
-    def saved_link(self, url):
-        """A link to the capture of a forum address, or the address as words when there is none."""
-        hit = self.captures.get(same_page(url))
-        link = wayback(hit[0], hit[1]) if hit else None
-        return (link,) if link else (None, url)
+    def topic_address(self, board, topic):
+        return U.urljoin(self.base, f'viewtopic.php?f={board}&t={topic}')
 
-    def index_page(self, page, ts):
+    def valid(self, kind, page):
+        if kind in ('topic', 'post', 'print'):
+            return 'class="postbody"' in page or '<div class="author">' in page or bool(re.search(r'<div id="p\d+" class="post[ "]', page))
+        if kind == 'board':
+            return 'viewtopic.php' in page or 'topiclist' in page or 'forumlink' in page
+        if kind == 'index':
+            return 'viewforum.php' in page and 'Total' in page
+        if kind == 'feed':
+            return '<entry>' in page
+        return True
+
+    def bodies(self, root):
+        return root.find_all('div', 'content') + root.find_all('content')
+
+    def pictures(self, page):
+        body = ''.join(re.findall(r'<div class="content">(.*?)</div>\s*(?:<dl|<div|</div)', page, re.S) + re.findall(r'<content [^>]*><!\[CDATA\[(.*?)\]\]>', page, re.S))
+        return re.findall(r'<img [^>]*\bsrc="([^"]+)"', body)
+
+    def read(self, kind, page, doc, store):
+        url, ts = doc.url, doc.ts
+        path, q = q_of(url)
+        if path == '/viewtopic.php':
+            self.topic_page(page, url, q, store)
+        elif path == '/viewforum.php':
+            self.list_page(page, url, q, store)
+        elif path == '/feed.php':
+            self.feed(page, q, store)
+        elif kind == 'index':
+            self.index_page(page, ts, store)
+
+    def index_page(self, page, ts, store):
         root = F.parse(page)
         m = re.search(r'Total posts <strong>(\d+)</strong>.{0,40}?Total topics <strong>(\d+)</strong>', page, re.S)
         if m:
-            self.stats = {'posts': int(m[1]), 'topics': int(m[2]), 'as_of': captured(ts)}
+            store.stats = {'posts': int(m[1]), 'topics': int(m[2]), 'as_of': day(ts)}
         order, category = 0, ''
         for block in root.walk():
             if block.tag == 'div' and 'forabg' in block.cls():
@@ -167,22 +131,22 @@ class Forum:
                     order += 1
                     n = li.find('dd', 'posts')
                     if n and num(n.text().strip()) is not None:
-                        self.board_posts.setdefault(captured(ts), {})[f] = num(n.text().strip())
-                    self.board(f, name=a.text().strip(), description=F.scrub(' '.join(' '.join(desc).split())), category=category, order=order)
+                        store.board_posts.setdefault(day(ts), {})[f] = num(n.text().strip())
+                    store.board(f, name=a.text().strip(), description=F.scrub(' '.join(' '.join(desc).split())), category=category, order=order)
 
-    def list_page(self, page, url, ts, q):
+    def list_page(self, page, url, q, store):
         root = F.parse(page)
         f = num(q.get('f'))
         off = offset_of(page)
         h2 = root.find('h2')
         if f and h2:
-            self.board(f, name=h2.text().strip())
+            store.board(f, name=h2.text().strip())
         for li in root.find_all('li', 'row'):
             sub = li.find('a', 'forumtitle')
             if sub:
                 s = num(q_of(U.urljoin(self.base, sub.attrs.get('href', '')))[1].get('f'))
                 if s:
-                    self.board(s, name=sub.text().strip())
+                    store.board(s, name=sub.text().strip())
                 continue
             a = li.find('a', 'topictitle')
             if not a:
@@ -191,7 +155,7 @@ class Forum:
             t = num(aq.get('t'))
             if not t:
                 continue
-            topic = self.topic(t)
+            topic = store.topic(t)
             if 'global-announce' not in li.cls():
                 topic['board'] = num(aq.get('f')) or f or topic['board']
             elif topic['board'] is None:
@@ -208,10 +172,9 @@ class Forum:
             for link in li.find_all('a'):
                 p = num(q_of(U.urljoin(self.base, link.attrs.get('href', '')))[1].get('p'))
                 if p:
-                    topic['ids'].add(p)
-                    self.p_topic[p] = t
+                    store.mention(t, p)
 
-    def topic_page(self, page, url, ts, q):
+    def topic_page(self, page, url, q, store):
         root = F.parse(page)
         off = offset_of(page)
         posts = [n for n in root.find_all('div', 'post') if re.fullmatch(r'p\d+', n.attrs.get('id', ''))]
@@ -226,14 +189,14 @@ class Forum:
             t, f = num(hq.get('t')) or t, num(hq.get('f'))
         if not t:
             return
-        topic = self.topic(t)
+        topic = store.topic(t)
         crumbs = root.find('li', 'icon-home')
         if crumbs:
             for a in crumbs.find_all('a'):
                 where, cq = q_of(U.urljoin(self.base, a.attrs.get('href', '')))
                 if where == '/viewforum.php' and num(cq.get('f')):
                     f = num(cq['f'])
-                    self.board(f, name=a.text().strip())
+                    store.board(f, name=a.text().strip())
         if f:
             topic['board'] = f
         if h2:
@@ -258,8 +221,9 @@ class Forum:
                     if dl is not box:
                         a = self.attachment(dl)
                         if a:
+                            a.pop('picture')
                             atts.append(a)
-            self.post(t, pid, F.scrub(who), date, content, atts, url, ts, 'page')
+            store.post(t, pid, F.scrub(who), date, content, atts)
 
     def attachment(self, dl):
         ref, name = None, ''
@@ -281,7 +245,8 @@ class Forum:
             name = m[1]
         size = re.search(r'\(([\d.]+ (?:Bytes|KiB|MiB))\)', text)
         cap = next((e.text().strip() for e in dl.find_all('em')), '')
-        return {'id': ref, 'name': F.safe_name(name) if name else '', 'listed_size': size[1] if size else '', 'caption': F.scrub(cap)}
+        picture = any(n.tag == 'img' and 'download/file.php' in n.attrs.get('src', '') for n in dl.walk())
+        return {'id': ref, 'picture': picture, 'url': U.urljoin(self.base, 'download/file.php?id=%d' % ref), 'name': F.safe_name(name) if name else '', 'listed_size': size[1] if size else '', 'caption': F.scrub(cap)}
 
     def lift_inline(self, node, atts):
         """Take phpBB's inline attachment boxes out of a body; pictures stay where they were."""
@@ -293,15 +258,14 @@ class Forum:
                 new = F.Node('span')
                 if a:
                     atts.append(a)
-                    held = self.files.get(a['id'])
-                    if held and held[3]:
+                    if a.pop('picture'):
                         a['inline'] = True
-                        new.kids = [F.Node('br'), F.Node('img', {'src': f'download/file.php?id={a["id"]}', 'alt': a['caption'] or a['name']}), F.Node('br')]
+                        new.kids = [F.Node('br'), F.Node('img', {'src': f'download/file.php?id={a["id"]}&inline=1', 'alt': a['caption'] or a['name']}), F.Node('br')]
                 node.kids[i] = new
             else:
                 self.lift_inline(k, atts)
 
-    def feed(self, page, url, ts, q):
+    def feed(self, page, q, store):
         entries = re.findall(r'<entry>(.*?)</entry>', page, re.S)
         for e in entries:
             link = re.search(r'<id>([^<]+)</id>', e)
@@ -316,7 +280,7 @@ class Forum:
             when = re.search(r'<published>([^<]+)</published>', e) or re.search(r'<updated>([^<]+)</updated>', e)
             title = re.search(r'<title[^>]*><!\[CDATA\[(.*?)\]\]></title>', e, re.S)
             cat = re.search(r'<category [^>]*viewforum\.php\?f=(\d+)', e)
-            topic = self.topic(t)
+            topic = store.topic(t)
             f = num(cat[1]) if cat else num(q.get('f'))
             if f and topic['board'] is None:
                 topic['board'] = f
@@ -333,162 +297,4 @@ class Forum:
                     pass
             atts = []
             self.lift_inline(node, atts)
-            self.post(t, pid, F.scrub(who[1].strip() if who else 'Guest'), date, node, atts, url, ts, 'feed')
-
-    def post(self, t, pid, who, date, node, atts, url, ts, via):
-        self.p_topic[pid] = t
-        topic = self.topic(t)
-        topic['ids'].add(pid)
-        new = {'id': pid, 'author': who, 'date': date, 'node': node, 'atts': atts, 'url': url, 'ts': ts, 'via': via,
-               'words': len(' '.join(node.text().split()))}
-        old = topic['posts'].get(pid)
-        if old is None:
-            topic['posts'][pid] = new
-            return
-        topic['posts'][pid] = merge(old, new)
-
-    # ---- writing
-    def on_link(self, url):
-        u = U.urlsplit(url)
-        if F.host(url) != F.host(self.base) and F.host(url) not in self.cfg.get('other_hosts', []):
-            return None
-        where, q = q_of(url)
-        if where == '/viewtopic.php':
-            p = num(q.get('p')) or num(u.fragment.lstrip('p'))
-            t = num(q.get('t')) or self.p_topic.get(p)
-            if t in self.topics:
-                return (f'topic:{t}:{p}' if p in self.topics[t]['posts'] else f'topic:{t}',)
-        if where == '/viewforum.php' and num(q.get('f')) in self.boards:
-            return (f'board:{num(q["f"])}',)
-        if where in ('/index.php', '/') and not q:
-            return ('board:',)
-        if where in ('/memberlist.php', '/ucp.php', '/posting.php', '/search.php'):
-            return (None,)
-        if where == '/download/file.php':
-            held = self.files.get(num(q.get('id')))
-            if held:
-                return (self.local(num(q['id']), ''),)
-            return (None, url)     # an attachment we do not hold was never captured in a usable form
-        return self.saved_link(url)
-
-    def on_image(self, url, alt):
-        where, q = q_of(url)
-        if '/images/smilies/' in where:
-            return ('text', alt)
-        if where == '/download/file.php':
-            i = num(q.get('id'))
-            held = self.files.get(i)
-            if held and held[3]:
-                return ('src', self.local(i, alt))
-            return ('text', f'[picture not saved: {url}]')
-        if url in self.pics:
-            path = self.pics[url]
-            name = os.path.basename(U.urlsplit(url).path) or 'picture'
-            if not re.search(r'\.(jpe?g|png|gif|webp)$', name, re.I):
-                name = f'picture.{F.image_kind(path)}'
-            return ('src', F.put_file(self.out, path, name)[0])
-        if F.host(url) == F.host(self.base):
-            link = self.saved_link(url)
-            return ('link', link[0]) if link[0] else ('text', f'[picture not saved: {url}]')
-        return ('link', url)
-
-    def local(self, i, name):
-        path, ts, url, kind = self.files[i]
-        self.used_files.add(i)
-        name = F.safe_name(self.names.get(i) or name or f'attachment-{i}')
-        if kind and not re.search(r'\.(jpe?g|png|gif|webp)$', name, re.I):
-            name = f'{name}.{kind}'
-        return F.put_file(self.out, path, name)[0]
-
-    def write(self):
-        F.reset_output(self.out)
-        self.names = {}
-        for t in self.topics.values():
-            for p in t['posts'].values():
-                for a in p['atts']:
-                    if a['name']:
-                        self.names.setdefault(a['id'], a['name'])
-        years, counts = [], {'topics': 0, 'posts': 0, 'expected': 0}
-        for t, topic in sorted(self.topics.items()):
-            posts = []
-            for p in sorted(topic['posts'].values(), key=lambda p: (p['date'] or '', p['id'])):
-                clean = F.Cleaner(self.base, self.on_link, self.on_image)
-                body = clean(p['node'])
-                atts, seen = [], set()
-                for a in p['atts']:
-                    if a['id'] in seen:
-                        continue
-                    seen.add(a['id'])
-                    rec = {'name': a['name'] or f'attachment {a["id"]}', 'size': None, 'listed_size': a['listed_size'], 'file': None, 'link': None, 'address': None, 'caption': a['caption'], 'inline': False}
-                    held = self.files.get(a['id'])
-                    if held:
-                        rec['file'] = self.local(a['id'], a['name'])
-                        rec['name'] = a['name'] or os.path.basename(rec['file'])
-                        rec['size'] = os.path.getsize(os.path.join(self.out, rec['file']))
-                        rec['inline'] = f'src="{rec["file"]}"' in body
-                    else:
-                        rec['address'] = U.urljoin(self.base, 'download/file.php?id=%d' % a['id'])
-                    atts.append(rec)
-                posts.append({'id': p['id'], 'author': p['author'], 'date': p['date'], 'body': body, 'attachments': atts,
-                              'source': {'url': F.clean_url(p['url']), 'captured': captured(p['ts']), 'archive': wayback(p['ts'], p['url']), 'via': p['via']}})
-                if p['date']:
-                    years.append(int(p['date'][:4]))
-            expected = max(topic['expected'], len(posts), 1)
-            missing = expected - len(posts)
-            ids = sorted(topic['ids'] - set(topic['posts']))[:missing] if missing else []
-            first = posts[0] if posts else {}
-            author = topic['author'] or first.get('author') or ''
-            date = topic['date'] or first.get('date')
-            if topic['board'] is None:
-                topic['board'] = 0
-                self.board(0, name='Board not known')
-            self.board(topic['board'])
-            src = next((p['source'] for p in posts), None)
-            F.write_json(os.path.join(self.out, 'topics', f'{t}.json'), {
-                'id': t, 'board': topic['board'], 'title': topic['title'] or f'Topic {t}', 'author': author, 'date': date,
-                'posts': posts, 'missing': {'count': missing, 'ids': ids}, 'source': src,
-                'address': U.urljoin(self.base, f'viewtopic.php?f={topic["board"]}&t={t}')})
-            counts['topics'] += 1
-            counts['posts'] += len(posts)
-            counts['expected'] += expected
-        for b in self.boards.values():
-            b['name'] = b['name'] or f'Board {b["id"]}'
-        if self.stats and self.stats['as_of'] in self.board_posts:
-            self.stats['board_posts'] = sum(self.board_posts[self.stats['as_of']].values())
-        unplaced = sorted(set(self.files) - self.used_files)
-        F.write_json(os.path.join(self.out, 'forum.json'), {
-            'format': 1, 'id': self.cfg['id'], 'name': self.cfg['name'], 'address': self.base, 'platform': self.cfg['platform'],
-            'about': self.cfg.get('about', ''), 'years': [min(years), max(years)] if years else None,
-            'boards': sorted(self.boards.values(), key=lambda b: (b['order'], b['id'])), 'stated': self.stats})
-        report = {**counts, 'missing_posts': counts['expected'] - counts['posts'], 'files_held': len(self.files),
-                  'files_not_in_any_post': unplaced, 'removed': F.removed, 'stated': self.stats}
-        F.write_json(os.path.join(self.data, 'report.json'), report)
-        print(json.dumps(report))
-
-
-def merge(a, b):
-    """Two copies of one post: the more complete one wins, its attachments gain the other's."""
-    if a['via'] != b['via']:
-        page, feed = (a, b) if a['via'] == 'page' else (b, a)
-        win = feed if feed['words'] > page['words'] * 1.15 + 5 else page
-    else:   # same kind: the later capture (an edit), unless it lost much of the text
-        early, late = sorted((a, b), key=lambda p: p['ts'])
-        win = early if late['words'] < early['words'] * 0.6 else late
-    lose = b if win is a else a
-    have = {x['id'] for x in win['atts']}
-    win = dict(win, atts=win['atts'] + [x for x in lose['atts'] if x['id'] not in have])
-    win['date'] = win['date'] or lose['date']
-    return win
-
-
-def main():
-    data, config = sys.argv[1], sys.argv[2]
-    with open(config, encoding='utf-8') as f:
-        cfg = json.load(f)
-    forum = Forum(data, cfg)
-    forum.read()
-    forum.write()
-
-
-if __name__ == '__main__':
-    main()
+            store.post(t, pid, who[1] if who else 'Guest', date, node, atts, via='feed')

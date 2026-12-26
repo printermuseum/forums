@@ -40,8 +40,8 @@
     for (const [d] of next) {
       const [title, path, author, date, posts, forum, board] = docs.get(Math.floor(d / 1000))[d % 1000];
       const li = document.createElement('li'), a = document.createElement('a'), small = document.createElement('small');
-      a.href = root + path; a.textContent = title;
-      small.textContent = [forum, board, author, date, posts === 0 ? 'posts missing' : posts === 1 ? '1 post' : `${posts} posts`].filter(Boolean).join(' · ');
+      a.href = /^https?:/.test(path) ? path : root + path; a.textContent = title;
+      small.textContent = [forum, board, author, date, posts === null ? '' : posts === 0 ? 'posts missing' : posts === 1 ? '1 post' : `${posts} posts`].filter(Boolean).join(' · ');
       li.append(a, small); list.append(li);
     }
     shown += next.length;

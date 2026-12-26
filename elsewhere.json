@@ -1,0 +1,44 @@
+[
+ {
+  "intro": "These Google+ communities live on at Maker Forums, which took their posts in when Google+ closed in 2019.",
+  "communities": [
+   {
+    "name": "3D Printing",
+    "url": "https://forum.makerforums.info/c/3d-printing/5",
+    "note": "",
+    "topics": 25699,
+    "counted": "2026-12-26",
+    "since": "2012-12"
+   },
+   {
+    "name": "HercuLien and Eustathios",
+    "url": "https://forum.makerforums.info/c/3d-printing/herculien/71",
+    "note": "With the Ingentis family",
+    "topics": 1669,
+    "counted": "2026-12-26",
+    "since": "2014-03"
+   },
+   {
+    "name": "Smoothie",
+    "url": "https://forum.makerforums.info/c/controllers/smoothie/101",
+    "note": "Smoothie controller boards",
+    "topics": 2193,
+    "counted": "2026-12-26"
+   },
+   {
+    "name": "GCodePrintr",
+    "url": "https://forum.makerforums.info/c/3d-printing/gcodeprintr/91",
+    "note": "",
+    "topics": 431,
+    "counted": "2026-12-26"
+   },
+   {
+    "name": "OpenRC",
+    "url": "https://forum.makerforums.info/c/archive/openrc/107",
+    "note": "Printed radio-controlled cars",
+    "topics": 1854,
+    "counted": "2026-12-26"
+   }
+  ]
+ }
+]

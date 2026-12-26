@@ -56,23 +56,51 @@ Kept: the user name, as credit. Never written: e-mail addresses (also in text), 
 profiles, signatures, avatars, locations, join dates, post counts of users, private messages, member lists,
 session ids (except inside Wayback link addresses, above). Picture metadata (EXIF, comments) is removed from JPEGs.
 
-## Readers
+## elsewhere.json (repository root, optional)
 
-A reader is `readers/<platform>.py DATADIR CONFIG.json`, writing `DATADIR/forum/`. A new platform (SMF,
-vBulletin, Discourse) needs only a new reader: parse, clean with `forumlib.Cleaner`, write with
-`forumlib.write_json`, store files with `forumlib.put_file`. CONFIG holds `id, name, address, platform, about`
-and optionally `other_hosts` whose links also point into this forum.
+```
+[ { "intro": "one sentence", "communities": [
+    { "name": "...", "url": "https://...", "note": "", "since": "2012-12", "topics": 100, "counted": "2026-01-01" } ] } ]
+```
 
-| reader | input | state |
-|---|---|---|
-| `phpbb.py` | phpBB 3 pages (prosilver) and Atom feeds, listed in `index.tsv` | used on ConceptFORGE |
-| `phorum.py` | Phorum 5 WARC files from Wget | **not tested on real topics** |
+Only `name` and `url` are needed. A value that is not known is left out. The search finds these by name.
+
+## Config (DATADIR/config.json)
+
+| key | meaning |
+|---|---|
+| `id`, `name`, `address`, `about` | as in forum.json; `address` is the forum's root, ending in `/` |
+| `reader` | module in `readers/`: `phpbb`, `smf`, `vbulletin`, `xenforo`, `invision`, `discourse`, `phorum` |
+| `platform` | the software's name, as shown |
+| `route` | `wayback` or `live` |
+| `domain`, `match` | what to ask the Wayback Machine's list for (`match`: `domain` or `prefix`) |
+| `other_hosts` | host names whose addresses also belong to this forum |
+| `wait` | live route: seconds between requests (a longer Crawl-delay in robots.txt wins) |
+| `day_first` | dates are written day-month-year |
+
+## Where the pages come from
+
+A data folder holds `raw/` with `index.tsv` (Wayback route) or `warc/*.warc.gz` (live route, or any WARC file
+put there). `wayback.py` asks the archive's list what exists and takes the best capture of each thing, one
+request every 4 to 5 seconds. `live.py` uses GNU Wget 1.x, obeys robots.txt and its crawl delay, takes a
+forum only if it also allows the crawlers of AI services, stops on 403 or 429, and on a later run fetches
+only topics with new posts. Both can be stopped and run again.
+
+## A new platform
+
+One module in `readers/` with a subclass of `readers.base.Platform`:
+
+- `classify(path, query)`: which addresses are the index, a board, a topic, a post, an attachment, a feed, a print view, or to be skipped.
+- `detect(page)`, `valid(kind, page)`, `bodies(root)`: recognise the software, a good page and the post bodies.
+- `read(kind, page, doc, store)`: put boards, topics and posts into the store. Cleaning, privacy rules, links, files and writing are shared.
+
+Add it only with real saved pages to try it on, and add a small made-up page of the same markup to `tests/`.
+
+## A very large forum
+
+Above 50,000 posts the generator names each saved page once at the end of a topic page instead of under every post.
+A site on GitHub Pages may hold 1 GB: a forum of 540,000 posts takes about 0.7 GB of pages and search before any files.
 
 ## Run
 
-```
-python3 -I tool/fetch_wayback_phpbb.py DATADIR DOMAIN FORUMHOST [MANIFEST ROOT PREFIX]
-python3 -I tool/readers/phpbb.py DATADIR DATADIR/config.json
-python3 -I tool/build.py --museum MUSEUM_REPO --out OUT DATADIR/forum [MORE/forum ...]
-python3 -I tool/tests/test.py
-```
+`tool/forum.py new | fetch | read | check | preview | stage` (see `README.md`), `tool/build.py --all DIR`.

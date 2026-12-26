@@ -1,0 +1,17 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4     # the style of the site
+        with:
+          repository: printermuseum/archives
+          sparse-checkout: site/static
+          path: archives
+      - run: python3 -I tool/tests/test.py
+      - run: python3 -I tool/tests/test_readers.py
+      - run: python3 -I tool/build.py --museum archives --out "$RUNNER_TEMP/out" --all .

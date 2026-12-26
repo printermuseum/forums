@@ -33,6 +33,7 @@ h1.topic{font-size:clamp(1.5rem,1.2rem + 1.6vw,2.4rem);overflow-wrap:anywhere}
 .results li{padding:.65rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .results small{display:block;color:var(--soft);font-size:.9rem}
 .bigsearch input{max-width:100%}
+.elsewhere{margin-top:clamp(2.25rem,4vw,3.5rem)}
 @media(max-width:44rem){
 .boards,.boards tbody,.boards tr,.boards th,.boards td,.topics,.topics tbody,.topics tr,.topics th,.topics td{display:block;width:auto}
 .boards thead{display:none}
@@ -45,6 +46,9 @@ h1.topic{font-size:clamp(1.5rem,1.2rem + 1.6vw,2.4rem);overflow-wrap:anywhere}
 .topics td.who{white-space:normal}
 .topics td.n::after{content:" " attr(data-unit)}
 .boards tr.cat th{padding:.5rem 0 0;border-bottom:0}
+.kept td:empty{display:none!important}
+.kept td.since::before{content:"since "}
+.kept td.counted::before{content:"counted "}
 .post{grid-template-columns:minmax(0,1fr)}
 .post>header{flex-direction:row;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;margin-bottom:.6rem}
 }

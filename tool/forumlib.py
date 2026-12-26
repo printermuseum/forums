@@ -246,7 +246,9 @@ class Cleaner:
         inner_divs = [k for k in n.kids if isinstance(k, Node) and k.tag == 'div']
         if inner_divs:
             body = inner_divs[0]
-        author, kids = None, list(body.kids)
+        author, kids = n.attrs.get('data-author') or None, list(body.kids)
+        if 'data-author' in n.attrs:     # set by a reader that found the name itself
+            body, kids = n, list(n.kids)
         first = next((i for i, k in enumerate(kids) if not (isinstance(k, str) and not k.strip())), None)
         if first is not None and isinstance(kids[first], Node):
             f = kids[first]
