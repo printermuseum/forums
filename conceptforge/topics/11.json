@@ -1,0 +1,113 @@
+{
+ "id": 11,
+ "board": 6,
+ "title": "GUS Red build log (aka SpiderPig)",
+ "author": "brandonh",
+ "date": "2013-12-08T08:22:00Z",
+ "posts": [
+  {
+   "id": 42,
+   "author": "brandonh",
+   "date": "2013-12-08T08:22:12Z",
+   "body": "Today's progress:<br><br>IMG_20131207_234212_small_2.jpg<br><br>Successful prints of most of the extruder pieces, minus hub_bottom, which popped off with maybe 20% of the print left. I did all prints on a Kossel Air with no heated bed, using Aqua Net for extra adhesion; I wanted to see how far I could go without a heated bed.<br><br>The good news:<br>- These parts are strong! The aborted shoulder print is completely rigid. 20% infill with 3/4 perims feels right. I ddi 60% for hub bottom but probably 40% would be fine. Slic3r fills in the threaded cylinder part anyway.<br>- Amazing fit. FWIW, I calibrated the flatness of the Kossel Air to within ~0.02mm for both flatness and bed height and to ~0.2% for length. The extra 0.1\" slop built into the Inventor files was <em>perfect</em> for me, with a tight slip fit to the 6702 bearings. I just pushed hard on a table and they popped into place, no oven required. They're in there tight but I could probably still get them out. Absolutely no cleanup or drilling required for any of the holes, too, with an equally perfect loose slip fit on all bolts. Printer tuning FTW; really, I probably just got lucky today.<br><br>The problems:<br>- Unprintable overhang in hub_center: a rounded end can't be tangent to the build plate, or it will exceed the printable overhang threshold. As you'd expect, the filament printed in air and fell to the bottom for the first few layers. It's ugly but I can have it face downward to hide it somewhat.<br>- Excess slop in hub_bottom. The sketch shows 14.7mm for a 15mm bearing hole. Yes, with the lock nut clamping down, this may not matter in practice, but I'd rather not have this slop, especially when it's 3x the slop for the 6702 bearing ODs. I'm going to modify mine to be 15mm, knowing it will print slightly smaller.<br>- Curling with the shoulder parts; I gave up on this print when the bearing side had lifted up maybe 4 mm, to where the bearing would never fit. Need a heated bed upgrade.<br>- Adhesion: the hub_bottom popped off with 2\" of height, but was doing great until then with no curling. Again, heated bed. Adding a heated bed fixed adhesion problems on my Printrbot Jr that had prevented me from printing Kossel parts.<br><br>Looking forward, I can't imagine how hub_bottom will not melt without some kind of fan. Since I have to print a new hub_bottom anyway, I plan to add a small hole to form a 3mm thread near the flat face on the end of hub_bottom that is farthest from the arm attachment screw. A single screw looks perfect for a diagonally-mounted 40mm fan to hang down. I'll probably add a small flat face below where the hotend-holding screws go.<br><br>The hard/fun stuff is all left to do.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 43,
+   "author": "Nicholas Seward",
+   "date": "2013-12-08T08:43:15Z",
+   "body": "I just pushed a more printable version of the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/STLs/HUB%20CENTER.stl\">HUB CENTER</a>.<br><br>Thanks for sharing. Looking good.<br><br>I would normally under size the shaft to 14.8mm to get a slip fit. After a lot of sanding on a few of mine I dropped it to 14.7 to same me time. It also makes the nut easier to put on. I made a branch with a bigger shaft for the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/GUS_THICKER_HUB_SHAFT/GUS%20Simpson/STLs/HUB%20BOTTOM.stl\">HUB BOTTOM</a>. (14.85mm)<br><br>You don't need a fan for cooling but angling it down to cool the print would be handy. I am considering putting mounts for a LED ring and a downward facing fan. (For now, I am going with the bare minimum to keep from getting bogged down.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 44,
+   "author": "brandonh",
+   "date": "2013-12-08T09:02:41Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>I just pushed a more printable version of the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/STLs/HUB%20CENTER.stl\">HUB CENTER</a>.<br><br>Thanks for sharing. Looking good.<br><br>I would normally under size the shaft to 14.8mm to get a slip fit. After a lot of sanding on a few of mine I dropped it to 14.7 to same me time. It also makes the nut easier to put on. I made a branch with a bigger shaft for the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/GUS_THICKER_HUB_SHAFT/GUS%20Simpson/STLs/HUB%20BOTTOM.stl\">HUB BOTTOM</a>. (14.85mm)<br><br>You don't need a fan for cooling but angling it down to cool the print would be handy. I am considering putting mounts for a LED ring and a downward facing fan. (For now, I am going with the bare minimum to keep from getting bogged down.)</blockquote>Both of those would certainly be cool. Some options for the interface:<br>- two vertical through-holes parallel to the hotend body but just clearing hub_center (so no real changes, just a single negative extrusion)<br>- a circular flange at the bottom of hub_bottom with through holes and a bit of clearance. Keeping compatibility with the Kossel would be awesome here; the interface is just 6 holes on a circle, which enables you to use hotend clips, hotend clip / fan combos, fans, and auto-probes. I'm realizing you could get j-head compatibility with a simple spacer and hotend clip. Examples:<br><a href=\"http://www.thingiverse.com/thing:107890\">j-head retainer</a><br><a href=\"http://www.thingiverse.com/thing:188477\">auto-probe example</a><br><a href=\"https://github.com/jcrocholl/kossel/blob/master/hotend_fan.stl\">fan mount</a><br>The GUS parts are a bit beefier so I'm not actually sure this compatibility is practically feasible.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 45,
+   "author": "Nicholas Seward",
+   "date": "2013-12-08T09:57:04Z",
+   "body": "Want to give <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/KOSSEL_MOUNT/GUS%20Simpson/STLs/HUB%20BOTTOM.stl\">this</a> a go. I added the Kossel Flange. I hope it works. I also increased the shaft size for this version since I figure you will be the only tester for a while.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 46,
+   "author": "brandonh",
+   "date": "2013-12-08T19:21:22Z",
+   "body": "Thanks, Nicholas. I'll print it out now, also with a narrower bowden tube channel. Playing with some printed Kossel effector pieces, the Kossel auto probe won't fit, because it wraps around three screws and assumes a ~16mm dia inside, which clearly doesn't leave space for a Ubis-style hotend. But, whatever, I'd rather have probeless leveling anyway:<br><a href=\"https://groups.google.com/forum/?fromgroups#!searchin/deltabot/probeless/deltabot/lJqDukVk9PA/ofv9ccMdheUJ\">Probeless auto-bed leveling</a><br><a href=\"http://groups.google.com/forum/?fromgroups#!searchin/deltabot/probeless/deltabot/_O8cKhLWcuc/ppdQh_bhup8J\">draft Kossel probeless probing</a><br>Yes, I would like to add the second style, but flipped around so the rotation is on the bottom. The top part of the interface doesn't matter and you can do something prettier and stronger like a tapered cylinder above to intersect with hub_bottom. Hopefully I'll get the chance this week to try it out.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 48,
+   "author": "brandonh",
+   "date": "2013-12-08T22:41:23Z",
+   "body": "Printed Nicholas' flange mount hub bottom (see branch KOSSEL_MOUNT) and posted pics in a G+ post:<br><a href=\"https://plus.google.com/104919785646757688261/posts/LjkMtFqodxP\">https://plus.google.com/104919785646757 ... jkMtFqodxP</a><br><br>Most pics have comments explaining what you're seeing.<br><br>Here's a single pic from the album:<br>GUS Simpson Red build - 8.jpg<br><br>I have a complete hub assembly now. Works great with my J-head and a printed clip:<a href=\"http://www.thingiverse.com/thing:107890\">http://www.thingiverse.com/thing:107890</a><br><br>The flange helped the part stay attached to the unheated bed, with only a tiny bit of curling.<br><br>Ideally you'd also put in a spacer where the Ubis would usually go to fully lock down the J-head. Easy enough.<br><br>My Ubis is 3mm so this saves the me the $$$ of buying a new Ubis.<br><br>I think I may try another should mount, but really slowly and with extra Aqua Net, and see if that doesn't curl.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 49,
+   "author": "Nicholas Seward",
+   "date": "2013-12-08T23:36:57Z",
+   "body": "KOSSEL.png<br><br>As per you suggestions, <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/KOSSEL_MOUNT/GUS%20Simpson/STLs/HUB%20BOTTOM.stl\">here</a> is the new experimental hub bottom.<br><br>You will need to replace the M3x20 bolts with M3x25 bolts.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 61,
+  "ids": [
+   1622
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2013-12-09",
+  "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=11"
+}

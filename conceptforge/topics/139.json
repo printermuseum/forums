@@ -1,0 +1,176 @@
+{
+ "id": 139,
+ "board": 7,
+ "title": "Wally Z Axis Motor Brake",
+ "author": "see3d",
+ "date": "2014-05-01T03:13:00Z",
+ "posts": [
+  {
+   "id": 1436,
+   "author": "see3d",
+   "date": "2014-05-01T03:13:00Z",
+   "body": "A bit of a brainstorm hit me tonight for how to keep the Z axis from going into free fall if the power is removed. A stepper motor will become a generator if spun without applying power to it. A shorted coil on a generator causes it to brake hard. So, what if the Z axis was attached to the controller through a 4PDT 24V DC relay. If the power is removed, the coils would be disconnected from the controller and shorted out. That should keep the Z from falling quickly. The non powered state of the relay is of course the one that shorts out the coil. It might even work with just a single coil shorted with a 2PDT relay (much more common). It should be easy to experiment by just disconnecting the Z motor and shorting the wires and see how it falls. I would try it, but no Wally here to test.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1437,
+   "author": "Nicholas Seward",
+   "date": "2014-05-01T03:35:00Z",
+   "body": "Nice! Easily done.<br><br>Won't I need a few more components to turn the two coil voltages into something I can feed the relay. How do you plan on energizing the cool?<br><br>This works on CoreXZ and others.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1438,
+   "author": "see3d",
+   "date": "2014-05-01T04:14:00Z",
+   "body": "Here is a hand drawn sketch of what I mean. The 24V relay coil just goes to the power supply, or it can go to a controller driver circuit if you want it programmable to take the brake off. Hmmm, I don't see a way to upload a screenshot. I will email it to you.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1439,
+   "author": "Nicholas Seward",
+   "date": "2014-05-01T04:29:00Z",
+   "body": "Hmm. Wiring to the PS will take care of some of the problems. Getting at the driver's supply would be better but not as easy. I think we can do this with a circuit inline with the 4 coil wires.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1440,
+   "author": "see3d",
+   "date": "2014-05-01T12:24:00Z",
+   "body": "Yes, if you put 8 diodes from the drivers to the relay coil (double bridge rectifier), then the relay would be energized if the motor was being powered. A small inline circuit board between the driver and motor could take care of it. It could all be done electronically instead of electro-mechanically, but it is easier to understand and test with a relay.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1441,
+   "author": "Nicholas Seward",
+   "date": "2014-05-01T16:36:00Z",
+   "body": "Okay, I was wanting to throw something together and test this but I am dumb in the ways of electronics. Steppers that we use can be anywhere from 2.5V to 4.5V. How would I do this? Would I have the double bridge rectifier piped through a voltage regulator to a 3V 4PDT?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1442,
+   "author": "jasonharper",
+   "date": "2014-05-01T16:44:00Z",
+   "body": "I've heard that a sudden disconnect of a powered stepper motor risks destroying the driver (well, the cheap ones used for RepRaps at least, presumably commercial stepper drivers are more robust). There might be problems if the relay drops out before the driver power supply decays to zero. A big electrolytic capacitor across the relay coil, after the diodes, would delay the turn-off a bit.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1443,
+   "author": "Cozmicray",
+   "date": "2014-05-01T17:37:00Z",
+   "body": "<strong>I guess it is a problem?</strong><br><br>I don't have a slab of basault on my bed<br><br><em>From the past</em><br>\"Cozmicray I don't think the bed dropping (whack or Twang) is very good?<br><br>Nick  There is no reason this should ever happen unless you have a malfunction. In the post code in slic3r enter a \"G1 X0 Y0 Z0\" and you will gracefully return to home and you are ready for another print. You could also redesign the z motion to have some kind of spring assist for the z movement. For me the whack doesn't happen anymore and when it happens from a malfunction it isn't destructive.\"<br><br><a href=\"topic:28:760\">viewtopic.php?f=7&amp;t=28&amp;p=760&amp;hilit=bed+drop#p757</a><br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1444,
+   "author": "Nicholas Seward",
+   "date": "2014-05-01T18:06:00Z",
+   "body": "@jasonharper: Smart precaution<br><br>@Cozmicray: This goes in the wouldn't it be nice category. I don't think the dropping really hurts anything but it isn't something I would want to have happen on a production bot. I have quite a few other bot ideas that would benefit from having a brake function when the power is cut. For instance, I want to make a 1-Arm SCARA that will be oriented in such a way that the arm has to fight gravity.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1446,
+   "author": "see3d",
+   "date": "2014-05-01T18:31:00Z",
+   "body": "Several comments:<br>@jasonharper: A large cap across the relay coils is not a good idea with this diode circuit, as it would suck all the power away from the stepper and perhaps even destroy the driver circuits.<br><br>If pulling the plug to the stepper motors on the controller will kill the controller drivers, something is wrong with the design.<br><br>I would be concerned with the sparking on the relay contacts reducing their life if it were not for the fact that this should be a more rare event.<br><br>@Nicholas: I would experiment with something simple first, like shorting one or two unconnected motor coils and letting the bed drop to see what happens in each case.<br><br>Relays usually have a pull-in current and a release current. There is a built-in hysteresis to disconnecting. That makes them more tolerant of dropping out due to driving voltage variations. Low average voltages into the relay coil due to low voltage motors makes it more difficult.<br><br>The driver may output up to the power supply voltage during initial steps (it is actually a current regulator, not a voltage regulator). This could create too large a variation for the relay coil. A small resistor in series with the coil and a small cap in parallel with the coil would smooth out the voltage/current variations it sees. The coil voltage/resistance/current specs have to be derived from what the minimum average voltage seen at the coil from this diode circuit. It is best done with an experiment and an oscilloscope. You can substitute a larger resistor for the relay coil for the initial experiment. For instance motor coils to 4 diodes to a 100 Ohm resistor to a 1K Resistor with a 1 uF 50V cap across it, to 4 diodes to the motor coils. Measure the differential voltage across the 1K resistor with the steppers micro-stepping slowly, and at high speed moves. That should give a good idea of what the relay coil would see. The look for what might be available as a coil resistance/current in a relay.<br><br>If the voltage variations are too high, and the average voltage is too low for a practical relay coil, then I would look at bringing out a power supply and ground wire to the relay board. Then the relay coil can be driven from a transistor that can be gated by the low voltage signal derived from the motor coils.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1447,
+   "author": "Nicholas Seward",
+   "date": "2014-05-01T20:45:00Z",
+   "body": "@see3d: I have tested this many times before and it is a very slow graceful fall. I know it will work. I like to short the coils while I am attaching a spool so I can check for looseness.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703205337/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1449,
+   "author": "see3d",
+   "date": "2014-05-01T21:11:00Z",
+   "body": "Excellent! That is what I thought would happen -- At least it did in my minds eye... :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703205337/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703221032/http://forum.conceptforge.org/viewtopic.php?f=7&t=139&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=139"
+}

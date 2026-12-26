@@ -1,0 +1,111 @@
+{
+ "id": 18,
+ "board": 7,
+ "title": "Stepper Motors",
+ "author": "jnj",
+ "date": "2013-12-12T17:45:00Z",
+ "posts": [
+  {
+   "id": 104,
+   "author": "jnj",
+   "date": "2013-12-12T17:45:00Z",
+   "body": "Hi guys,<br><br>Wally calls for 40mm motors, but I can only seem to find them in 48mm (with reasonable shipping to Canada). My question is: how difficult would it be to make the parts work with 48mm motors?<br><br>Alternatively, does anyone happen to know a place that carries the correct motors and will ship to Canada?<br><br>Thanks,<br>Jeremy",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 105,
+   "author": "Cozmicray",
+   "date": "2013-12-12T17:54:00Z",
+   "body": "Stepper motors Overall Dimensions 42mm x42mm x 38mm<br><br><a href=\"http://www.ebay.com/itm/5-Nema-17-Minebea-Stepper-Motors-Robot-RepRap-Makerbot-Prusa-3D-Printer-Arduino-/171036141868?pt=LH_DefaultDomain_0&amp;hash=item27d28c692c\">http://www.ebay.com/itm/5-Nema-17-Mineb ... 27d28c692c</a><br><br>only 38mm but that works<br><br>I don't know why Wally needs 40mm motors<br>they just hang down below motor mounts?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 106,
+   "author": "Nicholas Seward",
+   "date": "2013-12-12T18:36:00Z",
+   "body": "Use whatever size you like. I have very specifically places holes to let the wires go from the front to the back and then down guides in the back board. It would be a simple matter to drill a hole and use any size that you want.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 125,
+   "author": "smooshed",
+   "date": "2013-12-14T16:13:00Z",
+   "body": "Just wanted to verify a few things about stepper motors -<br><br>Prototype uses the QU-BD NEMA 17 extruder motor for all four motors?<br><br>If this is true, then my understanding is that the motor is a WANTAI with custom windings, higher voltage rating (less current) and more torque than the typical stock motor of that size.<br><br>Does Wally X/Y or Z benefit from the extra torque?<br><br>There are motors from WANTAI or ROBOTDIGG with same frame length but lower voltage/torque that are available on ebay or aliexpress for about half the price, if you can wait for shipping from China.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 127,
+   "author": "Nicholas Seward",
+   "date": "2013-12-14T17:45:00Z",
+   "body": "Those should all be great.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2457,
+   "author": "fezick",
+   "date": "2015-06-05T00:53:00Z",
+   "body": "Is there a specific shaft length that we need for the X and Y steppers? I feel like I heard something about a longer shaft needed but haven't been able to find that information again.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2458,
+   "author": "Nicholas Seward",
+   "date": "2015-06-05T06:02:00Z",
+   "body": "I can't imagine the shaft length ever causing a problem.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704001739/http://forum.conceptforge.org/viewtopic.php?f=7&t=18&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=18"
+}

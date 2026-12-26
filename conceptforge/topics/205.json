@@ -1,0 +1,98 @@
+{
+ "id": 205,
+ "board": 6,
+ "title": "Gus in Tennessee",
+ "author": "jjjordan",
+ "date": "2015-08-14T21:54:00Z",
+ "posts": [
+  {
+   "id": 2468,
+   "author": "jjjordan",
+   "date": "2015-08-14T21:54:00Z",
+   "body": "After all the lurking I did here to complete my gus build I wanted to share some pics. All parts are printed out of abs at the recommended values except the hub screw is 100% at 235c on my Prusa. I have just gotten my first print completed :D . ABS on an unheated bed printed al 200C because because my cheap china hot end keeps jamming at hire temps :cry: I hope to do some more calibration work next week and see where it is.<br><br><a href=\"https://www.youtube.com/watch?v=Y1bLyOXbOsY\">https://www.youtube.com/watch?v=Y1bLyOXbOsY</a><br><br>[youtube]Y1bLyOXbOsY[/youtube]",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2469,
+   "author": "Nicholas Seward",
+   "date": "2015-08-14T22:13:00Z",
+   "body": "AWESOME.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2470,
+   "author": "ekaggrat",
+   "date": "2015-08-17T05:37:00Z",
+   "body": "how accurate are the parts dimensional?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2471,
+   "author": "jjjordan",
+   "date": "2015-08-18T15:10:00Z",
+   "body": "<blockquote><cite>ekaggrat wrote:</cite>how accurate are the parts dimensional?</blockquote>I haven't been able to get it to be repeatable enough to get it to print off calibration pieces.<br><br>I am having issue getting the bed level to be repeatable? The z points I get for the preprocessor are not consistent?<br><br>I got frustrated with trying to measure the gap with a piece of paper so I modified the marlin firmware to add a new gcode command. \"G27\". I covered a print bed with aluminium foil and connected a pin from the arduino to the nozzle and let it just get close to the points and than slowly increase one point until contact is made. These numbers are recorded and entered into the preprocessor.<pre><code>GP1 = 171.55\nGP2 = 171.55\nGP3 = 175.15\nGP4 = 139.75\nGP5 = 140.45\nGP6 = 136.55\nGP7 = 121.05\n\n\nPOINTS=[(80,90,GP1),# change z\n        (80,GP2,90),# change y\n        (GP3,80,90),# change x\n        (GP4,50,GP4),# change xz\n        (GP5,GP5,50),# change xy\n        (50,GP6,GP6),# change yz\n   (GP7,GP7,GP7)\n   ]</code></pre>Gcode sample ran<pre><code>G0 X10 Y10 Z10\nG28\nG28\nG27\nG0 X10 Y10 Z10\nG28\nG28\nG27\nG0 X10 Y10 Z10\nG28\nG28\nG27\nG0 X10 Y10 Z10\nG28\nG28\nG27</code></pre>\"G27\" output of points<pre><code>10:34:20.774 : GP1 = 174.65 GP2 = 174.05 GP3 = 177.15 GP4 = 140.75 GP5 = 141.05 GP6 = 137.55 GP7 = 121.85\n10:35:38.309 : GP1 = 175.15 GP2 = 174.35 GP3 = 177.55 GP4 = 141.05 GP5 = 141.05 GP6 = 137.75 GP7 = 122.05\n10:36:55.747 : GP1 = 174.95 GP2 = 174.05 GP3 = 177.25 GP4 = 140.95 GP5 = 140.95 GP6 = 137.65 GP7 = 121.95\n10:38:13.309 : GP1 = 175.05 GP2 = 174.15 GP3 = 177.35 GP4 = 141.05 GP5 = 140.95 GP6 = 137.65 GP7 = 121.95\n10:39:30.786 : GP1 = 175.05 GP2 = 174.25 GP3 = 177.55 GP4 = 141.05 GP5 = 141.05 GP6 = 137.65 GP7 = 122.05\n10:40:48.205 : GP1 = 175.05 GP2 = 174.25 GP3 = 177.45 GP4 = 141.05 GP5 = 141.05 GP6 = 137.65 GP7 = 122.05\n10:42:05.597 : GP1 = 174.85 GP2 = 174.05 GP3 = 177.25 GP4 = 140.95 GP5 = 140.85 GP6 = 137.55 GP7 = 121.95\n10:43:23.004 : GP1 = 174.85 GP2 = 174.05 GP3 = 177.15 GP4 = 140.95 GP5 = 140.85 GP6 = 137.65 GP7 = 121.95\n10:44:40.312 : GP1 = 174.85 GP2 = 173.95 GP3 = 177.15 GP4 = 140.85 GP5 = 140.85 GP6 = 137.55 GP7 = 121.85\n10:45:57.596 : GP1 = 174.75 GP2 = 173.95 GP3 = 177.05 GP4 = 140.85 GP5 = 140.85 GP6 = 137.55 GP7 = 121.85\n10:47:14.831 : GP1 = 174.85 GP2 = 174.05 GP3 = 177.15 GP4 = 140.95 GP5 = 140.90 GP6 = 137.65 GP7 = 121.95</code></pre>I have tightened things up over the past week and the numbers don't really get any better as far as constancy goes.<br><br>Does this much hysteresis seem normal or do I need to check something?<br><br>Video of the bed probing nozzle<br><a href=\"https://www.youtube.com/watch?v=BiVM3aQsjKo\">https://www.youtube.com/watch?v=BiVM3aQsjKo</a><br>[youtube]BiVM3aQsjKo[/youtube]<br><br>It is probably because of the hysteresis but when I use the numbers generated in the preprocessor about 90% of the time the print is to low. I am having trouble figuring out why it typically prints low, because sometimes it is dead on level with print bed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2472,
+   "author": "ekaggrat",
+   "date": "2015-08-19T01:37:00Z",
+   "body": "one thing that will make a good difference would be aluminum spools.. I dont have a GUS ( want to make one ) but i have a 3dr which started out with plastic spools and then i went to aluminium spools. The change in accuracy was a lot..<br><br>you could try that. also induction probing would work much better .",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2473,
+   "author": "jjjordan",
+   "date": "2015-08-19T21:24:00Z",
+   "body": "<blockquote><cite>ekaggrat wrote:</cite>one thing that will make a good difference would be aluminum spools.. I dont have a GUS ( want to make one ) but i have a 3dr which started out with plastic spools and then i went to aluminium spools. The change in accuracy was a lot..<br><br>you could try that. also induction probing would work much better .</blockquote>Do you think the spools are causing my bed level problem?<br>I would think any eccentricity in the spools would be repeatable.<blockquote><cite>Nicholas Seward wrote:</cite>AWESOME.</blockquote>Nick, Do you have issues with getting repeatable z probes? &gt;.3mm deviation is huge and I keep holding out hope that it is something with my build and not inherent to the design. What say you nick?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505204141/http://forum.conceptforge.org/viewtopic.php?f=6&t=205&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=205"
+}

@@ -1,0 +1,187 @@
+{
+ "id": 17,
+ "board": 10,
+ "title": "Threadless screw LISA",
+ "author": "see3d",
+ "date": "2013-12-10T05:09:00Z",
+ "posts": [
+  {
+   "id": 74,
+   "author": "see3d",
+   "date": "2013-12-10T05:09:00Z",
+   "body": "I like the LISA concept. It can be REPRAP or REPSTRAP, but it is really the small number of moving parts and linear print area in the Z like other popular deltas that give it extra appeal. The one thing that seems to be a drawback is the high cost of the quality threaded rods and nuts. There is also that thing about sliding motions.<br><br>The threadless screw idea previously put forth would seem to be an answer to the cost hit, and no sliding motions. I am sure there are some downsides to the practical implementation, and many questions, like:<br>1) How large a thread \"pitch\" is practical on an 8mm rod?<br>2) Can 3 ball bearings be the whole bearing solution for each rod?<br>3) How much variation would there be in \"thread pitch\" with practical tolerances?<br>4) Could each of 3 rods be custom calibrated to its natural \"thread pitch\"?<br>5) How much cost would it really save?<br><br>~Dennis",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 75,
+   "author": "Nicholas Seward",
+   "date": "2013-12-10T05:39:00Z",
+   "body": "1) I think a practical limit on bearing tilt would be 30-45 degrees. When you work out the pitch it comes out to be 15-25mm.<br>2) You need two sets of 3 per rod separated by a bit. You can use 608's. That $1.50 per rod.<br>3) I would imagine that the pitch would be fairly constant along the whole rod. I would like to test this but I don't know why this wouldn't be the case.<br>4) No sure what you mean but each rod will have a slightly different pitch. Calibration is key.<br>5) I am about to buy 7/16\" ROTON Torqsplines and nuts for a total of $180. (Note: GUS's complete mechanicals are under $40.) With <a href=\"http://www.mcmaster.com/#6112K46\">these shafts</a> the cost will only be $50.<br><br>I am going to go with the ROTON screws for now to verify the design with something I am 99% sure of. I will then probably build a threadless one just to play around.<br><br>My only concern is the repeatability/drift. Several people have assured me that there is no drift so I am getting less and less concerned. However, this just isn't in my toolbox yet. I have seen people use them for a z axis on a Mendel style bot. I haven't seen a whole bot converted over to them. That is understandable but there is a lack of hard data. When I build one the first thing I will do is drive it up and down 1000 times and then measure the drift.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 76,
+   "author": "see3d",
+   "date": "2013-12-10T14:04:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>4) No sure what you mean but each rod will have a slightly different pitch. Calibration is key.</blockquote>What I mean is that the amount of bearing skew which defines the pitch will have a build tolerance. Each rod will have a slightly different pitch associated with it. It will be a constant pitch for the whole length of the rod. I would expect that each rod would have to be independently calibrated for its unique pitch (number of steps per total travel), in addition to all the other calibrations that would have to be done on a threaded LISA.<br><br>My concern is if two sets of 3 bearings are required, tolerance variations between them might cause a thread pitch fight. Perhaps just a spring load between bearing pairs could take up any slight pitch variation.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 79,
+   "author": "Nicholas Seward",
+   "date": "2013-12-10T15:02:00Z",
+   "body": "How about we make six sets and then measure all the pitches. We then pair them up with the closest one.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 80,
+   "author": "owens-bill",
+   "date": "2013-12-10T15:31:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>1) I have seen people use them for a z axis on a Mendel style bot. I haven't seen a whole bot converted over to them. That is understandable but there is a lack of hard data.</blockquote>I'm aware of one such project: <a href=\"http://www.youtube.com/watch?v=l25R_nUwyJM\">http://www.youtube.com/watch?v=l25R_nUwyJM</a> RifRaf discussed it on the #reprap IRC channel when he was working on the project, and it appeared to be successful, but then seemed to indicate that he was moving on to other things and wasn't developing it further.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 99,
+   "author": "Ralphxyz",
+   "date": "2013-12-12T16:40:00Z",
+   "body": "And for those of us that wouldn't recognize a threadless screw if we saw one on the street.<br><a href=\"http://www.amacoil.com/rs-features.html\">http://www.amacoil.com/rs-features.html</a><br><br>Very impressed, what's the cost difference?<br><br>Ralph",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 101,
+   "author": "Nicholas Seward",
+   "date": "2013-12-12T17:20:00Z",
+   "body": "From their <a href=\"http://www.amacoil.com/pdf/rs-literature.pdf\">literature</a>...<blockquote>The maximum difference in pitch for the two directions of travel is 2 %. We therefore recommend the use of positional sensors for positioning applications.</blockquote>This is why I hesitate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 164,
+   "author": "Jason Fisher",
+   "date": "2013-12-20T10:50:00Z",
+   "body": "Could you maintain alignment by taking advantage of the slipping nature of threadless? Spacers at the top of each rod (for set clearance) that you purposefully bump the arms into, and enough torque to drive an arm to top and break friction to spin the rod freely? Then you could just drive all three arms a bit beyond top, and the arms that hit early will spin freely until the others catch up?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 168,
+   "author": "Nicholas Seward",
+   "date": "2013-12-21T13:51:00Z",
+   "body": "<strong>@Jason Fisher</strong> It depends on how good the tracking is with the screws. I imagine if we had to repeat this procedure every couple of layers that it would be bad on the machine.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 218,
+   "author": "Jason Fisher",
+   "date": "2013-12-23T17:25:00Z",
+   "body": "A magnetic levitating drive is probably the holy grail for this arrangement. Stepperless. :)<br><br><a href=\"http://www.youtube.com/watch?v=45-9al2hig0\">http://www.youtube.com/watch?v=45-9al2hig0</a><br><a href=\"http://www.youtube.com/watch?v=WRFUkME0Pz8\">http://www.youtube.com/watch?v=WRFUkME0Pz8</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 228,
+   "author": "Cozmicray",
+   "date": "2013-12-25T04:07:00Z",
+   "body": "My test of threadless leadscrew<br><br><a href=\"http://www.youtube.com/watch?v=-Ow8xxHzJMw\">http://www.youtube.com/watch?v=-Ow8xxHzJMw</a><br><br>Carrige thinkaverse part 125529<br>10mm rod<br>Six 608 bearings<br>rod thru holes in wooden blocks, driven by drill, no tension, no frills<br><br>:D",
+   "attachments": [
+    {
+     "name": "Threadless_data.jpg",
+     "size": null,
+     "listed_size": "105.78 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=39",
+     "caption": "measurement on threadless leadscrew",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005815/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 230,
+   "author": "Jason Fisher",
+   "date": "2013-12-25T08:17:00Z",
+   "body": "Have you tried to run it vertically, maybe with a weight hanging 8\" out on an 'arm'? The drift might be different if you load the bearings and remove the friction against the backboard?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005815/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505015239/http://forum.conceptforge.org/viewtopic.php?f=10&t=17&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=17"
+}

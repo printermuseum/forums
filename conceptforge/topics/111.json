@@ -1,0 +1,59 @@
+{
+ "id": 111,
+ "board": 3,
+ "title": "Forum Search",
+ "author": "Matt Michalka",
+ "date": "2014-03-03T03:45:00Z",
+ "posts": [
+  {
+   "id": 1090,
+   "author": "Matt Michalka",
+   "date": "2014-03-03T03:45:00Z",
+   "body": "Nicholas, is there any way you can change what defines \"too common\" words at a waaaay higher number, or disable that feature? It seems like every other time I try and search for a topic, it doesn't even try to find it because \"the following words in your search query were ignored because they are too common words\"",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=111",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022737/http://forum.conceptforge.org/viewtopic.php?f=3&t=111&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1091,
+   "author": "Nicholas Seward",
+   "date": "2014-03-03T04:27:00Z",
+   "body": "See if that works.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=111",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022737/http://forum.conceptforge.org/viewtopic.php?f=3&t=111&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1092,
+   "author": "Matt Michalka",
+   "date": "2014-03-03T05:24:00Z",
+   "body": "Yes, whatever you did worked extremely well. Just tried about 6 terms that I can remember not working over the last month and each returned a lot of results. Lots of results are way better than no results. Thanks a bunch!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=111",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022737/http://forum.conceptforge.org/viewtopic.php?f=3&t=111&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=111",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506022737/http://forum.conceptforge.org/viewtopic.php?f=3&t=111&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=111"
+}

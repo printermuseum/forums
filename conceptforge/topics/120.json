@@ -1,0 +1,250 @@
+{
+ "id": 120,
+ "board": 7,
+ "title": "Wally Builds?",
+ "author": "Cozmicray",
+ "date": "2014-03-19T20:13:00Z",
+ "posts": [
+  {
+   "id": 1196,
+   "author": "Cozmicray",
+   "date": "2014-03-19T20:13:00Z",
+   "body": "Who is building a Wally?<br><br>Are there instructions / assembly drawing out there?<br><br>Tnx<br>Wally Chrome (I'm lonely)<br>:(",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1199,
+   "author": "gjb2",
+   "date": "2014-03-20T16:17:00Z",
+   "body": "Hello,<br>This is my Wally Build. I call it Wooden Wally. The idea is to get everything working and then print the plastic version. I just finished assembling arms last night. I am now at a standstill. I ordered the parts per BOM. I really have now idea how/ which software to install. Any help would be appreciated.<br>Very impressed with all that you all have accomplished in 6 months.<br><br>George<br><br><img src=\"files/2cf796a4a095/IMAG0055.jpg\" alt=\"picture of wooden wally\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "IMAG0055.jpg",
+     "size": 579626,
+     "listed_size": "623.86 KiB",
+     "file": "files/2cf796a4a095/IMAG0055.jpg",
+     "link": null,
+     "address": null,
+     "caption": "picture of wooden wally",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1200,
+   "author": "mateusz.p",
+   "date": "2014-03-20T16:59:00Z",
+   "body": "Wooden Wally looks great! Nice job.<br><br>I am working on Wally without bottom platform.<br>I am waiting for some 6702 bearings - lucky they are almost as cheap as 608 on amazon. I have all parts printed for XY. I try to concentrate on Marlin software - not sure if cpu speed of Arduino MEGA board can handle those computations fast enough, but I treat it as experience for my Arduino coding (which is basic now).<br><br>I didn't decided about bottom platform, there are different proposals on this forum to follow.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1203,
+   "author": "Cozmicray",
+   "date": "2014-03-21T03:22:00Z",
+   "body": "mateusz.p<br>Why worry about marlin/mega 2560?<br>are you planning on doing the task of the Python Segmentize on Mega?<br><br>Wally Chrome runs on a Mega 2560/RAMPS1.4<br>with either Marlin or Repetier firmware without breaking a sweat.<br>It's just doing an X,Y,X,E gcode steps<br>amazing to watch it, adjusting Z all the time<br><br>Extruder was a pain for me<br>and<br>Z string lift is a real hassle<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1204,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-21T11:47:00Z",
+   "body": "I've got a Wally beta that was mostly assembled except for the Z axis and extruder. The Midwest RepRap Festival got me focused enough to get my Wally moving and printing (although not well, I'm having problems with the supplied anUbis hot-end).<br><br>I'm mostly working on trying to get LinuxCNC to control Wally with real-time kinematics (no pre-processing the gcode), but my prints so far have been using the python pre-processor and the same simple kinematics used with the AVR/Arduino controllers.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1229,
+   "author": "mateusz.p",
+   "date": "2014-03-27T16:16:00Z",
+   "body": "Cozmicray, yes that is the plan - I want to \"try\" create Marlin modification that when enabled - it would connect to any application and it would correctly set motors angles based on g-code XY coordinates.<br><br>I created separate thread for it: <a href=\"topic:119\">http://forum.conceptforge.org/viewtopic.php?f=7&amp;t=119</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1431,
+   "author": "Cozmicray",
+   "date": "2014-04-24T22:00:00Z",
+   "body": "So Wally builds have all dried up?<br><br>Where are the 20 beta units?<br><br>Mine works but doesn't print very well?<br><br>Waiting for a software fix?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1535,
+   "author": "Cozmicray",
+   "date": "2014-05-19T18:40:00Z",
+   "body": "Hey Wally builders.<br><br>Where are all the 20 Wally beta kits?<br>Are you building, and using?<br><br>???????<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1537,
+   "author": "Nicholas Seward",
+   "date": "2014-05-19T19:05:00Z",
+   "body": "@Cozmicray: I am going to repurpose the hardware I have for the 20 Wally builds and use it for some 1-Arm SCARAs. I still have a Wally0 and I still want to figure out what is wrong with my math but it will always have some problems that a 1-arm with a linear z will never have. It is a fun proof of concept but I think it will stop there. It will live on in my future builds. (I have no projected timeline for getting the math figured out. I am about to have a lot of free time but I have a lot of things I want to do with it.)<br><br>The beauty of open source is that anyone can take what I have done and build off of it and improve. If you are not satisfied with the current state of the project you can be the motive force.<br><br>Happy hacking!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1541,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-19T19:53:00Z",
+   "body": "Sadly, I have not put my Wally back together since the Midwest RepRap Festival. I got pulled into doing new Debian based builds for the BeagleBone and haven't quite finished the LinuxCNC kinematics for Wally.<br><br>I also was having horrible times with the AnUBIS hot-end, likely in part because it's my first experience with a Bowden hot-end. I keep meaning to switch out the hot-end and put Wally back together, but something always seems to come up. I've got the Maker Faire coming up in Kansas City at the end of June, and Wally is definitely on the list of stuff to bring, so he'll get some love by then at the latest!<br><br>Oh...and I'm not sure what it says about me, but after actually _building_ Wally, one of my favorite aspects of the design is the big side-panels where you can put stickers and logos. I've got SeeMeCNC and MRRF 2014 stickers on my Wally so far...I need to track down some more (or even better, maybe a sponsor or two!) :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1542,
+   "author": "Nicholas Seward",
+   "date": "2014-05-19T22:54:00Z",
+   "body": "@cdsteinkuehler: See you in KC.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233637/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1543,
+   "author": "jnj",
+   "date": "2014-05-21T05:19:00Z",
+   "body": "Still actively working on my Wally over here. You might see a different version of the gcode preprocessor from me in the near future.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233637/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1548,
+   "author": "jnj",
+   "date": "2014-05-22T17:34:00Z",
+   "body": "Last night I printed my first (squished) squirrel. I'm very happy, this exceeded my expectations for my first time throwing gcode at my Wally. I have reason to believe I'll have my y-skew issue solved fairly soon, and if so I'll try to post something here to help out others who may be having the same issue.<br><br>This has been my introduction to RepRap and 3D printing. It's been an awesome ride so far, huge thanks to Nicholas Seward for releasing all your work. I'm glad I didn't take the easy route and build one of the more common RepRaps, my main goal with this project was to learn and building Wally has exercised my brain in far more ways than expected (I mean that in a good way).<br><br>I'll post again when I can print a squirrel who can stand on his own feet :)",
+   "attachments": [
+    {
+     "name": "IMG_20140522_082049.jpg",
+     "size": 1696434,
+     "listed_size": "1.63 MiB",
+     "file": "files/f5946ed75ce0/IMG_20140522_082049.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233637/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1549,
+   "author": "see3d",
+   "date": "2014-05-23T03:18:00Z",
+   "body": "Congrats on the squished squirrel. Perhaps we should call these first efforts everyone seems to go through as road kill squirrels :lol:<br><br>Just a little bump on the road to success.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233637/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1565,
+   "author": "jnj",
+   "date": "2014-05-25T21:06:21Z",
+   "body": "Well, I'm definitely getting closer :D<br><br>IMG_20140525_150153.jpg",
+   "attachments": [
+    {
+     "name": "IMG_20140525_150153.jpg",
+     "size": 1645514,
+     "listed_size": "1.58 MiB",
+     "file": "files/0c0ee182e54c/IMG_20140525_150153.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=7&t=120",
+    "captured": "2016-04-13",
+    "archive": "https://web.archive.org/web/20160413122757/http://forum.conceptforge.org/feed.php?f=7&t=120",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 2,
+  "ids": [
+   3041
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703172430/http://forum.conceptforge.org/viewtopic.php?f=7&t=120&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=120"
+}

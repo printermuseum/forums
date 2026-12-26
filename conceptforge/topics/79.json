@@ -1,0 +1,46 @@
+{
+ "id": 79,
+ "board": 10,
+ "title": "LISA Simpson with Extrusions?",
+ "author": "Jason Fisher",
+ "date": "2014-01-27T18:04:00Z",
+ "posts": [
+  {
+   "id": 678,
+   "author": "Jason Fisher",
+   "date": "2014-01-27T18:04:00Z",
+   "body": "Thinking over uncle_bob's scaling issues and it seems that beyond a certain sweet spot, the lead screw design is working against us.<br><br>The weight and power requirements are increasing at a rate much greater than the increase of the build area.<br><br>With a 6' MakerSlide extrusion only costing $40 (<a href=\"https://www.inventables.com/technologies/makerslide\">https://www.inventables.com/technologies/makerslide</a>), maybe it makes sense to revisit a linear rail-based system?<br><br>- The carriage holds a short section of smooth rod a couple inches out from the rail. This smooth rod is basically just a joint piece for the LISA arm to rotate freely around.<br><br>- Probably belt based, looking at H-Bot/CoreXY setups for sourcing/arrangements/drive components<br><br>- Need to rethink support/structure. Maybe attach to the inside of an enclosure. The extended 'floating rod' should let you mount two of the rails against a flat backing surface for stability, or augment with additional crossed extrusions. The third rail would be flat against the opposite wall, or free standing.<br><br>- Electronics/motors on top as we do not need to balance large screws<br><br>- Use the same arm design",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=79",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505031457/http://forum.conceptforge.org/viewtopic.php?f=10&t=79&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 688,
+   "author": "Nicholas Seward",
+   "date": "2014-01-27T19:27:00Z",
+   "body": "I don't know about the statement that LISA is bad at scaling. Well, I don't know if it is any worse. I think uncle_bob is doing a lot of good due diligence and trying to make sure that he is going to get a solid build.<br><br>Scaling in general is an x^3 function because we are dealing in 3 dimensions after all. As a general rule, to go from a 150x150x150 machine to a 300x300x300 you will need to spend 8 times the money. Maybe not that extreme but somewhere between x^2 and x^3.<br><br>I am not opposed to other kind of rails but it adds to the vitamin count if you want the shoulder to rotate the way LISA needs it to.<br><br>I priced out a 2X LISA the other day and I was under $1000. I am pretty sure I can get a 3X under $2000.<br><br>Additionally, I think uncle_bob wants to do more than just print so that adds a big layer of costs.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=79",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505031457/http://forum.conceptforge.org/viewtopic.php?f=10&t=79&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=79",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505031457/http://forum.conceptforge.org/viewtopic.php?f=10&t=79&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=79"
+}

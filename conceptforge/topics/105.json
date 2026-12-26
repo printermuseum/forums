@@ -1,0 +1,85 @@
+{
+ "id": 105,
+ "board": 3,
+ "title": "Catweazle Mini - Tiny/cheap ARM Cortex",
+ "author": "Jason Fisher",
+ "date": "2014-03-01T07:30:00Z",
+ "posts": [
+  {
+   "id": 1072,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T07:30:00Z",
+   "body": "Found on hackaday..<br><br><a href=\"http://www.hackster.io/janost/catweazle-mini\">http://www.hackster.io/janost/catweazle-mini</a><br><br>The specs look interesting. This could certainly handle inverse kinematics?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505223435/http://forum.conceptforge.org/viewtopic.php?f=3&t=105&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1076,
+   "author": "NeoTheFox",
+   "date": "2014-03-01T11:27:00Z",
+   "body": "Nothing really new here, it is just a breakout for microcontroller. It is still going to need MOSFET to control bed\\extruder and drivers for steppers. Also 16K of flash means you can hardly falsh a decent firmware too.<br><br>16GPIO is a bad thing also (8 in this version is npt enouth anyway). For 4 motors you need 8 pins + 2 pins for bed\\extruder + 2 for thermistors + 3 for endstops. So even if you would use something like teacup (and I am not sure if even teacup would fit 16k) you are left with just 3 GPIO, so no screen for you, unless it would be i2c.<br><br>The lack of UART&lt;-&gt;USB limits you to RS232(COM-port) usage, or you are going to need additional hardware, like USB&lt;-&gt;UART adapter.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505223435/http://forum.conceptforge.org/viewtopic.php?f=3&t=105&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1077,
+   "author": "Dpharris",
+   "date": "2014-03-01T15:11:00Z",
+   "body": "The Teensy 3.1 is pretty sweet for its price &lt;$20.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505223435/http://forum.conceptforge.org/viewtopic.php?f=3&t=105&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1078,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T17:27:00Z",
+   "body": "I was thinking that this would be slaved to the existing boards as a preprocessor/stream filter that transforms gcode and passes it on to the legacy environment.<br><br>A generational approach that allows people to reuse their old electronics and gives developers an opportunity to experiment with some headroom.<br><br>i.e. real-time feedback processing could be done as a stream filter in the DSP.<br><br>Later on, the legacy environment can be upgraded and the existing stream filters would continue to function.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505223435/http://forum.conceptforge.org/viewtopic.php?f=3&t=105&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1079,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T17:35:00Z",
+   "body": "You could probably work it into the SD card interface to make it seamless.<br><br>The ARM would emulate an SD card filesystem, and act as a pass-through for the real SD slot. File I/O access to that filesystem would route through the DSP and return a filesystem to Marlin that is transparent -- Marlin thinks it is just reading a normal GCode file through sdcardlib and everything else happens normally.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505223435/http://forum.conceptforge.org/viewtopic.php?f=3&t=105&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505223435/http://forum.conceptforge.org/viewtopic.php?f=3&t=105&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=105"
+}

@@ -1,0 +1,33 @@
+{
+ "id": 108,
+ "board": 3,
+ "title": "DexTAR parallel bot",
+ "author": "Jason Fisher",
+ "date": "2014-03-01T18:47:00Z",
+ "posts": [
+  {
+   "id": 1084,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T18:47:00Z",
+   "body": "I love watching this bot move.<br><br>It seems to be an order of magnitude more complex than the kinematics we are dealing with presently, and it's probably not even possible to maintain a linear speed with the number of singularities they are jumping(?) .. but boy would that make a cool printer.<br><br><a href=\"http://www.youtube.com/watch?v=dnixuCu49o4\">http://www.youtube.com/watch?v=dnixuCu49o4</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=108",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194306/http://forum.conceptforge.org/viewtopic.php?f=3&t=108&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=108",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505194306/http://forum.conceptforge.org/viewtopic.php?f=3&t=108&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=108"
+}

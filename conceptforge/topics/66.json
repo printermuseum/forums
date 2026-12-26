@@ -1,0 +1,508 @@
+{
+ "id": 66,
+ "board": 7,
+ "title": "Wally-0",
+ "author": "Nicholas Seward",
+ "date": "2014-01-20T03:28:00Z",
+ "posts": [
+  {
+   "id": 479,
+   "author": "Nicholas Seward",
+   "date": "2014-01-20T03:28:00Z",
+   "body": "I thought I should start a thread for the original Wally. I am in the midst changing out the filament drive to my new design and printing a new XY UBIS MOUNT ARM. (I flipped the orientation that it prints, added kossel mount like GUS, integrated washer, and flipped the nut traps to the other side. I would have pictures if my printer didn't have a tangle in the middle of the spool. Reprinting now.)<br><br>Here are some filament drive pictures.<br><br><img src=\"files/972121bc6e68/WALLY_FILAMENT_DRIVE_2.jpg\" alt=\"WALLY_FILAMENT_DRIVE_2.jpg\" loading=\"lazy\"><br><br><img src=\"files/72bf17379801/WALLY_FILAMENT_DRIVE_1.jpg\" alt=\"WALLY_FILAMENT_DRIVE_1.jpg\" loading=\"lazy\"><br><br>After this, I have some software changes and some calibration fixes that I am anxious to verify. I hope to get Wally up to snuff.",
+   "attachments": [
+    {
+     "name": "WALLY_FILAMENT_DRIVE_2.jpg",
+     "size": 305394,
+     "listed_size": "304.29 KiB",
+     "file": "files/972121bc6e68/WALLY_FILAMENT_DRIVE_2.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "WALLY_FILAMENT_DRIVE_1.jpg",
+     "size": 314881,
+     "listed_size": "313.07 KiB",
+     "file": "files/72bf17379801/WALLY_FILAMENT_DRIVE_1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 494,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T01:18:00Z",
+   "body": "More progress on getting Wally-0 back up and running...<br><br>I added my modified \"<a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/STLs/xy%20ubis%20mount%20arm.stl\">xy ubis mount arm</a>\".<br><br><img src=\"files/bea2e917e93f/WALLY_NEW_ARM.jpg\" alt=\"WALLY_NEW_ARM.jpg\" loading=\"lazy\"><br><br>It uses the same Kossel compatible mounting scheme that I am using for LISA and GUS. You can use this to mount fans, level probes, etc. Anything that has been made for Kossel. I did some other small changes. Flipped the nut traps to the other side, integrated the plastic washer, flipped print orientation, etc.<br><br>I error mapped the bed position<br><br><img src=\"files/cb9e6dc1ff43/WALLY_Z_CALIBRATION.jpg\" alt=\"WALLY_Z_CALIBRATION.jpg\" loading=\"lazy\"><br><br><img src=\"files/d789236009ab/Wally_Position_Error.jpg\" alt=\"Wally_Position_Error.jpg\" loading=\"lazy\"><br><br>It is surprisingly good. I would not have expected the error to stay under 1mm. You can see that the printed spool adds a lot of error and then the triangulation error is a bit more well behaved but more substantial. Anyways, it will be easy to plop this data into my preprocessor to get perfect z positioning.",
+   "attachments": [
+    {
+     "name": "WALLY_NEW_ARM.jpg",
+     "size": 301497,
+     "listed_size": "299.79 KiB",
+     "file": "files/bea2e917e93f/WALLY_NEW_ARM.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "WALLY_Z_CALIBRATION.jpg",
+     "size": 335953,
+     "listed_size": "334.37 KiB",
+     "file": "files/cb9e6dc1ff43/WALLY_Z_CALIBRATION.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "Wally_Position_Error.jpg",
+     "size": 47998,
+     "listed_size": "46.87 KiB",
+     "file": "files/d789236009ab/Wally_Position_Error.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 496,
+   "author": "tommythorn",
+   "date": "2014-01-21T01:44:00Z",
+   "body": "How consistent is this when you run it again?<br><br>I'm looking forward to how the milled pulleys work out. (You ordered them for GUS, but I assume you could use them here as well?)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 497,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T01:56:00Z",
+   "body": "I did some spot checking. I was usually within 50 microns. Better yet, sets in one spot check run where usually about 20 microns +/- of being off from the average offset. (You have to remember that this is with zeroing by just placing the bed at the bottom and making sure the string isn't slack. That manual zeroing is bound to skew different runs in different directions. To see that skew under 50 microns is pretty unexpected.) I think I got the z whipped. I need to figure a way to get the xy just as good.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 498,
+   "author": "tommythorn",
+   "date": "2014-01-21T02:21:00Z",
+   "body": "If the calipers where integrated into the design (effectively turning it into a close-loop system) then all the messy calibration problem would evaporate (with a \"small amount of firmware\"). And no drift to worry about.<br><br>EDIT: I'm naturally assuming one would tap into the debut port on those calipers, but I just realized that it wouldn't be fast enough for real-time control. It could still be used for automatic and continuous background calibration of the (existing) open-loop control. We would have to find or fabricate the connector so people wouldn't have to mess with fine soldering.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 499,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T02:28:00Z",
+   "body": "@tommythorn: I can raise my glass to that. Closed loop machines are coming soon to a cheap hobby machine near you. I actually want to one up that. I want to have a machine which is initially unaware of its geometry and may only only have repeatability over a small time scale. The theory goes that you could build your approximate work space map when you start and it can continually refine/correct its internal model during a print. Cardboard 3D printers with $1 DC motors anyone?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 502,
+   "author": "see3d",
+   "date": "2014-01-21T04:51:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Cardboard 3D printers with $1 DC motors anyone?</blockquote>Ok, I'm in... :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 508,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T13:35:00Z",
+   "body": "Well, I am making lots of progress on my Wally refinement. I added guitar tuners to my build so that I could tension the system for a run and then quickly detension. I can tell you already that it is a godsend.<br><br><a href=\"http://github.com/NicholasSeward/ConceptFORGE/tree/master/WALLY/STLs\">http://github.com/NicholasSeward/ConceptFORGE/tree/master/WALLY/STLs</a><br>There is some folder naming issues with Git that I need to figure out so the necessary files are weirdly located for now.<br><br><img src=\"files/a96666e062ad/WALLY_GUITAR_TUNER_1.jpg\" alt=\"WALLY_GUITAR_TUNER_1.jpg\" loading=\"lazy\"><br><br><img src=\"files/8f10701cae84/WALLY_GUITAR_TUNER_2.jpg\" alt=\"WALLY_GUITAR_TUNER_2.jpg\" loading=\"lazy\"><br><br>Interesting note: When I tension the hot end gets pulled down about .5mm. I expected a bit more. I think I will have the bed come up at the beginning of a print and then use the tensioners to perfect the offset before I go into hot end heatup mode. I will get my 3 point software level when I am at tension otherwise this scheme doesn't work.<br><br>Well, off to school. I will try to squeeze in some time today between classes to finish refining the preprocessor. I feel like I should be getting some good results from him tonight.",
+   "attachments": [
+    {
+     "name": "WALLY_GUITAR_TUNER_1.jpg",
+     "size": 302014,
+     "listed_size": "300.75 KiB",
+     "file": "files/a96666e062ad/WALLY_GUITAR_TUNER_1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "WALLY_GUITAR_TUNER_2.jpg",
+     "size": 15343,
+     "listed_size": "14.98 KiB",
+     "file": "files/8f10701cae84/WALLY_GUITAR_TUNER_2.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 516,
+   "author": "Cozmicray",
+   "date": "2014-01-21T17:27:00Z",
+   "body": "Are these tuners for tensioning easily obtained?<br><br>Seems like the design is getting MORE complicated<br>moving away from a production type printer.<br><br>I thought I read somewhere the string was going to be replaced by timing belt.<br><br>So should all string type and timing belt mechanisms be un tensioned when not in use.<br>I wonder if my inkjet printer it's belts when it sits there waiting to print?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 519,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T18:17:00Z",
+   "body": "<a href=\"http://amzn.com/B00BJTGILG\">Tuners</a><br><br>Feel free to PM me if you would like me to send you some tuners. They come in packs of 6 for $10 so unless you have 2 more Wally's hidden there is no need to to buy 6.<br><br>I don't know if I would say this is much more complex. In my book it is simpler for the user and it only cost $3.33.<br><br>I don't know if detensioning helps. I assume it will keep the other flexible parts in my design from exhibiting creep. I am sure your ink jet printer doesn't need to be detensioned.<br><br>I do plan on playing with belts. That will be a way to make calibration of the xy arms easier. I will maintain both a belt and a string version if I do so.<br><br>I personally have no plans on mass producing Wally in its current form. My first foray into production will most likely be completely lasercut. I have yet to disclose the specific form factor.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 520,
+   "author": "Cozmicray",
+   "date": "2014-01-21T19:15:00Z",
+   "body": "Lasercut!!!<br>Isn't that against the ReRap credo?<br><br>So all your designs are just one-offs.<br>Design and Development just for Design and Development fun?<br><br>Your not going to get bought out by Epson, HP, or Microsoft that way.<br><br>I guess you are in academia - and producing minds???<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 523,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T22:04:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Lasercut!!!<br>Isn't that against the ReRap credo?</blockquote>I am a designer of RepRaps but that doesn't make me only a designer of RepRaps.<blockquote><cite>Cozmicray wrote:</cite>So all your designs are just one-offs.<br>Design and Development just for Design and Development fun?</blockquote>Well yeah. I design for the fun of it. If it wasn't fun then I would stop. I am not sure what you mean by one-offs. I am providing virtual designs that will evolve and that people can and are using across the globe. RepRap printers are oriented more to self-builders. I will design other printers in the future that aren't RepRap printers (still open source) but are easy to mass produce. Wally and GUS would need quite a few parts injection molded or converted to laser cut parts to make a production run viable. It is a little early in the process for either one to get committed to that level. In that way, these \"one-offs\" are invaluable in informing my future production plans.<blockquote><cite>Cozmicray wrote:</cite>Your not going to get bought out by Epson, HP, or Microsoft that way.</blockquote>I am philosophically opposed to their standard business models and have no desire to get bought out by them. I have what I consider a dream job and I will have to truly believe in what I am doing to give it up for a foray into the business arena.<blockquote><cite>Cozmicray wrote:</cite>I guess you are in academia - and producing minds???<br><br>:D</blockquote>I am currently in academia.<br><br>Let's be clear here. I have little interest in mass producing and a great interest in enabling collaborative open source hardware design. I am working to that end. I won't bore you with my whole business model and some of what I am working on in currently secret (later to be open source) but it is far from your typical 3D printer upstart. I want to help enable divergent design. Much of what is out there encourages convergent design. Here is where you can call me a hippie.<br><br>I am sure Epson and HP will come out with some printers and I even expect them to have some decent advancements in the technology. If you want to be able to buy a printer that works out of the box and needs no tweaking then that is what I would wait on. Just expect to pay a small fortune in consumables. The will probably need 2.3mm filament with nano unique RFID chips every 1m or so in the plastic. (Well that may be extreme but I don't expect it to be easy to use 3rd party filament.) There is nothing wrong with someone going after this business model. I just want to stay far far away from it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 559,
+   "author": "Nicholas Seward",
+   "date": "2014-01-23T17:16:00Z",
+   "body": "More good progress!<br><br>I finished my first draft on Wally's new <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/GCODE%20PREPROCESSOR/wally%20segmentize.py\">segmentize</a>. It seems to address all the problem areas. It makes calibration easier. It scales speed correctly. (Thanks Charles Steinkuehler for the speed fixes!) It does bed leveling. It does bed arc adjustment. The one problem is it slower than molasses. I can fix that. (The problem is that I have the inverse kinematics but not the forward kinematics. This is needed to some calibration. My bandaid solution is to get from the machine coordinates to the reference coordinates using numerical techniques.)<br><br><img src=\"files/3aec069e9d96/WALLY_SQUIRREL.jpg\" alt=\"WALLY_SQUIRREL.jpg\" loading=\"lazy\"><br><br>There is one band around the middle. I am not sure what the cause is. It could just be a bad value in the calibration table. If other prints have the same band then that will be confirmation for that theory. Other than that, the surface quality is top notch and the retract settings left little to clean up. (At this point it is leaving less to clean up then my Printrbot. I think I have a slight blockage.)<br><br><img src=\"files/2193cd811c7b/WALLY_LISA_SQUIRREL.jpg\" alt=\"WALLY_LISA_SQUIRREL.jpg\" loading=\"lazy\"><br><br>Wally squirrel on the left and LISA squirrel on the right. Pretty dang close if I do say so myself.<br><br><img src=\"files/153f4a2ebab5/WALLY_CUBE.jpg\" alt=\"WALLY_CUBE.jpg\" loading=\"lazy\"><br><br>20.6mm x 19.6mm x 19.8mm<br>The height is within the layer height so I am good there. The test cube printed about 7.5mm from the location I expected so I have a lead on getting this fixed.<br><br>Now, I plan on getting a fresh computer and doing video documentation of the following.<br><br>*Loading firmware<br>*Setting up the host<br>*Calibration<br>*STL to print workflow<br><br>Exciting times. GUS and Wally and getting pretty close to being able to print their own parts.",
+   "attachments": [
+    {
+     "name": "WALLY_SQUIRREL.jpg",
+     "size": 173872,
+     "listed_size": "175.85 KiB",
+     "file": "files/3aec069e9d96/WALLY_SQUIRREL.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "WALLY_LISA_SQUIRREL.jpg",
+     "size": 191055,
+     "listed_size": "193.51 KiB",
+     "file": "files/2193cd811c7b/WALLY_LISA_SQUIRREL.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "WALLY_CUBE.jpg",
+     "size": 153275,
+     "listed_size": "155.88 KiB",
+     "file": "files/153f4a2ebab5/WALLY_CUBE.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 560,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-23T17:27:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>More good progress!<br><br>I finished my first draft on Wally's new <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/GCODE%20PREPROCESSOR/wally%20segmentize.py\">segmentize</a>. It seems to address all the problem areas. It makes calibration easier. It scales speed correctly. (Thanks Charles Steinkuehler for the speed fixes!) It does bed leveling. It does bed arc adjustment. The one problem is it slower than molasses. I can fix that. (The problem is that I have the inverse kinematics but not the forward kinematics. This is needed to some calibration. My bandaid solution is to get from the machine coordinates to the reference coordinates using numerical techniques.)</blockquote>Great news, and great looking prints!<br><br>I was reviewing your changes to the segmentize code this morning, and it does look like there's room for some optimization. ;-)<br><br>I need the forward kinematics as well, so post them if you get it worked out. I'll let you know if I make any progress.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 562,
+   "author": "Nicholas Seward",
+   "date": "2014-01-23T18:16:00Z",
+   "body": "@cdsteinkuehler: A closed form solution is going to be ugly. Option 2 is to make a 2D lookup table. I will try for the closed form but my math mojo wasn't working last night.<br><br>So if you detach the arms in the middle but leave the motors set you get each arm sweeping out a <a href=\"http://en.wikipedia.org/wiki/Cardioid\">cardioid</a> curve. The problem is that the mechanical advantage isn't a whole number so the curve never ends. Worse case scenario is that every point within 300mm from the shoulder is reachable. We have to find the intersection of these two curves. So a direct attack is out. The next approach would be to find a close approximate curve for the useful range and intersect those.<br><br><img src=\"files/ea7d2fd650d2/WALLY_ARM_SWIRL.png\" alt=\"WALLY_ARM_SWIRL.png\" loading=\"lazy\"><br><br>The task is to take this curve and a mirror of it and center them on the shoulders. Use the stepper rotation to set the how the are rotated. Lot's of intersections. Ideas?",
+   "attachments": [
+    {
+     "name": "WALLY_ARM_SWIRL.png",
+     "size": 25811,
+     "listed_size": "25.21 KiB",
+     "file": "files/ea7d2fd650d2/WALLY_ARM_SWIRL.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 575,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-24T01:38:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>So if you detach the arms in the middle but leave the motors set you get each arm sweeping out a <a href=\"http://en.wikipedia.org/wiki/Cardioid\">cardioid</a> curve. The problem is that the mechanical advantage isn't a whole number so the curve never ends.</blockquote>I'm confused. The only way you could get something that looked _remotely_ like that is if you swing the arms around multiple rotations (basically turning the arm instead of turning the motor). And my wally won't do that...there's this back-board thing in the way! :)<br><br>The way I figure it, you get two modified arcs and have to figure out where they intersect. Given a motor position, figure the angle (c or d in your kins png) assuming a 90 degree angle between the base (L) and the first arm l. This gets you the distance from the shoulder for your arc (a or b), but that distance has to be modified slightly as the base arm moves around the shoulder pivot. But there's no way to get a full cardioid spiral that I can see! AFAIK, what you'd get from a physical Wally would be at *MOST* the outermost loop in quadrants I and II of the cardioid image (limited by how far the other arm will reach). What am I missing?!?<br><br>Also, I reviewed the new Wally code and I can't find where you're rotating the reference 3D space to account for the tilt of the bed. It looks to me like you're just tweaking the Z dimension to account for the bed not being level. It seems if the bed is so far out of level you have to compensate for it, you ought to be pivoting the reference coordinate space so you don't end up with non-square parts. So what am I missing?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 582,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T04:29:00Z",
+   "body": "<blockquote><cite>cdsteinkuehler wrote:</cite>I'm confused. The only way you could get something that looked _remotely_ like that is if you swing the arms around multiple rotations (basically turning the arm instead of turning the motor). And my wally won't do that...there's this back-board thing in the way! :)<br><br>The way I figure it, you get two modified arcs and have to figure out where they intersect. Given a motor position, figure the angle (c or d in your kins png) assuming a 90 degree angle between the base (L) and the first arm l. This gets you the distance from the shoulder for your arc (a or b), but that distance has to be modified slightly as the base arm moves around the shoulder pivot. But there's no way to get a full cardioid spiral that I can see! AFAIK, what you'd get from a physical Wally would be at *MOST* the outermost loop in quadrants I and II of the cardioid image (limited by how far the other arm will reach). What am I missing?!?</blockquote>Of course in reality you can not spin the arm forever but math doesn't care about silly things like the backboard. We will need most of the curve in the graph. The curve actually goes on to infinity and fills up the whole circle but I stop the curve generation when the arm completely folded in on itself. At any given time only about 180 degrees of this is usable but it could be any portion of it. I am going to do some circle fitting of this curve over the work envelope and see how close we get.<blockquote><cite>cdsteinkuehler wrote:</cite>Also, I reviewed the new Wally code and I can't find where you're rotating the reference 3D space to account for the tilt of the bed. It looks to me like you're just tweaking the Z dimension to account for the bed not being level. It seems if the bed is so far out of level you have to compensate for it, you ought to be pivoting the reference coordinate space so you don't end up with non-square parts. So what am I missing?</blockquote>Good catch on my cheat. I need to put something in for that. I found that the arms tilted down much more than the bed. My bed just happens to be pretty dang level. So you can assume the arms are level and do the adjustment like I did before or you can assume the bed is level and possible scale up the y dimension by dividing by cos(tilt angle). However, even if the arm is tilted 5 degrees we are only off by .4%.<br><br>Again, this is a cheat. Solutions:<br>*shim the bed to make it level<br>*add springs so you can adjust the level<br>*measure height of each corner of the bed and get the software to adjust for it<br>(Starting at the upper left of my board at the square_z position and going around clockwise I got these values for the height of the board... 207.2 206.9 203.3 204.3 That comes up to be a 1 degree tilt. That is nothing to ignore but it is far from my biggest problem right now.)<br><br>My personal plan is to add the adjustment back. Again, good spot. Thanks for keeping me honest.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 583,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-24T04:43:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Of course in reality you can not spin the arm forever but math doesn't care about silly things like the backboard. We will need most of the curve in the graph. The curve actually goes on to infinity and fills up the whole circle but I stop the curve generation when the arm completely folded in on itself. At any given time only about 180 degrees of this is usable but it could be any portion of it. I am going to do some circle fitting of this curve over the work envelope and see how close we get.</blockquote>I'll grant you that any position in the circle is reachable, but for forward kinematics, you're given the current motor position. Combine that with the fact that the shoulder arm can only move (at most) +/- 90 degrees from perpendicular to the backboard (making a small corresponding change to the effective motor position in the process), and I don't see how you can generate the full spiral. &lt;confused&gt;",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 585,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T04:52:00Z",
+   "body": "@cdsteinkuehler: You are right. You will only use sections of the spiral at a time. There will only be 1 intersection between the 180 degree sections. The problem is that without going into numeric techniques (This actually might be the best plan. I can probably tailor a root finder that can converge in 10 iterations or so.) it is hard to get a closed form solution for the intersection of these two section without the rest of the spiral mucking it up. So one plan is to get a circle that fits the 180 section as a function of the motor rotation and then do the intersection. There will now be two intersections but we just want the one on our side of the backboard.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233641/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 634,
+   "author": "Nicholas Seward",
+   "date": "2014-01-25T05:10:59Z",
+   "body": "WALLY FIRST LAYER.jpg<br><br>A first layer to be proud of. Just fixed a sign in segmentize that was causing me leveling grief.",
+   "attachments": [
+    {
+     "name": "WALLY_FIRST_LAYER.jpg",
+     "size": 179848,
+     "listed_size": "182.42 KiB",
+     "file": "files/235a97f16332/WALLY_FIRST_LAYER.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=7&t=66",
+    "captured": "2016-04-13",
+    "archive": "https://web.archive.org/web/20160413013753/http://forum.conceptforge.org/feed.php?f=7&t=66",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 654,
+   "author": "Nicholas Seward",
+   "date": "2014-01-26T01:10:00Z",
+   "body": "<img src=\"files/201ebf1f1fa5/WALLY_VASE.jpg\" alt=\"WALLY_VASE.jpg\" loading=\"lazy\"><br><br><a href=\"http://www.youtube.com/embed/wulO1cMXdNg\">embedded media on youtube.com</a><br><br>There is a visible morie pattern but it is almost invisible to the touch and in turn doesn't hurt the dimensionality.<br><br>The model was 100x100x145. In reality it was 99.5x92.5x147.7. Two of the sides are square. The other two are slightly curved and the top is 5mm off of square.<br><br>I am going to work on improving the calibration. There are many parameters that need to be set but the cumulative effect of all of them being pretty close but not exactly right lead to be deviations from the intended print. I think I will get a calibration block that I will use in tandem with the laser engraved grid to touch off at many points in all 3 dimensions. I will then optimize all the parameters so I can actually hit these positions accurately. I am actually happy that I am as good as I am at this point. Oh, the costs of not being a Cartesian bot. :D",
+   "attachments": [
+    {
+     "name": "WALLY_VASE.jpg",
+     "size": 191484,
+     "listed_size": "193.58 KiB",
+     "file": "files/201ebf1f1fa5/WALLY_VASE.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 657,
+   "author": "Cozmicray",
+   "date": "2014-01-26T04:40:00Z",
+   "body": "If I put an LED fan on Wally Chrome<br>will it print like Wally-0<br><br>Are there any other working Wally's out there?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 658,
+   "author": "Nicholas Seward",
+   "date": "2014-01-26T14:21:00Z",
+   "body": "The fan is key. :-)<br><br>We are the only 2. Soon to be more. :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1129,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-11T19:53:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite><blockquote><cite>cdsteinkuehler wrote:</cite>The way I figure it, you get two modified arcs and have to figure out where they intersect. Given a motor position, figure the angle (c or d in your kins png) assuming a 90 degree angle between the base (L) and the first arm l. This gets you the distance from the shoulder for your arc (a or b), but that distance has to be modified slightly as the base arm moves around the shoulder pivot. But there's no way to get a full cardioid spiral that I can see! AFAIK, what you'd get from a physical Wally would be at *MOST* the outermost loop in quadrants I and II of the cardioid image (limited by how far the other arm will reach). What am I missing?!?</blockquote>Of course in reality you can not spin the arm forever but math doesn't care about silly things like the backboard. We will need most of the curve in the graph. The curve actually goes on to infinity and fills up the whole circle but I stop the curve generation when the arm completely folded in on itself. At any given time only about 180 degrees of this is usable but it could be any portion of it. I am going to do some circle fitting of this curve over the work envelope and see how close we get.</blockquote>I've been working with Wally again, and thinking about the forward kinematics. The arc approach suffers from the wrapping problem, and numerical solutions are kind of ugly. It seems to me it might work to twist the problem around slightly.<br><br>Given the motors are at a known position, it should be possible to write a function to provide the Y value as a function of X. This side-steps the wrapping issue of using the arm-shoulder angle in the calculations, which as you point out makes an infinite spiral. Given the two functions, one then simply needs to determine which X value works for F(X) = F'(L-X), where F is the Y position of the left arm, and F' is the Y position of the right arm. One equation, one unknown, and this all assumes there isn't some nasty gotcha in the trig to calculate the Y position given an X value.<br><br>I wanted to jot this down while it was fresh, but it's more math than I'm up to working through right now. I'm currently busy trying to get my Wally fixed up enough I can print using LinuxCNC (with real-time inverse kinematics) before the Midwest RepRap Festival, which means I need to string my Z axis and build my first Bowden cold-end. Forward kinematics would be nice, but are not absolutely required.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1130,
+   "author": "Nicholas Seward",
+   "date": "2014-03-11T21:42:00Z",
+   "body": "@cdsteinkuehler: Are you going to the Midwest RepRap Festival? If so, awesome!!!! I will be there.<br><br>A back and forth X and then Y iterative approach won't be bad. I will see what I can get worked up. Not this week. I have to give a TED like talk tomorrow and I have to drive on Thursday.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1131,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-11T22:04:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>@cdsteinkuehler: Are you going to the Midwest RepRap Festival? If so, awesome!!!! I will be there.</blockquote>Yes, I'm going, it was a last-minute thing. I'm now in serious crunch mode to get Wally printing w/o using the pre-processor (all kinematics in LinuxCNC running on the BeagleBone). I look forward to seeing you again and hearing your talk on Saturday!<br><br>I think I can do the forward kins w/o an iterative approach, but I'll have to crunch the math to make sure I didn't overlook something. That's currently lower-priority than coding up the reverse kins for LinuxCNC, and finishing up my build. I've got Z moving now, so next up is the extruder and hot-end.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1132,
+   "author": "Nicholas Seward",
+   "date": "2014-03-11T22:07:00Z",
+   "body": "@cdsteinkuehler: If you use Segmentize as a guide, there are some problems with the y compensation that one of my other Beta testers has fixed but is polishing before publishing. The XY code is good.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414051953/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=1d18e501a53313140ab46c64604c9328&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704000055/http://forum.conceptforge.org/viewtopic.php?f=7&t=66&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=66"
+}

@@ -1,0 +1,33 @@
+{
+ "id": 152,
+ "board": 6,
+ "title": "Print error",
+ "author": "zxcv555578",
+ "date": "2014-06-17T07:01:00Z",
+ "posts": [
+  {
+   "id": 1691,
+   "author": "zxcv555578",
+   "date": "2014-06-17T07:01:00Z",
+   "body": "This is astonishing blunder :D<br>Start printing at，The Z axis excessive downward movement, nozzle impinging on a hot bed :roll:<br>I use the steps： XYZ 62/mm",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=152",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052719/http://forum.conceptforge.org/viewtopic.php?f=6&t=152&sid=10e657b37eff6e3180720960376802af",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=152",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505052719/http://forum.conceptforge.org/viewtopic.php?f=6&t=152&sid=10e657b37eff6e3180720960376802af",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=152"
+}

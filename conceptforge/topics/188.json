@@ -1,0 +1,228 @@
+{
+ "id": 188,
+ "board": 6,
+ "title": "Another Grounded Delta- Krak3n",
+ "author": "GrahamHolt",
+ "date": "2015-02-23T00:03:00Z",
+ "posts": [
+  {
+   "id": 2154,
+   "author": "GrahamHolt",
+   "date": "2015-02-23T00:03:00Z",
+   "body": "Has anyone taken a look at the [url]krak3n3d.com[/url]?<br><br>The base looks similar to GUS, but the arms are much simpler and it does without the spool issue. Could such a design actually work? What do you think?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2155,
+   "author": "Nicholas Seward",
+   "date": "2015-02-23T00:30:00Z",
+   "body": "Can it work? Absolutely.<br><br>Pros: Simpler linkages, hidden steppers, static steppers, certainty of belt pitch<br><br>Cons: Nothing is pretty about the math to drive this, Calibration still needs to be automated, Secret?<br><br>Impression: It is very elegant. Depending on firmware, software, autocalibration, and price this could be a contender. Rapidelta has already proven this is possible. Krak3n is just flipping it upside. Can't wait to see it in action.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2162,
+   "author": "GrahamHolt",
+   "date": "2015-02-24T17:31:00Z",
+   "body": "I hadn't seen Rapidelta before, but I see that it uses the same sort of linkages. One thing I noticed was that the arms don't appear to have any swivel to them like GUS. My brain seems to think that this is going to create a machine with a smaller overall volume compared to GUS 1.0.<br><br>Is the math any different than what GUS uses? Admittedly I haven't gotten mine to work yet as I was a bit perplexed by the calibration step, segmentization and all of that. I've got a major project wrapping up this week, so I hope to be able to spend more of my lunch hours with GUS.<br><br>The build looks fairly straight forward from a hardware perspective, so it could be an interesting option once it's up and running. Cost would definitely be a factor, but unless there is something under the hood that I'm missing then it could theoretically be priced reasonably.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2163,
+   "author": "Nicholas Seward",
+   "date": "2015-02-24T18:03:00Z",
+   "body": "The envelope will be very similar. However, I think this one's resolution map is less well behaved. I suspect you would need geared steppers plus belt redution plus a torsion spring on the shoulder to get the mechanical advantage you need without the backlash.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2165,
+   "author": "GrahamHolt",
+   "date": "2015-02-24T20:44:00Z",
+   "body": "Ah, in that case all of the fancy stuff is under the hood. It will be interesting to find out more details on this one as time goes by. I like that GUS has everything out in the open so that you can see what's going on.<br><br>I could totally see people going for the Krak3n because it has a clean look; not the way I lean, but I could totally picture it on the desk of an executive or something.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2174,
+   "author": "see3d",
+   "date": "2015-02-25T22:59:00Z",
+   "body": "Looking at the picture, it would guess that it is a worm gear setup.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2175,
+   "author": "Nicholas Seward",
+   "date": "2015-02-25T23:23:00Z",
+   "body": "It definelty drives the shoulder with a belt. It would be too much to have a compound worm and belt reduction.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2176,
+   "author": "see3d",
+   "date": "2015-02-26T02:35:00Z",
+   "body": "It looked to me like the shoulder wheels had only a rotational movement, like a linear vertical delta printer. It should not matter if the wheel is turned by a geared down belt drive, or a worm gear. I thought the worm drive would be simpler, but it would depend on the ratio required to get good resolution. However, after looking at their blog of the second prototype, I can see that they have belt terminations on the wheels. Too bad they did not have a video of it running. They may not be as far along as their slick web site would indicate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2177,
+   "author": "Nicholas Seward",
+   "date": "2015-02-26T03:28:00Z",
+   "body": "I have an email out to them because I wanted to make sure they knew I was supportive. I hope I find out more.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2178,
+   "author": "timrwilliams",
+   "date": "2015-02-26T12:58:00Z",
+   "body": "If my memory (and YouTube) serves me, The original (metal) RappiDelta, which as you comment Nicholas, looks like the Krak3n upsidedown, drove by a worm gear to a 38 tooth gear on the arm. This certainly printed parts for the RappiDelta Junior which was launched on Kickstarter. I think that the Junior drove the arm via a gearbox (? ratio) and certainly printed well.<br>It was a pity that the project was not funded as it had a high percentage of printed parts (most of the frame/arms). I also seem to remember that David Akers incorporated the Inverse Kinematics into Marlin to run Rappidelta directly. That would have been interesting to try.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2181,
+   "author": "see3d",
+   "date": "2015-02-27T01:50:00Z",
+   "body": "The Jr. was open sourced and the files are here: <a href=\"http://www.thingiverse.com/thing:469161\">http://www.thingiverse.com/thing:469161</a><br>The firmware was also open sourced and a link is in there also. The project files were never polished up to the point of making a bunch of them.<br><br>AFAIK he only built one functional prototype.<br>Dave was not a very polished salesman for his projects. He could have used help with the video work. He obviously enjoys doing everything himself (a true maker). His project might have done better if he had taken his prototypes further along and cleaned them up more before launching his project. That would have instilled more confidence in the product. You can have a slick presentation, or show something that looks like it is ready to deliver today, but you must have at least one of the two if you are late to the game.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022504/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2182,
+   "author": "timrwilliams",
+   "date": "2015-02-27T11:25:00Z",
+   "body": "@see3d- Thanks for that link.<br>Out of interest, I archived some Rappidelta information back in 2013. But I must have missed the last act!<br><br>Jointed delta robots must be one of the simplest mechanisms for 3D placement. I liked the look of the early metal Rappidelta - very skeletal and minimalist!. Flipping it to make a grounded system, as Krak3n, seems to have promise.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022504/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2189,
+   "author": "GrahamHolt",
+   "date": "2015-03-05T14:53:00Z",
+   "body": "@ Nicholas Seward- Classy move in reaching out in support of them. It doesn't surprise me coming from you, but I think that it says a lot about you and your philosophy towards all of these projects. Thanks for being who you are.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022504/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2190,
+   "author": "Nicholas Seward",
+   "date": "2015-03-05T19:24:00Z",
+   "body": "I have been corresponding with them. Much has been shared with me in confidence so I want to be careful here. I do think it is okay to share that the timeline they shared is invalid. They made their website and then got crawled which probably triggered a google alert which caused the a story to be posted without any actual human-human contact. As far I can tell, they aren't ready and aren't bending to media pressure. They are continuing to work on their product and aren't going to entertain the media until they are ready.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022504/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2213,
+   "author": "GrahamHolt",
+   "date": "2015-03-17T13:37:00Z",
+   "body": "I've also been in contact with Team Krak3n. The guy that I've been e-mailing seems to be a genuine person that is open to feedback and thoughts on the project. He's definitely a guy I'd hang out with and share a beer with should our paths cross in the real world.<br><br>It looks like the will be issuing an update to their press release page on Friday which promises to contain a video. I'm definitely looking forward to seeing this thing in motion.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022504/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2460,
+   "author": "brandonh",
+   "date": "2015-06-15T07:37:00Z",
+   "body": "Their website looks good and the printer and is really clean. Worth checking out:<br><br><a href=\"http://krak3n3d.com\">http://krak3n3d.com</a><br><br>Definitely more work for the firmware to compute the arm positions, but this looks like a pretty straightforward design and build. Makes me want to get a grounded delta like my melted Simpson replaced and running!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022504/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505195719/http://forum.conceptforge.org/viewtopic.php?f=6&t=188&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=188"
+}

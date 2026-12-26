@@ -1,0 +1,83 @@
+{
+ "id": 121,
+ "board": 7,
+ "title": "Wally big pulley stringing.",
+ "author": "mateusz.p",
+ "date": "2014-03-21T23:39:00Z",
+ "posts": [
+  {
+   "id": 1207,
+   "author": "mateusz.p",
+   "date": "2014-03-21T23:39:00Z",
+   "body": "Hello,<br>Can someone help me to string big pulleys in Wally?<br>I tried and didn't get it right, so I better ask before try again.<br><br>Thank you,",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=121",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001607/http://forum.conceptforge.org/viewtopic.php?f=7&t=121&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1211,
+   "author": "Nicholas Seward",
+   "date": "2014-03-22T16:44:00Z",
+   "body": "So I start with the small pulley mounted and strung. There should be 2 free ends of string. Take one and go around the big pulley 1.25 time and take the other end and go around the other way 1.25 times. The strings should meet at the tension block or guitar tuner. Tie them on the block or tuner and tension.<br><br>There are a few pictures floating around in this forum.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=121",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001607/http://forum.conceptforge.org/viewtopic.php?f=7&t=121&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1213,
+   "author": "Cozmicray",
+   "date": "2014-03-22T18:11:00Z",
+   "body": "Wally uses classic Pull-Pull system on XY<br>One side of pulley pulls (in tension) while other side is relaxed<br><br>String the line thru the small pulley and<br>wrap top one way<br>wrap bottom the other way<br>twist the pulley so one side pays out the other pulls in<br><br>Diagram --- one piece of line -- colors for clarity<br>bitter ends go into tensioner<br><br><img src=\"files/b43796ac1f37/wally_wrap_jpeg.jpeg\" alt=\"wally_wrap_jpeg.jpeg\" loading=\"lazy\"><br><br>Hope this is right and helps<br><br>:D",
+   "attachments": [
+    {
+     "name": "wally_wrap_jpeg.jpeg",
+     "size": 19492,
+     "listed_size": "19.15 KiB",
+     "file": "files/b43796ac1f37/wally_wrap_jpeg.jpeg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=121",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001607/http://forum.conceptforge.org/viewtopic.php?f=7&t=121&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1217,
+   "author": "mateusz.p",
+   "date": "2014-03-23T06:58:00Z",
+   "body": "Thank you, and image helps.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=121",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001607/http://forum.conceptforge.org/viewtopic.php?f=7&t=121&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=121",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704001607/http://forum.conceptforge.org/viewtopic.php?f=7&t=121&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=121"
+}

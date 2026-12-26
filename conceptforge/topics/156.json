@@ -1,0 +1,137 @@
+{
+ "id": 156,
+ "board": 7,
+ "title": "Wally attempt",
+ "author": "krains87",
+ "date": "2014-06-25T19:05:00Z",
+ "posts": [
+  {
+   "id": 1785,
+   "author": "krains87",
+   "date": "2014-06-25T19:05:00Z",
+   "body": "I am found Wally randomly on Youtube and I just had to try to make one! I already have a Makerbot Replicator 2x and a Thing-o-Matic, but would like to get into RepRap printers. I have already printed about 80% of Wally, but I cannot find the Filament Drive Block STL that is supposed to be in Group B is there something I'm missing?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1788,
+   "author": "Nicholas Seward",
+   "date": "2014-06-25T21:05:00Z",
+   "body": "<a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/master/FILAMENT%20DRIVE\">https://github.com/NicholasSeward/ConceptFORGE/tree/master/FILAMENT%20DRIVE</a><br><br>Please note, Wally hasn't made dimensionally accurate parts because it is very hard to calibrate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1791,
+   "author": "Cozmicray",
+   "date": "2014-06-26T00:28:00Z",
+   "body": "Use another extruder.<br>I used an airtripper extruder bowden to E3D hot end.<br><br>Wally Chrome, my build, and 6 months use<br>has yet to print a decent part.<br><br>If you like building something that WON'T work --- have fun.<br>Otherwise build something else.<br><br>Wally is a orphan --- very little development /support.<br>Nick working other projects<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1792,
+   "author": "Nicholas Seward",
+   "date": "2014-06-26T01:15:00Z",
+   "body": "For the most part I agree with Cozmicray but it can be built and can produce beautiful prints. Those prints just won't be very accurate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1793,
+   "author": "see3d",
+   "date": "2014-06-26T01:33:00Z",
+   "body": "Nicholas, I guess I don't understand where the problem is. Is it a mechanical accuracy issue that requires software profiling of each individual mechanics set to compensate, or is it a kinematics problem that just has not been programmed correctly yet?<br><br>How would the Wally variation that we discussed privately a while back that drives one shoulder and elbow, like a single arm SCARA, and has a linear Z axis change the issue?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1794,
+   "author": "Nicholas Seward",
+   "date": "2014-06-26T01:41:00Z",
+   "body": "There is something wrong with the XY independent of the Z. I think it might be a math problem. I would spend more time working on it but there are other design deficiencies that make me want to take what I have learned and move one. I have a 1-arm SCARA that should replace Wally. I am going to make an exploratory machine soon to figure out how some new concepts will play out.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1795,
+   "author": "Cozmicray",
+   "date": "2014-06-26T15:56:00Z",
+   "body": "Wally has to do X, Y to polar to Wally X,Y<br>and<br>compensate for non-linear Z travel<br>Arc instead of straight shot<br><br>All done in a Python preprocessor<br><br>If you can look at the math and code and fix it up<br>it could work<br><br>Have Phun<br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1809,
+   "author": "krains87",
+   "date": "2014-06-26T23:07:00Z",
+   "body": "Okay well I have everything printed for Wally, but if it is something that I will ultimately end up frustrated with would you suggest to set Wally aside until some improvements have been made? Also would you suggest building Gus Simpson or Lisa Simpson because I really want to build a reprap and I really like these designs. :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1814,
+   "author": "Nicholas Seward",
+   "date": "2014-06-27T04:20:00Z",
+   "body": "It all depends on what you want from the printer. None of them will be good daily workhorse printers. They would be good if you want to play with alternative designs. For now, they could be better viewed as starting points instead of end points.<br><br>LISA was built as a joke. She is the best, most accurate one of the bunch but I would suggest a Kossel over her.<br><br>GUS will eventually get new arms but I am not sure what the timeline is on that.<br><br>Wally will be replaced with a 1-Arm SCARA.<br><br>They are all fun to watch but none of them are firefly practical... Yet.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704053520/http://forum.conceptforge.org/viewtopic.php?f=7&t=156&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=156"
+}

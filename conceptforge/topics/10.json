@@ -1,0 +1,146 @@
+{
+ "id": 10,
+ "board": 7,
+ "title": "Wally boards",
+ "author": "Cozmicray",
+ "date": "2013-12-05T21:21:00Z",
+ "posts": [
+  {
+   "id": 31,
+   "author": "Cozmicray",
+   "date": "2013-12-05T21:21:25Z",
+   "body": "Per attached drawing:<br>are there two boards on all sides?<br>Wally_Boards.jpg<br><br>BOM should state this!<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_Boards.jpg",
+     "size": 24178,
+     "listed_size": "23.64 KiB",
+     "file": "files/5580e0453c2e/Wally_Boards.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally boards",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=7&t=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414212247/http://forum.conceptforge.org/feed.php?f=7&t=10",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 32,
+   "author": "Nicholas Seward",
+   "date": "2013-12-05T21:26:00Z",
+   "body": "@Cozmicray: That diagram that you attached is only reference to what I suggested people do if they want to lasercut Wally out of 5mm flatstock. Using two boards per side allows you to \"countersink\" with a laser. Note: I have never made a lasercut Wally. I just made it to help out others.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 33,
+   "author": "Cozmicray",
+   "date": "2013-12-05T21:57:00Z",
+   "body": "Now the file name makes sense LCWally --Laser Cut Walley<br><br>So Wally just needs 1 backboard<br>with each layout on each side?<br><br>The V is a 5mm tough for wires<br><br>NYC MF Wally was just ONE 1/2\" birch ply board on back<br><br>for that matter 1/2\" board all around?<br><br>are there any other NOT <strong>Thru</strong> holes<br><br>I'm taking pics at each step here<br>for maybe a build wiki?<br><br>Sorry to be a pain --<br>but I couldn't find the detailed Wally instructions<br><br>Your \"Kids\" (Small machinists, fabricators, and Mechanical engineers)<br>will have to make them up in English class<br><br>:geek:<br><br>Visual Work Instructions Free Software<br><a href=\"https://github.com/alephobjects/ohai-kit\">https://github.com/alephobjects/ohai-kit</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 34,
+   "author": "Nicholas Seward",
+   "date": "2013-12-06T03:53:00Z",
+   "body": "@Cozmicray: All that you say is correct including the need for instructions. Working on them but as you can imagine good instruction will take time. For now you can reference the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/STLs/_back%20board.stl\">STLs</a>. Don't be shy about asking for an clarification during your build.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 68,
+   "author": "Cozmicray",
+   "date": "2013-12-09T23:02:00Z",
+   "body": "How does Z-Axis Idler pulley holder attach to table?<br><br>Has hex capture holes on inside.<br>This has to be pretty sturdy to lift bed and part weight.<br>Is a bracket missing?<br><br>Really NEED an ASSEMBLY Drawing.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 69,
+   "author": "Nicholas Seward",
+   "date": "2013-12-09T23:16:00Z",
+   "body": "<img src=\"files/f6502192938e/xray.png\" alt=\"xray.png\" loading=\"lazy\"><br><br>Here is an xray view.<br><br>Does that help?",
+   "attachments": [
+    {
+     "name": "xray.png",
+     "size": 120342,
+     "listed_size": "117.52 KiB",
+     "file": "files/f6502192938e/xray.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 275,
+   "author": "qwrty",
+   "date": "2014-01-02T19:20:00Z",
+   "body": "Hi, where can the LCWally file(s) be found? I am looking to use a laser cutter for the backboard and other parts (no access to CNC milling maching).<br><br>Thanks! :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 276,
+   "author": "Nicholas Seward",
+   "date": "2014-01-02T19:49:00Z",
+   "body": "@qwrty:<br><br>I never designed it properly for LC but this should give you a good starting place.<br><br><a href=\"http://forums.reprap.org/read.php?185,220993,252928#msg-252928\">http://forums.reprap.org/read.php?185,2 ... msg-252928</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003741/http://forum.conceptforge.org/viewtopic.php?f=7&t=10&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?f=7&t=10",
+  "captured": "2016-04-14",
+  "archive": "https://web.archive.org/web/20160414212247/http://forum.conceptforge.org/feed.php?f=7&t=10",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=10"
+}

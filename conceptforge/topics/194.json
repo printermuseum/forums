@@ -1,0 +1,98 @@
+{
+ "id": 194,
+ "board": 6,
+ "title": "Help with problem identification",
+ "author": "icecube45",
+ "date": "2015-04-17T05:33:00Z",
+ "posts": [
+  {
+   "id": 2311,
+   "author": "icecube45",
+   "date": "2015-04-17T05:33:00Z",
+   "body": "Hello again!<br>I got my GUS up an running... but then unfortunately needed to restring an arm.<br><br>After restring (and retuning all steps/mm and calibration points), I tested with another squirrel..<br><br>It seems all my prints are now too narrow and too tall.. and I have no idea what the problem would be..<br>If anyone has some ideas, please let me know.<br><br><a href=\"https://puu.sh/hgeCC/c0ffef878c.jpg\">picture on puu.sh</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2312,
+   "author": "Nicholas Seward",
+   "date": "2015-04-17T06:22:00Z",
+   "body": "It could be a failure of segmentizer. It tries to be smart but sometimes it can do dumb stuff. Try with a minimum of touch points in a squirrel sized region in the middle. Make sure the start values are close to reality. The optimizations algorithm could find a local minimum instead of the global minimum.<br><br>You might also want to do some sanity test moves on each arm. Did you set the steps/mm for each arm so the a move of 150mm is right without +/-1mm.<br><br>I don't think that is an exhaustive list of what could be wrong but I will push it back to you to see if that helps you down the road. If not, let me know and we can look at some other things.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2313,
+   "author": "icecube45",
+   "date": "2015-04-17T06:34:00Z",
+   "body": "I tested this with other gcode and had the same results.. but<br>I added another point into segmentizer, and the squirrel I'm printing seems to be fine.<br><br>Seems like it is solved for now!<br>I'll update you on print results",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2314,
+   "author": "icecube45",
+   "date": "2015-04-17T06:43:00Z",
+   "body": "Well! The squirrel is indeed back to normal!<br><br><a href=\"https://puu.sh/hgQdR/606a72abb5.jpg\">picture on puu.sh</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2315,
+   "author": "timrwilliams",
+   "date": "2015-04-17T07:16:00Z",
+   "body": "Congratulations on a 'printing' GUS.<br>It seems that you have fixed the 'tall and thin' issue.<br>I had a similar initial problem - see thread 'Another UK build' - and I only solved it by tightening the stringing to remove any hysteresis and by repeated bed zero calibration. As Nicholas suggested, I concentrated on a central bed area.<br>Even doing all this, I have not improved on +-2% dimensional accuracy.<br>I hope you do.<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2316,
+   "author": "icecube45",
+   "date": "2015-04-17T07:34:00Z",
+   "body": "<blockquote><cite>timrwilliams wrote:</cite>Congratulations on a 'printing' GUS.<br>It seems that you have fixed the 'tall and thin' issue.<br>I had a similar initial problem - see thread 'Another UK build' - and I only solved it by tightening the stringing to remove any hysteresis and by repeated bed zero calibration. As Nicholas suggested, I concentrated on a central bed area.<br>Even doing all this, I have not improved on +-2% dimensional accuracy.<br>I hope you do.<br><br>Regards</blockquote>Once I fix my e-steps, I hope to make an actual finished printer thread",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505200512/http://forum.conceptforge.org/viewtopic.php?f=6&t=194&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=194"
+}

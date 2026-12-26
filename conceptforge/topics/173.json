@@ -1,0 +1,35 @@
+{
+ "id": 173,
+ "board": 6,
+ "title": "Build in Black",
+ "author": "Obsidian",
+ "date": "2014-11-24T02:49:00Z",
+ "posts": [
+  {
+   "id": 2036,
+   "author": "Obsidian",
+   "date": "2014-11-24T02:49:10Z",
+   "body": "Hey guys,<br><br>Long time listener, first time caller.<br><br>I had just written a much more detailed forum post but, unfortunately, it got eaten by the internet so here is the abridged version!<br><br>Printer is almost complete. 10mm Aluminium plates for top and bottom, 3mm Aluminium for build plate. Will be polished up to a mirror finish and printed directly onto. Headed bed sandwiched between the top plate and build plate. No hot end yet, waiting on a local wizard to make me his special (for free!) when he gets back from overseas. Will be printing mostly in PLA, maybe some other niche materials.<br><br>IMG_20141124_130925.jpg<br><br>Please ignore the massive mess of cable. It will be fixed when the hot end is installed.<br><br>Have run into some snags, as I expected when it came to the software part.<br><br>Running a RAMPS 1.4 with Taurino Power board. Went with 24v setup for no specific reason.<br><br>Most of the posts here talk about Repetier-Host for the firmware, Pronterface and Slic3r for the controlling software. I've started working on that part and have hit some snags. Not directly asking for help yet but I'm sure it will come!<br><br>(axis arbitrarily labelled for ease of trouble-shooting)<br><br>Currently the X axis is tracking beautifully. Up until it hits the endstop, down until the spool is completely unthreaded. Y axis stops at the endstop but struggles at different points along it's movement path. Not sure whether the motor needs more juice, whether there's too much tension in the thread (or too little) or something else is amiss.<br><br>The Z is where the real problem is. I cannot seem to make it behave the same as the other two axis. It moves, and it actually moves pretty well (somewhere between X and Y) but no matter what changes I make to the firmware it's still convinced it's a Z axis and not just another stepper motor. 10 steps on that motor happens excruciatingly slowly.<br><br>As far as I can tell my configuration.h file matches Nicholas' in <a href=\"topic:97\">viewtopic.php?f=6&amp;t=97</a> almost exactly. I've also read through all of the other .h files to see if I'm missing something, and played with Pronterface a bit, but cannot seem to figure out where the problem lies.<br><br>I haven't begun calibration yet because I don't see the point until all three arms move correctly. Please advise me if that's the wrong way to look at it and whether calibration would likely fix some/all of the issues I'm experiencing.<br><br>If any advice is available, I would greatly appreciate some nudging in the right direction of either:<br><br>Forum posts I've missed<br>Something I'm ignorant of<br>Fixes for similar issues others have had<br><br>Looking forward to getting this bad boy up and running.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195147/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 1,
+  "ids": [
+   2037
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2015-02-11",
+  "archive": "https://web.archive.org/web/20150211195147/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=173"
+}

@@ -1,0 +1,124 @@
+{
+ "id": 9,
+ "board": 7,
+ "title": "Wally Hotend",
+ "author": "Cozmicray",
+ "date": "2013-12-04T17:44:00Z",
+ "posts": [
+  {
+   "id": 21,
+   "author": "Cozmicray",
+   "date": "2013-12-04T17:44:00Z",
+   "body": "What is the distance that your hotend (UBIS prusa) extends down below the arm?<br><br>If other hotends extend farther down, should the mounting of the Z table be adjusted<br>to keep Z travel maximized?<br><br>Is it possible, in the design, to have a bracket that is attached to your arms<br>and accept other Hotends/extruders, and maximize Z clearance?<br><br>:?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 24,
+   "author": "Nicholas Seward",
+   "date": "2013-12-04T18:22:00Z",
+   "body": "With work you should be able to attach any hot end. All you have to make sure of is that at your beds highest that you will be able to touch the hot end. The ubis I use is pretty long so anything shorter will need you to move the bed up or the arms down.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 253,
+   "author": "Cozmicray",
+   "date": "2013-12-31T17:31:00Z",
+   "body": "Well I received a J-Head hotend for Wally Chrome.<br>The bed will be about 30mm below nozzle at top bed position.<br>I don't have a slab of basalt to make up some of the height.<br>I think I am going to have to make an extender for the J-head.<br><br>Other builders without Ubis hotend BEWARE.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 269,
+   "author": "owens-bill",
+   "date": "2014-01-02T01:16:00Z",
+   "body": "For what it's worth, there are different J-Heads too; Brian Reifsnyder at hotends.com only makes the Mark V version now, but the IV was longer and they're still being made by some cloners, so you will find designs that assume the extra length. This bit me with our OB1.4, and led to me modifying a completely different X carriage to use on it. There is no standard; the cartridge Ubis that I have loose right now is 75 mm top to bottom, the J-Head Mk V-BV is 51 mm and an Aluhotend that is sitting in the drawer waiting for a project is 58 mm. The shorted one I've heard of so far is the Chess ceramic hotend from 2engineers <a href=\"http://www.2engineers.com/shop/ceramic-hotend-chess-for-1-75mm-fillament/\">http://www.2engineers.com/shop/ceramic-hotend-chess-for-1-75mm-fillament/</a> which is only 45 mm long.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 326,
+   "author": "Cozmicray",
+   "date": "2014-01-06T23:19:00Z",
+   "body": "I had to remove brass fitting that captures the plastic bowden tube.<br>There is nothing to clamp tube to hotend now,<br>Seems nothing in wally parts to capture tube.<br><br>?Does UBIS hotend have a capture device?<br><br>How can I keep plastic bowden tube attached to hotend?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 328,
+   "author": "Nicholas Seward",
+   "date": "2014-01-06T23:39:00Z",
+   "body": "There is just a PTFE stub loose trapped between the hot end and the input tube that has a M4 nut threaded on it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 329,
+   "author": "Cozmicray",
+   "date": "2014-01-07T00:41:00Z",
+   "body": "<blockquote>Nick There is just a PTFE stub loose trapped between the hot end and the input tube that has a M4 nut threaded on it.</blockquote>The diameter of a bowden tube is much greater than M4.<br>I can't vision how this works?<br>Tube threads into M4 threads?<br>Critical for bowden path thru the whole route?<br>and prevent any type of kinking.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 330,
+   "author": "Nicholas Seward",
+   "date": "2014-01-07T01:10:00Z",
+   "body": "I use PTFE tubing that is 4mm OD and 2mm ID. I taper a end to thread it on a nut.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703193559/http://forum.conceptforge.org/viewtopic.php?f=7&t=9&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=9"
+}

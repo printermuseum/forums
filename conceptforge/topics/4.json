@@ -1,0 +1,59 @@
+{
+ "id": 4,
+ "board": 3,
+ "title": "Questions, questions",
+ "author": "tommythorn",
+ "date": "2013-12-03T00:28:00Z",
+ "posts": [
+  {
+   "id": 7,
+   "author": "tommythorn",
+   "date": "2013-12-03T00:28:28Z",
+   "body": "Sorry for the general-ish sort of questions.<br><br>Wally and GUS Simpson look stunning, especially the orange/black color scheme is fantastic.<br>Which/Whose filament were you using and how much post processing was done to the parts?<br><br>By my count you have at <em>least</em> three major designs in flight (Wally, GUS Simpson, LISA Simpson).<br>Are you at a point where you can list the pros and cons of them? Which is easiest to build? etc.<br><br>Thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 35,
+   "author": "tommythorn",
+   "date": "2013-12-07T01:41:06Z",
+   "body": "An ignorant question about Wally vs GUS Simpson: on <a href=\"http://youtu.be/jtZaBGNr3qE\">http://youtu.be/jtZaBGNr3qE</a> you wrote<br><br>\"<em>This is promising to be the cheapest, easiest to assemble, most capable 3D printer around.</em>\"<br><br>GUS seems to be using fewer parts. Why would Wally be cheaper?<br><br>Why is GUS harder to assemble?<br><br>I can see that Wally might be more accurate (though not faster).<br><br>What am I missing? Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 36,
+   "author": "Nicholas Seward",
+   "date": "2013-12-07T02:55:38Z",
+   "body": "Wally and GUS are practically the same in terms precision, speed, cost and print volume. At the time GUS was just a dream so Simpson was a bit more expensive at that point. As far as the cost of the mechanicals, both could be made for under $40.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 7,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2013-12-09",
+  "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=4"
+}

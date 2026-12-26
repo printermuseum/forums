@@ -1,0 +1,111 @@
+{
+ "id": 197,
+ "board": 6,
+ "title": "Z Height Question",
+ "author": "icecube45",
+ "date": "2015-05-07T06:10:00Z",
+ "posts": [
+  {
+   "id": 2409,
+   "author": "icecube45",
+   "date": "2015-05-07T06:10:00Z",
+   "body": "Hello!<br><br>So I just have a question about some calibration... My x and y calibration are fairly accurate, (a 20x20 box prints to be around 19.95x19.95). Yet for some reason, all my prints are taller than they should be, stretched out on the z axis..<br><br>I'm just wondering where in the calibration process I should look to help narrow down/solve this issue",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2411,
+   "author": "Nicholas Seward",
+   "date": "2015-05-07T10:17:00Z",
+   "body": "currently there is no provision for this. I should have it do some touch points off a 10mm slab and add that to the auto calibration. Without that, I suspect the steps/mm is off for the arms.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2412,
+   "author": "timrwilliams",
+   "date": "2015-05-07T10:55:00Z",
+   "body": "The XY accuracy is great. I never understood why I was printing 'tall' and only resolved it, as I have posted, by tightening and rechecking everything.<br>If your Z values are consistently and reproducibly high, you could prescale the original .stl file Z height in something like 'netfabb' - unsatisfactory but practical !<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2413,
+   "author": "Nicholas Seward",
+   "date": "2015-05-07T16:51:00Z",
+   "body": "I should note that the autocalibrate \"as is\" is only concerned with tweaking all the parameters in order to get a flat print. It really has no respect for the accuracy in any direction. Due to the nature of the machine it ends up with a fairly accurate first layer but the z is more sensitive to miscalibration.<br><br>Options that I am exploring: (way down the road)<br>*Touch probe. (You could mount some block just outside the build area for elevated z touch offs.<br>*Camera Calibration. (I really want to mount a camera to the effector and have it go through a set of motions with dwells while looking at a printed calibration sheet. I could then generate corrections functions and/or use it for autocalibration.)<br><br>The cam calibration seems like it will pretty cheap. I have done some math on how accurately I can calculate the position of the camera and it is better than we need in one direction (z) and worse than we need in the other two. However, assuming the system is well behaved then multiple measurements will increase the accuracy to an acceptable point.<br><br>I know that none of that helps you right now unless you want to implement this yourself but I thought it was worth mentioning.<br><br>Side side note: Eventually, I want to get into realtime position detection. I would love to be able to drive robots with unknown or crazy or unsteady kinematics. (Squishy robots, Flexible robots, etc) You could also combine this with print quality detection.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2434,
+   "author": "icecube45",
+   "date": "2015-05-09T01:29:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>I should note that the autocalibrate \"as is\" is only concerned with tweaking all the parameters in order to get a flat print. It really has no respect for the accuracy in any direction. Due to the nature of the machine it ends up with a fairly accurate first layer but the z is more sensitive to miscalibration.<br><br>Options that I am exploring: (way down the road)<br>*Touch probe. (You could mount some block just outside the build area for elevated z touch offs.<br>*Camera Calibration. (I really want to mount a camera to the effector and have it go through a set of motions with dwells while looking at a printed calibration sheet. I could then generate corrections functions and/or use it for autocalibration.)<br><br>The cam calibration seems like it will pretty cheap. I have done some math on how accurately I can calculate the position of the camera and it is better than we need in one direction (z) and worse than we need in the other two. However, assuming the system is well behaved then multiple measurements will increase the accuracy to an acceptable point.<br><br>I know that none of that helps you right now unless you want to implement this yourself but I thought it was worth mentioning.<br><br>Side side note: Eventually, I want to get into realtime position detection. I would love to be able to drive robots with unknown or crazy or unsteady kinematics. (Squishy robots, Flexible robots, etc) You could also combine this with print quality detection.</blockquote>All of those seem like great ideas!..<br><br>As for my steps/mm... I suppose I can check them again..<br><br>But in order to make sure I am doing it the right way, what I am currently doing, is moving the arms 100mm, then repeating the formula of oldsteps*(100/actual value) Until I measure 100mm on the arms..<br><br>Is this the correct way to do it?<br><br>Also, what is the best way of measuring the arms? I tried the caliper mount posted in another thread, but kept having issues with the caliper slipping out.<br><br>Thanks,<br>icecube45",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2435,
+   "author": "Nicholas Seward",
+   "date": "2015-05-09T01:45:00Z",
+   "body": "Sounds like your steps/mm would be correct.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2436,
+   "author": "icecube45",
+   "date": "2015-05-09T01:56:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Sounds like your steps/mm would be correct.</blockquote>Alright!<br>I'll go check my steps/mm again",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506020250/http://forum.conceptforge.org/viewtopic.php?f=6&t=197&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=197"
+}

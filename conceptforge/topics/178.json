@@ -1,0 +1,46 @@
+{
+ "id": 178,
+ "board": 11,
+ "title": "CoreXZ Flatstock",
+ "author": "cdsteinkuehler",
+ "date": "2014-12-09T21:07:00Z",
+ "posts": [
+  {
+   "id": 2068,
+   "author": "cdsteinkuehler",
+   "date": "2014-12-09T21:07:00Z",
+   "body": "Do you have a specific brand name or something for the flatstock used to build the CoreXZ? I know stuff like this is around, but I can't find anything (reasonable) online. If you have a place to buy from that would be ideal, but if I know what to ask for, I think I can track some down locally. Alternately, can I just use 1/4\" baltic birch ply, or will that not be thick enough for the slot/tab cutouts?<br><br>Our local makerspace is finally opening in January, so I'll soon have a working 70W laser-cutter to play with and can finally cut the frame pieces. I want to get some material so I'm ready to go when the laser comes online. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=178",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505131622/http://forum.conceptforge.org/viewtopic.php?f=11&t=178&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2069,
+   "author": "Nicholas Seward",
+   "date": "2014-12-09T22:04:00Z",
+   "body": "1/4\" is great. Just make sure you get interior grade instead of exterior grade so the glue is nice to the laser.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=178",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505131622/http://forum.conceptforge.org/viewtopic.php?f=11&t=178&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=178",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505131622/http://forum.conceptforge.org/viewtopic.php?f=11&t=178&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=178"
+}

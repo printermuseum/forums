@@ -1,0 +1,72 @@
+{
+ "id": 177,
+ "board": 6,
+ "title": "Problems with first dry-run",
+ "author": "SSmithDK",
+ "date": "2014-12-07T21:44:00Z",
+ "posts": [
+  {
+   "id": 2062,
+   "author": "SSmithDK",
+   "date": "2014-12-07T21:44:10Z",
+   "body": "I've finally gotten around to re-string, re-calibrate and update the firmware on my GUS Simpson to get it running at last. Having done the calibration over three times with the same results for steps/mm values, I'm confident that it should be ok now. I have also - in this process - tightened the strings as much as possible without the motor skipping steps and run a script to move all three arms back and forth to work the string in a bit. I am however still having trouble when printing. I was trying to make my first dry-run, and I realized two major problems.<br><br>1. When the print starts, the nozzle runs down to about 10mm above the hotbed and then further down to around 3-4mm above the hot bed and then starts \"printing\" at that height.<br><br>2. The printer movements are not even in the z-axis. As the printer is working right around the middle of the hot-bed it looks just fine, but when it starts to move a bit out towards the edges, it starts to move upwards 2-3mm and then back down as it reaches the middle again.<br><br>Does anyone have any idea what the problem could be?<br><br>I made a small video where the problem seems quite obvious: <a href=\"https://www.youtube.com/watch?v=-Fd_rB0Z_UQ\">https://www.youtube.com/watch?v=-Fd_rB0Z_UQ</a><br><br>Thanks in advance! :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195147/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2064,
+   "author": "SSmithDK",
+   "date": "2014-12-07T22:09:14Z",
+   "body": "Yes, I have used the original segmentizer script to convert the gcode. It gives me my model hanging in the air, which should be right. I have also adjusted my sementizer script to contain my own calibration values and have added a fair amount (think 1 or 2 more than the script on github) with some points in the printing area.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-12-24",
+    "archive": "https://web.archive.org/web/20141224174545/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2065,
+   "author": "timrwilliams",
+   "date": "2014-12-08T12:25:44Z",
+   "body": "If you have reproducible bed Z0 values in 'segmentize' and GUS is making the right sort of plotting movements but in the air, Could that be a Z offset from the pre segmentize original Gcode. (Sorry if thats a bit obvious !)<br>You seem to be almost there.<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-12-24",
+    "archive": "https://web.archive.org/web/20141224174545/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2066,
+   "author": "SSmithDK",
+   "date": "2014-12-08T13:07:02Z",
+   "body": "Perhaps I should double check the Z0 values in segmentize one more time and add some more. I am having a bit of trouble getting very precise values due to hysteresis (I guess a combination of the spring and string tension).<br><br>The plotting movements are not quite precise in the air as it varies quite a lot in the z-direction for some reason. It is supposedly a flat surface, but the hot-end is moving 2-3mm up and down.<br><br>In the original model (before slicing) I have made sure to place the solid on the surface and center it to 0,0.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-12-24",
+    "archive": "https://web.archive.org/web/20141224174545/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 1,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2015-02-11",
+  "archive": "https://web.archive.org/web/20150211195147/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=177"
+}

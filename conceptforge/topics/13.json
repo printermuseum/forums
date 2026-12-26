@@ -1,0 +1,148 @@
+{
+ "id": 13,
+ "board": 10,
+ "title": "My Build",
+ "author": "Nicholas Seward",
+ "date": "2013-12-09T01:50:00Z",
+ "posts": [
+  {
+   "id": 50,
+   "author": "Nicholas Seward",
+   "date": "2013-12-09T01:50:00Z",
+   "body": "<a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/master/LISA%20Simpson\">Files are here</a><br><br>I am ordering the 7/16\" screws on tomorrow. Can't wait.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 264,
+   "author": "Nicholas Seward",
+   "date": "2014-01-01T22:41:00Z",
+   "body": "Here is my first good print! I think most of you will agree this is pretty close to the gold standard.<br><br>Videos<br><br>Upside down print.<br><a href=\"http://youtu.be/T9ArP3Ies8k\">http://youtu.be/T9ArP3Ies8k</a><br><br>Slow Print!<br><a href=\"http://youtu.be/EMiPkpDFzuQ\">http://youtu.be/EMiPkpDFzuQ</a><br><br>I did a whole laundry list of tweaks. I designed and tested a better filament drive. I shortened my bowden tube. I decreased the current for the steppers. I added a spool holder. I am going to see if I can get calibration going tonight to enable full bed prints. It doesn't sound like much now that I list it but as lazy as I am it took a ton of Twilight Zone episodes to get it done.<br><br>I hope to switch over to the 7/16\" screws or make a new LISA with the 7/16\" screws soon.",
+   "attachments": [
+    {
+     "name": "squirrel.jpg",
+     "size": null,
+     "listed_size": "482.04 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=48",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 265,
+   "author": "uncle_bob",
+   "date": "2014-01-01T23:02:00Z",
+   "body": ".... the links are backwards ...<br><br>Other than that - very impressive !!!!!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 266,
+   "author": "Nicholas Seward",
+   "date": "2014-01-01T23:10:00Z",
+   "body": "Fixed. Thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 267,
+   "author": "Rasputin73",
+   "date": "2014-01-01T23:56:00Z",
+   "body": "Hey Nicholas,<br>I'm a long time lurker, I've been watching your designs and progress almost daily since the original Simpson Gada prize design. Anyway, I love the elegance and purity of the engineering for the whole Simpson family.<br><br>In relation to the LISA Simpson I was wondering what you think the improvements over a standard delta (Rostock, etc...) are? RepRap-ability is clearly one, but how do they compare on price, performance, or any other metric you can think of.<br><br>Thanks, and keep up the amazing work!<br><br>rasputin73 (Matt)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 268,
+   "author": "Nicholas Seward",
+   "date": "2014-01-02T01:04:00Z",
+   "body": "I originally didn't see much value to this design but figured it would be a fun build for my students. It is almost an oxymoron. Simpson's are suppose to be free of linear motion. I have since broadened my internal definition of a Simpson to be a delta robot with no spherical joints.<br><br>Here are some points when comparing it to a Rostock style bot.<br>Pros:<br>[*]Simplicity<br>[*]Maintainability<br>[*]Easy to RepStrap<br>[*]Easy to assemble<br>[*]No spherical joints<br>[*]Possibly cost but not yet.<br><br>Cons:<br>[*]Less rigid (It is easier to twist the hub.)<br>[*]Speed (I have been able to go faster than my filament drive can go.)<br>[*]Cost (The screws are pricey but now that I have verified the design I will try to make a RepStrap with super cheap components. I just need to hit 60mm/s to be acceptable.)<br><br>I actually view LISA as two systems. The screw drive and the arms. You could use the arms with a belt /rail setup and you can use the screw drive with Rostock arms. Since LISA can get away with one long metal thing per arm I thought I would test out the screws with the Simpson style arms.<br><br>After playing with LISA for a while, I prefer the ease of maintenance of the screws over the filament drives. Even if I can't get the cost down (which I should be able to) I think many will see that the extra cost is worth it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 270,
+   "author": "owens-bill",
+   "date": "2014-01-02T01:18:00Z",
+   "body": "Now that is an impressive squirrel. Well done!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 351,
+   "author": "Guizmo",
+   "date": "2014-01-08T15:15:00Z",
+   "body": "WOW! :o<br><br>I didn't know you already had a working LISA!!<br><br>Can you post a picture of the machine please?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 362,
+   "author": "Nicholas Seward",
+   "date": "2014-01-09T04:29:00Z",
+   "body": "There is a pic <a href=\"topic:16:73\">here</a>. She is about to look quite a bit different. Version 2 will have a bigger taller build volume and a smaller footprint.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505005705/http://forum.conceptforge.org/viewtopic.php?f=10&t=13&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=13"
+}

@@ -1,0 +1,671 @@
+{
+ "id": 112,
+ "board": 6,
+ "title": "Niggle Build",
+ "author": "Niggle",
+ "date": "2014-03-03T18:13:00Z",
+ "posts": [
+  {
+   "id": 1095,
+   "author": "Niggle",
+   "date": "2014-03-03T18:13:00Z",
+   "body": "I have access to a laser cutter and a collection of Cartesian printers that are all temporarily unusable. I did gut the hub printed in ABS, but I am stalled by not being able to print the arms. So, I started by laser cutting the plates.<br><br>Rather than the nice recess that Nicholas drew, I took a Forstner bit to the holes to make a hole big enough for a 13mm socket. This left a thin wall at the edge that broke when I sanded the charred wood off the edge. The second base plate is about a 1/2\" bigger all around and didn't have that problem. It also has an 8\" round access hole, copying someone else's build.<br><br>The top plates were cut from 1/4\" ply and glued together. This means that the recess for the bed heater is way too deep. So I took a piece of ceramic fiber insulation that I had lying around, cut it to fit and then teased it apart to get an 1/8th\" layer to pack under the heater. I also moved the wiring hole to one of the corners, thinking that that would give me a little more structural strength and would let me keep the wiring tidier.<br><br>I have a Mega 2560 + RAMPS 1.4 + LCD Panel, my next steps (while waiting for a printer to be repaired) will be to create mounts to attach them to the bottom of the top plate. Since I have an ATX supply to adapt and it is too big to fit between the plates, I don't have to squeeze the PS and the controller onto the plate.",
+   "attachments": [
+    {
+     "name": "WP_20140303_005_1_.jpg",
+     "size": null,
+     "listed_size": "1.67 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=174",
+     "caption": "Standard base plate with collapsed corner",
+     "inline": false
+    },
+    {
+     "name": "WP_20140303_003_1_.jpg",
+     "size": null,
+     "listed_size": "1.52 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=173",
+     "caption": "Oversize base plate",
+     "inline": false
+    },
+    {
+     "name": "WP_20140303_007_1_.jpg",
+     "size": null,
+     "listed_size": "1.52 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=175",
+     "caption": "Top plate with ceramic fiber",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1096,
+   "author": "NeoTheFox",
+   "date": "2014-03-03T18:45:00Z",
+   "body": "Nice start, keep it coming!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1307,
+   "author": "Niggle",
+   "date": "2014-04-08T05:57:00Z",
+   "body": "I finally got access to a working Makerbot2 and printed the last of the pieces (unless I break some more of them).<br><br>I also have a collection of failed prints and a shoulder that I broke trying to force the bearings into place.<br><br>Building has resumed. More pictures coming soon.<br><br>Installing the M8x60 screws into the arms was interesting. It appears that the local supply of such bolts have 22mm of thread (The M8x55 have the same length of thread). The head stands well clear of the arm (so the M8x55's would have fit) but 22mm of thread is NOT long enough for the thickness of the arm and two nyloc nuts. Replacing the inner nut with a flat nut (a perfect fit for the nut trap) left barely enough thread for a nyloc on the outside. I think that all the screws bit into the nylon but only just.<br><br>Do check your M8 screws and try to find a variety with more than 25mm of thread.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1308,
+   "author": "timrwilliams",
+   "date": "2014-04-08T10:46:00Z",
+   "body": "There does seem to be some variation in threaded length. 25mm thread just does for 2 plain nuts and 1 plain washer. So far I have not used any nyloc nuts - waiting to see what shakes loose. After about 2 hours printing nothing has fallen off!. If anything starts to loosen I would probably go for a dab of 'ThreadLock' or perhaps some PTFE plumbers tape.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1309,
+   "author": "imrahil",
+   "date": "2014-04-08T11:06:00Z",
+   "body": "let's try socket cap screws - they have 28mm of thread.<br>like these: <a href=\"http://www.contakt.pl/ruba-imbusowa-8x-60mm-cz-kl129-din-912-p-12159.html\">http://www.contakt.pl/ruba-imbusowa-8x- ... 12159.html</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1348,
+   "author": "Niggle",
+   "date": "2014-04-13T00:32:00Z",
+   "body": "Progress<br><br>Base assembled. Plastic parts kitted out.<br><br>Controller talking to Repetier Host. ATMega2560 + Ramps1.4 + reprapdiscount LCD/SD unit. PS is a scavenged 360W ATX unit.<br><br>One stepper driver demonstrably working. The motor is mounted in a section of a motor arm set up so that I can send the spool round. The motor can be dismounted from the jig and mounted into a motor arm without touching the spool. I'm hoping that this will let the spool stay round.<br><br>My next steps will be to sand the spools and then string the arms.",
+   "attachments": [
+    {
+     "name": "WP_20140412_001.jpg",
+     "size": null,
+     "listed_size": "1.33 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=236",
+     "caption": "Base",
+     "inline": false
+    },
+    {
+     "name": "WP_20140412_002.jpg",
+     "size": null,
+     "listed_size": "1.44 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=237",
+     "caption": "Controller",
+     "inline": false
+    },
+    {
+     "name": "WP_20140412_003.jpg",
+     "size": null,
+     "listed_size": "1.24 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=238",
+     "caption": "Spool Jig",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1350,
+   "author": "Nicholas Seward",
+   "date": "2014-04-13T01:19:00Z",
+   "body": "Clever spool rounding jig!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1358,
+   "author": "Niggle",
+   "date": "2014-04-14T18:52:00Z",
+   "body": "Not clever enough :) - The current version exposes too much of the spool. When I fix that I'll post scad and stl files.<br><br>The bigger problem to get Repetier Host to spin the stepper long enough to get the job done. I don't think that I have the firmware configured correctly and I'm off to browse through all the postings to see what I've done wrong. More later.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1367,
+   "author": "NeoTheFox",
+   "date": "2014-04-15T19:03:00Z",
+   "body": "<blockquote><cite>Niggle wrote:</cite>Not clever enough :) - The current version exposes too much of the spool. When I fix that I'll post scad and stl files.<br><br>The bigger problem to get Repetier Host to spin the stepper long enough to get the job done. I don't think that I have the firmware configured correctly and I'm off to browse through all the postings to see what I've done wrong. More later.</blockquote>Try Printrun! I used to have problems of this sort woth Repetier-Host too. Printrun solved thes for me. I also made few macros buttons based on segmentize, it is really great.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1453,
+   "author": "Niggle",
+   "date": "2014-05-03T00:54:00Z",
+   "body": "It moves!<br><br>I have all the steppers connected to the controller. I have endstops mounted and the eccentric stops in roughly the right place, although I need better connectors. I have firmware downloaded.<br><br>Using Repetier Host in manual mode, I can move the X and Y arms. Asking it to move Z+ extends all three arms simultaneously. This makes me wonder about the firmware.<br><br>I'm thinking that I may have been too smart for my own good. I had told Repetier to configure the machine as a delta before I built and downloaded the firmware. Was this a mistake?<br><br>As a temporary measure, I intend to compile and download a Cartesian build so that I verify the movement of the X, Y and Z arms more or less independently. Then I will use segmentize.py to transform a calibration cube and see what the results look like.<br><br>I will certainly write up some notes about getting this to work right.<br><br>BOM comment - The BOM list qu-bd as a source for the bed heater, steppers, hotend, power supply, controller and hobbed pulley. The link needs to be updated. Using the website can be disconcerting as it does not confirm orders placed (at least it didn't when I used it). Also, the company does not have a good history of filling orders on time. However, if you get through to the support person, they can be persuaded to ship orders (I ignored them until I was blocked by the lack of a hobbed pulley. It took fours business days to get a response, but the pulley showed up two days later). My suggestion is that you consider alternate sources if you need stuff within the next month or two.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1454,
+   "author": "tommythorn",
+   "date": "2014-05-03T01:24:00Z",
+   "body": "Congratulations. Yes, you definitely want to configure it as a Cartesian. QU-BD has been great for me for the stuff I order through the web, but my experience with their Kickstarter has not been smooth.<br><br>For a lot of stuff I got from them I've later found better or cheaper sources, notably the<br>SureStepr Stepper driver which are cheaper from the source: <a href=\"http://www.panucatt.com/product_p/sd8825.htm\">http://www.panucatt.com/product_p/sd8825.htm</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1455,
+   "author": "Nicholas Seward",
+   "date": "2014-05-03T01:26:00Z",
+   "body": "Use cartesian mode on Repetier. Delta is for the column delta bots.<br><br>I will update the links. I should probably put a few different links. QUBD is cheap but has gotten some bad press so I dony want that to be a hangup for people. I just use them because they are down the road.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1481,
+   "author": "Niggle",
+   "date": "2014-05-10T17:04:00Z",
+   "body": "Various tweaking in progress.<br><br>After swapping the firmware, the Home procedure is ugly. It is set to move the Z arm first which can get the Y arm stuck without enough leverage to lift the hub. I'll be hacking on the firmware to get a simultaneous move until one of the stops triggers.<br><br>I have a hot end with a groove mount barrel. However, the barrel is too narrow for the hub bottom. The horizontal bolts let the barrel slip through. I have a mounting plate for the hot end, so I've printed a modified hub bottom with bolt holes to match the mounting plate.<br><br>At this point, I realized that the nut that goes in the nut trap in the hub screw is supposed to be in contact with the hot end, which changes the assembly order. I also decided that filling the Bowden tube with filament might help to ensure that the hot end aligned correctly with the tube.<br><br>This lead to the discovery that the nut on the end of the tube compressed the tube preventing the filament from getting out.<br><br>While the shoulder mount for the filament drive is cool, I really don't like where that requires the spool of filament to be placed. I've added a flange plate to the filament drive block so that I can mount the drive to something flat (e.g. an extension to the base plate) and feed the filament horizontally. It requires a slightly longer Bowden tube but allows the spool to sit on the table with the printer.<br><br>When I was originally printing parts, I used an UP! to print the hub in ABS. I am beginning to think that this was not a good idea. The hub screw is very loose in the hub bottom and it is very easy to get it to jump threads. Is this normal?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1482,
+   "author": "timrwilliams",
+   "date": "2014-05-10T20:27:00Z",
+   "body": "I had a similar experience with printing the hub in ABS. The threading was very loose.<br>I solved this by some experimental scaling. I can't remember exactly which way, but I am fairly sure<br>I scaled the bolt to 104% which gave a very secure locking action.<br>The M4 nut on the end of the PTFE tube will almost always compress 1.75 filament.<br>I usually ream out with a new 2mm bit and well blow through to clear any PTFE fragments.<br>The 'Home' action is a trap! Pronterface wants to treat each axis sequentially. (The Delta firmware does not,but Homes the columns together).<br>One way round this is to send a G1 code for large -ve values ie -500 x 3. These are executed together<br>and stopped by the limit switches. After that 'Home' works fairly well.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1486,
+   "author": "NeoTheFox",
+   "date": "2014-05-11T13:04:00Z",
+   "body": "<blockquote><cite>timrwilliams wrote:</cite>I had a similar experience with printing the hub in ABS. The threading was very loose.<br>I solved this by some experimental scaling. I can't remember exactly which way, but I am fairly sure<br>I scaled the bolt to 104% which gave a very secure locking action.<br>The M4 nut on the end of the PTFE tube will almost always compress 1.75 filament.<br>I usually ream out with a new 2mm bit and well blow through to clear any PTFE fragments.<br>The 'Home' action is a trap! Pronterface wants to treat each axis sequentially. (The Delta firmware does not,but Homes the columns together).<br>One way round this is to send a G1 code for large -ve values ie -500 x 3. These are executed together<br>and stopped by the limit switches. After that 'Home' works fairly well.</blockquote>This is how segmentize do it<pre><code>G1 X-1000 Y-1000 Z-1000\nG28</code></pre>Still not preventing the singularity, though.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1488,
+   "author": "timrwilliams",
+   "date": "2014-05-11T14:18:00Z",
+   "body": "Thats interesting.<br>As I understand it, the singularity occurs when the Motor arm and Slave arm ends are at the same height.<br>More by luck than planning, I seem to avoid this by using a 15mm granite disc on top of the upper plate and an adaptor to hold the hot end well below the hub (this for cooling improvement).<br>This means that at bed Z0 the Slave arm end is 70mm above the Motor arm end.<br>So the Segmentize approach does work for me",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1493,
+   "author": "Niggle",
+   "date": "2014-05-12T03:09:00Z",
+   "body": "Tim,<br><br>Thanks for the hints on redoing the hub screw.<br><br>If the hot end is low, fully extending one arm will push it off the bed and then it drops below the plane of the singularity. In general, this is a bad approach to homing the hot end. Do this at the end of a print and it could push the hot end through the print. It needs to be fixed in the firmware, and I'm about ready to take on the job.<br><br>My frustration of the afternoon was tweaking the steps/mm in firmware, uploading it and seeing it not take effect. Eventually I realized that I had to manually update the EEPROM because Repetier cleverly overwrites your compiled values with the ones it finds in the EEPROM. Repetier also takes care NOT to tell you how to create the necessary M206 commands<br>M206 T3 P3 X53<br>M206 T3 P7 X53<br>M206 T3 P11 X53<br>For X, Y, and Z respectively.<br>The low values are because I sanded the spool a bit and because I'm only 16x steps instead of Nicholas' 32x steps. Just to add to the fun, Repetier host made it difficult see the right bit of the output from M205.<br><br>OK. It is time for a new hub screw as the hub is not staying vertical while I am messing about.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1522,
+   "author": "Niggle",
+   "date": "2014-05-16T05:02:00Z",
+   "body": "Repetier firmware has me totally confused.<br><br>I tell the printer to Home and it does that.<br>I look at my LCD panel and it claims the cords are [-3000, -3000, -3000]<br>I send G92 X0 Y0 Z0 E0<br>And it claims the cords are [-3000, -3000, -3000] but Repetier Host claims [0,0,0]<br>Any move to absolute positive coordinates drives the hub into the bed.<br><br>I'm looking for a hint as to how to fix this, other than dumping Repetier and starting over with Marlin.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1526,
+   "author": "Niggle",
+   "date": "2014-05-17T19:45:00Z",
+   "body": "Switched to Marlin firmware.<br><br>It is more than twice the size so it takes longer to download. However, home ends up at 0, 0, 0.<br><br>Even better, I can control movement from my SmartRapDiscount LCD + click encoder, which makes it a lot easier to get bed coordinates to plug into 'simpson segmentize.py'.<br><br>Next step. Find a small object, slice it and push it through the segmentize script.<br><br>Next problems. The resulting gcode has X coordinates walking off to the edge of the bed. It is almost as though segmentize is doubling the coordinate values from the original gcode file. Investigating will give me something to do this weekend.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1527,
+   "author": "Nicholas Seward",
+   "date": "2014-05-17T19:57:00Z",
+   "body": "It sounds like a simple slicer layout problem. Make sure you setup the slicer to have your part centered on 0,0 instead of width/2,height/2.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506003009/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1528,
+   "author": "Niggle",
+   "date": "2014-05-18T05:07:00Z",
+   "body": "Clearly I wasn't paying attention.<br><br>segmentize thinks Cartesian [0,0,0] is the center of the bed.<br>I had slic3r thinking that Cartesian [0,0,0] was the point on the bed closest to the X arm. It then placed the object in what it thought was the center of the bed. so segmentize translated it to what it believed to be the right place.<br><br>From the position over the bed, I'm thinking that my x-motor is misbehaving. Moving it about and then sending it to X0 tends to leave it noticeably shy of full extension. I'll tighten the string and turn up the power a bit to see if the helps.<br><br>Slowly getting closer to a first print :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1544,
+   "author": "Niggle",
+   "date": "2014-05-21T17:54:00Z",
+   "body": "The next attempt had the hot end waving about in mid air, about 10mm above the bed.<br><br>The calibration numbers might be off by a little but not that much, so I started to take a close look at the segementize script. I added a print statement to show the output from equations. Somehow, my shoulder heights range from 74 to 90mm and my arm lengths from 294 to 311.<br><br>I can believe 74mm and 294mm but not 90 or 311. The trouble is, I don't understand how or why equations is coming up with these values.<br><br>So, I'm going to run through the calibration process again<br>- tighten the strings, balance the tension, repeat ....<br>- reset the endstops so the arms have the same liming length (+/- &lt; 1mm)<br>- recalculate steps per mm (based on moving 250mm)<br>- check actual distance moved for nominal 25, 50, 75, 100, 125, 150, 175, 200 mm, i.e. check for cyclic error.<br>- reassemble and collect a set of z-probe values to plug into segmentize.<br><br>This may take me a day or two so I'll report back when I'm done.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1546,
+   "author": "Nicholas Seward",
+   "date": "2014-05-21T18:47:00Z",
+   "body": "What are your steps/mm for each of your arms? Where are your touch points? How many touch points do you have?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1547,
+   "author": "Niggle",
+   "date": "2014-05-22T04:56:00Z",
+   "body": "Note that I am using a Ramps1.4 with 16x microstepping so my step count is reasonably close to yours.<br><br>Steps/mm 62.69, 63.15, 62.18, 92.1<br><br>POINTS=[( 132.7, 132.7, 132.7),<br>( 120, 120, 155.9),<br>( 110, 167.1, 110),<br>( 182.0, 100, 100),<br>( 139.8, 120, 140),<br>( 110, 150, 134.7),<br>( 160, 127.8, 100),<br>( 215.6, 56, 56),<br>( 30, 144, 144),<br>]<br><br>My printout from segmentize reads<br>('Shoulders ', 72.072947721373993, 79.955492442864923, 94.550689647434666)<br>('Arm lengths ', 293.03561156974467, 291.22602904418051, 312.59671391451758)<br>{'Y': 156.45910027454471, 'X': 94.420433343044238, 'Z': 133.74407170469809, 'F': 153.73742840147568}<br>{'Y': 177.26496073574418, 'X': 54.764780325078931, 'Z': 117.49861647265706, 'F': 138.8422595863312}<br><br>I'm not sure what to measure for shoulder height, but the shoulder hinge is close to 28mm above the bed while the wrist hinge is 92 mm when the extruder is touching the center of the bed. Without precision instruments, I can't see differences between the arms for either of these.<br><br>Regardless, please don't waste time analyzing the numbers as I will be updating them.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1552,
+   "author": "Niggle",
+   "date": "2014-05-23T21:35:00Z",
+   "body": "In segmentize.py, what happens in getxyz(r1,r2,r3) if (r1*r1 - x*x - y*y) &lt; 0 ?<br>I'll do some tests tonight to find out.<br><br>Naturally, it should not be possible, but poor calibration combined with probing a point close to a shoulder might cause this this happen.<br><br>Recalibration is going slowly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1555,
+   "author": "Niggle",
+   "date": "2014-05-24T04:25:00Z",
+   "body": "That wasn't my problem, although it remains an interesting question.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1563,
+   "author": "Niggle",
+   "date": "2014-05-24T15:11:00Z",
+   "body": "I think the answer is that python reports<br><br>Value Error: math domain error<br><br>And I need to recalibrate :-(",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1564,
+   "author": "imrahil",
+   "date": "2014-05-24T18:45:00Z",
+   "body": "<blockquote><cite>Niggle wrote:</cite>Value Error: math domain error</blockquote>had same error when I changed MAX_ARM_LENGTH.<br>with default 300 it calculates fine",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1843,
+   "author": "Niggle",
+   "date": "2014-07-01T19:23:00Z",
+   "body": "I took the spring off one arm and fitted new string. This is the result. At full extension the slave arm has side to side movement, enough that, as it extends, the eccentric stop misses the microswitch.<br><br>Since taking this photo, I've added rubber bands between the tuner handle and the bolt on the slave arm. I've also checked (and increased) the string tension, and worked the arm from min to max to balance the tension. The rubber bands may be redundant now, but I'm leaving them in place.<br><br>I've invested in a 12\" digital caliper and run through the calibration process again.<br>This gives me bolt to bolt distances in the 290 to 295mm range. (Distance between the insides of the bolts plus the thickness of a bolt.)<br>The first touch point on the bed is always equal extension of all arms. It seems that each day I measure this it gets longer, Last night, it was 137.1mm.<br>I added nine more points in rings around this and then ran segmentize (modified to save arm lengths and shoulder heights to file.<br><br>The calculated arm lengths are 295 to 308mm. The calculated shoulder heights 80 to 90 mm.<br><br>I have created a calibration square (10mm x 10mm x 1mm). The machine tries to print this slightly above the bed, although each of the four layers ends up closer to the bed. I am guessing that this means that jerks to extend an arm (any arm) are getting lost as the move to [0,0,0] at the end of the job doesn't get all of the arms back to the endstops.<br><br>I will check the string tension all round tonight and turn up the power to the affected arms. I will also go through the Slic3r settings to reduce travel speed and acceleration.<br><br>NOTE: The arm without the spring seems to be the least affected by jerk errors.",
+   "attachments": [
+    {
+     "name": "WP_20140607_001_1_.jpg",
+     "size": null,
+     "listed_size": "1.29 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=289",
+     "caption": "Overextention",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1844,
+   "author": "machinofacture",
+   "date": "2014-07-01T23:15:00Z",
+   "body": "Why would the shoulder heights change over time? I actually don't use a shoulder height in my calcs now and it seems to keep the arm on a plane just fine. I haven't tried to print anything yet.<br><br>As a secondary check on the calibration you can measure the arm extension by hand, here is how I did it:<br><br>Disconnect the arms from the hub, then home everything. Now, move the arms individually (in cartesian mode) until the tips of the arms touch. If you have the steps/mm calibrated for each arm, this should give you a proper distance from maximum extension to minimum. For the calculation, you also need to add the distance between the centers of the bolts at minimum extension, which you can measure with a caliper when the arms are at minimum extension. Then you can set the correct value for the arm distance at the homing position.<br><br>I've attached my version of configuration.h and marlin_main.cpp in case you want to try my variation of your firmware variation. :)<br><br>What kind of string are you using?",
+   "attachments": [
+    {
+     "name": "Configuration.h",
+     "size": null,
+     "listed_size": "32.21 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=291",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "Marlin_main.cpp",
+     "size": null,
+     "listed_size": "130.04 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=290",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193905/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1859,
+   "author": "Niggle",
+   "date": "2014-07-03T04:30:00Z",
+   "body": "OK. I've read your code and I hope it works well for you.<br><br>Yes. The shoulder heights (and the max arm lengths) should be constants. However, Nicholas' segmentize script modifies them to compensate for calibration issues. I will make a trial print using direct measurements instead of calibration values sometime in the next few days (long weekends have to be good for something) and post the results. However, I want to see repeatable touch point coordinates first.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1864,
+   "author": "machinofacture",
+   "date": "2014-07-03T22:26:00Z",
+   "body": "Correct me if I am wrong.<br><br>As the system gets worn, the only things that will change are the max arm extension and steps/mm of arm extension. You might develop backlash in the system, but that should be eliminated by tightening the string as it gets stretched out, which might then change the steps/mm. Thus I don't really see a need for having the shoulder heights as parameters.<br><br>Do you have washers installed in the bolts that the strings go around? I found I needed this because my strings were getting stuck in the little indent between the smooth part of the bolt and the threaded part, which shows a bit outside the nuts. I have observed that if my strings fall into this indent, then they become a lot harder to turn around the bolt, and even rip. So having some washers there might be critical.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1865,
+   "author": "Niggle",
+   "date": "2014-07-03T23:46:00Z",
+   "body": "Assume that the spools are not perfectly round.<br><br>This means that the steps/mm is not a constant (there are other sources of error that add to this effect).<br><br>This in turn means that the set of touch points do not describe a flat surface. If you were to transform the coordinates into Cartesian coordinates, variations in z would be obvious. (I should do this in calibrate.py).<br><br>Nicholas uses leastsq() to come up with values for max_arm_length and shoulder_height that define a plane that comes close to touching all of the defined touch points. (I should log the z variations for this imaginary plane too)<br><br>Segmentize then transforms Cartesian coordinates from the g-codes into the appropriate arm lengths to build the object on the imaginary plane.<br><br>In my build, at Nicholas's recommendation, the string bolts have nyloc nuts with the nylon insert faced the unthreaded part of the bolt. This keeps the string away from the threads so there are no jamming or cutting issues and thus no need for washers.<br><br>Your code uses shoulder radius and wrist radius which seem to me to be fixed values and thus unnecessary parameters. :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1868,
+   "author": "Niggle",
+   "date": "2014-07-04T03:50:00Z",
+   "body": "@Nicholas HELP!<br><br>These are my points<pre><code>POINTS=[(137.7, 137.7, 137.7),\n(142.1, 135, 135),\n(135, 142, 135),\n(135, 135, 141.4),\n(125, 145, 140.2),\n(140.2, 125, 145),\n(145, 139.4, 125),\n(145, 125, 140),\n(138.6, 145, 125),\n(125, 139.3, 145),]</code></pre>I inserted the 'print Z' in equations() like so<pre><code>#GET VALUES FOR EACH POINT TO SEE HOW CLOSE TO THE PLANE IT IS\ndef equations(p):\n    SHOULDER_Z1,SHOULDER_Z2,SHOULDER_Z3,MAX_LENGTH_1,MAX_LENGTH_2,MAX_LENGTH_3=p\n    m=[]\n    for i in range(len(POINTS)):\n        R1,R2,R3=MAX_LENGTH_1-POINTS[i][0],MAX_LENGTH_2-POINTS[i][1],MAX_LENGTH_3-POINTS[i][2]\n        X,Y,Z=getxyz(R1,R2,R3)\n        print Z\n        d=SIZE*1.0\n        i=SIZE/2.0\n        j=SIZE*math.sqrt(3)/2.0\n        q=[[0,0,SHOULDER_Z1,1],\n           [d,0,SHOULDER_Z2,1],\n           [i,j,SHOULDER_Z3,1],\n           [X,Y,Z,1]]\n        det=numpy.linalg.det(q)\n        m.append(det**2)\n    return m</code></pre>The first iteration produced<pre><code>79.1190663915\n79.3159563924\n79.8411618131\n79.0895607081\n79.4936306296\n79.3229761047\n78.9659088809\n79.1190663915\n79.3159563924\n79.8411618131</code></pre>The last iteration produced<pre><code>138.760743338\n140.231680321\n140.677055867\n139.757830352\n138.911446735\n138.440001278\n142.049805293\n138.760724423\n140.231661201\n140.677037245</code></pre>which seem absurd.<br><br>The resulting, equally absurd, calibration values are<br>137.142024857<br>130.690305944<br>166.586937728<br>333.104011948<br>321.574143786<br>360.339198029<br><br>My direct measurements are roughly 60, 60, 60, 290, 290, 290<br><br>Can you explain what is going on?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1869,
+   "author": "Nicholas Seward",
+   "date": "2014-07-04T04:05:00Z",
+   "body": "The least squares method can go off the rails some times. What other initial values do you give it?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1870,
+   "author": "Niggle",
+   "date": "2014-07-04T15:04:00Z",
+   "body": "The standard defaults - 70,70,70,300,300,300<br>The measured values are<br>61.6, 64.5, 67.0, 293.95, 290.12, 295.97",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1871,
+   "author": "Nicholas Seward",
+   "date": "2014-07-04T15:58:00Z",
+   "body": "Change them to your rough measurement. The algo is only capable of doing small tweaks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1872,
+   "author": "Nicholas Seward",
+   "date": "2014-07-04T16:00:00Z",
+   "body": "That and you need to make sure you have the correct steps/mm for each arm before you try Segmentize. Good luck.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1874,
+   "author": "machinofacture",
+   "date": "2014-07-05T06:22:00Z",
+   "body": "<blockquote><cite>Niggle wrote:</cite>Your code uses shoulder radius and wrist radius which seem to me to be fixed values and thus unnecessary parameters</blockquote>Yes they are fixed but if the radii are different for each arm, then it affects the kinematics. I have them set to being the same value (because that's what I measured), so in my code they don't end up affecting the kinematics.<br><br>I agree, shoulder heights would affect the kinematics as well, so I should have them in. But that means the calibration should affect all of those values; the wrist and shoulder radii as well as the shoulder heights. Actually the radii could potentially be combined into one \"radius offset\" parameter for each arm, to go with the \"shoulder height\" which actually incorporates the height of the shoulders AND wrist joints (aka, deviation from the plane on which the wrist joints should be)<br><br>I hope that makes sense.<br><br>Also, if the spools are not round then your calibration should produce some kind of non-linear function for steps/mm rather than changing the shoulder heights. As well as changing the shoulder heights, perhaps.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1878,
+   "author": "Niggle",
+   "date": "2014-07-05T14:38:00Z",
+   "body": "@machinofacture<br>I think that you have forgotten one of the basic rules of geometry.<br><br>The green triangle defined by the shoulder and wrist joints is identical to the blue triangle because the length of the arm is the same and the angle between the line from the shoulder pivot to the tip of the hot end and the line through the shoulder and wrist joints is the same.<br><br>Notice that the blue triangle removes shoulder radius and wrist radius from the equation.",
+   "attachments": [
+    {
+     "name": "GUS.png",
+     "size": null,
+     "listed_size": "10.98 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=292",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506021329/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1879,
+   "author": "machinofacture",
+   "date": "2014-07-05T17:44:00Z",
+   "body": "That is only true if the shoulder radius and wrist radius are the same. If you look at my code, which you did, there is shoulder radius minus wrist radius. This comes out to zero in our design but it might not, depending on your actual measurements.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505211116/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9016,
+   "author": "ekaggrat",
+   "date": "2016-03-06T16:05:00Z",
+   "body": "i know this post is old. i tried your version of marlin. but i am confused are you using the end stops as min or max? in the config file they seem to be used as min.<br><br>i am 90 percent with my build and i am now tryin out the firmware<br><br>i tried using it as max endstops and the homing sequence just throws one arm beyond the max length after finding the first endstop.<br><br>appreciate your input<br><br>thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505211116/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505233625/http://forum.conceptforge.org/viewtopic.php?f=6&t=112&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=112"
+}

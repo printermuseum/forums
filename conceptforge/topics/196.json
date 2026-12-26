@@ -1,0 +1,111 @@
+{
+ "id": 196,
+ "board": 11,
+ "title": "Parametric CoreXZ",
+ "author": "cdsteinkuehler",
+ "date": "2015-05-05T01:01:00Z",
+ "posts": [
+  {
+   "id": 2400,
+   "author": "cdsteinkuehler",
+   "date": "2015-05-05T01:01:00Z",
+   "body": "Any news on the parametric CoreXZ and related updates?<br><br>I'm really needing a cooling fan blowing on the part (and for the parts I'm printing, the desk fan solution is too drastic and causes warping). I can work around that, but I'm also interested in crafting a CoreXZ with a bit more space for things like a SSR to enable the 24V supply, a separate 5V supply for the BBB, and a bit more room for the electronics, since most BBB solutions are larger than the AVR board you designed around.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2418,
+   "author": "Nicholas Seward",
+   "date": "2015-05-07T18:57:00Z",
+   "body": "No news. Treading water as always. I will see if I can post the files as is and let you mess with them. I tried to make a small version the other day and I had to really arm wrestle it due to the shear number of parameters I let the user mess with.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2493,
+   "author": "quillford",
+   "date": "2015-11-08T19:03:00Z",
+   "body": "Has any work been done with this? I have some parts from a printrbot simple I'd like to use for a corexz. I tried to make my own mini-corexz, but I'm not good with Inventor.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2494,
+   "author": "Nicholas Seward",
+   "date": "2015-11-09T00:46:00Z",
+   "body": "I did a summer camp where the student put together a mini/micro CoreXZ. The bot is good but it is hard to string. I am reevaluating if the complexity is worth it. I want to finish it up and put a bow on this printer but I have too many other things on my list.<br><br>The one good thing is that you can do the whole XZ stage on one plate/board. Layout can be done by hand. You could build the XZ with what you have and once you get done with it you can build the rest of the printer around it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2495,
+   "author": "veng",
+   "date": "2015-11-09T02:55:00Z",
+   "body": "I know it's a different paradigm but OpenSCAD makes parametric design essentially the only way to do a design.<br><br>It's really the way a Computer Scientist would do it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2496,
+   "author": "Nicholas Seward",
+   "date": "2015-11-09T03:17:00Z",
+   "body": "True but OpenSCAD takes me much longer and I have limited time. In the future, I will try to use OnShape which is very close to Inventor and free.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2499,
+   "author": "veng",
+   "date": "2015-11-09T14:36:00Z",
+   "body": "Has GT added a requirement for a MS thesis? It was not a required when I went through but that was a while ago. An Inventor to OpenSCAD convertor might be a topic.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505095626/http://forum.conceptforge.org/viewtopic.php?f=11&t=196&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=196"
+}

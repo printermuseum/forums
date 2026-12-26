@@ -1,0 +1,241 @@
+{
+ "id": 167,
+ "board": 11,
+ "title": "Flat printer",
+ "author": "Cozmicray",
+ "date": "2014-08-25T18:53:00Z",
+ "posts": [
+  {
+   "id": 1925,
+   "author": "Cozmicray",
+   "date": "2014-08-25T18:53:00Z",
+   "body": "How about more info on the \"Flat printer\"<br><br><a href=\"https://plus.google.com/u/0/104209901845806192943/posts/d2vhGGjsFVt?pid=6039614550851948914&amp;oid=104209901845806192943\">https://plus.google.com/u/0/10420990184 ... 5806192943</a><br><br>Parts, Drawings?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1933,
+   "author": "Feign",
+   "date": "2014-08-26T15:07:00Z",
+   "body": "I'll second this, though to be honest, it seems Nick is a bit busy with GUS v2.0, and that single arm SCARA that he keeps mentioning.<br><br>We the community might have to be the ones that bring this to fruition.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1936,
+   "author": "Nicholas Seward",
+   "date": "2014-08-26T17:46:00Z",
+   "body": "Here is how my design process goes...<br><br>1)Come up the the rough idea.<br>2)Try to draw up the best implementation<br>3)Fail at 2<br>4)Try to draw up an implementation<br>5)Model<br>6)Show to people and get feedback<br>7)Identify problem areas and let it stew in my mind for a long time.<br>8)Go back to step 4 if anything can be made better/cheaper/etc<br>9)Build it<br><br>I have a few printers in the works. It is hard to say which one will get made next. Once the design is refined digitally and I can get past step 8 then the build can happen in a week.<br><br>The FlatPrinter/PackBot/etc has the potential to be my next build. I am actively trying to model an improved version. I made a lot of new design decisions that I just can not get to elegantly work together at this point. I am about to give up on elegant and just remodel it however I can with all the new design features and see if looking at it will help.<br><br>New Target Features<ul><li>Linear Z drive to enable simple firmware and manual Z homing. (I will have what looks like a 5th arm positioned below the bed that I can drive as if I had a screw point in the Z direction.)</li><li>Heated bed (I finally found a power supply that I think I can fit.)</li><li>Box frames for the top and the bottom to keep everything square.</li><li>Magnetic attachment for the effector</li></ul>Who knows when this will mature so I encourage anyone to take the concept and run.<br><br>I am also working on a CorEXY. It will be a CoreXY style bot with a static E motor that drives a round belts that will drive a pusher on the effector.<br><br>I am also working on a RepRap Tuga style printer that uses a table top for linear motion instead of rails. If I can pull it off, it can be driven like a standard Cartesian bot while having no rails.<br><br>etc, etc.<br><br>My wife is expecting in December so I have been spending more time designing stuff for the nursery at this point.<br><br>I love community driven design because my current lack of productivity doesn't limit others. If anyone else wants to move the ball down the field, I will help however I can.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1940,
+   "author": "Feign",
+   "date": "2014-08-26T20:56:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>The FlatPrinter/PackBot/etc has the potential to be my next build. I am actively trying to model an improved version. I made a lot of new design decisions that I just can not get to elegantly work together at this point. I am about to give up on elegant and just remodel it however I can with all the new design features and see if looking at it will help.<br><br>Who knows when this will mature so I encourage anyone to take the concept and run.</blockquote>Muahaha<blockquote><cite>Nicholas Seward wrote:</cite>I am also working on a CorEXY. It will be a CoreXY style bot with a static E motor that drives a round belts that will drive a pusher on the effector.</blockquote>I saw that one on your Google+... I was considering a similar system a while ago, but it seems like almost any configuration I came up with would torque the y-axis carriage in the exact way that CoreXY was intended to avoid... It may be worth it to just go with a simpler h-bot setup for the X-Y motion since you have to have the frame rigid anyway for the E-belt.<blockquote><cite>Nicholas Seward wrote:</cite>I am also working on a RepRap Tuga style printer that uses a table top for linear motion instead of rails. If I can pull it off, it can be driven like a standard Cartesian bot while having no rails.</blockquote>When I looked up the Tuga, I had a different idea for it, flip it on its side so that the single rail is vertical, drive the short arm bearing with a screw drive for the z-axis position (since that would remain linear), and the long arm bearing with a belt for the y-axis position... And then put the whole thing on a turntable to make it a polar bot.<br><br>...Okay, so that actually might be a bit <em>too</em> crazy. :lol:<blockquote><cite>Nicholas Seward wrote:</cite>My wife is expecting in December so I have been spending more time designing stuff for the nursery at this point.</blockquote>Wow, heck with all those other projects, congrats on <em>this one</em>! :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1948,
+   "author": "Cozmicray",
+   "date": "2014-08-28T17:49:00Z",
+   "body": "Is it a good design to have all the movement by the extruder<br>with a fixed produces part.<br><br>Moving the table with the part onboard seems not to be to good.<br><br>Is lifting (Z axis) a heavy X-Y moving platform a good idea<br>or<br>does the weight of the lifted X-Y system enhance the system.<br><br>I suppose it depends on lift system?<br><br>Nick's jack lift system seems to be a very good scheme<br>or<br>Would a straight screw lift be simpler / better.<br><br>Very interesting design<br><br>Wally Chrome (on the retired pile) is envious<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1950,
+   "author": "Feign",
+   "date": "2014-08-28T20:26:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Is it a good design to have all the movement by the extruder<br>with a fixed produces part.<br><br>Moving the table with the part onboard seems not to be to good.</blockquote>If you have a Bowden extruder and a pretty lightweight hotend and such you're probably right. With a driect drive extruder, you'll have many situations where the platform and model are lighter than the extruder and can therefore accelerate faster, unless you have a heated bed, in which case it's more likely to be equal weight.<br><br>Momentum affecting the part is negligible, which is a little counter-intuitive, but compared to the force from the viscosity of the melted plastic pulling on the part as the print head passes, the momentum of the cooled plastic is effectively nothing.<blockquote><cite>Cozmicray wrote:</cite>Is lifting (Z axis) a heavy X-Y moving platform a good idea<br>or<br>does the weight of the lifted X-Y system enhance the system.<br><br>I suppose it depends on lift system?</blockquote>It also depends on what you are printing and how bit you're printing it more than the specific method of vertical movement. If vertical stability is the priority, then move the x-y carriage. If speed is the priority, move the platform, it would be much lighter than the rest x-y carriage unless you're printing solid plastic that takes up a lot of the build volume.<blockquote><cite>Cozmicray wrote:</cite>Nick's jack lift system seems to be a very good scheme<br>or<br>Would a straight screw lift be simpler / better.</blockquote>Well, sure it would be simple... but it wouldn't be <em>flat</em>... :P",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1952,
+   "author": "Cozmicray",
+   "date": "2014-08-28T23:53:00Z",
+   "body": "Flat is nice<br>but<br>What if I don't need Flat?<br><br>What is Best Z for coreXY system<br>with dual direct extruders?<br><br>Lift the table?<br>Lift the XY system?<br><br>Nick type lifts (Z axis) or leadscrews?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1953,
+   "author": "Feign",
+   "date": "2014-08-29T16:46:00Z",
+   "body": "If you dont' want a flat printer, you might be a little off the topic for the \"flat printer\" thread... :lol:<br><br>But really, with two direct drive extruders you'd have better speed and acceleration with a bed moving in the x-y plane and the heads moving in the z, most printers absolutely won't do that because it locks the machine into having to be at least twice the size of the bed, which just doesn't look good.<br><br>On the other hand, being able to move your high-acceleration axes in only one direction each is even better, because then you're only moving the bare minimum weight of the extruder or the print bed, rather than one of the axes having to move the part that needs to move and a set of rails that support it.<br><br>Basically, the Mendel is pretty much the optimum configuration for simplicity and speed (The Delta form factor being even more optimal is debatable as long as the print head is very lightweight)... So it makes sense that there are a million variations on that form factor that change all the specifics about how the rails are held and how the overall asthetic of the machine, but the core principle remains the same.<br><br>It's only when you want other considerations that you start to even need other form factors. Therefore, people who want to come up with a new form factor have to first come up with a problem to solve. Therefore the goals of having a minimal-rails printer (Morgan and other polar printers) or a no-rails printer (GUS and Wally) or a no-screws printer (CoreXZ, though it's still a Mendel motion system), or even a flat printer, which is at least in its beginnings right here.<br><br>All of that said, perhaps if the scissor lifts on this flat printer were just supporting the print head moving on the x-axis, and the table moved on the y-axis. The four lifts seem like they would be rigid at first, but they aren't rigid against torque at all, if the load on them is only moving in one axis, you don't have to worry about it.<br><br>However, in order to keep the legs out of the way of a moving bed and rigid in the axis perpendicular to the bed's movement, you either have to make the thing like a Mendel with the x-axis legs sticking out of the sides of the printer... Or. Maybe a polar print bed. (I know, I know, they get messy in the center, there's still a lot of good to be had in a polar printer.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1954,
+   "author": "Nicholas Seward",
+   "date": "2014-08-29T17:18:00Z",
+   "body": "Good and bad are arbitrary here. I will have to frame my responses in terms of my goals which may not be the goals of others.<br><br>Goals:<ul><li>Fit in a backpack.</li><li>200x200x150 target work volume</li><li>No deploy operations. (Plug in and print)</li><li>Quality is important but not speed.</li></ul>The target volume that I picked dictates that the effector has to move in the XY plane. Some printers can keep the overall dimension under 150% of the build dimension if the effector moves. If the bed moves, you are stuck at 200%+ unless you let the bed move outside the bounds of the printer.<blockquote><cite>Cozmicray wrote:</cite>Is it a good design to have all the movement by the extruder<br>with a fixed produces part.<br><br>Moving the table with the part onboard seems not to be to good.</blockquote>Moving the platform isn't really a problem since plastic forces are &gt;&gt; than gravity forces. One problem with my first concept is that the movement of the extruder could cause the whole top to start rocking back and forth. It was suggested that the printer can be turned upside down and the platform can be raised. Alternatively, feet could be deployed (against my goals) and the bed could be dropped.<blockquote><cite>Cozmicray wrote:</cite>Is lifting (Z axis) a heavy X-Y moving platform a good idea<br>or<br>does the weight of the lifted X-Y system enhance the system.</blockquote>More mass will dampen vibrations. You want as much mass on the top as the lift can handle and would make sense. (Clarification: the top needs more mass but the effector needs to have less mass.)<blockquote><cite>Cozmicray wrote:</cite>I suppose it depends on lift system?<br><br>Nick's jack lift system seems to be a very good scheme<br>or<br>Would a straight screw lift be simpler / better.</blockquote>A screw lift would have to be deployed and you would usually need linear guides. I am not in love with my idea. I am exploring other options. My lift system is cool in that it is compact and I can drive it linearly. I am not aware of too many ways to accomplish that. Rigid chain/belt lifts are another but not precise enough.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1955,
+   "author": "Nicholas Seward",
+   "date": "2014-08-29T18:26:00Z",
+   "body": "@Feign: I too am concerned about the lack of torsional stability of the top. I am not really concerned about speed so I thought I would just put in some really low acceleration and jerk values and hope for the best. However, I am still thinking. I would prefer something that can get bumped and not get messed up.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1956,
+   "author": "Cozmicray",
+   "date": "2014-08-29T19:17:00Z",
+   "body": "What extruder / hotend are you going to put on Flat printer?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1959,
+   "author": "Nicholas Seward",
+   "date": "2014-08-29T20:30:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>What extruder / hotend are you going to put on Flat printer?<br>:?:</blockquote>I have a E3Dv6 that I will probably use. It is fairly short. I would probably use a short bowden tube but I haven't fully decided on anything including whether I will ever build it.<br><br>My goal of eliminating any deployment operations seems to be in conflict with having the hot end at all. I have contemplated have the hot end have a magnetic mount so that it can be pulled off and stowed but that again is a deployment operation.<br><br>Why am I so stuck on the idea of no deployment operations? 1) We already have foldable printers. For instance, I can allow the bed of the CoreXZ to rotate up and slim the y width of the machine and have a decent portable printer. 2) Less steps make for easier operation.<br><br>Again, I can't stress enough that the rendering I made was just a rough idea meant to start a conversation. Everything is on the table. I might go a completely different direction.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1967,
+   "author": "Feign",
+   "date": "2014-09-03T15:52:00Z",
+   "body": "Well to put it in perspective, even if you eliminate any setup in the machine itself, you still have to feed filament into it and plug it in.<br><br>If the hot-end and extruder detach so that you can store them with the filament still inside of it you make setup <em>faster</em> than if they were attached.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2030,
+   "author": "AchronTimeless",
+   "date": "2014-11-19T15:42:00Z",
+   "body": "So I was looking at your concept, and I had an interesting idea. I'm a bit new to this whole 3d printer thing, so while I have aspirations to make a system like this work, I figured I'd throw the idea at someone with a better track record at making strange designs work in case I'm actually onto something.<br><br>What about rigid chain/belt mechanisms? I stumbled across <a href=\"http://worldwide.espacenet.com/publicationDetails/originalDocument?CC=US&amp;NR=1925194A&amp;KC=A&amp;FT=D&amp;ND=&amp;date=19330905&amp;DB=&amp;locale=en_EP\">a very ancient patent</a> for a very mechanically simple implementation, but there are of course more modern and more complicated implementations.<br><br>Using something like that for the actual lifting, since it's low-profile unextended, and then use the scissor style mechanisms only for stabilization.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2031,
+   "author": "Nicholas Seward",
+   "date": "2014-11-19T19:04:00Z",
+   "body": "I love the rigid belts and chains. However, the problem seems to be that no matter how accurate all the parts are the tolerances will add up in a hurry. What I mean is that you could make it work if the printer didn't move during printing and you did a lot of z mapping to correct for the error. Say you picked the printer up from the top then the belt/chain would go from compression to tension and all the tolerances would go from negative to positive. In conclusion, it could be done but you would want to hold the actuated end down with springs to eliminate that crazy backlash.<br><br><a href=\"http://mymechatronics.pbworks.com/w/page/76547795/Telescoping%20Linear%20Actuator\">RigidBelt</a> A rigid belt setup could be printed. Add a constant force spring and it should be pretty good if you provide stabilization in another way.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2032,
+   "author": "AchronTimeless",
+   "date": "2014-11-19T22:18:00Z",
+   "body": "And that's where I started running into problems in the planning phase. I'd had concerns about loose tolerances but I never even considered someone picking up the top section (I envisioned a CoreXY setup on it) and unloading the chain pressure normally afforded by gravity. Also, we're not exactly lifting heavy loads here in the first place.<br><br>The only other thing I've seen is this failed kickstarter: <a href=\"https://www.kickstarter.com/projects/japica/japicain-revolution-changing-the-way-you-print-in\">Japicain Revolution Printer</a><br><br>Not entirely sure how that mechanism works though.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2033,
+   "author": "Nicholas Seward",
+   "date": "2014-11-19T23:21:00Z",
+   "body": "<a href=\"http://forums.reprap.org/read.php?1,197346,page=1\">The Jacpica was a joke and was never shown to function.</a> I enjoyed the KS video with the sloppy render enhanced time-lapse.<br><br>I have a trick that will drive the scissor lift in a linear way. I will have two scissors slaved together but in two planes. One will be on the side plane and one will be in the bottom plane. I can then drive the bottom one from the end with a belt/string/screw.<br><br>I want to really give this printer some attention and see if I can get it to reality. The current render is very ugly. I have been sketching and the new version will be much slicker. Unfortunately, I have had no time for months. Additionally, I have a baby coming and this printer isn't the one I want to focus on for the next round of the Gada prize.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505092047/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505064607/http://forum.conceptforge.org/viewtopic.php?f=11&t=167&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=167"
+}

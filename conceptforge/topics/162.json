@@ -1,0 +1,35 @@
+{
+ "id": 162,
+ "board": 6,
+ "title": "Advice Regarding Stepper Motors",
+ "author": "EP1",
+ "date": "2014-07-21T10:44:00Z",
+ "posts": [
+  {
+   "id": 1890,
+   "author": "EP1",
+   "date": "2014-07-21T10:44:18Z",
+   "body": "Hi All,<br>Long time lurker here, slowly getting to grips with 3D printing. Just as an experiment myself and our makeshift makerspace are interested in building a GUS. We're currently getting started with the printed parts and wanted to query the steppers.<br>I know the GUS Simpson BOM (<a href=\"http://reprap.org/wiki/GUS_Simpson_bill_of_materials\">http://reprap.org/wiki/GUS_Simpson_bill_of_materials</a>) states 4.5Kg.cm torque NEMA 17's.<br><br>Would 4.2 or 4kg.cm steppers suffice?<br><br>Thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2014-10-25",
+    "archive": "https://web.archive.org/web/20141025032156/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 4,
+  "ids": [
+   1894
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2014-10-25",
+  "archive": "https://web.archive.org/web/20141025032156/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=162"
+}

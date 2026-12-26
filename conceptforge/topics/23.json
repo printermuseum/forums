@@ -1,0 +1,85 @@
+{
+ "id": 23,
+ "board": 3,
+ "title": "Filament?",
+ "author": "tommythorn",
+ "date": "2013-12-13T22:19:00Z",
+ "posts": [
+  {
+   "id": 119,
+   "author": "tommythorn",
+   "date": "2013-12-13T22:19:00Z",
+   "body": "It's Friday and I don't have a printer and must endure following Brandon's awesome progress with some envy, so forgive this topic.<br><br>Besides obviously quality PLA, which other material would you consider for printing Wally/GUS/LISA/etc? (Ignore cost.)<br><br>I imagine that stiffness would be desirable (as long as it's strong enough). I gather that ABS is a poorer choice, especially for the gears. What about ProtoPasta's CF PLA? Or Taulman T-glass?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194340/http://forum.conceptforge.org/viewtopic.php?f=3&t=23&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 121,
+   "author": "Nicholas Seward",
+   "date": "2013-12-14T01:56:00Z",
+   "body": "I have only used and tested PLA. I have never used anything else. This is because I am a teacher and I want the machines to smell like maple syrup instead of burning plastic. Parents freak out about the strangest things so I thought I would preempt it. Other people will have to report back. I assume all the materials you listed will work wonderfully. Wally is over engineered and he could go on a diet. I suspect that if you have filament that you can make good prints with then it will also be a good filament for Wally.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194340/http://forum.conceptforge.org/viewtopic.php?f=3&t=23&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 122,
+   "author": "brandonh",
+   "date": "2013-12-14T02:15:00Z",
+   "body": "I would consider making one out of Laywoo-d3 (wood/resin filament) with brass screws and a bed with glass over rusted steel. It'd be a bit more expensive, but awesomely steampunk. Wood gears!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194340/http://forum.conceptforge.org/viewtopic.php?f=3&t=23&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 124,
+   "author": "tommythorn",
+   "date": "2013-12-14T03:54:00Z",
+   "body": "Oh, that's an excellent idea. In the same spirit, print it in LAYBRICK filament and use a pizza stone for the bed (as A2 suggested). :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194340/http://forum.conceptforge.org/viewtopic.php?f=3&t=23&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 959,
+   "author": "johnstevenjacob",
+   "date": "2014-02-21T08:34:00Z",
+   "body": "This user guide from 3d2print.com might help you find the correct type of filament for your printing needs: <a href=\"http://www.3d2print.net/shop/blog/2014/01/03/user-guide-choosing-correct-3d-filament-needs/\">http://www.3d2print.net/shop/blog/2014/ ... ent-needs/</a>. But I personally suggest the Taulman PETT.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194340/http://forum.conceptforge.org/viewtopic.php?f=3&t=23&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505194340/http://forum.conceptforge.org/viewtopic.php?f=3&t=23&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=23"
+}

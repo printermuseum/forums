@@ -1,0 +1,50 @@
+/* Only what a forum needs on top of the museum's site.css; same colours and type. */
+.about{font-size:1.1rem}
+h1+p,h1+.about{margin-top:.6rem}
+h1.topic{font-size:clamp(1.5rem,1.2rem + 1.6vw,2.4rem);overflow-wrap:anywhere}
+.boards,.topics{margin-top:1.25rem}
+.boards th,.boards td,.topics th,.topics td{white-space:normal;vertical-align:top}
+.boards thead th,.topics thead th{white-space:nowrap}
+.boards tbody th,.topics tbody th{width:100%;overflow-wrap:anywhere}
+.boards small{display:block;font-weight:400;color:var(--soft);font-size:.92rem}
+.boards td.n,.boards td.date,.topics td.date,.topics td.n{white-space:nowrap}
+.topics td.who{white-space:nowrap}
+.quiet+.quiet{margin-top:-.5rem}
+.boards tr.cat th{padding-top:1.5rem;border-bottom:3px solid var(--ink)}
+.missing{border-left:6px solid var(--kapton);padding-left:1rem}
+.post{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:0 1.5rem;border-top:4px solid var(--ink);padding:1rem 0 1.25rem;margin-top:1rem;scroll-margin-top:.5rem}
+.post>header{display:flex;flex-direction:column;gap:.1rem;overflow-wrap:anywhere}
+.post>header a{color:var(--soft);font-size:.92rem;text-decoration:none}
+.post .body{overflow-wrap:anywhere}
+.post .body>:first-child{margin-top:0}
+.post .body img{display:inline-block;vertical-align:bottom;max-height:40rem;width:auto;max-width:100%}
+.post blockquote{margin:.75rem 0;padding:.5rem .9rem;background:var(--floor);border-left:4px solid var(--line)}
+.post cite{display:block;font-style:normal;font-weight:680;font-size:.92rem;color:var(--soft)}
+.post pre{margin:.75rem 0;padding:.7rem .9rem;background:var(--floor);border:1px solid var(--line);border-radius:3px;overflow-x:auto;font-size:.92rem;line-height:1.45}
+.post pre code{overflow-wrap:normal}
+.post .files{margin:.9rem 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(20rem,100%),1fr));gap:0 var(--gap)}
+.post .files a,.post .files small,.missing{overflow-wrap:anywhere}
+.inlinefiles{font-size:.92rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:.1rem .6rem;overflow-wrap:anywhere}
+.source{margin:.9rem 0 0;font-size:.82rem;color:var(--soft);overflow-wrap:anywhere}
+.source a{color:var(--soft)}
+.pages{display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:1rem 0}
+.pages a[aria-current]{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:3px solid var(--ink)}
+.results{list-style:none;padding:0;margin:0}
+.results li{padding:.65rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.results small{display:block;color:var(--soft);font-size:.9rem}
+.bigsearch input{max-width:100%}
+@media(max-width:44rem){
+.boards,.boards tbody,.boards tr,.boards th,.boards td,.topics,.topics tbody,.topics tr,.topics th,.topics td{display:block;width:auto}
+.boards thead{display:none}
+.boards tr,.topics tr{border-bottom:1px solid var(--line);padding:.55rem 0}
+.boards th,.boards td,.topics th,.topics td{border:0;padding:0}
+.boards td,.topics td{display:inline;margin-right:.9rem;color:var(--soft);font-size:.92rem}
+.boards td[data-label]::after{content:" " attr(data-label);text-transform:lowercase}
+.topics thead,.topics thead tr{display:block}
+.topics thead th{display:none}.topics thead th[aria-sort]{display:block}
+.topics td.who{white-space:normal}
+.topics td.n::after{content:" " attr(data-unit)}
+.boards tr.cat th{padding:.5rem 0 0;border-bottom:0}
+.post{grid-template-columns:minmax(0,1fr)}
+.post>header{flex-direction:row;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;margin-bottom:.6rem}
+}

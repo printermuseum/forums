@@ -1,0 +1,124 @@
+{
+ "id": 175,
+ "board": 11,
+ "title": "CoreXZ Question",
+ "author": "alcom",
+ "date": "2014-12-03T17:32:00Z",
+ "posts": [
+  {
+   "id": 2050,
+   "author": "alcom",
+   "date": "2014-12-03T17:32:00Z",
+   "body": "Hello, I would like to build the CoreXZ design that is found here:<br><a href=\"https://www.youtube.com/watch?v=vp-ECU6ZiiU\">https://www.youtube.com/watch?v=vp-ECU6ZiiU</a><br><br>I'm trying to discern how the pieces of the frame of the printer are connected to each other. I know that the previous version of the CoreXZ used tabs and slots with zip ties to hold them together, but it looks like you've changed that for this latest version. Any insight would be appreciated.<br><br>Also, I see that you have plans to release the files for this printer at some point in the future. Looking forward to it! If you'd like me to beta test what you have available, I'll be glad to do it.<br><br>Thanks for everything!<br><br>-Sam",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2053,
+   "author": "Nicholas Seward",
+   "date": "2014-12-03T18:41:00Z",
+   "body": "I use M3 button head cap screws and square nuts. It is much nicer to look at.<br><br>I will try to get the new version published over Christmas. I did a redesign from the one in the video and I have the new laser cut parts in my lab but I haven't had time to put it all together to make sure I didn't make any dumb mistakes.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2080,
+   "author": "alcom",
+   "date": "2015-01-03T19:40:00Z",
+   "body": "I'm looking forward to seeing your revisions! Am I correct in assuming that these changes will be posted on the ConceptForge git repository when they are available?<br><br>Thanks again!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2081,
+   "author": "Nicholas Seward",
+   "date": "2015-01-03T20:00:00Z",
+   "body": "That is where I will post it. I planned to do it over this break but got much too busy. I don't know when I will find the time.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2198,
+   "author": "andycart",
+   "date": "2015-03-09T07:48:00Z",
+   "body": "Is there an update as to when the final design files for this machine will be posted?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2199,
+   "author": "Nicholas Seward",
+   "date": "2015-03-09T18:51:00Z",
+   "body": "No hard date. I can send you my files but I haven't verified them with a build. There is a verified version very similar to the upcoming update that has been built.<br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/NEW_CoreXZ/CoreXZ\">https://github.com/NicholasSeward/ConceptFORGE/tree/NEW_CoreXZ/CoreXZ</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2225,
+   "author": "alcom",
+   "date": "2015-04-01T15:34:00Z",
+   "body": "Hi Nicholas,<br><br>I've stopped dreaming and started building a CoreXZ printer from the New_CoreXZ files (modified slightly for cutting on a CNC router). Now that I'm in the thick of it, I have a few questions:<br><br>1) Would it be possible for you to publish your hacked MarlinXZ on your git repository, or alternatively could you privately email this to me?<br><br>2) The Inventor files are ambiguous as to how the string attaches to the tuning pegs. I read on the forum that you had omitted the part that redirected the strings to the pegs. Do you have that file available at this time? (ipt, stl or any other format?)<br><br>Just to be clear, am I correct in assuming that both strings turn 180 degrees just past the peg and then return to the peg (CW/CW for one peg, CW/CCW for the other peg)?<br><br>3) Also, I don't see any endstops in the files you published. How is initial Z position determined?<br><br>Thank you very much!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2226,
+   "author": "Nicholas Seward",
+   "date": "2015-04-01T15:59:00Z",
+   "body": "1) On its way.<br><br>2) I will try to track that part down.<br><br>3) I push the effector to the left and down and the bed back. This is a workhorse printer and not for an end user so I went for a simple design. I thought that asking the operator(my students) to spend 1sec manually homing would be acceptable. That said...you could put them on it but you will have to add the support into my hacked version of MarlinXZ. I actually deleted all of the end stop code to make it easier to look at. I did spend a few minutes on it but it was preventing motion in one direction and I didn't want to debug. Note: end stop detection code depends on the forward kinematic of the printer so adding support isn't 100% trivial. (You have to know what end stop is being approached.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505072745/http://forum.conceptforge.org/viewtopic.php?f=11&t=175&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=175"
+}

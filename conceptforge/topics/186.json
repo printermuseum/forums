@@ -1,0 +1,626 @@
+{
+ "id": 186,
+ "board": 6,
+ "title": "Hilo build aka Gus 1.5ish",
+ "author": "rustynoob",
+ "date": "2015-02-18T04:41:00Z",
+ "posts": [
+  {
+   "id": 2121,
+   "author": "rustynoob",
+   "date": "2015-02-18T04:41:00Z",
+   "body": "So I'm starting a Gus build, I've ordered a bit of the hardware and started printing parts and, I've been looking over the forums and I'm thinking about making two modifications to the arms and would love input. First I want to use a belt drive as discussed in another thread, and second I think rotating the block and tackle bolts about 45 deg should give more even leverage across the arms range of motion and perhaps help to reduce the small remaining nonlinearity. I would love any feedback you could give. I know Gus 2.0 is on his way but with the indefinite timeframe I think ill have to go with Gus 1.5ish<br><br>I welcome your feedback and look forward to finishing this build.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2122,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T04:45:00Z",
+   "body": "Awesome! What do you mean by rotate 45 degrees? (The bolts and the arm pivot have to be in a line that go through the gear center or it will break the linearity of the response.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2125,
+   "author": "rustynoob",
+   "date": "2015-02-18T05:06:00Z",
+   "body": "I mean rotating them around the center moving the bolt near the arm toward the build platform and the outer bolt away from the platform. I had a nice picture but my laptop died before I got around to making my post. It may be that 45 deg is to much. You could also say rotating the arm and the gear relative to each other about 30 to 45 deg. The idea is with the arm at its halfway point the bolts on the two arms should be parallel. This would make the current print for the arm massive but if I bolt it together like the 2.0 arm it shouldn't be to bad. I was working on it in inventor before my computer started crying about the battery.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2126,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T05:15:00Z",
+   "body": "I think you may be violating linearity. Are the two bolts and the arm pivot all in a line? If not, the math gets hard and calibration will be super extra tricky.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2133,
+   "author": "rustynoob",
+   "date": "2015-02-18T18:50:00Z",
+   "body": "I guess I skipped to much of the arm design thread when I was reading it and hadn't thought through the geometry quite well enough. I guess I will have to just do the belt drive for now. I thought there might be some reason it was done the way it is and that's why I posted here before I went wild printing parts... That and i hadn't finished designing them quite yet.<br>Now to hash out the details of the belt drive...",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2134,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T19:23:00Z",
+   "body": "No worries. The design of a Proportional Gear Drive Joint or PGDJ is far from intuitive. This <a href=\"http://forums.reprap.org/profile.php?178,22704\">thread</a>will help.<br><br>The next problem you might have is by having a variable amount of belt in contact with pulleys. (This will introduce a small variability that will drive someone trying to calibrate the machine crazy.) For instance, if the belt terminates on the slave arm. However, if the belt goes around an idler on the slave arm and then terminates by wrapping around a static drum of the same size as the idlers then you are golden expect that the belts has to stay in plane. (My plan was to actually terminate the belt with a printed y that you could use to tie strings onto and then wrap the strings around static drums on each side of the idler on the motor arm. Let me put this a different way. Belt leave the drive pulley-&gt;redirected by idler on motor arm-&gt;redirected by idler on slave arm-&gt;converted from belt to two strings-&gt;strings wrap around static drums on each side of the motor arm idler. Repeat for other side.)<br><br>Wish it was easier but then it wouldn't be as fun. :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2138,
+   "author": "rustynoob",
+   "date": "2015-02-19T18:52:00Z",
+   "body": "So this is basicly what I have in mind for the belt termination. I'm thinking of using some steal from an old pc case or something for the metal clip and then possibly printing a plastic piece to make a rounder surface for the belt wrap around before going through the notch where the teeth should keep it from slipping.<br><br>I guess string or wire would work t0o but I worry about stretching, slipping and breaking.<br><br>The effect of the plastic piece could be achieved by bending the metal around the inside of end instead of just cutting it of but then it could deform under pressure and cause the belt to go slack.<br><br>also some sort of retention clip may be nice to keep things from moving around to much, a zip tie or some safety wire should do the trick nicely.",
+   "attachments": [
+    {
+     "name": "belt_termination.png",
+     "size": null,
+     "listed_size": "19.94 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=345",
+     "caption": "belt termination idea",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2140,
+   "author": "rustynoob",
+   "date": "2015-02-21T01:14:00Z",
+   "body": "I'm almost done redesigning the arm. I just need to finish the motor mount and double check my numbers. I'll post a picture when I'm done... Probably after the weekend.<br>In the mean time could someone measure the width of the top of shoulder with the bearings. I'm making the shoulder and worst joints double sided and I want to make sure they fit.<br>So does the mailing stock out at all and do I need washers to keep things from rubbing.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2141,
+   "author": "timrwilliams",
+   "date": "2015-02-21T10:43:00Z",
+   "body": "The width of the top shoulder joint with 2 x 608 bearings - I have 25.1mm.<br>Splitting the shear joints seems a good idea and was one of Nicholas' original redesign suggestions.<br>I tried to do this in my Mk2 test arm, and because I wanted a modular design with some interchangeability, I ended up with 4 x 608 bearings per joint. This seems a bit excessive?<br>Apart from checking that the motor/slave arm pair was a drop-in replacement for the original pair (which it seemed to be!) I have not progressed much further.<br>I wish you good progress with your print/build.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2146,
+   "author": "Nicholas Seward",
+   "date": "2015-02-22T00:42:00Z",
+   "body": "The termination you mentioned above will break linearity. I know the way you have it drawn makes it look like the belt won't aim straight at the pivot but it will. Even if you the belt is somehow aimed so that it is coming in tangent, you need it to wrap and unwrap on the terminating drum so the math works out.<br><br>I hope this makes sense. I will be glad to clarify if it doesn't.<br><br>One idea could be to split end of the belt longitudinally. You could then have a little plastic piece to hold the two half width ends apart so they can wrap on either side of the motor arm idler pulley.",
+   "attachments": [
+    {
+     "name": "ToWrapOrNotToWrap.png",
+     "size": null,
+     "listed_size": "39.23 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=346",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2218,
+   "author": "rustynoob",
+   "date": "2015-03-29T01:41:08Z",
+   "body": "and the prototype arm is all printed. I'm still waiting on the right pulleys and need to print the large one.WP_20150328_15_23_44_Pro.jpg<br>There are a few things I will update for the real thing. The belt spreader needs to be a little wider<br>WP_20150328_15_24_44_Pro.jpg<br>WP_20150328_15_24_25_Pro.jpg<br>It is hard to see in the photos but it is in a hard place to get good photos of. The belt comes off the spreader narrower than drums it wraps around on the way to the attachment points so as the spreader approaches maximum wrap it starts to bind on the lip making it not run smoothly at the ends.<br>The placement of the spreader is going to be critical as well, at least on the end near the elbow, because if it is not directly in the center it starts to wrap on one of the pulleys before the arm is fully extended and throws things off.<br>Also there are a few minor changes to make some features print better but I think It would work just fine as is.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php",
+    "captured": "2015-04-02",
+    "archive": "https://web.archive.org/web/20150402214545/http://forum.conceptforge.org/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2219,
+   "author": "rustynoob",
+   "date": "2015-03-29T01:45:13Z",
+   "body": "I also designed a filament drive because I got bored waiting for parts to arrive.<br>WP_20150328_15_25_43_Pro.jpg<br>It has two mistakes but I think i will be able to use it as is. The hole for the Bowden tube press fit is the wrong size. I think If I ream it out it should work and the bearing was supposed to be on the inside but I didn't make room for the flange on the inside ... oops.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php",
+    "captured": "2015-04-02",
+    "archive": "https://web.archive.org/web/20150402214545/http://forum.conceptforge.org/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2265,
+   "author": "Nicholas Seward",
+   "date": "2015-04-12T19:53:00Z",
+   "body": "@rustynoob: First, nice work.<br><br>1) Side loading the bearings in pairs should remove all play. This is done professionally by putting an inner spacer that is undersized. A fully tightened joint will get rid of the play but will won't hurt the bearings once the spacer starts feeling compression. As I designed mine, it is possible to overtighten and cause too much friction (no inner spacer). I did this because 608 bearings are oversized for this and it would be a pain to get people to print perfect inner spacers. My approach is to tighten the joint until friction will keep it from freely rotating and then back it off a 1/4-1/2 turn or until the motion is buttery smooth. (This approach requires period joint tightening.)<br><br>2) I thought this could be from only having 1 gear stl but I looked back at the pictures and this isn't the reason. Do you have a picture of the problem? I can't quite figure out what you mean.<br><br>3) Where is it flexing? Can you add some plastic? However, don't fix it until it is a problem.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2277,
+   "author": "rustynoob",
+   "date": "2015-04-14T18:44:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>My approach is to tighten the joint until friction will keep it from freely rotating and then back it off a 1/4-1/2 turn or until the motion is buttery smooth.</blockquote>That is more or less what I ended up doing and it seems to be doing the trick.<blockquote><cite>Nicholas Seward wrote:</cite>2) I thought this could be from only having 1 gear stl but I looked back at the pictures and this isn't the reason. Do you have a picture of the problem? I can't quite figure out what you mean.</blockquote>I think I got the rotation off just a bit somehow so that is sort of what the problem is... I think.<br>Once it becomes a problem I should just need to fix and reprint one half of the gear.<blockquote><cite>Nicholas Seward wrote:</cite>3) Where is it flexing? Can you add some plastic?</blockquote>The flexing seem to be both along the length of the arm and in the gear. I think If it ends up being a problem the first thing to do will be to make the gears thicker(smaller cutout not wider teeth). I suspect that changing the cross-section of the gear from a rectangle to a triangle may help it resist twisting as well.<br>If needed making the arms a little taller should make them more rigid.<br>But like you said<blockquote><cite>Nicholas Seward wrote:</cite>don't fix it until it is a problem.</blockquote>Mostly this is a list of known weakness to look at fixing if they become problems or address in future updates to the design. The only one I expect to have to deal with to get good prints is the misalignment... and maybe the bearing to bolt clearance problem. I am concerned that even side-loading the bearings the slop between the bearing and the bolt will allow the joint and thus the calibration to shift randomly.",
+   "attachments": [
+    {
+     "name": "WP_20150412_14_09_35_Pro.jpg",
+     "size": null,
+     "listed_size": "310.45 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=380",
+     "caption": "offset problem",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2278,
+   "author": "Nicholas Seward",
+   "date": "2015-04-14T20:48:00Z",
+   "body": "I think the gear blank had 40 teeth. Did you rotate one by 4.5 degrees?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2333,
+   "author": "rustynoob",
+   "date": "2015-04-21T19:38:00Z",
+   "body": "I̶ ̶t̶h̶i̶n̶k̶ ̶I̶ ̶c̶o̶u̶n̶t̶e̶d̶ ̶t̶h̶e̶ ̶t̶e̶e̶t̶h̶ ̶a̶n̶d̶ ̶r̶e̶a̶s̶o̶n̶e̶d̶ ̶t̶h̶a̶t̶ ̶m̶i̶r̶r̶o̶r̶i̶n̶g̶ ̶i̶t̶ ̶s̶h̶o̶u̶l̶d̶ ̶w̶o̶r̶k̶.̶ <em>I just went back and counted and it has thirty teeth. I musth have just tried flipping it and thought it looked right</em> It has was to long ago and I did not document it at the time to remember for sure what I ended up doing.<br>I think once I get everything up and running I will try redoing it with a rotation instead of a mirror and a translate. That should fix things.<br>For now I'm focusing on getting it working as is. Repiter firmware won't compile... I suspect I am missing a dependancy somewhere but I almost have the calibration figured out using marlin. Now I just need to decide whether to put the kinematics into marlin or get repiter working.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2341,
+   "author": "rustynoob",
+   "date": "2015-04-22T21:11:00Z",
+   "body": "The Maths...<br>So I sat down this morning and started looking at the math for Gus to see what optimizations I could do to put it in the firmware and I ran across some interesting things... I think I may have made a mistake so correct me where I am wrong.<br><br>I believe this is the relivent portion of code as far as the math goes<pre><code>x1=-SIZE/2.0\ny1=-SIZE*math.sqrt(3)/2.0/3.0\nz1=-SHOULDER_Z1\nx2=+SIZE/2.0\ny2=-SIZE*math.sqrt(3)/2.0/3.0\nz2=-SHOULDER_Z2\nx3=0\ny3=2*SIZE*math.sqrt(3)/2.0/3.0\nz3=-SHOULDER_Z3\nx0,y0,z0=getxyz(MAX_LENGTH_1,MAX_LENGTH_2,MAX_LENGTH_3)\ncoord={\"X\":x0+x1,\"Y\":y0+y1,\"Z\":z0+z1, \"E\":0, \"F\":0}\n\n\ndef getABC(position1):\n    if \"X\" not in position1:\n        return position1\n    position=copy.deepcopy(position1)\n    d=distance(coord,position)\n    xs,ys,zs=coord[\"X\"],coord[\"Y\"],coord[\"Z\"]\n    x,y,z,f=position[\"X\"],position[\"Y\"],position[\"Z\"],position[\"F\"]\n    a1=MAX_LENGTH_1-math.sqrt((xs-x1)**2+(ys-y1)**2+(zs-z1)**2)\n    b1=MAX_LENGTH_2-math.sqrt((xs-x2)**2+(ys-y2)**2+(zs-z2)**2)\n    c1=MAX_LENGTH_3-math.sqrt((xs-x3)**2+(ys-y3)**2+(zs-z3)**2)\n    a2=MAX_LENGTH_1-math.sqrt((x-x1)**2+(y-y1)**2+(z-z1)**2)\n    b2=MAX_LENGTH_2-math.sqrt((x-x2)**2+(y-y2)**2+(z-z2)**2)\n    c2=MAX_LENGTH_3-math.sqrt((x-x3)**2+(y-y3)**2+(z-z3)**2)\n    virtual_d=math.sqrt((a1-a2)**2+(b1-b2)**2+(c1-c2)**2)\n    fnew=f\n    if d!=0:\n        fnew=f*virtual_d/d\n    position['X']=a2\n    position['Y']=b2\n    position['Z']=c2\n    position['F']=fnew\n    return position\n\ndef distance(start, end):\n    try:\n        x1,y1,z1=start['X'],start['Y'],start['Z']\n        x2,y2,z2=end['X'],end['Y'],end['Z']\n        return math.sqrt((x1-x2)**2+(y1-y2)**2+(z1-z2)**2)\n    except:\n        return 0</code></pre>First off I noted that every time the main body of getABC gets called the first relivant thing that happens is distance() is called.<pre><code>def getABC(position1):\n...\n    d=distance(coord,position)\n  </code></pre>Inside distance x1, y1, z1, x2, y2, z2 are all set<pre><code>def distance(start, end):\n    try:\n        x1,y1,z1=start['X'],start['Y'],start['Z']\n        x2,y2,z2=end['X'],end['Y'],end['Z']\n        return math.sqrt((x1-x2)**2+(y1-y2)**2+(z1-z2)**2)\n    except:\n        return 0</code></pre>also because the sqrt always takes a sum of squares the value will always be positive so the try will always succed.<br>so if we substitute the part of the function body that gets exicuted into getABC() we get<pre><code>    start[] = coord\n    end[] = position\n    x1,y1,z1=start['X'],start['Y'],start['Z']\n    x2,y2,z2=end['X'],end['Y'],end['Z']\n    d=math.sqrt((x1-x2)**2+(y1-y2)**2+(z1-z2)**2)\n    xs,ys,zs=coord[\"X\"],coord[\"Y\"],coord[\"Z\"]\n    x,y,z,f=position[\"X\"],position[\"Y\"],position[\"Z\"],position[\"F\"]\n    </code></pre>or in essence<pre><code>x1,y1,z1=coord['X'],coord['Y'],coord['Z']\nx2,y2,z2=position['X'],position['Y'],position['Z']\nxs,ys,zs = x1,y1,z1\nx,y,z,f = x2,y2,z2,position[\"F\"]</code></pre>if we make these substitutions back into the messy sqrt bits then<pre><code>    a1=MAX_LENGTH_1-math.sqrt((x1-x1)**2+(y1-y1)**2+(z1-z1)**2)\n    b1=MAX_LENGTH_2-math.sqrt((x1-x2)**2+(y1-y2)**2+(z1-z2)**2)\n    c1=MAX_LENGTH_3-math.sqrt((x1-x3)**2+(y1-y3)**2+(z1-z3)**2)\n    a2=MAX_LENGTH_1-math.sqrt((x2-x1)**2+(y2-y1)**2+(z2-z1)**2)\n    b2=MAX_LENGTH_2-math.sqrt((x2-x2)**2+(y2-y2)**2+(z3-z2)**2)\n    c2=MAX_LENGTH_3-math.sqrt((x2-x3)**2+(y2-y3)**2+(z2-z3)**2)</code></pre>This can be further reduced to<pre><code> \n    a1=MAX_LENGTH_1-math.sqrt((0)**2+(0)**2+(0)**2)\n    b1=MAX_LENGTH_2-d\n    c1=MAX_LENGTH_3-math.sqrt((x1-x3)**2+(y1-y3)**2+(z1-z3)**2)\n    a2=MAX_LENGTH_1-d\n    b2=MAX_LENGTH_2-math.sqrt((0)**2+(0)**2+(0)**2)\n    c2=MAX_LENGTH_3-math.sqrt((x2-x3)**2+(y2-y3)**2+(z2-z3)**2)</code></pre>which because the square root of 0 returns 0 reduces to<pre><code> \n    a1=MAX_LENGTH_1\n    b1=MAX_LENGTH_2-d\n    c1=MAX_LENGTH_3-math.sqrt((x1-x3)**2+(y1-y3)**2+(z1-z3)**2)\n    a2=MAX_LENGTH_1-d\n    b2=MAX_LENGTH_2\n    c2=MAX_LENGTH_3-math.sqrt((x2-x3)**2+(y2-y3)**2+(z2-z3)**2)</code></pre>substuting in the equations<pre><code>  virtual_d=math.sqrt((a1-a2)**2+(b1-b2)**2+(c1-c2)**2)\n  </code></pre>becomes<pre><code> \n virtual_d=math.sqrt((MAX_LENGTH_1-(MAX_LENGTH_1-d))**2 +(MAX_LENGTH_2-d-MAX_LENGTH_2)**2 +(c1-c2)**2)</code></pre>which with some simple algebra becomes<pre><code> virtual_d=math.sqrt((d)**2+(d)**2+(c1-c2)**2)</code></pre>so asuming my algebra is all correct we end up with<pre><code>def getABC(position1):\n    if \"X\" not in position1:\n        return position1\n    position=copy.deepcopy(position1)\n    d=distance(coord,position)\n    c1=MAX_LENGTH_3-math.sqrt((x1-x3)**2+(y1-y3)**2+(z1-z3)**2)\n    c2=MAX_LENGTH_3-math.sqrt((x2-x3)**2+(y2-y3)**2+(z2-z3)**2)\n    f=position[\"F\"]\n    virtual_d=math.sqrt(2*(d**2)+(c1-c2)**2) \n    fnew = d==0?f:f*virtual_d/d   \n    position['X']=MAX_LENGTH_1-d\n    position['Y']=MAX_LENGTH_2\n    position['Z']=c2\n    position['F']=fnew\n   \n    return position</code></pre>That means that position[\"Y\"] that is returned is a constant which doesn't make since to me so maybe I misunderstand what the function is used for or more likely I made a dumb algebra error somewhere... I'm really good at that",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2342,
+   "author": "Nicholas Seward",
+   "date": "2015-04-22T22:06:00Z",
+   "body": "The distance function is to find the carestian distance from the last point to this point. This is used solely for scaling the feed rate in the gus coordinate system. The x1,y1,z1,x2,y2,z2 values don't escape that function. If you look at the top of the code you will see the global values used for those.<pre><code>x1=-SIZE/2.0\ny1=-SIZE*math.sqrt(3)/2.0/3.0\nz1=-SHOULDER_Z1\nx2=+SIZE/2.0\ny2=-SIZE*math.sqrt(3)/2.0/3.0\nz2=-SHOULDER_Z2\nx3=0\ny3=2*SIZE*math.sqrt(3)/2.0/3.0\nz3=-SHOULDER_Z3</code></pre>Annotated code:<pre><code>d=distance(coord,position) #get cartesian distance from last position\n    xs,ys,zs=coord[\"X\"],coord[\"Y\"],coord[\"Z\"] #get last position coords\n    x,y,z,f=position[\"X\"],position[\"Y\"],position[\"Z\"],position[\"F\"] #get this position coords\n    a1=MAX_LENGTH_1-math.sqrt((xs-x1)**2+(ys-y1)**2+(zs-z1)**2) #get last machine coords\n    b1=MAX_LENGTH_2-math.sqrt((xs-x2)**2+(ys-y2)**2+(zs-z2)**2)\n    c1=MAX_LENGTH_3-math.sqrt((xs-x3)**2+(ys-y3)**2+(zs-z3)**2)\n    a2=MAX_LENGTH_1-math.sqrt((x-x1)**2+(y-y1)**2+(z-z1)**2) #get this machine coords\n    b2=MAX_LENGTH_2-math.sqrt((x-x2)**2+(y-y2)**2+(z-z2)**2)\n    c2=MAX_LENGTH_3-math.sqrt((x-x3)**2+(y-y3)**2+(z-z3)**2)\n    virtual_d=math.sqrt((a1-a2)**2+(b1-b2)**2+(c1-c2)**2) #get gus/machine coordinate system distance from last position\n    fnew=f #get cartesian feed rate\n    if d!=0:\n        fnew=f*virtual_d/d #scale the cartesian feed rate to get the machine feed rate</code></pre>The only thing that is really important is. \"Good\" firmware should only need this an maybe the forward kinematics.<pre><code>a=MAX_LENGTH_1-math.sqrt((x-x1)**2+(y-y1)**2+(z-z1)**2)\nb=MAX_LENGTH_2-math.sqrt((x-x2)**2+(y-y2)**2+(z-z2)**2)\nc=MAX_LENGTH_3-math.sqrt((x-x3)**2+(y-y3)**2+(z-z3)**2)</code></pre>x1,y1,z1 is the location of the first shoulder pivot.<br>x2,y2,z2 ...<br>x,y,z is the location of the effector.<br>a,b,c are the positions of the steppers.<br><br>Here is a start for the forward kinematics...<pre><code>def getxyz(r1,r2,r3):\n    d=SIZE*1.0\n    i=SIZE/2.0\n    j=SIZE*math.sqrt(3)/2.0\n    x=(r1*r1-r2*r2+d*d)/(2*d)\n    y=(r1*r1-r3*r3-x*x+(x-i)**2+j*j)/(2*j)\n    z=math.sqrt(r1*r1-x*x-y*y)\n    return x,y,z</code></pre>I say start because the x and y coordinates or possibly translated and rotated. However, the z coordinate is right and that is what I need that function for. (z leveling) The function uses <a href=\"http://en.wikipedia.org/wiki/Trilateration\">trilateration</a>. Trilateration is the process of taking 3 distances (laterals/stepper positions) from know locations (shoulder positions) to find a position (effector position). This math is hard unless you put one shoulder at 0,0 and another on the x axis. The typical approach is to translate the shoulder to align with this simplifications and then after you get a position translate it back. I didn't do that last step because it wouldn't change the z position and that is all I needed.<br><br>What I am saying is that Smoothieware should only require a inverse kinematic function and possibly a forward kinematic function (typically needed for end stop checking). Marlin on the other hand may require much more work. However, The Simpson math is very similar to delta math so it may not be that hard to port.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2343,
+   "author": "rustynoob",
+   "date": "2015-04-22T22:17:00Z",
+   "body": "okay Thanks. I guess It has been to long since I wrote any python and I forgot how its scoping works. :oops: I knew I had to be doing somethingwrong.<br>so a, b, and c are the arm lenghts for the given x,y,z coordinate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2344,
+   "author": "Nicholas Seward",
+   "date": "2015-04-22T22:22:00Z",
+   "body": "Yep, a,b,c are stepper positions which is directly related to arm length. ARM_LENGTH_1=MAX_LENGTH_1-a",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2345,
+   "author": "rustynoob",
+   "date": "2015-04-23T02:42:00Z",
+   "body": "after a day of playing with the marlin codebase it seems to mostly work now... except it still needs to be properlly calibrated and is confused about up and down. + movement on the z axis goes towards the bed and negative movement goes away from the bed.<br>I guess it is time to look deeper into the code base",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2372,
+   "author": "rustynoob",
+   "date": "2015-04-24T21:50:00Z",
+   "body": "So I inverted everything and that is why I had the problem. To fix it I took out the \"MAX_LENGTH_A -\"<br>That way fully extended is fully extended and fully retracted is fully retracted. I use max endstops and just have to set the homing position properlly. It seems to be working... other than me not having long enough calipers to properly calibrate MAX_LENGTH. It should be right around 330mm but I was having problems with the end stops I was using not giving me good repeatability. I am changing to opto end stops because they will be almost a direct repoacement. I just have to bolt a tab where I have a magnet and put the opto endstop board where I have the the Halleffect board... and calibrate the filiment drive.<br>On the topic of the filament drive when I use the manual movement functions to move the filament drive it makes the arm motors vibrate instead of moving the filament. I am guessing I must have messed something up in marlin_main while I was adding gus to it. Anyone have any Ideas what? I think I'll go sign up on the reprap forums and ask over there as well.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234900/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=4d16b7ce1084b794f9b15b402da7cd94&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2395,
+   "author": "rustynoob",
+   "date": "2015-05-04T18:29:00Z",
+   "body": "I got it printing... sort of. It kept losing steps about two layers in... Then one of my drive belts broke. The first one I made was a bit to tight but I managed to get it on anyhow and it worked until the strain from being to tight broke the joint. I may have to give up on making my own continuous belts and but some at some point. I'll make a new belt and keep going for now. as long as I'm there to catch it when it falls I'm not too worried about it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2452,
+   "author": "jhoff",
+   "date": "2015-05-27T03:13:00Z",
+   "body": "This is amazing! Great work!<br><br>Any chance you could make a WIP video of it in action? I'd love to see the belt working.<br><br>Awesome progress! You're gettin' me all excited about GUS again :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2453,
+   "author": "rustynoob",
+   "date": "2015-05-29T18:14:00Z",
+   "body": "My computer was waterboarded and died so I won't be able to finish things up and get a video until I replace it.<br>Currently I am having a problem with the firmware where it gets stuck looping a long move command and I can't edit the firmware on my phone so until my square-trade warranty comes through I'm dead in the water. I did have everything backed up so I didn't lose any work at least. I'll post a video once I get going again.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2474,
+   "author": "rustynoob",
+   "date": "2015-08-27T23:19:00Z",
+   "body": "I'm back. I am working on porting the marlin firmware... like I was when my computer tried to drink a glass of water at the beginning of summer... I have an odd issue. The printer does fine for two or three layers and then starts jumping back and fourth between two points a couple of cm apart, that includes the filament extruding and retracting. I'll make a video and post it later but in the mean time does anyone have any idea what might be going wrong?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2510,
+   "author": "ekaggrat",
+   "date": "2015-11-19T08:18:00Z",
+   "body": "any progress?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2541,
+   "author": "rustynoob",
+   "date": "2015-12-01T00:00:00Z",
+   "body": "I just had some time over the long weekend to work on it some more and found that the closed loop belts I made are too unreliable after the sit for a while. The glue gets brittle the belts fall apart. I ordered some pre-made belts once I found some 270 mm belts that didn't cost $15 each. I should be able to get back to work on him some time next month. I'm uploading an old video so you all can see it in action<br>edit: here's the video <a href=\"https://youtu.be/_Dpq6rps07E\">https://youtu.be/_Dpq6rps07E</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2542,
+   "author": "ekaggrat",
+   "date": "2015-12-01T07:11:00Z",
+   "body": "cool,<br>i like the belt approach. I think with a belt and a aluminum pulley the joint would be better and easier to calibrate. I dont know about the accuracy. That will only be known when you are able to get a cube printed.<br><br>:mrgreen:<br><br>edit : why not use aluminum pulley for the big pulley? The plastic printed one might induce errors as it is not as round as a aluminum one?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2681,
+   "author": "rustynoob",
+   "date": "2015-12-20T03:03:00Z",
+   "body": "The large plastic pulleys are big enough that I think any out of round will be negligible. for the moment I have other issues like low tolerance bolts allowing way to much flexing of the head.<br>If the pulley ever becomes the point where the greatest error is introduced I will replace it but I don't foresee that being an issue. yet :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2738,
+   "author": "rustynoob",
+   "date": "2015-12-26T04:35:00Z",
+   "body": "I think I finally fixed the bug in my code. turns out I left out a for loop so whenever it segmented lines it broke it. I haven't had a chance to test it yet but I think tomorrow will be calibration time. I also got my belts in so I don't have to worry about them breaking all the time any more. Now I'm going to have to port my firmware modifications to the latest marlin firmware and figure out how to get them added to the marlin base.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2853,
+   "author": "ekaggrat",
+   "date": "2016-01-08T07:29:00Z",
+   "body": "did you get your version of marlin working?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=40",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013929/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2880,
+   "author": "rustynoob",
+   "date": "2016-01-23T17:29:00Z",
+   "body": "Marlin is working without segmenting but adding the segmenter breaks the code somehow, I'm not sure how since I followed the pattern of the delta bot segmenter and fixed the kinematics. It is a rather old version of marlin though so I think I will be moving to the newer version which has had lots of improvements to the code style that should make it easier to work with.<br>The real problem I am having is calibration and mechanical slop between the shoulder bearings and the bolts.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 5824,
+   "author": "rustynoob",
+   "date": "2016-03-04T08:13:00Z",
+   "body": "I've run into a bit of bad luck. Once I about had my firmware working and almost had things calibrated my hub bolt broke. I guess it is time to cad up a bolt with room for a piece of lamp bolt through the center.(it threads nicely into the hotend)<br>While I'm at it I think I will reprint the wrist pieces as yolks instead of cantilevered pieces.<br>Due to the spamming of this forum I will probably be starting a thread over at the reprap forums when I make my next milestone. You can also check out my blog for any updates. RustyNoob dot com.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 8109,
+   "author": "ekaggrat",
+   "date": "2016-03-06T01:47:00Z",
+   "body": "We can start a google group. I am building a gus with semi upgraded arms right now. For the hub i am using a tube which is meant for injection moulding. It is 8 mm outer dia . 6 mm inner. M8 threads on one end and 9.5mm threaded socket on one end . Length 120mm",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9169,
+   "author": "ekaggrat",
+   "date": "2016-03-07T16:49:00Z",
+   "body": "any chance of sharing your version of marlin? i am kind of stuck trying another version of marlin which seems have some error in it.<br><br>my other option is to use segmentize which i will if nothing works out.<br><br><a href=\"https://github.com/Fiacha/GUS_Marlin\">https://github.com/Fiacha/GUS_Marlin</a><br><br>i just want to see how you have implimented the kinematics.<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9189,
+   "author": "rustynoob",
+   "date": "2016-03-12T18:24:00Z",
+   "body": "That sounds perfect for the hub center.<br>I will try to get some time today and post my firmware. it is an older version of marlin so it needs to be ported to the updated version but if you can find it you should be able to see how the kinematics work. I had a bug that was crashing out the printer whenever I did segmenting so the segment part of the code is commented out right now.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9191,
+   "author": "ekaggrat",
+   "date": "2016-03-17T06:25:00Z",
+   "body": "anywhere that i can find your version? if not is it possible to mail me just the marlin_main.cpp and configuration.h file?<br><br>thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9221,
+   "author": "rustynoob",
+   "date": "2016-05-03T19:12:00Z",
+   "body": "I'm uploading the source to gethub<br><a href=\"https://github.com/rustynoob/Marlin-Gus\">https://github.com/rustynoob/Marlin-Gus</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9222,
+   "author": "ekaggrat",
+   "date": "2016-05-04T07:12:00Z",
+   "body": "thanks. i will see when i get back on gus",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9223,
+   "author": "rustynoob",
+   "date": "2016-05-04T08:45:00Z",
+   "body": "something went wrong when I pushed my update and it made a new repo instead of adding my files. You can find it here.<br><a href=\"https://github.com/rustynoob/Marlin-Gus-update\">https://github.com/rustynoob/Marlin-Gus-update</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9224,
+   "author": "rustynoob",
+   "date": "2016-05-05T20:28:00Z",
+   "body": "I finally got my new hub design into cad and printed. With some slight modifications I will be able to use the hot end as a bed probe.",
+   "attachments": [
+    {
+     "name": "WP_20160505_10_22_29_Pro_1_.jpg",
+     "size": null,
+     "listed_size": "1.31 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=490",
+     "caption": "new hub design",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186&start=50",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020604/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9295,
+   "author": "rustynoob",
+   "date": "2018-10-30T07:10:08Z",
+   "body": "I'm glad to hear it kind of worked for you. I just wish I saw this less than two years later so my response would have been more helpful. lines 363-368 in configuration.h set the max length for each arm<br>lines 833 and 834 can be used to adjust your steps per unit.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 21,
+  "ids": [
+   9234,
+   9239
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506020421/http://forum.conceptforge.org/viewtopic.php?f=6&t=186&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=186"
+}

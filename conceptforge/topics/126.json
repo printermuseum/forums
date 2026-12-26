@@ -1,0 +1,72 @@
+{
+ "id": 126,
+ "board": 10,
+ "title": "Threadless Leadscrew",
+ "author": "Cozmicray",
+ "date": "2014-03-27T21:19:00Z",
+ "posts": [
+  {
+   "id": 1232,
+   "author": "Cozmicray",
+   "date": "2014-03-27T21:19:00Z",
+   "body": "Over at<br><br><a href=\"http://forums.reprap.org/read.php?14,328230\">http://forums.reprap.org/read.php?14,328230</a><br><br>Threadless leadscrew posts<br><br>my tests of Threadless leadscrew accuracy<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=126",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505035716/http://forum.conceptforge.org/viewtopic.php?f=10&t=126&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1234,
+   "author": "SheldonE",
+   "date": "2014-03-28T02:06:00Z",
+   "body": "Yeah, I saw it, it's not very promising. I saw some youtube videos of some people who've replaced thier Z axis with them, I wonder how they're coping?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=126",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505035716/http://forum.conceptforge.org/viewtopic.php?f=10&t=126&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1333,
+   "author": "Cozmicray",
+   "date": "2014-04-10T22:45:00Z",
+   "body": "Hey Nick<br><br>Most of my Threadless Leadscrew <strong>insanity</strong> in :<br><br><a href=\"http://forums.reprap.org/read.php?14,328230\">http://forums.reprap.org/read.php?14,328230</a><br><br>Got any ideas on how to make accurate Threadless Leadscrew??<br><br>Any Ideas I could try?<br><br>Got the set up with 12mm rod and stepper driver, DRO<br>but crappy results.<br><br>may just be a bad idea for a accurate Threadless Leadscrew?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=126",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505035716/http://forum.conceptforge.org/viewtopic.php?f=10&t=126&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1335,
+   "author": "Nicholas Seward",
+   "date": "2014-04-11T01:35:00Z",
+   "body": "Even commercial threadless ball screws are not rated for repeatability. Your data backs that up. The only way forward that I see is making this closed loop.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=126",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505035716/http://forum.conceptforge.org/viewtopic.php?f=10&t=126&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=126",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505035716/http://forum.conceptforge.org/viewtopic.php?f=10&t=126&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=126"
+}

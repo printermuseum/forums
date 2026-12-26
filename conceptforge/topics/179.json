@@ -1,0 +1,59 @@
+{
+ "id": 179,
+ "board": 6,
+ "title": "YoYo Bearings for less friction?",
+ "author": "ajiau",
+ "date": "2015-01-13T02:43:00Z",
+ "posts": [
+  {
+   "id": 2082,
+   "author": "ajiau",
+   "date": "2015-01-13T02:43:00Z",
+   "body": "Has this been considered yet? These bearings should be able to fit into the existing v1 design with minimal effort.<br><br><a href=\"http://www.aliexpress.com/item/Deep-groove-ball-bearings-R188UU-10-steel-balls-R188-YOYO-ball-bearings-U-groove-bearings/1691954740.html\">http://www.aliexpress.com/item/Deep-groove-ball-bearings-R188UU-10-steel-balls-R188-YOYO-ball-bearings-U-groove-bearings/1691954740.html</a><br><br>Worth trying you think?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=179",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222108/http://forum.conceptforge.org/viewtopic.php?f=6&t=179&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2083,
+   "author": "brandonh",
+   "date": "2015-01-13T03:08:00Z",
+   "body": "V1 uses M8's and these have 6.35mm IDs, so I'm not sure how these would work.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=179",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222108/http://forum.conceptforge.org/viewtopic.php?f=6&t=179&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2084,
+   "author": "ajiau",
+   "date": "2015-01-13T03:27:00Z",
+   "body": "Yeah I thought about that... But the bearings with 8mm ID have a consequently bigger OD, and then there are other issues. I figure if we can find a small bearing which is mechanically suitable, we can make it fit.<br><br>Ideally if there were 8mm ID 10mm OD bearings, it would be perfect!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=179",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222108/http://forum.conceptforge.org/viewtopic.php?f=6&t=179&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=179",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505222108/http://forum.conceptforge.org/viewtopic.php?f=6&t=179&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=179"
+}

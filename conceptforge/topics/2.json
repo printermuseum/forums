@@ -1,0 +1,200 @@
+{
+ "id": 2,
+ "board": 7,
+ "title": "Printing Wally",
+ "author": "cdsteinkuehler",
+ "date": "2013-11-27T12:51:00Z",
+ "posts": [
+  {
+   "id": 2,
+   "author": "cdsteinkuehler",
+   "date": "2013-11-27T12:51:00Z",
+   "body": "While printing Wally, I have found that printing the screws, nuts, and xy pulleys with thinner layers improves their quality enough it seems worth the extra time. Working off of Shane's results: <a href=\"https://dl.dropboxusercontent.com/u/19570820/Wally/index.html\">https://dl.dropboxusercontent.com/u/19570820/Wally/index.html</a> I have tweaked the plate composition and recommend the following (still being printed, I'll comment if I run into any issues):<br><br>Plate A:<ul><li>2 corner tab.stl</li><li>2 edge tab.stl</li><li>2 string tensioner.stl</li><li>1 z idler.stl</li><li>1 hub washer.stl</li><li>4 plastic washer.stl</li></ul>Plate B:<ul><li>1 z motor mount.stl</li><li>1 z pulley holder.stl</li><li>1 filament drive mount.stl</li></ul>Plate C (print with thinner layers, I used 0.15mm, but will probably print the next set at 0.2mm):<ul><li>1 bowden nut.stl</li><li>1 hub screw.stl</li><li>1 lock nut.stl</li><li>2 xy pulley.stl</li><li>1 z pulley.stl</li></ul>Everything else prints well individually or 2-up for parts where you need more than one.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 3,
+   "author": "sgraber",
+   "date": "2013-12-02T20:14:00Z",
+   "body": "FYI more information on printer settings and Slic3r config file:<br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/README.PRINTING\">https://github.com/NicholasSeward/Conce ... E.PRINTING</a><br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/Slic3r.Wally_0.3.ini\">https://github.com/NicholasSeward/Conce ... ly_0.3.ini</a><br><br>Also, here's a photoset of the ones I printed:<br><br><a href=\"http://www.flickr.com/photos/sbgraber/sets/72157637939518655/\">http://www.flickr.com/photos/sbgraber/s ... 939518655/</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 64,
+   "author": "ryanh",
+   "date": "2013-12-09T22:09:00Z",
+   "body": "I am interested in building a Walley, however I am new to the world of 3D printing. This said, Walley would be my first 3D printer build -- is this a bit ambitious for a newb such as myself?<br><br>If it is not too ambitious, from whom or where would anyone recommend I source the printed parts?<br><br>Any and all information is appreciated.<br><br>Thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 66,
+   "author": "cdsteinkuehler",
+   "date": "2013-12-09T22:27:00Z",
+   "body": "<blockquote><cite>ryanh wrote:</cite>If it is not too ambitious, from whom or where would anyone recommend I source the printed parts?</blockquote>I don't think it's too ambitious if you like to tinker and are willing to work around some rough edges. It will probably be a few months until either Wally or GUS Simpson are stable enough in both software and hardware to not require a bit of 'fudging' to get things working well.<br><br>That said, I think either GUS or Wally would be an excellent choice for getting into 3D printing, particularly since the BOM is about half that of most other printers (primarily due to not needing any expensive linear motion components). I have a chunk of filament I am hoping to use as \"pay-it-forward\" parts for Wally or GUS, but it's going to be a while until I can provide any parts (I'm still working on my _own_ parts, plus getting my new babies functional!), and the whole idea doesn't make much sense until the designs are a bit more wrung out.<br><br>sgraber printed up a set of parts for smooshed (see the forum user list) for what IMHO was a very reasonable price. If you're in a hurry, he might print some parts up for you as well. Anyone know of others willing to print parts sets for Wally or GUS?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 67,
+   "author": "Nicholas Seward",
+   "date": "2013-12-09T22:34:00Z",
+   "body": "@ryanh: 3D printing is full of gotchas even with the most refined printer with the best documentation. I would encourage all but the most fearless to get a \"starter\" printer before getting a non-Cartesian bot that adds a layer of complexity. (It will also be good for printing replacement parts during a build.) As of today, Wally has a glitchy gcode preprocessor and very little documentation. Of course that is going to change but just realize what you are getting yourself into.<br><br>I think GUS or Wally will be a year before the documentation and the user base can easily support first time users.<br><br>Of course if you want to jump in, I will help however I can.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 70,
+   "author": "Cozmicray",
+   "date": "2013-12-10T00:00:00Z",
+   "body": "Wally is really cool<br>BUT<br>Not for the first printer build.<br>Also has special firmware and software.<br><br>I would recommend a kit<br><br>See <a href=\"http://www.3ders.org/pricecompare/3dprinters/\">http://www.3ders.org/pricecompare/3dprinters/</a><br><br>Perhaps an Ordbot hadron<br><br>Then perhaps you could print Wally parts your self?<blockquote><cite>ryanh wrote:</cite>I am interested in building a Walley, however I am new to the world of 3D printing. This said, Walley would be my first 3D printer build -- is this a bit ambitious for a newb such as myself?<br><br>If it is not too ambitious, from whom or where would anyone recommend I source the printed parts?<br><br>Any and all information is appreciated.<br><br>Thanks!</blockquote>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 83,
+   "author": "Cozmicray",
+   "date": "2013-12-10T17:09:00Z",
+   "body": "Need Wally parts printed<br>see <strong>Vermont Rapid Prototyping</strong><br><br><a href=\"http://www.vermontrapidprototyping.com/page/3\">http://www.vermontrapidprototyping.com/page/3</a><br><br>Jon there has a farm of Trinitylab's A1 printers<br>and he has the Wally files.<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 87,
+   "author": "Nicholas Seward",
+   "date": "2013-12-10T18:34:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Need Wally parts printed<br>see <strong>Vermont Rapid Prototyping</strong><br><br><a href=\"http://www.vermontrapidprototyping.com/page/3\">http://www.vermontrapidprototyping.com/page/3</a><br><br>Jon there has a farm of Trinitylab's A1 printers<br>and he has the Wally files.<br><br>:D</blockquote>Some of those parts are out dated. Nothing that can't be made to work.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 89,
+   "author": "Cozmicray",
+   "date": "2013-12-11T03:52:00Z",
+   "body": "Price of early adoption?<br><br>Can you let me know which are wrong?<br><br>\"Some of those parts are out dated. Nothing that can't be made to work.\"<br><br>Tnx<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 90,
+   "author": "Nicholas Seward",
+   "date": "2013-12-11T04:29:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Price of early adoption?<br><br>Can you let me know which are wrong?</blockquote>The XY MOTOR MOUNTS are pre New York. I had to use a hack saw to allow clearance for the pulley set screws.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 92,
+   "author": "owens-bill",
+   "date": "2013-12-11T18:30:00Z",
+   "body": "Are you sure those are old motor mounts? I'm not sitting in front of the ones we printed, but they look the same. And all of the other parts are the modern ones as far as I can tell, so it would be weird to have just those be old. . .",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703183310/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 94,
+   "author": "Cozmicray",
+   "date": "2013-12-12T00:53:00Z",
+   "body": "For those of you following along<br>xy_mount modified since NYC MF to allow set screw to spin<br><br><img src=\"files/47e0347dd2a6/xy_mount_upd.jpeg\" alt=\"corrected xy motor mount\" loading=\"lazy\"><br><br>:D",
+   "attachments": [
+    {
+     "name": "xy_mount_upd.jpeg",
+     "size": 50859,
+     "listed_size": "49.78 KiB",
+     "file": "files/47e0347dd2a6/xy_mount_upd.jpeg",
+     "link": null,
+     "address": null,
+     "caption": "corrected xy motor mount",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703183310/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1065,
+   "author": "johnstevenjacob",
+   "date": "2014-02-28T07:06:00Z",
+   "body": "I just ordered 3D filament from 3d2print.net, and I’ve been thinking of what’s best object to print. Maybe I can try Wally. This would be my first masterpiece, so I hope I can get it right.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703183310/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704010145/http://forum.conceptforge.org/viewtopic.php?f=7&t=2&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=2"
+}

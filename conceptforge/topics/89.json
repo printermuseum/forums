@@ -1,0 +1,59 @@
+{
+ "id": 89,
+ "board": 7,
+ "title": "Starting point?",
+ "author": "jcrowson12",
+ "date": "2014-02-10T23:01:00Z",
+ "posts": [
+  {
+   "id": 820,
+   "author": "jcrowson12",
+   "date": "2014-02-10T23:01:00Z",
+   "body": "I have been following the wally for a couple of months now, and I am almost in a spot where I can work on making my own. I know there is the bounty for the assembly instructions. I would prefer to see the instructions and then make a donation if I think that they are worth it. In the mean time, where do you guys think is the best place to start? Any advice will also be greatly appreciated.<br><br>I have access to wally's Github.<br><br>Thanks for any and all input.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=89",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005325/http://forum.conceptforge.org/viewtopic.php?f=7&t=89&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 821,
+   "author": "Nicholas Seward",
+   "date": "2014-02-10T23:08:00Z",
+   "body": "The best stand in for instructions would be to download <a href=\"http://usa.autodesk.com/adsk/servlet/pc/item?siteID=123112&amp;id=18585712\">Inventor View</a>. You can use this to view parts and assemblies so you can see exactly how everything goes together. I believe you can also take measurement.<br><br>A few words of warning. Wally is experimental. I have gotten him to make some beautiful prints but I am currently alone. In addition to that, I still haven't gotten him calibrated to the point I would trust him to reproduce.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=89",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005325/http://forum.conceptforge.org/viewtopic.php?f=7&t=89&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 822,
+   "author": "Cozmicray",
+   "date": "2014-02-10T23:27:00Z",
+   "body": "As Nick said Wally is way experimental.<br>But If you need a bunch of frustration.<br>There is suppose to be 20 \"beta\" units out there<br>Nick's Wally, Battleship Wally, and Wally Chrome only builds I know of<br><br>Read all \"Cozmicray\" posts<br>Start printing out parts from \"stl\" files on github<br>or<br>get someone to print them<br>get some birch ply lay out the measurement 3 times cut / drill once for back and sides<br>order up 30 608 bearings<br>order up 4 nema 17 motors<br>a Azteeg X3 or Mega 2560 and RAMPS<br>order up bowden extruder and Ubis hotend<br>$40 of fasteners<br>some spectra fishing line<br><br>about 60 hours of build<br>about 120 hours of swearing/tinkering/do-overs<br><br>Ta Da You got Wally Jcrowson!<br><br>:roll:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=89",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005325/http://forum.conceptforge.org/viewtopic.php?f=7&t=89&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=89",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704005325/http://forum.conceptforge.org/viewtopic.php?f=7&t=89&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=89"
+}

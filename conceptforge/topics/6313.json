@@ -1,0 +1,46 @@
+{
+ "id": 6313,
+ "board": 6,
+ "title": "Hub design",
+ "author": "jwm",
+ "date": "2017-01-09T02:46:00Z",
+ "posts": [
+  {
+   "id": 9249,
+   "author": "jwm",
+   "date": "2017-01-09T02:46:58Z",
+   "body": "I am trying to design a larger hub and had some ideas, my first pass is using cheap lazy susan bearings, but it doesn't feel ideal and they have a fair bit of slop in them.<br><br>I was thinking that since none of the arms need to continuous rotation around the entire hub, they could actually share the same rail. as in, have two different carriers on the same circular rail, something like this <a href=\"http://img.directindustry.com/images_di/photo-g/40301-7943423.jpg\">http://img.directindustry.com/images_di ... 943423.jpg</a><br><br>So, one arm will terminate in a fixed annulus of 120mm or so diameter, and each of the other arms would terminate in little cars that clamp onto the annulus via cheap v-groove bearings and travel freely along it.<br><br>I am not quite sure how well a printed annulus will work though in practice, I know a few deltabots use printed linear cars that use bearings so i am fairly confident that will work. Maybe a metal ring that can stand up to bearings can be sourced easily?<br><br>Thoughts? Anyone else have ideas for growing the hub in the center?<br><br>John",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9296,
+   "author": "rustynoob",
+   "date": "2018-10-30T07:35:07Z",
+   "body": "I would love to see something like this done. I considered something similar at one point but never got past the vague idea phase.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=6313"
+}

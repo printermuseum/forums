@@ -1,0 +1,37 @@
+{
+ "id": 6311,
+ "board": 6,
+ "title": "Build log : GUS 2.5",
+ "author": "Viproz",
+ "date": "2016-05-09T21:59:00Z",
+ "posts": [
+  {
+   "id": 9225,
+   "author": "Viproz",
+   "date": "2016-05-09T21:59:22Z",
+   "body": "Hello,<br><br>I am building a <a href=\"topic:224\">GUS Simpson with external stringing</a> and I now have taken some photos so this is the post where I'll share all my pictures, I'll try to take a good number of them ;)<br><br>You can see everything that I bought here : <a href=\"https://docs.google.com/spreadsheets/d/1cNbHE4pzCqxluRCtvDMU7hiQInlrkZW2vLQoOt7ZkUo/edit#gid=603835193\">https://docs.google.com/spreadsheets/d/ ... =603835193</a><br>In the first tab you can use the filterviews to see only vitamin/plastic part/screws (just so you know screws are not up to date anymore) in the others tab you have : a complete detailled BOM where I broke it down into parts, what I already bought with shipping time and comments on the shipper (Keep in mind that I am in France) and then you have a ruff estimate of the quantity of plastic you need to print all the parts needed.<br><br>Where I'm at right now :<br>I currently have almost all the parts, I'm missing the hobbed bolt, the U bearings and some screws.<br>I am printing the plastic parts, I hope I'll be done in a week or so, I had a bit of issues at the beginning with the printer I'm using<br><a href=\"http://i.imgur.com/VuJ49xr.jpg\">picture on i.imgur.com</a><br>I found some better parameters and we fixed the hard point so I also have some beautiful pieces<br><a href=\"http://i.imgur.com/fZ18IH7.jpg\">picture on i.imgur.com</a><br><br>Here is the printer I'm using btw<br><a href=\"http://i.imgur.com/uFovkn1.jpg\">picture on i.imgur.com</a><br><br>And about the electronics I just finished to connect my Smoothie with the LCD and a motor to test everything and it works !<br><a href=\"http://i.imgur.com/mpclIBh.jpg\">picture on i.imgur.com</a><br><br>All right, I hope I'll have some more pictures to post here soon :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 13,
+  "ids": [
+   9236,
+   9238,
+   9262
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=6311"
+}

@@ -1,0 +1,59 @@
+{
+ "id": 119,
+ "board": 7,
+ "title": "Wally for Marlin",
+ "author": "mateusz.p",
+ "date": "2014-03-18T02:26:00Z",
+ "posts": [
+  {
+   "id": 1180,
+   "author": "mateusz.p",
+   "date": "2014-03-18T02:26:00Z",
+   "body": "Hello,<br>My name is Mat and I am new to this forum, I am software engineer for over 8 years and I am interested in 3d printing for almost 1 year. Build 2 printers off the open source world (wallace and smartrap) and I love Wally design.<br>That all for introduction, I am interested in Marlin/Sprinter support for Wally.<br>I should assemble Wally XY parts soon and start working on Marlin update for inverse kinematics.<br>So far I got basic math model work out, from 3 circles equations:<ul>1. first arm base point and length of arm as radius<br>2. second arm base point and length of arm as radius<br>3. hotend point and length of arm as radius</ul>From that I will calculate points position in elbow points and then calculate angles of final arms - that are driven by motors.<br>I will add sketch and graph in few days with some example equations and math logic.<br><br>Nicholas, do you have some math model that you was basing on when creating preprocessor script? I feel it would be useful to take a peak before I start getting Marlin update on the way.<br>I looked into python code, however I never used it, which makes harder for me to get full understanding of its logic.<br><br>Regards,<br>Mateusz",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=119",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001820/http://forum.conceptforge.org/viewtopic.php?f=7&t=119&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1181,
+   "author": "Nicholas Seward",
+   "date": "2014-03-18T03:04:00Z",
+   "body": "<a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/DOCUMENTATION/INVERSE%20KINEMATICS.png\">Inverse Kinematics</a><br><br>There are a few reasons this is going to be a challenge.<br><br>1) There are several trig and inverse trig functions that are needed.<br>2) I have calibration curve for the z heights.<br>3) I do bed tilt/level compensation in the processor.<br><br>I feel that all of that can be overcome with clever programming and lookup tables but it is far from trivial.<br><br>(FYI: There is a known bug in segmentize. Something is wrong with the coordinate transformation.)<br><br>For the record, Wally would be better matched to Smootie firmware running on an Arduino Due with RAMPS-FD or for an even better match to a LinuxCNC running on a Beagle Bone Black with a BeBoPr. Delta machines just barely get by with Marlin on AVRs because the inverse kinematics are so simple.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=119",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001820/http://forum.conceptforge.org/viewtopic.php?f=7&t=119&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1230,
+   "author": "mateusz.p",
+   "date": "2014-03-27T16:21:00Z",
+   "body": "Thank you,<br>I am half way through and discovering that much more computations needs to be done.<br>Not sure if Mega 2560 can handle it - but I give a try, at least it will do it slowly.<br>At least I got my wally XY parts printed and mounted - so I can run tests on real device.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=119",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001820/http://forum.conceptforge.org/viewtopic.php?f=7&t=119&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=119",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704001820/http://forum.conceptforge.org/viewtopic.php?f=7&t=119&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=119"
+}

@@ -1,0 +1,46 @@
+{
+ "id": 109,
+ "board": 3,
+ "title": "Cable-bot",
+ "author": "Jason Fisher",
+ "date": "2014-03-01T18:58:00Z",
+ "posts": [
+  {
+   "id": 1085,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T18:58:00Z",
+   "body": "I had an idea for a cable-based RepRap that you would install into a room/shipping container to turn the container into a printer.<br><br>I had never gotten around to making a scale prototype, but just came across this video of IPAnema, a similar design but as a large pick-and-place bot:<br><br><a href=\"http://www.youtube.com/watch?v=RCa8uDFzbsw\">http://www.youtube.com/watch?v=RCa8uDFzbsw</a><br><a href=\"http://www.youtube.com/watch?v=9-qQYv90_Og\">http://www.youtube.com/watch?v=9-qQYv90_Og</a><br><br>I think you could do something like this at scale with fishing line, especially now if we can calibrate the 'floor' using an inexpensive FSR.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=109",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506002455/http://forum.conceptforge.org/viewtopic.php?f=3&t=109&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1086,
+   "author": "tommythorn",
+   "date": "2014-03-01T23:41:00Z",
+   "body": "Funny, I had a similar idea for GUS calibration, that is, with spring loaded encoders instead of steppers, but thought the concept too impractical. For most things, including 3D printing, it would be hard to avoid the strings colliding with the printed object.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=109",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506002455/http://forum.conceptforge.org/viewtopic.php?f=3&t=109&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=109",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506002455/http://forum.conceptforge.org/viewtopic.php?f=3&t=109&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=109"
+}

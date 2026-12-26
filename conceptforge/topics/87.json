@@ -1,0 +1,439 @@
+{
+ "id": 87,
+ "board": 6,
+ "title": "How to use the Gcode preprocessor (for complete newbies!)",
+ "author": "Guizmo",
+ "date": "2014-02-07T22:33:00Z",
+ "posts": [
+  {
+   "id": 796,
+   "author": "Guizmo",
+   "date": "2014-02-07T22:33:00Z",
+   "body": "Ok, like me, you just finished the assembly of your GUS machine, loaded the firmware to the Azteeg, generated some Gcode, installed Repetier and when you think you are ready to go, you realize GUS cannot work directly with cartesian coordinates. There is where Segmentize enters the work flow.<br><br>This is what you need to do in order to have the Gcode ready for GUS.<br>(There are multiple choices for software, but I'll list what I used)<br><br>1.- Download Segmentize. Go here: <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/GCODE%20PREPROCESSOR/simpson%20segmentize.py\">https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/GCODE%20PREPROCESSOR/simpson%20segmentize.py</a>, You will see this:<br><br>2.- Copy all the code (the image shows a partial selection) and paste it in a txt file. Then save it as Segmentize.py. Don't forget to change the file type to \"all files\". Save it to an easy to write directory, like C:\\GUS\\segmentize.py (I'll use this as an example, but you can choose any directory you want).<br><br>PS: You can increase the quality of the segmentation by reducing the segmentl length. Just find SEGMENT_SIZE=1 in the code and change the 1 default for the distance you need. Smaller size increases quality, file size and processing time and bigger size does the opposite. I tried .5 and the file size increased 8 times!. Experiment and have fun. Don't forget to save the file.<br><br>3.- Download Anaconda. This is a Scientific Python Distribution that has the modules needed for Segmentize to run. Probably there are lighter capable distributions but this is the one I found and worked well. Get it here: <a href=\"http://continuum.io/downloads\">http://continuum.io/downloads</a>. Select the version according to your OS.<br><br>4.- Install Anaconda. This is pretty straightforward.<br><br>5.- While Anaconda is installing, get the Gcode files you will convert and put them in the same directory as Segmentize.py.<br><br>6.- Once Anaconda is installed, run the Anaconda Command Prompt, selected in the image:<br><br>You will see this:<br><br>7.- To run Segmentize, write \"python C:\\GUS\\segmentize.py\" and press enter. The first time it will take some seconds to start. Then, it will ask for an input file. It has to include the directory, so write the route and name of your previously created Gcode file, like \"C:\\GUS\\My_Code.gcode\" and press enter. Don't forget the Gcode extension. Obviously, the file has to be already there.<br><br>Of course, instead of C:\\GUS, you can have anything.<br><br>...",
+   "attachments": [
+    {
+     "name": "SegmentizeScreen.png",
+     "size": null,
+     "listed_size": "31.17 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=140",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "Anaconda.png",
+     "size": null,
+     "listed_size": "27.85 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=141",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "Anacondacmd.png",
+     "size": null,
+     "listed_size": "31.6 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=142",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 797,
+   "author": "Guizmo",
+   "date": "2014-02-07T22:34:00Z",
+   "body": "8.- Segmentize will ask an output file. Do the same as step 7, and don't forget the Gcode extension. This time, the file doesn't have to exist. If it does exist, it'll overwrite it.<br><br>9.- Wait some seconds and voila! Now you got your ready-for-GUS gcode file! You will see something like this:<br><br>10.- Now just use Repetier host to send the file to your GUS machine.<br><br>Happy printing! ;)",
+   "attachments": [
+    {
+     "name": "Anacondacmdfinal.png",
+     "size": null,
+     "listed_size": "47.25 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=143",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 825,
+   "author": "imrahil",
+   "date": "2014-02-11T11:21:00Z",
+   "body": "I have an error during conversion (Win7, Python 2.7.6)<pre><code>Traceback (most recent call last):\n  File \"simpson_segmentize.py\", line 196, in &lt;module&gt;\n    f2.write(\"G92 X0 Y0 Z0 E0\\nG1 X-1000 Y-1000 Z-1000\\nG28\\n\")\nIOError: File not open for writing</code></pre>IMHO it's because there is missing parameter \"w\" for line 54 - it should be:<pre><code>f2=file(sys.argv[2], \"w\")</code></pre>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 827,
+   "author": "Guizmo",
+   "date": "2014-02-11T14:11:00Z",
+   "body": "Thanks for commenting Imrahil. I thought nobody was to, hehe. I'm no python expert, but I can tell you that I have no problem using the program as is, so this is strange. Perhaps Nicholas can comment on the issue.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 830,
+   "author": "Nicholas Seward",
+   "date": "2014-02-11T14:39:00Z",
+   "body": "That seems like the right fix. However, that should only happen if you are feeding it commandline args. How did you run the program?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1553,
+   "author": "Niggle",
+   "date": "2014-05-23T21:43:00Z",
+   "body": "Line 4 says<br>#EXPERIMENTAL. THIS CODE NEEDS IMPROVEMENT<br><br>Did you have any particular improvements in mind? I've been adding comments as I work out what the code is supposed to do, but I was wondering if you had functional changes in mind.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1598,
+   "author": "Nicholas Seward",
+   "date": "2014-05-27T16:58:00Z",
+   "body": "Sure.<br><br>* The code doesn't give many hints to the user if something goes wrong.<br>* There is no tables yet for individual arm calibration to deal with bad spools.<br>* I use numeric methods that aren't guaranteed to produce anything much less the right result.<br>* Time needs to be spent to allow a slicer to automatically use this or to integrate this as a invisible preprocessor for the host. (I think Slic3r and Repetier already have provisions to make that easy to do.)<br>* This is slow even for Python because I had it do some dumb things just to make my life easier.<br>* Be smarter about what it does. This will crash with hand written Gcode. It already does some dumb stuff when it comes to G28s. (Basically, only segmentize G1's)<br>*This can't handle changes from absolute to relative positioning.<br><br>Blah, blah, blah. As you can see there are lots of problems. It is a wonder it works as well as it does.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1606,
+   "author": "Niggle",
+   "date": "2014-05-27T21:42:00Z",
+   "body": "I was thinking of working on<br>1. Separating calibration from segmentation - The calibration calculations only need to be done if the POINTS array changes. So, keep the array in a data file and store the results, with a time stamp, in another file. If the results file is newer than the points file, skip the calculations.<br><br>2. Change the gcode handling to<br>- write the output as it is generated, rather than caching it. I worry that gcode files can be huge and that program[] could grow too large for python to handle.<br>- pass comment lines through from the original gcode file<br>- convert the unsegmented gcode into a comment and insert it either before or after the segmented gcodes.<br>- if the original gcode has E0 skip the distance calculation for the step<br>- this implies a redesign of your gcode parser, so the result should be smarter :-)<br><br>3. Adding appropriate error and info messages (The coordinates currently output are not generally useful).<br><br>My copy is printing the shoulder heights and arm lengths on completion of the calibration step.<br><br>Repetier Host/Slic3r can already launch the script automatically, but I haven't found out how to pass the model name through to name the output file. I use a batch file instead but it is not a general solution.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1607,
+   "author": "Nicholas Seward",
+   "date": "2014-05-27T22:06:00Z",
+   "body": "All of that is great!<br><br>1) We can have a calibration file that only has user input values. We can have the calculated values output to a nice human readable file complete with the hash value of the the input file so it can skip the calculation routine if the stored hash value matches. (It would also be nice to allow users the choice to put in their own values for arm lengths, etc.)<br><br>2) Agreed. This would also allow for segmentize to be used in streaming mode. (For instance every command you give the host could be piped through a continually running Segmentize and the results could then be piped to the printer.<br><br>3) Agreed<br><br>Since, I use Segmentize for everything I do, it could stand to be thoroughly cleaned up and given the attention it needs. (I always get into making the machine and I have only worked hard enough on the software to get it running.)<br><br>I really love CURA for everything expect bridging. I am going to get familiar with the backend to see if I can piece what segmentize does right into it. I also want to play with nonplanar printing so I need to look at the backend for that already.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1611,
+   "author": "NeoTheFox",
+   "date": "2014-05-28T08:26:00Z",
+   "body": "<blockquote>own values for arm lengths</blockquote>Yes, yes, yes! I've just pushed this feature, it would be so helpful to me, since I glued my eccentrics in order to stop them from rotating.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1612,
+   "author": "Nicholas Seward",
+   "date": "2014-05-28T21:37:00Z",
+   "body": "I looked at your changes. It seems like you allow for the setting of the initial values but then everything still goes through the numeric solver to optimize those values. I assume that the numeric solver will come up with the same results as long as you are still in the same ballpark. Are your results different?<br><br>What I meant by allowing the user to set values was to allow the user to bypass the numeric optimizer. Thoughts?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1614,
+   "author": "NeoTheFox",
+   "date": "2014-05-29T07:53:00Z",
+   "body": "I literally have no idea if it worked, I've measured all this arms yesterday, and I haven’t tested it yet, I've been interrupted. I am going after testing this thing more today. Maybe I'll change some more code, but I am still in a process of understanding the math after this.<br><br>EDIT:<br>If I understand your code right - you have an array<pre><code>DEFAULT_VALUES=[BED_Z,BED_Z,BED_Z,MAX_ARM_LENGTH,MAX_ARM_LENGTH,MAX_ARM_LENGTH]</code></pre>And last 3 values are all the same. After this you for whatever reason creating a bunch of integers from this array (I see no point using array here)<pre><code>SHOULDER_Z1,SHOULDER_Z2,SHOULDER_Z3,MAX_LENGTH_1,MAX_LENGTH_2,MAX_LENGTH_3=DEFAULT_VALUES</code></pre>After this everywhere in the formulas you are using MAX_LENGTH_1,MAX_LENGTH_2,MAX_LENGTH_3 as a container for individual arm length, so it should make a difference, I guess?<br><br>My results on this showed change, it is moving smoother now. I am testing it right now.<br><br>EDIT2:<br>Ok, this made my GUS better on Z, but added 2 problems - MASSIVE XY offset and constant Z offset (I've added new points).<br><br>My measures showed slight difference between arms, as X is 296, Y is 297.5 and Z is 296.6<br>I played around with theese, changing them affect both XY and Z offset on preprocessed gcode. I am going to play with it more, once I'll fix my hub screw and change string to the better one, the one I am currently using really cant handle the stress.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1620,
+   "author": "Niggle",
+   "date": "2014-05-29T20:27:00Z",
+   "body": "Nicholas can correct me later<br><br>The DEFFAULT_VALUES array is exactly that.<br><br>The equations method uses the individually named variables to compute a magic number.<br><br>There is a line that assigns values to the named variables from the output of leastsq, which takes the equations method as an argument.<br><br>So, leastsq does some high order mathematical magic, calling equations repeatedly with a slightly modified set of the named values. It eventually outputs a set of values that are its best guess at what they should be to correspond with a (Cartesian) Z plane that fits the set of points in the POINTS array.<br><br>The output 'should' be a close match for the measured values. If it is not, you have a major problem. Recheck your calibration and add more points, covering more of the bed. Hysteresis problems with the arms will make the measurements close to worthless. The limit switches and endstops MUST be solid (or Home will not be in the same place every time). It may be necessary to slow the movements down, both speed and acceleration.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1621,
+   "author": "Nicholas Seward",
+   "date": "2014-05-29T21:35:00Z",
+   "body": "@Niggle: No correction is needed. That is exactly what happens.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1623,
+   "author": "Niggle",
+   "date": "2014-06-01T01:32:00Z",
+   "body": "I have created a repository on GitHub (username Fiacha), and added Calibration.py and Segmenter.py<br><br>These have most of the features I mentioned, as well as a few more comments.<br><br>By default, Calibration.py input is taken from Points.GUS and the results are written to Calibration.GUS<br>Calibration.GUS includes everything from Points.GUS in a comment block. It will refuse to run if the modification date of Calibration.GUS is more recent than Points.GUS.<br><br>By default, Segmenter.py loads the calibration results from Calibration.GUS and will fail it cannot read the file.<br><br>There is a G-code parser which adds support for G20, G21, G90, G91. G28 is converted to commands that are more reasonable for a GUS and reset the coords[] to [0,0,0]. G92 is restricted to resetting E<br><br>Errors are reported to the console with, what I hope are, meaningful comments.<br><br>The core functionality is largely unchanged. The exception is getABC(). There the distance calculation is only made filament is being extruded, which is an optimization for large print jobs.<br><br>Please let me know what you think of them.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1624,
+   "author": "GrahamHolt",
+   "date": "2014-06-02T16:21:00Z",
+   "body": "Does anyone have any objections to having this information available on the RepRap page in a new tab next to the assembly instructions? I still have a way to go before I get to this part of my build though. On the plus side, I've started on the base; just some holes to drill and I should be ready to seal, prime and paint the top and bottom panels.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1626,
+   "author": "Niggle",
+   "date": "2014-06-02T17:34:00Z",
+   "body": "No objections here. Don't copy the scripts though, I fixed a couple of minor bugs last night so people should always grab the current copy from GitHub and go back and check for updates every once in a while.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1627,
+   "author": "timrwilliams",
+   "date": "2014-06-02T21:16:00Z",
+   "body": "Nigel-<br><br>I have been trying to run your new preprocessor but as I am very hazy about Python, have fallen at the first hurdle. I set up 'Points.GUS' in plain text as you instruct and it starts to read in to 'Calibration.py' and write to 'Calibration.GUS' , I can check that happening. But it keeps wanting more data and I get 'string indexerrors',<br>Is there something about 'Points.GUS' format that I have missed.?<br>I am using Anaconda and have downloaded your most recent copy from GitHub.<br>Thanks.<br><br>Tim",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1628,
+   "author": "Niggle",
+   "date": "2014-06-02T23:06:00Z",
+   "body": "Please post your points.gus file.<br><br>There must be at least six lines, and each line should look something like<br>131,132.3,131.6<br>or<br>140, 170, 110<br><br>I haven't checked to see what happens if there are too many values on a line, but it ignores lines with too few values.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1629,
+   "author": "timrwilliams",
+   "date": "2014-06-03T08:34:00Z",
+   "body": "The forum doesn't seem to allow .GUS extension files to be attached.<br><br>This is a text copy of 'Points.GUS'<br>-------------------<br>70.0 110.0 157.6<br>110.0 90.0 157.8<br>90.0 158.3 110.0<br>110.0 158.7 90.0<br>157.3 110.0 90.0<br>157.0 90.0 110.0<br>122.8 122.8 122.8<br>-------------------------<br><br>and this is 'Calibration.GUS' which 'Calibration.py' creates and then recognises as a more recent file when<br>''Calibration.py' is run again.<br><br>(The same happens if I insert ',' separators)<br><br>-------------------------------<br># Calibration data derived from the following points data<br># 70.0 110.0 157.6<br># 110.0 90.0 157.8<br># 90.0 158.3 110.0<br># 110.0 158.7 90.0<br># 157.3 110.0 90.0<br># 157.0 90.0 110.0<br># 122.8 122.8 122.8<br>#<br>-----------------------------------<br>Putting various 'print' lines in 'Calibration.py' shows it reads 'rawline' and correctly identifies 'line[0]'<br>until it has finished reading all the data , when it produces ' IndexError: string index out of range' at line 102.<br>This still happens if I add more data points - It reads them all and then wants more.<br>I expect this is something very obvious I just don't get.<br><br>Thanks for looking into it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015532/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2099,
+   "author": "Buravchik",
+   "date": "2015-02-05T17:42:50Z",
+   "body": "hello<br>I'm new to 3D printers, and in programming that few understand, but really liked the HUS, began its print and decided to test the script.<br>Do all the instructions but only get T<br>raceback (most recent call last):<br>   File \"C: \\ GCODE \\ segmentize.py\", line 47, in &lt;module&gt;<br>     f = file (sys.argv [1])<br>IndexError: list index out of rank<br>Thank you for help.<br>To test the script from Waly took everything works :(",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195141/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2100,
+   "author": "Nicholas Seward",
+   "date": "2015-02-05T19:30:58Z",
+   "body": "<pre><code>if len(sys.argv)&lt;1:\n    f=file(raw_input(\"Input File: \"))\n    f2=file(raw_input(\"Output File: \"),\"w\")\nelse:\n    f=file(sys.argv[1])\n    ...</code></pre>I don't know how it could error out on that line if the if makes sure that there is 1 item.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195141/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2101,
+   "author": "brandonh",
+   "date": "2015-02-05T20:55:33Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite><pre><code>if len(sys.argv)&lt;1:\n    f=file(raw_input(\"Input File: \"))\n    f2=file(raw_input(\"Output File: \"),\"w\")\nelse:\n    f=file(sys.argv[1])\n    ...</code></pre>I don't know how it could error out on that line if the if makes sure that there is 1 item.</blockquote>Python arrays are zero-indexed. If there is one input and len(sys.argv) == 1, accessing the second element, sys.argv[1], will fail. Change to sys.argv[0].",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195141/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2102,
+   "author": "Nicholas Seward",
+   "date": "2015-02-05T21:45:22Z",
+   "body": "Duh. I don't have the source code handy but maybe it should be &lt;=1 instead of &lt;1",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195141/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2103,
+   "author": "Nicholas Seward",
+   "date": "2015-02-06T01:52:00Z",
+   "body": "I fixed the off by one error.<br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/GCODE%20PREPROCESSOR/simpson%20segmentize.py\">https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/GCODE%20PREPROCESSOR/simpson%20segmentize.py</a><br><br>sys.argv[0] is the executing script name so sys.argv[1] is right. The &lt;1 really needs to be a &lt;2.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194219/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2104,
+   "author": "Buravchik",
+   "date": "2015-02-06T12:25:00Z",
+   "body": "Thank U! That mistake was lost, but now in the creation code Slic3r gives an error of such a plan: Added C: \\ Users \\ Alex \\ Anaconda and C: \\ Users \\ Alex \\ Anaconda \\ Scripts to PATH.<br><br>C: \\ Users \\ Alex \\ Anaconda&gt; python \"C: \\ GCODE \\ kalibr_stolik.gcode\"<br>   File \"C: \\ GCODE \\ kalibr_stolik.gcode\", line 1<br>     ; generated by Slic3r 1.1.7 on 2015-02-02 at 09:29:26<br>     ^<br>SyntaxError: invalid syntax<br><br>C: \\ Users \\ Alex \\ Anaconda&gt; python \"C: \\ GCODE \\ kalibr_stolik.gcode\"<br>   File \"C: \\ GCODE \\ kalibr_stolik.gcode\", line 3<br>     G21; set units to millimeters<br>                   ^<br>SyntaxError: invalid syntax<br><br>C: \\ Users \\ Alex \\ Anaconda&gt;<br>Something I was not lucky (<br>Thank U!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194219/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2105,
+   "author": "Buravchik",
+   "date": "2015-02-06T12:34:00Z",
+   "body": "And when deleting comments:<br><br>C:\\Users\\Alex\\Anaconda&gt;python \"C:\\GCODE\\kalibr_stolik.gcode\"<br>File \"C:\\GCODE\\kalibr_stolik.gcode\", line 5<br>M190 S110<br>^<br>SyntaxError: invalid syntax<br><br>Maybe I'm somewhere much mistaken (<br>Other then as it is used ......<br>Once again I apologize! :(",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194219/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2106,
+   "author": "Nicholas Seward",
+   "date": "2015-02-06T15:27:00Z",
+   "body": "Go to the folder containing your gcode and your python script.<br><br>Run...<pre><code>python \"simpson segmentize.py\"</code></pre>It will prompt you for the gcode file and the desired output filename.<br><br>Alternatively...<pre><code>python \"simpson segmentize.py\" input.gcode output.gcode</code></pre>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194219/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2107,
+   "author": "Buravchik",
+   "date": "2015-02-07T17:22:00Z",
+   "body": "Thank You So Much! Now I realized my mistake!<br>Script and path in quotation marks, and the name of the input and output file without the quotes. Thanks again!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194219/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 6,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505233758/http://forum.conceptforge.org/viewtopic.php?f=6&t=87&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=87"
+}

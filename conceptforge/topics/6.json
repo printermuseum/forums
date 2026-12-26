@@ -1,0 +1,35 @@
+{
+ "id": 6,
+ "board": 6,
+ "title": "Understanding GUS Accuracy",
+ "author": "brandonh",
+ "date": "2013-12-03T08:43:00Z",
+ "posts": [
+  {
+   "id": 12,
+   "author": "brandonh",
+   "date": "2013-12-03T08:43:43Z",
+   "body": "Nicholas did a post on the RR forums with error from an earlier design:<br><a href=\"http://forums.reprap.org/read.php?178,233674,253348#msg-253348\">http://forums.reprap.org/read.php?178,233674,253348#msg-253348</a><br><br>Looks like that one has been fixed. I was curious about positioning accuracy, though, and wanted to do a back-of-the-envelope calc to get a sense.<br><br>Assumptions/rough measurements:<br>50mm gear radius<br>6.25mm spool radius<br>~69 mm bolt separation<br>~70 mm dist from center of arm 608 to pulley center<br>-assume 16x micro stepping actually yields 16 position steps<br>-200 steps/rev motor<br><br>6.25mm * 2 * pi/rev / 3200 steps/rev = 0.0039 mm string positioning accuracy.<br><br>Accuracy at tip of the arm when arm bars are parallel: 0.0039 * (70mm / 34.5mm) = 0.0079 mm, a best-case.<br><br>That seems entirely good enough. What do you think?<br><br>Does this look correct?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 6,
+  "ids": [
+   23
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2013-12-09",
+  "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=6"
+}

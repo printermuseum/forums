@@ -1,0 +1,72 @@
+{
+ "id": 8,
+ "board": 6,
+ "title": "First fully-assembled arm",
+ "author": "owens-bill",
+ "date": "2013-12-04T03:15:00Z",
+ "posts": [
+  {
+   "id": 18,
+   "author": "owens-bill",
+   "date": "2013-12-04T03:15:31Z",
+   "body": "Pictures added to the Simpson set: <a href=\"http://www.flickr.com/photos/46411586@N03/sets/72157635840346545/\">http://www.flickr.com/photos/46411586@N03/sets/72157635840346545/</a><br><br>And a short video showing it moving back and forth: <a href=\"http://youtu.be/7YPpJEfWOws\">http://youtu.be/7YPpJEfWOws</a><br><br>It's strung according to Nicholas' diagram and my best guesses ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 37,
+   "author": "owens-bill",
+   "date": "2013-12-07T03:50:19Z",
+   "body": "The \"new\" arm with the squared-off opening printed fine on my OB1.4, but the \"new new\" arm with the arched opening looks cooler IMO, so I'm printing it again for the third pair. I have the slave arms all ready, so given a few spare moments this weekend I may actually get the printer moving again. . .",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 40,
+   "author": "brandonh",
+   "date": "2013-12-07T22:17:49Z",
+   "body": "Bill, what print settings did you use for the arm, mainly infill amount/style, perims, layer heights, and top/bottom layers? Looks great. Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 41,
+   "author": "owens-bill",
+   "date": "2013-12-07T22:37:27Z",
+   "body": "Let's see: 0.3 mm layers, 3 perimeters, 3 solid top and bottom, 20% rectilinear infill, concentric top and bottom, solid infill every 20 layers. The other settings are pretty much printer-specific of course, so they probably don't matter to you but the one thing I'll say is that you need a heated bed, even with PLA. I run at 70 degrees for the first layer and then drop to 65, with a wash of PVAc/white glue on the glass. Sticks like crazy while hot, pops right off after it cools. Based on our earlier experiences I don't think it is possible to print a good arm with blue tape on a cold bed, nor printing directly on a heater with kapton; the bed needs to be fairly stiff to resist the pull as the arm tries to bend.<br><br>Oh, one other thing - I twist the arms 45 degrees to make them fit better, then set the infill to zero degrees so it still runs diagonal.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 2,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2013-12-09",
+  "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=8"
+}

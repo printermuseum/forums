@@ -1,0 +1,581 @@
+{
+ "id": 165,
+ "board": 6,
+ "title": "GUS v2 Goal Setting/Discussion",
+ "author": "Nicholas Seward",
+ "date": "2014-08-21T21:49:00Z",
+ "posts": [
+  {
+   "id": 1918,
+   "author": "Nicholas Seward",
+   "date": "2014-08-21T21:49:00Z",
+   "body": "I have talked and hinted about this in many different threads all over the internet. I have to admit that I have a pretty well defined design waiting to emerge from my brain. I have gone through 100s of mental iterations and have converged on the plan I will line out below. All I need is time. However, time and time again, reader suggestions have drastically changed the direction of my designs so this is a very valuable.<br><br><strong>What is wrong with v1?</strong> (I will update this as you guys come up with more.)<ol><li>The prints require a large parent printer. (200x200 is nice)</li><li>The sliding of string on the bolts is not ideal.</li><li>The cantilevered bolts can bend over time.</li><li>The gears should probably be printed with their axis pointing in the z direction.</li><li>Calibration and leveling is a challenge.</li><li>Printed spools should be trued or machined from the start.</li><li>Stringing requires you to be a zen master.</li><li>The spring add some hysteresis.</li><li>Steppers can skip steps just from the string friction.</li><li>The basalt bed is awesome but it trips people up so the official design should use round glass.</li><li>Bowden only (I am not saying that bowdens aren't great but why not make it either or so I can bypass the whole debate.)</li><li>The hub doesn't have room for much experimentation.</li><li>Firmware</li><li>Requires lots of plastic.</li><li>All the joints are one sided.</li><li>No cool LEDs</li><li>No cooling fan.</li></ol><strong>Fixes</strong><ol><li>I will split the gear from the arm.</li><li>I will use 625vv V groove bearings.</li><li>Don't cantilever.</li><li>Now that the gears are separate just print them correctly.</li><li>FSRs will be located in the hub.</li><li>Buy machined spools.</li><li>The new arms have much more access for stringing. With the separate gears there is lots of finger room.</li><li>The XY printed gears should be pretty round and the string should be long enough that no spring should be needed.</li><li>The 625vv bearings will fix this.</li><li>I will use round glass that is held down with binder clips. (fancy)</li><li>The hub will be expanded to be about 100mm in diameter. I will print my own lazy susan and use acetal balls. This will give plenty of room for a stepper to sit on top.</li><li>The lazy susan hub will have a generic mount plat that will allow for any number of different hotends and coldends.</li><li>Do it. (It is mostly done except I am going to have a different shoulder offset vs hub offset.)</li><li>Too much plastic isn't really a problem. I will do what I can but rigidity is more important.</li><li>I will switch to double shear joints. This by itself will my the effector more rigid.</li><li>I am designing the bottom of the lazy susan to accept a LED ring.</li><li>I will duct an axial fan from the top.</li></ol><strong>Additional Goals Collected from Below</strong><ul><li>Provide paper templates for cutting the base pieces by hand.</li><li>Add a square base, square heater, and square glass option to make sourcing and cutting easier. (The Reuleaux triangle option will still use a circle heater but will use circle glass instead of the specially cut basalt.)</li></ul>I am sure I missed some things. Comment below and we can refine the new spec. Some day I will stop being lazy and mock up this design so we can talk and point instead of just talk.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1920,
+   "author": "Rasputin73",
+   "date": "2014-08-22T00:48:00Z",
+   "body": "Well that's a lot of good stuff to chew on!<ul><li>The Hub - I really like the idea of enlarging the hub. Being able to mount the feed motor direct is a good option. Providing room for axial fan cooling is great.</li><li>Lazy Susan -I'm a little concerned about the printed lazy susan idea. Even if you are using perfect balls, the tracks being printed may cause resistance, binding, and wobble at the hot end. We still haven't been able to print spools that are round enough, so that's really where my concern is coming from. Is the reason for printing it because bearings that big are expensive, to save weight, or just to make more parts printable?<br>I know aluminum lazy susans are available on sites like alibaba for fairly cheep in a large variety of sizes. Maybe designing around their specs would be an option?</li><li>Probe - Providing a standardized mounting position for the bed probe and adding it to the vitamins will make it part of the standard. I know the software might not be completely ready for it, but it will be eventually and having the hardware in place in advance will make life easier</li></ul>I'll keep adding as I think of stuff. :P",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1921,
+   "author": "Nicholas Seward",
+   "date": "2014-08-22T01:36:00Z",
+   "body": "The FSRs will let the hot end act as the probe.<br><br>I will think on using stock lazy susans. I will also test printed ones. Being that big with the averaging effect of multiple balls should make printed ones pretty good.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1923,
+   "author": "sane",
+   "date": "2014-08-25T02:34:00Z",
+   "body": "I held off on building a GUS Simpson on the basis it wasn't accurate enough to print itself (which AFAIK is kinda key to Reprap). Recently I've looked back, to find little progress on that front - so I've been looking at alternatives (like Morgan).<br><br>To me, goals should encompass:<ul><li>it should be dimensionally accurate enough to print itself, and anything else you want.</li><li>it should have a build volume bigger enough that it isn't a limitation (eg warping takes over)</li><li>it should be self-calibrating/setting up</li><li>it should be adaptable to different extruders, as well as multiple extruders</li></ul>to this I add a few personal tweaks and interest areas:<ul><li>it should be robust to inaccuracy in it's build, components, etc. This ties in with the above self calibration/setting up - stepping a motor 463 times is fine, but you do kind of need an independent measurement approach to know what that has meant in the real world and to close the loop. A big missing bit in most 3D printers I feel, and a way to make good with cheaper components.</li><li>should be possible to explore more cutting edge stuff, like dual extruders for supports, colour, and particularly for my interests, powder 3D printing. That tends to mean the ability to move the bed vertically.</li><li>should be sexy :mrgreen:</li></ul>Some thoughts -<br><br>In response to your plan, can I ask why you look to a 100mm hub? What drives the size? Why not 200 or 250mm in diameter? How do the errors go with diameter? The bigger the hub in this Mk2, the more options that will fit.<br><br>At the same time, the bigger the hub, the more weight to lift and more inertia. What other mods are needed to deal with this without those lines slipping?<br><br>Finally, when I look at a GUS Simpson printing, standing back, it seems to have a lot of motion of the arms for a relatively small change in the head position. One of the advantages of something like the Morgan design is the arms magnify the movements of the motors in spacial position - potentially giving it a very large build area and better energy efficiency(?) GUS Simpson is very much an \"outside in\" design, compared to the Morgan's \"inside out\" design. Is there in inverse of the GUS's kinematics?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1924,
+   "author": "Nicholas Seward",
+   "date": "2014-08-25T16:16:00Z",
+   "body": "<blockquote><cite>sane wrote:</cite>I held off on building a GUS Simpson on the basis it wasn't accurate enough to print itself (which AFAIK is kinda key to Reprap). Recently I've looked back, to find little progress on that front - so I've been looking at alternatives (like Morgan).</blockquote>Morgan is a very good machine and more importantly ready. GUS is still evolving.<br><br>I myself have been working on a 1-arm SCARA that builds upon the things that make the Morgan such a good printer.<br><br>GUS is aimed at solving different problems. GUS can be almost entirely printed, the bed is stationary, and there are no linear rails. I think this is key to scalability. I envision house printers that use this geometry. Most printers scale very poorly. Let's look at scaling costs<br><br>Cost=Constant*length^scale_factor<br><br>If you fit Cartesian printers to this formula and solve for scale_factor then you get a number between 2 and 3. When I look up what it would cost to scale a Simpson, the scale_factor is between 1 and 2. That is huge!!!. (To really drive my point home, do any heavy machines used in construction use much linear motion hardware? Not really. Most everything is built with simple pivots and wheel.)<blockquote><cite>sane wrote:</cite>To me, goals should encompass:<ul><li>it should be dimensionally accurate enough to print itself, and anything else you want.</li><li>it should have a build volume bigger enough that it isn't a limitation (eg warping takes over)</li><li>it should be self-calibrating/setting up</li><li>it should be adaptable to different extruders, as well as multiple extruders</li></ul>to this I add a few personal tweaks and interest areas:<ul><li>it should be robust to inaccuracy in it's build, components, etc. This ties in with the above self calibration/setting up - stepping a motor 463 times is fine, but you do kind of need an independent measurement approach to know what that has meant in the real world and to close the loop. A big missing bit in most 3D printers I feel, and a way to make good with cheaper components.</li><li>should be possible to explore more cutting edge stuff, like dual extruders for supports, colour, and particularly for my interests, powder 3D printing. That tends to mean the ability to move the bed vertically.</li><li>should be sexy :mrgreen:</li></ul></blockquote>Dimensional accuracy is on the top of my list. Items 2,3,4,5,6,8,9, and 15 all will work to improve this.<br><br>The size is already great. You can print 200mm + long parts.<br><br>I also agree that it needs to be more flexible and support any hot end/extruder that someone wants to use. See item 11 and 12.<br><br>Powder printing doesn't really play to GUS's strength. That really needs to be a printer that has a dedicated XY stage.<br><br>Closing the loop would be fantastic. Implementing it will be a bit of a challenge. I am working in that direction. However, all the other cheap printers do just fine without closing the loop so I am working at this from both direction. 1) Close the loop cheaply. 2) Make the open loop more accurate.<blockquote><cite>sane wrote:</cite>Some thoughts -<br><br>In response to your plan, can I ask why you look to a 100mm hub? What drives the size? Why not 200 or 250mm in diameter? How do the errors go with diameter? The bigger the hub in this Mk2, the more options that will fit.</blockquote>The main reason to keep the hub size down is to save plastic, make it lighter, make it easier to stay rigid, and make it more printable. 100mm would allow for a double extruder if someone wanted to do it. Bigger than that, you would probably want to switch to an inverted Simpson. (Have the bed move and keep the hot end static.)<br><br>The bigger the hub is compared to the shoulder the better behavior you get close to the shoulder pivots. However, it makes the math more demanding on the processor if the shoulder and hub offset aren't the same. I will look at expanding the shoulders but I think they will be too big if I match the offsets.<blockquote><cite>sane wrote:</cite>At the same time, the bigger the hub, the more weight to lift and more inertia. What other mods are needed to deal with this without those lines slipping?<br><br>Finally, when I look at a GUS Simpson printing, standing back, it seems to have a lot of motion of the arms for a relatively small change in the head position. One of the advantages of something like the Morgan design is the arms magnify the movements of the motors in spacial position - potentially giving it a very large build area and better energy efficiency(?) GUS Simpson is very much an \"outside in\" design, compared to the Morgan's \"inside out\" design. Is there in inverse of the GUS's kinematics?</blockquote>Remember, the arms are very light. Visually it looks like a lot is moving around but the arms are mostly empty space. Additionally, experimentally we can generate high (&gt;&gt;standard printing speeds) speeds with relatively small steppers. Theoretically, speed and resolution is better distributed across the build volume than on the Morgan.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1926,
+   "author": "Rasputin73",
+   "date": "2014-08-25T20:00:00Z",
+   "body": "My thoughts on your suggestions...<blockquote><cite>sane wrote:</cite><ul><li>it should be dimensionally accurate enough to print itself, and anything else you want.</li><li>it should have a build volume bigger enough that it isn't a limitation (eg warping takes over)</li><li>it should be self-calibrating/setting up</li><li>it should be adaptable to different extruders, as well as multiple extruders</li></ul></blockquote>All of these are important in the long term, but dimensional accuracy and calibration are both mostly software/firmware issues and are inter-related. Granted, having hardware integrated to support the calibration is the first step. Nicholas is planning on using FSR's for this purpose in GUS V2. I'd also note that RepRaps in general aren't all \"self-calibrating\", mostly because of the diversity of hardware, software, and firmware used. I'll agree that they should be by default though. That's a major difference between hobbyist level commercial printers and the RepRap offerings and an area that RepRaps need to catch up on.<br><br>The build area doesn't seem to be an issue to me. Nicholas addressed this well, but the ratio of size of machine to build area on the GUS is really exceptional compared to almost any Cartesian printer and it scales well. You specifically referred to warping though, and this might be a sticking point. Two common ways to mitigate warping on large parts are 1)heated platform, and 2) heated enclosure. Many commercial printers use a heated enclosure, but hardly any RepRaps do. We've already got the platform in GUS, but an enclosure isn't reasonable with this geometry. I suppose you could put a box over the whole thing, but I wouldn't want to. I'm just an interested lurker and don't have much direct experience with this, but that's most of what I've read about the issue.<br><br>Different/multiple extruders will be simplified by the larger hub proposed in V2, but the software is really the key for multiples. Having multiple nozzles with GUS means they have to be offset from center. With the hub rotation, that would be another major factor for software to handle. Feeding multiple filaments to a single nozzle is another solution that has been tried by many, but it has its own issues with retraction, purging, etc...<blockquote><cite>sane wrote:</cite><ul><li>it should be robust to inaccuracy in it's build, components, etc. This ties in with the above self calibration/setting up - stepping a motor 463 times is fine, but you do kind of need an independent measurement approach to know what that has meant in the real world and to close the loop. A big missing bit in most 3D printers I feel, and a way to make good with cheaper components.</li></ul></blockquote>Closed loop would be great, and it would in many ways reduce the calibration needs. Homing positions, calibration, and end stops are all ways to mitigate the lack of a true 'closed loop' system. I think there are a few reasons most printers aren't closed loop... 1)parts cost increases 2)the sensors needed must be calibrated also 3)software or firmware complexity increases dramatically.<br><br>The only reasonable solutions I've seen are using servos rather then steppers (or at least an add on encoder) to close the loop on the drive mechanism only, or computer vision techniques to verify the actual position of the print head. One stepper w/ encoder and driver solution I've found from LoboCNC is <a href=\"http://forums.reprap.org/read.php?1,263680,page=1\">here</a>. It integrates the motor driver and encoder for mounting directly to the stepper. It's worth looking into, but it will add cost and vitamins. I doubt the computer vision option could be implemented on the current controllers, and it is hardly a robust or standardized solution yet. If anyone has a cheap, accurate and reliable way to close the loop, that would be a huge improvement for the whole 3D printing industry. If it can be solved in GUS, it would give GUS a major advantage in the RepRap field.<blockquote><cite>sane wrote:</cite><li>should be possible to explore more cutting edge stuff, like dual extruders for supports, color, and particularly for my interests, powder 3D printing. That tends to mean the ability to move the bed vertically.</li></blockquote>All fun goals, but V2 is mostly an iterative improvement over GUS V1. For the most part it needs refinements and incremental improvements as the focus. Some of those improvements will probably provide capacity for later feature expansion like multiple filaments, but probably not by default in V2. If we get lost in adding 'bonus' features right now then I suspect 'mission creep' will limit progress. My understanding of the goal is that V2 is following the 'Tick Tock' design model that Intel uses. Alternating between major process changes and then refinement. Nicholas can correct me if I'm wrong about that. :D<br><br>Once the dimensions of the V2 hub are done and finalized, we can all look into designing multiple extruders and color heads for it. Within the RepRap community, lots of work has gone into two and three color systems, color mixing, filament splicing, etc... There hasn't been a real stand out 'winning' design yet, but a solid and reliable 'true color' system would also give GUS a major head start on other designs. I just don't think it can happen in the current GUS hub due to space limitations, and we don't have the final spec for V2 yet.<blockquote><cite>sane wrote:</cite><li>should be sexy :mrgreen:</li></blockquote>Well, that's all up to personal preference I guess! I think GUS is already the sexiest little printer I've seen. The way it moves really inspires me. The unique and elegant aesthetics get my creative juices flowing! :lol:<blockquote><cite>sane wrote:</cite>In response to your plan, can I ask why you look to a 100mm hub? What drives the size? Why not 200 or 250mm in diameter? How do the errors go with diameter? The bigger the hub in this Mk2, the more options that will fit.</blockquote>Going to 100mm (give or take) will give room for direct mounting of the filament drive rather than a bowden tube (if it's desired), possible fan cooling down the central shaft, a larger variety of hot ends, and possibly multiple extruders eventually. It just gives more real-estate at the 'business end' for options. The trade off is that a much wider hub would mean less build volume and more weight, so there is a real limit to how big it should be.<br><br>So in a nutshell...<ul><li>iterate, refine, improve.</li><li>Include only new features that fix problems with the current GUS,</li><li>OR features that prepare the design for future improvements.</li><li>Identify priorities within those guidelines.</li></ul>That's my (super long) 2cents. I hope everyone feels free to correct any mistaken or ignorant thoughts I've presented.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1927,
+   "author": "Rasputin73",
+   "date": "2014-08-25T20:15:00Z",
+   "body": "Quick followup on closed loops systems. Here's a recent one referenced on Hackaday called ServoStock that's interesting. It's physically a Kossel delta derivative, but the magic is in the custom controller and encoders. Probably too much divergence from standard electronics for use in GUS, but interesting ideas. See <a href=\"http://hackaday.com/2014/05/26/servo-stock-the-future-of-3d-printers/\">here</a> and <a href=\"http://hackaday.io/project/962\">here</a>.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1928,
+   "author": "Nicholas Seward",
+   "date": "2014-08-25T22:09:00Z",
+   "body": "@Rasputin73: I just have one happy correction. As the hub size initially increases, the build volume grows. That is one reason I am very willing to increase the size of the hub.<br><br>I also had a chance to try to source lazy susans in this size range. I was unsatisfied with everything that I found. I will print some tests and see how it feels to my hands.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1929,
+   "author": "sane",
+   "date": "2014-08-26T02:48:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite><blockquote><cite>sane wrote:</cite>I held off on building a GUS Simpson on the basis it wasn't accurate enough to print itself (which AFAIK is kinda key to Reprap). Recently I've looked back, to find little progress on that front - so I've been looking at alternatives (like Morgan).</blockquote>GUS is aimed at solving different problems. GUS can be almost entirely printed, the bed is stationary, and there are no linear rails. I think this is key to scalability. I envision house printers that use this geometry. ...(To really drive my point home, do any heavy machines used in construction use much linear motion hardware? Not really. Most everything is built with simple pivots and wheel.)</blockquote>Yep, and one of the reasons for my last paragraph:<blockquote><cite>sane wrote:</cite>Finally, when I look at a GUS Simpson printing, standing back, it seems to have a lot of motion of the arms for a relatively small change in the head position. One of the advantages of something like the Morgan design is the arms magnify the movements of the motors in spacial position - potentially giving it a very large build area and better energy efficiency(?) GUS Simpson is very much an \"outside in\" design, compared to the Morgan's \"inside out\" design. Is there in inverse of the GUS's kinematics?</blockquote>As it stands, for GUS, the machine always has top be bigger than the build area (\"outside in\"), whereas when you look at Morgan the potential build area is bigger than the machine (at least the XY part). To me the way to get efficient scalability is that kind of kinematic arrangement. What would you think the cost scaling factor of Morgan would be? For that matter, what would a 3D Morgan look like ... maybe three GUS arms meshed with a pantagraph and building from the top?<br><br>I confess I can't work it out myself, but it <em>feels</em> like there's something in that space.<blockquote><cite>sane wrote:</cite>The size is already great. You can print 200mm + long parts.</blockquote>Height is more constrained and area is non-square, meaning I'd feel happier with a bit bigger maximum dimension to encompass a cubic 200mm build volume.<blockquote><cite>Nicholas Seward wrote:</cite>Closing the loop would be fantastic. Implementing it will be a bit of a challenge. I am working in that direction. However, all the other cheap printers do just fine without closing the loop so I am working at this from both direction. 1) Close the loop cheaply. 2) Make the open loop more accurate.</blockquote>I think there is a cross over in the approaches between more expensive manufacture to increase accuracy and close loop to mean you can deal with inaccuracy. I just wonder where it is.<blockquote><cite>Nicholas Seward wrote:</cite>Bigger than that, you would probably want to switch to an inverted Simpson. (Have the bed move and keep the hot end static.)</blockquote>I did consider that, but the bed wafting around suggests issues with the printed object toppling over as speed increases.<blockquote><cite>Nicholas Seward wrote:</cite>Remember, the arms are very light. Visually it looks like a lot is moving around but the arms are mostly empty space. Additionally, experimentally we can generate high (&gt;&gt;standard printing speeds) speeds with relatively small steppers. Theoretically, speed and resolution is better distributed across the build volume than on the Morgan.</blockquote>Are they? I can see the resolution and speed being inversely related with radius in the Morgan, but with the GUS there are three arms to shift to arrive at any point (3D error, rather than 2D) and the outside in kinematics suggest the arms always have to move faster than the head (eg they end up being a limit).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1930,
+   "author": "Rasputin73",
+   "date": "2014-08-26T03:08:00Z",
+   "body": "Oh good!<blockquote><cite>Nicholas Seward wrote:</cite>@Rasputin73: I just have one happy correction. As the hub size initially increases, the build volume grows. That is one reason I am very willing to increase the size of the hub.</blockquote>Thrilled to be wrong on that one. Thanks for clarifying.<blockquote><cite>Nicholas Seward wrote:</cite>I also had a chance to try to source lazy susans in this size range. I was unsatisfied with everything that I found. I will print some tests and see how it feels to my hands.</blockquote>I'm generally unhappy with the pressed steel lazy susans you get at a hardware store. Their tolerances are really low. I'm more hopeful about the machined aluminum ones coming out of china like this one <a href=\"http://www.alibaba.com/product-detail/UTOT-Aluminium-Lazy-Susan-Bearings-Aluminium_1954722657.html\">here</a>. Just picked a link for an example image. Lots of sizes available, and the price is decent. Maybe thats what you tried, not sure.<br>Once you start getting to really high precision ones they tend to refer to them as 'Slew Bearings\" or \"Ring Bearings\", but at that point they get crazy expensive.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2010,
+   "author": "timrwilliams",
+   "date": "2014-10-03T16:39:25Z",
+   "body": "@Feign - Thanks<br><br>I did hope the 'bitbeam' hole spacing / arm width design and scaling would match Nema 17 stepper tapped holes, so making easy interchange. But I had to add some spacers on the M4 rods so that the V grooved bearings ran free. That meant some file work!<br>In fact there is some scope for width variation as the third bearing is a static guide and could be replaced with an alternative narrower part. I am still keen to use readily available or printed parts and not any 'special' items.<br><br>I havn't done any serious testing yet.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-10-25",
+    "archive": "https://web.archive.org/web/20141025032152/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2023,
+   "author": "brandonh",
+   "date": "2014-10-15T05:21:29Z",
+   "body": "I have to say that I'm a big fan of the new 3-piece arm design Nicholas showed earlier in this thread. It solves all the real issues of the original Simpson, including string access, large parts, and imperfect teeth. I can see printing that on my main printer, a Kossel Air.<br><br>A few questions for Nicholas or anyone else here:<br>- Large central bearings: I know this would be good, as there are significant forces on the current design. Has anyone ordered those 120mm slewing bearings? I'm curious if the slop is reasonable for use here.<br>- Mods to actually print beyond Nicholas' render: aside from adding finger holes, nut holes, a limit switch attachment point, a guitar tuner attachment point, and a spring attachment point, what would be needed to make this usable? I could see reusing the current shoulders and making the current hub attachments more symmetric to handle the double-supported bearings.<br><br>If I were to go ahead with this, I'd probably try out a solid 16mm rod with a clamp-style attachment to eliminate the weak hub issue.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-10-25",
+    "archive": "https://web.archive.org/web/20141025032152/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2024,
+   "author": "brandonh",
+   "date": "2014-10-15T06:37:00Z",
+   "body": "No idea how much time I'll have to further develop Nicholas' design in Inventor, but this slow-boat shipment should provide one option to try for getting a stronger hub:<br><br><a href=\"http://www.ebay.com/itm/Tarot-16MM-3K-Matte-Carbon-Fiber-Tube-Pipe-Twill-Weave-16-14-275mmgi-/281369911126?pt=LH_DefaultDomain_0&amp;hash=item4182f41f56\">http://www.ebay.com/itm/Tarot-16MM-3K-M ... 4182f41f56</a><br><br>Hopefully it'll be a hair under 16mm to fit easily on the Simpsons bearings. I know it's not 100% in the Simpson spirit of printability but it would be nice to not have to think about the hub.<br><br>I'm thinking a symmetric two-piece clamp bottom that clamps both a J-head and the 16mm tube should work, with the Kossel flange below to mount accessories. Could also make the clamp have a small space for an m4 hex nut to connect the bowden tube.<br><br>On top, can use a plastic two-piece printed shaft collar plus a plug to route the bowden in. A shaft insert to bridge the 14mm tube OD to the 4mm bowden OD over its length might be worthwhile, along with a top screw mount for the bowden, so that I can take off the bowden without touching the hotend and losing calibration. Will have to give that a little bit of thought.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-10-25",
+    "archive": "https://web.archive.org/web/20141025032152/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2074,
+   "author": "ajiau",
+   "date": "2014-12-18T06:46:40Z",
+   "body": ".. To get this thread back on track...<br><br>Nicholas, do you have a timeline on the v2 GUS? I'm probably still 1 month off going all in on my GUS build, and if there's a slight chance of a v2 by then, I'd be inclined to hold off a bit.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2014-12-24",
+    "archive": "https://web.archive.org/web/20141224174545/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2517,
+   "author": "ekaggrat",
+   "date": "2015-11-24T05:55:00Z",
+   "body": "super cool.<br><br>Fyi just use blue tape on wood/acrylic as it always fails on metal as the base tends to cool down faster(heatsink)<br><br>have you tried a cube print and measured the dimensions?<br><br>just holding back on printing GUS .!! :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2518,
+   "author": "Jfriesen",
+   "date": "2015-11-24T06:05:00Z",
+   "body": "Nope, I'll get a cube print going tomorrow and report back with measurements. I think it should come out pretty tight, I've done lots of tip displacement measures and they are generally with 0.1mm accuracy. I'm going to re-calibrate more carefully tomorrow.<br><br>Thanks for the tip. That makes sense, I just had success with blue tape on other non-metal printers. I'll get the heated bed working soon, it's all wired up I'm just worried about blowing my cheapo power supply and having to wait for a new one to ship.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2519,
+   "author": "ekaggrat",
+   "date": "2015-11-24T06:24:00Z",
+   "body": "could you share your preliminary files?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2520,
+   "author": "Jfriesen",
+   "date": "2015-11-24T06:58:00Z",
+   "body": "Yeah, here's a link to Google drive:<br><br><a href=\"https://drive.google.com/folder/d/0B7FikrtHhxrIUFVodGF4cW1RQVk/edit\">https://drive.google.com/folder/d/0B7Fi ... 1RQVk/edit</a><br><br>The solidworks is a bit sloppy. STLs folder should have all the recents. I'm planning to clean it all up before I move it to github but if you're willing to sort through a bit it's all there.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2521,
+   "author": "ekaggrat",
+   "date": "2015-11-24T07:43:00Z",
+   "body": "cool thanks, i want to build one arm to play with it and then change a bit of aesthetics before i go ful fledged :D :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2522,
+   "author": "timrwilliams",
+   "date": "2015-11-24T09:27:00Z",
+   "body": "Looks like a pretty big victory to me.! Congratulations.<br>Tho' a pretty strange looking squirrel, (see early threads)<br>Have you managed to dispense with Gcode preprocessing?<br>Good to see GUS interest is continuing.<br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2523,
+   "author": "ekaggrat",
+   "date": "2015-11-24T10:51:00Z",
+   "body": "is it possible to save as solidworks 2013/2012?<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2524,
+   "author": "Jfriesen",
+   "date": "2015-11-24T14:07:00Z",
+   "body": "Thanks, yeah no g-code preprocessing anymore. Not telling a machine how it works in its own firmware is too scary for me haha.<br><br>Unfortunately no.... solidworks is greedy like that. I'll export as a .step or .iges and throw it in a folder today.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2525,
+   "author": "Jfriesen",
+   "date": "2015-11-25T19:36:00Z",
+   "body": "Ok I created a folder with the assembly saved in a new format, should be there in the drive folder.<br><br>I implemented a z-grid bed leveling algorithm in smoothie yesterday (took me awhile to figure out the right g-code and config settings). It seems to work well and I printed a 5cm calibration cube to check my accuracy. The results were something like 4.93 x 5.01 x 4.97 or something, video here if you want details:<br><br><a href=\"https://youtu.be/NkJooB_TeNY\">https://youtu.be/NkJooB_TeNY</a><br><br>I'm working to clean up the bed leveling routine so it's nice and easy to execute. It saves to a config file so it isn't required to run each time before printing. Even after re-homing etc. the bed-leveling seems to remain accurate so homing probably isn't necessary for every print. The only calibration that is still required before printing is the z-offset (usually 1 mm or so) but I'm working to also save this to the config to remove that requirement.<br><br>I'll ppost a bed-leveling vid soon.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2535,
+   "author": "ekaggrat",
+   "date": "2015-11-25T23:42:00Z",
+   "body": "wow congratulations .<br><br>That is good as a calibration cube on a delta style printer. On my 3dr even after a lot of adjustment a calibaration cube of 20mm measured 20.1x19.9 mm . I only use manual calibration. u could look into to least sq calibaration technique the reprap firmware branch of dc42 uses..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=80",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506000036/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=80",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2536,
+   "author": "ekaggrat",
+   "date": "2015-11-26T02:39:00Z",
+   "body": "one question. how did you insert the bearings? you press fitted them or heated the parts?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2537,
+   "author": "Jfriesen",
+   "date": "2015-11-26T02:53:00Z",
+   "body": "I found it was better to heat the plastic with our hot-air soldering rework tool at around 175 C for 5-10 seconds and press the bearings in.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2538,
+   "author": "ekaggrat",
+   "date": "2015-11-27T07:25:00Z",
+   "body": "i have put a list of fasteners and bearings .<br><br><a href=\"https://docs.google.com/spreadsheets/d/19ori8mw0qdDmHzKsG689NuLse4ZAO0PXJftgUgOcess/edit?usp=sharing\">https://docs.google.com/spreadsheets/d/ ... sp=sharing</a><br><br>Is it corrrect to what you have used?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2539,
+   "author": "Jfriesen",
+   "date": "2015-11-27T19:59:00Z",
+   "body": "This is awesome! One correction I'd make is if you use 3 M8x50 bolts for connecting the Slave Arms to the Hub you get a closer fit and the lack of bolt poking out the end of the nut makes the build envelope a bit larger (looks cleaner too). Also you're going to need maybe a 100 pack of M3 washers to use as spacers between the 623vv pulleys. I used standard m3 washers though in hind sight it may have been better to use a washer with a slightly smaller outer radius (they can touch the outer race of the 623vv bearing just barely). I'm at home for thanksgiving so I can't give you any good measurements on maximum washer size till Tuesday.<br><br>Though not critical, I also used quite a few plastite screws in place of M3's. The sharp coarse threading grips the 3d printed parts much nicer, and you're much less likely to strip out after repeated assembling/disassembling.<br><br>For the central hub I also used some 8mm OD 7mm ID stainless steel tubing. I didn't like having a 3d printed axis at the center of my printer and this fits the bowden tube for the extruder and makes it so you don't have an additional bearing type since you can use more 608's. This pushes the 608 bearing count to 20 I believe (6x3 for the arms + 4 for the central axis). I bought the tubing from mcmaster here:<br><a href=\"http://www.mcmaster.com/#catalog/121/152/=zzuqn9\">http://www.mcmaster.com/#catalog/121/152/=zzuqn9</a><br>But I had to spend some time cutting a short piece popping it in my drill press and sanding it down until it fit through my 608 bearings, since it was a bit oversized.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2544,
+   "author": "ChrisK",
+   "date": "2015-12-02T09:35:00Z",
+   "body": "I heated the parts with nothing more sophisticated than a hair dryer to help get the bearings in. Even with just that you can overheat the part so go easy.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2552,
+   "author": "Viproz",
+   "date": "2015-12-06T13:28:00Z",
+   "body": "It's awesome to see some good progress made on this beautiful printer !<br><br>I tried to open your solidworks files but there are some file references messed up, some point to your D drive or to wrong names<br>Also I would really love to see how you implemented GUS geometry into the SmoothieWare :)<br><br>Have a nice day",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2553,
+   "author": "Jfriesen",
+   "date": "2015-12-06T16:30:00Z",
+   "body": "Yeah, I am in the midst of a redesign to make stringing the actuators up easier. The CAD definitely isn't camera ready. I am waiting to get it stable before I invest time in packaging it up for external use.<br><br>Here is a github repository for my smoothie branch:<br><br><a href=\"https://github.com/Jfriesen222/Smoothieware\">https://github.com/Jfriesen222/Smoothieware</a><br><br>Check out the GUS files in the arm solutions folder and also I included my bed leveling g code in a folder at the root of the repository. I also have all my config options saved in config.default<br><br>Best, Jeff.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2557,
+   "author": "ekaggrat",
+   "date": "2015-12-07T01:56:00Z",
+   "body": "i think the solidworks individual files are fine. I downloaded and printed a arm set. the stls right now are messed up.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2560,
+   "author": "Jfriesen",
+   "date": "2015-12-07T07:55:00Z",
+   "body": "I think when Ekaggrat grabbed the files they were good, but I probably messed them up in my fiddling lately. Been busy and organization has slipped a bit. Perhaps he can share the snapshot he grabbed? I might be able to snag a previous version from drive, I think they have some kind of shoddy versioning in place. If only github worked better with solidworks files.<br><br>My experimental arm is assembled sitting on my desk now and working well with the caveat that one small change in geometry yielded a non-linearity which I am going to fix (Didn't realize I need to put the arm pivot point in line with the pulley axes), so once it is working just the way I want it to I'll take a pass to clean out all the missing references etc. You can string this new arm up in about 3 minutes and it has 1.6 times the mechanical advantage of the previous arm. The cables also are routed much more cleanly onto the spool, video of my messy prototype here (waiting on a shipment of new filament so all my prints are from scraps):<br><br><a href=\"https://youtu.be/up8kTLOdSV4\">https://youtu.be/up8kTLOdSV4</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2564,
+   "author": "ekaggrat",
+   "date": "2015-12-07T16:00:00Z",
+   "body": "I built a arm set if the previous version and did the stringing which was a PITA. I like the simplicity of the new version but still prefer the strings hidden inside. I think we need one more iteration to make it better.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=90",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015829/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2565,
+   "author": "Jfriesen",
+   "date": "2015-12-07T17:21:00Z",
+   "body": "I agree string on the inside is cleaner aesthetically. This thing is kinda cool in a showing how it works way but ultimately it feels a bit too much like the mechanical guts are exposed. I considered perhaps a small cover piece or something of the like but I haven't thought of one that would be simple/low profile enough.<br><br>Functionally I think this arm is a bit stiffer and smoother (probably helps the gears were printed with z-aligned axis). I don't want to build the arm with more than two pieces as I worry it might be tedious/misaligned. A careful design could probably find a way for the mating screws to pull the thing into good alignment. I think you'd have to print 1/2 of the gear as a seperate piece then build the thing like a sandwhich.<br><br>I'm going to finish this iteration and see what I learn. I know in the internal string iteration we could make inserting all the pulleys a lot easier without much redesign. Just make a larger hole on the nut side of the pulley axes so you could pop all the pulleys/washers onto the bolt then screw in a cork-like piece at the end that would provide support for the end of the bolt and seal up the hole. That would already make building the actuators a fair bit easier.<br><br>The other problem with the previous one is strings tend to overlap on the drive pulley leading to uncertainty in how much string you're letting in/taking out because it changes the effective diameter of the pulley. I also had a string break during a print and I'm fairly certain overlapping strings on the drive pulley was the culprit. There was a characteristic popping noise inside the actuators that broke which suggests this.<br><br>This new iteration addressed that. The key was having ample distance between the guide pulley that feeds onto/off of the drive pulley and the drive pulley itself. This allows the string to produce that clean helical spooling without requiring the string to stray to far from the pulley. Again, with a small modification to the previous internal design we could probably incorporate this. I think about 2-3cm is the minimum length where things start overlapping.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=100",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194230/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2569,
+   "author": "ekaggrat",
+   "date": "2015-12-08T01:44:00Z",
+   "body": "yes i agree that to make a the stringing easier modifications need to be done but those would be only minor like making hole for accessibility and making the gap between the pulleys and the arms on the back side a little bigger. One thing i noticed was that the motor pulley was not centered to the pulleys , this makes the string returning on the lower side wrap on itself a bit i think .<br><br>So what modification you think needs to be made to the pulley as i think that is more important . ( any napkin sketches would do) .. I will have to stop the build for now then.. anyways i was waiting on the filament and the smoothieboard ( clone ) . :( :(<br><br>I think iteration 2 is better in the regard that it can be printed on the side . One thing that can be done is that if the bearing axle is shifted to the side like the original then the arm can be printed in one piece , simplifying it more.",
+   "attachments": [
+    {
+     "name": "IMG_20151208_081800.jpg",
+     "size": null,
+     "listed_size": "797.54 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=476",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "IMG_20151208_081745.jpg",
+     "size": null,
+     "listed_size": "695.12 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=475",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "IMG_20151208_081716.jpg",
+     "size": null,
+     "listed_size": "829.76 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=474",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=100",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194230/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2570,
+   "author": "Jfriesen",
+   "date": "2015-12-08T02:16:00Z",
+   "body": "Looks nice! Love the teal. I'm making my next ones out of opaque white t-glase (if it ever ships :/). Should look nice and shiny. I think it works as is, only one of my three actuators was making that sound before one broke and it was making it from the beginning. My guess is that one just was strung poorly, but part of the problem is it's very difficult to see how the cable is spooling since it's tucked down in there.<br><br>I'm almost done with my arm revision I think. This arm gets a few centimeters more throw (31-32 cm compared to 29ish) has cleaner cable routing, can be strung in just a few minutes and has a much larger mechanical advantage which means better resolution. Also When fully extended at 32cm it is much further from the undesirable singularity so it remains much stiffer even when fully extended. The layout of the cables also produces a much stiffer actuator because they cover a larger width.<br><br>I actually already had that thought this morning on condensing into a single part, but I don't like offsetting to the side as it introduces unbalanced forces. I opted for some breakaway support material. I'll report back tomorrow with a vid of how to string it up and showing it working.",
+   "attachments": [
+    {
+     "name": "2015-12-07.png",
+     "size": null,
+     "listed_size": "285.31 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=478",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "20151207_175909.jpg",
+     "size": null,
+     "listed_size": "536.21 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=477",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=100",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194230/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2572,
+   "author": "ekaggrat",
+   "date": "2015-12-08T05:33:00Z",
+   "body": "looking cool.<br>i see you have upgraded to solidworks 2016 :( i will have to upgrade to look at the files. I will continue with this version . and finish it in some weeks( i am not as fast as you ) M.. meanwhile i will wait for your new iteration to be complete.<br><br>One more upgrade that is required is to change the 608 bearings to 605 or 625 . that way things can be slimmed down. whats your opinion on that?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=100",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194230/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2577,
+   "author": "Jfriesen",
+   "date": "2015-12-08T17:11:00Z",
+   "body": "If by slimmed down you mean mass wise, then I agree wholeheartedly. All the m8 bolts and bearings start to add up quick. However profile wise, I think we need to keep a lot of the width for rigidity sake. I worry going below 25 mm might start lowering the stiffness significantly.<br><br>Spent a lot of time yesterday and have almost completed a new clean assembly. I'm going to modify my github repository to include all CAD in various formats there so I can do better version control if I make any future changes (the bearing thing should be quick and easy). Perhaps you could add a folder/branch whatever with your version of the CAD for those who prefer internal stringing.<br><br>Sorry about the 2016 thing they upgraded our campus computers. :roll:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165&start=100",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194230/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d&start=100",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 66,
+  "ids": [
+   2244
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506020314/http://forum.conceptforge.org/viewtopic.php?f=6&t=165&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=165"
+}

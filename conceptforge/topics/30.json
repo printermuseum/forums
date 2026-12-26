@@ -1,0 +1,691 @@
+{
+ "id": 30,
+ "board": 7,
+ "title": "Suggested Design Changes",
+ "author": "Cozmicray",
+ "date": "2013-12-19T15:10:00Z",
+ "posts": [
+  {
+   "id": 157,
+   "author": "Cozmicray",
+   "date": "2013-12-19T15:10:00Z",
+   "body": "X-Y ubis mount arm<br><br>Flip bolt and hex indent to bring bolt head to front<br>for ease to tighten / lossen bolts<br><br>Split hotend side of arm vertically to allow bolts to squeeze hotend and<br>threads clamping hub screw.<br><br>:)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 158,
+   "author": "Nicholas Seward",
+   "date": "2013-12-19T21:52:00Z",
+   "body": "Good idea on flipping the traps. I am not sure about the split. Are you having trouble with the fit? The screws should not really need a nut and will thread on the side of the ubis PEEK insulator.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 170,
+   "author": "Cozmicray",
+   "date": "2013-12-21T19:05:00Z",
+   "body": "Wider Z axis pulley<br>or<br>smaller distance between inner shoulders of Z-axis bracket<br><br>Prevent line from slipping into slot and riding on bolt<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 171,
+   "author": "Nicholas Seward",
+   "date": "2013-12-21T23:04:00Z",
+   "body": "Can you take a picture. I don't follow.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 188,
+   "author": "Cozmicray",
+   "date": "2013-12-22T02:19:00Z",
+   "body": "Reduce gap pulley to pulley holder<br>Wider pulley that goes over bearing?<br><br><img src=\"files/74adac768ba2/Z-Pulley_gap_s.jpg\" alt=\"Z-Pulley gap\" loading=\"lazy\"><br><br>:?:",
+   "attachments": [
+    {
+     "name": "Z-Pulley_gap_s.jpg",
+     "size": 74491,
+     "listed_size": "74.49 KiB",
+     "file": "files/74adac768ba2/Z-Pulley_gap_s.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Z-Pulley gap",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 189,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T02:23:00Z",
+   "body": "I am glad you included a picture. I was thinking about something else all together. I can work something out. That does get annoying to fix all the time.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 212,
+   "author": "Cozmicray",
+   "date": "2013-12-22T18:47:00Z",
+   "body": "Suggested<br>WALLY --No arc -- Z-Axis<br><br>Design of different Z axis that eliminates arc pure Z movement<br>it can be driven by pulley system or lead screw<br>C channels could be slipped in slots in backboard for tracks<br>uses 608 bearings that would be used in standard arms<br><br><img src=\"files/5ccb9f3dcb60/WALLY_Z_j.jpeg\" alt=\"Suggested Wally no arc Z-bed\" loading=\"lazy\"><br><br>Seems much simpler than standard Wally lift<br>and maybe only<br>4 printed parts<br>8 bearings 4 eccentric spacers<br>fasteners<br><br>may not be RepRap kosher?<br><br>:D",
+   "attachments": [
+    {
+     "name": "WALLY_Z_j.jpeg",
+     "size": 132145,
+     "listed_size": "129.16 KiB",
+     "file": "files/5ccb9f3dcb60/WALLY_Z_j.jpeg",
+     "link": null,
+     "address": null,
+     "caption": "Suggested Wally no arc Z-bed",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 215,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T19:23:00Z",
+   "body": "I like it. There is no reason you cant have the bearings roll right on the backboard. You will have to experiment. I am stuck with the arc for 20 beta units.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 216,
+   "author": "see3d",
+   "date": "2013-12-22T20:22:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Design of different Z axis that eliminates arc...<br>C channels could be slipped in slots in backboard for tracks<br>uses 608 bearings that would be used in standard arms<br>:D</blockquote>This has merit. Aluminum C channels might be good enough for a slow Z axis. I would not want to see it run directly on the wood without a harder and more uniform surface. Steel \"Keyway\" square stock is cheap, straight, and strong. I would want to see a tie bar at the top of the backboard to keep it rigid.<br><br>Actually, since gravity load is cantilevered, only one bearing at top back and one at bottom front are needed on each side. No eccentric needed. However, it needs to be stabilized in sideways direction. One bearing on the left side top, and one on the right side bottom would capture it in all 3 axis, if the string was biased to the right side, so the load was cantilevered to the side also.<br><br>It really only needs 3 bearings front to back to define a plane, but might be better with all 4, just in case of twist from parts.<br><br><img src=\"files/19703e8c4fee/WALLY_Z2_j.png\" alt=\"6 bearings\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "WALLY_Z2_j.png",
+     "size": 19005,
+     "listed_size": "18.56 KiB",
+     "file": "files/19703e8c4fee/WALLY_Z2_j.png",
+     "link": null,
+     "address": null,
+     "caption": "6 bearings",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 217,
+   "author": "Cozmicray",
+   "date": "2013-12-22T23:32:00Z",
+   "body": "<blockquote>This has merit. Aluminum C channels might be good enough for a slow Z axis. I would not want to see it run directly on the wood without a harder and more uniform surface. Steel \"Keyway\" square stock is cheap, straight, and strong. I would want to see a tie bar at the top of the backboard to keep it rigid.</blockquote>This z axis runs at a mm per fortnight or mm/sec<br>We don't have a roller coaster here, a CNC machine with 1000 ftlbs or a turbine shaft<br>and we don't have tons on table we got grams!<br>If the 608 sat there for a year --- it may put a .001 dent in wood/aluminum<br><br>If you can't get a nice straight 10\" aluminum C channel time to check out!<br>Actually birch ply pretty straight, but may sqoosh if bearing sat there for a while<br><br>I'll look for some carbide square rail stock and lap it on reference granite (hee - Hee)<br>but that may hurt the 608 race?<br><br>Aluminum Makerslides capable of some real precision and speed<br><br>Agree tie bars top and bottom forgot to draw top one<br><br>:roll:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+    "via": "page"
+   }
+  },
+  {
+   "id": 219,
+   "author": "Cozmicray",
+   "date": "2013-12-23T17:37:00Z",
+   "body": "Taking See3d's changes and incorporating<br>into Revision A<br><br>Printed parts Orange, Metal/lexan track Red  , Backboard White<br><br><img src=\"files/d141e04fc4e7/WALLY_Z_3_sj.jpg\" alt=\"Wally no arc Z-Axis  RevA\" loading=\"lazy\"><br><br>anybody savvy in Sketchup / CAD want to do the printed parts?<br><br>:)",
+   "attachments": [
+    {
+     "name": "WALLY_Z_3_sj.jpg",
+     "size": 25706,
+     "listed_size": "25.23 KiB",
+     "file": "files/d141e04fc4e7/WALLY_Z_3_sj.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally no arc Z-Axis  RevA",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 220,
+   "author": "see3d",
+   "date": "2013-12-23T18:59:00Z",
+   "body": "Looking better with each revision. I am not CAD proficient yet, so all I can do is kibitz for now. Your original idea of aluminum \"U\" channel into the backboard was not a bad idea. If the channel is straight and a good fit to the thickness of the board (epoxy?), and can be attached so that it is backed up by the strength of the board and made parallel in the opening, it would resist the forces of the cantilever without flexing. That could be accomplished with 2 half backboards that were tied together top and bottom after the metal channels are attached.<br><br>The carriage itself needs to have a rigid member between the left-top and right-bottom bearings so that it does not flex and tilt the bed. Perhaps the missing middle piece of the backboard... :D<br><br>I bet that Nicholas could have helped more with this if he were not away right now.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 225,
+   "author": "Cozmicray",
+   "date": "2013-12-24T02:24:00Z",
+   "body": "Noarc Z-Axis rev B<br><br>Added brace.<br><br><img src=\"files/2b505ca0776d/WALLY_Z_Rev_B_j.jpeg\" alt=\"Wally Z-axis  Rev B\" loading=\"lazy\"><br><br>:geek:",
+   "attachments": [
+    {
+     "name": "WALLY_Z_Rev_B_j.jpeg",
+     "size": 78827,
+     "listed_size": "77.09 KiB",
+     "file": "files/2b505ca0776d/WALLY_Z_Rev_B_j.jpeg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Z-axis  Rev B",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 226,
+   "author": "see3d",
+   "date": "2013-12-24T03:23:00Z",
+   "body": "Yes, Rev B looks ready to build for proof of concept. :D<br><br>The advantage is it gives Wally a larger print area in the Y axis, and it is easy to extend the Z axis with virtually no printed parts change. It also takes less bearings -- in trade for some metal bars.<br><br>I had discussed several straight Z axis variations with Nicholas some time ago, but I am now liking your variation the best of the straight ones.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 250,
+   "author": "fabrice",
+   "date": "2013-12-31T05:06:00Z",
+   "body": "hi everyone<br>a quick attemp to put your idea in 3d<br>(i put the file on dropbox, too big for the forum !)<br><br><a href=\"https://dl.dropboxusercontent.com/u/46020069/3dprinting/wallynoarc.PDF\">https://dl.dropboxusercontent.com/u/460 ... ynoarc.PDF</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 251,
+   "author": "Ralphxyz",
+   "date": "2013-12-31T15:47:00Z",
+   "body": "fabrice, all I see is a cover page!!<br><br>Ralph",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 252,
+   "author": "cdsteinkuehler",
+   "date": "2013-12-31T17:09:00Z",
+   "body": "<blockquote><cite>Ralphxyz wrote:</cite>fabrice, all I see is a cover page!!<br>Ralph</blockquote>It works for me. Note it's a 3D PDF file, which likely isn't supported in much other than the actual Adobe reader. I've also had to explicitly enable viewing 3D PDF files in some versions of the Adobe reader.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 254,
+   "author": "Cozmicray",
+   "date": "2013-12-31T17:41:00Z",
+   "body": "fabrice<br>Great! I can view it in pdf 3d<br><br>Can you breakout the individual parts and show them?<br><br>Are there STL files for them?<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 255,
+   "author": "fabrice",
+   "date": "2013-12-31T18:01:00Z",
+   "body": "give me one day or two and i will produce stl file, no problem<br>just need to tweak it a little bit more<br><br>3d edrawing: <a href=\"https://dl.dropboxusercontent.com/u/46020069/3dprinting/wallynoarc.zip\">https://dl.dropboxusercontent.com/u/460 ... ynoarc.zip</a>",
+   "attachments": [
+    {
+     "name": "1.JPG",
+     "size": 35605,
+     "listed_size": "34.94 KiB",
+     "file": "files/cbbcf0eb51f4/1.JPG",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "2.JPG",
+     "size": 37125,
+     "listed_size": "36.43 KiB",
+     "file": "files/b739875741b3/2.JPG",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "3.JPG",
+     "size": 49996,
+     "listed_size": "49 KiB",
+     "file": "files/a27b3b349031/3.JPG",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 260,
+   "author": "fabrice",
+   "date": "2014-01-01T14:50:00Z",
+   "body": "happy new year to everyone",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171225/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=10&sid=4657d0a9fcbd5f7464907864891f7c18",
+    "via": "page"
+   }
+  },
+  {
+   "id": 261,
+   "author": "fabrice",
+   "date": "2014-01-01T14:51:00Z",
+   "body": "here is the noarc version in 3d<br><br>you can hide part (right click) and view an exploded view ( press \"E\" on the keyboard)<br><a href=\"https://dl.dropboxusercontent.com/u/46020069/3dprinting/wallynoarc%202.exe\">https://dl.dropboxusercontent.com/u/460 ... rc%202.exe</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 262,
+   "author": "fabrice",
+   "date": "2014-01-01T14:59:00Z",
+   "body": "here are the stl parts<br><br>let me know for any modifications",
+   "attachments": [
+    {
+     "name": "stl_noarc.zip",
+     "size": 205129,
+     "listed_size": "200.32 KiB",
+     "file": "files/c7d40cc92977/stl_noarc.zip",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 282,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-03T00:12:00Z",
+   "body": "I'm finally putting together my Wally...going back to the beginning of this thread:<blockquote><cite>Cozmicray wrote:</cite>X-Y ubis mount arm<br><br>Flip bolt and hex indent to bring bolt head to front<br>for ease to tighten / lossen bolts</blockquote>+1 on this.<br><br>Also, it seems like if you rotate the Ubis mount arm 180 deg. around X when printing, you could combine the hub washer with the arm and reduce the printed parts count (like on GUS where the hub bottom has an integral flange for the bearing). The threads for the hub screw will then be unsupported, but they can be 'eased in' with a slope to avoid overhangs if needed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 285,
+   "author": "Cozmicray",
+   "date": "2014-01-03T03:58:00Z",
+   "body": "<blockquote>cdsteinkuehler Also, it seems like if you rotate the Ubis mount arm 180 deg. around X when printing, you could combine the hub washer with the arm and reduce the printed parts count (like on GUS where the hub bottom has an integral flange for the bearing). The threads for the hub screw will then be unsupported, but they can be 'eased in' with a slope to avoid overhangs if needed.</blockquote>180 deg about what axis<br>Threads must be UP to grab hub screw<br>and also mount hot end down?<br><br>Getting good internal threads was difficult.<br><br>I use part names at<br><a href=\"http://reprap.org/wiki/Wally#Printed_Parts\">http://reprap.org/wiki/Wally#Printed_Parts</a><br><br>are you building beta from Nick or rolling your own?<br><br>:?: :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 289,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-03T11:31:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>180 deg about what axis</blockquote>Around X, like I said, but around Y works too. What I mean is right now the part prints upside down, with the internal threads down (on the heated bed). If you flip the ubis arm over and print it right-side up, with the threads at the top of the part, the hub washer could be integrated into the arm instead of printed separately.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 290,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-03T11:33:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>are you building beta from Nick or rolling your own?</blockquote>I have Beta kits from Nicholas for both GUS and Wally, but I'm printing my own parts.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 460,
+   "author": "see3d",
+   "date": "2014-01-18T18:04:00Z",
+   "body": "I started a new thread for brainstorming about Wally linear Z axis alternative designs on RepRap.<br><a href=\"http://forums.reprap.org/read.php?185,296822\">http://forums.reprap.org/read.php?185,296822</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 495,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T01:26:00Z",
+   "body": "It has been a while but I finally got around to fixing all the issues brought up here with the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/STLs/xy%20ubis%20mount%20arm.stl\">\"xy ubis mount arm</a>\".<br><br><img src=\"files/bea2e917e93f/WALLY_NEW_ARM.jpg\" alt=\"WALLY_NEW_ARM.jpg\" loading=\"lazy\"><br><br>*Put the nut traps on the other side for easier tightening.<br>*Flipped print orientation so I could integrate the plastic washer and get 3/4 more threads for the hub screw.<br>*Added Kossel mount holes so you can use any of the Kossel accessories like fan mounts, leveling probes, etc.",
+   "attachments": [
+    {
+     "name": "WALLY_NEW_ARM.jpg",
+     "size": 301497,
+     "listed_size": "299.79 KiB",
+     "file": "files/bea2e917e93f/WALLY_NEW_ARM.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 668,
+   "author": "Nicholas Seward",
+   "date": "2014-01-27T03:22:00Z",
+   "body": "Fixed the bed idler so that the string could not escape easily. It is also easier to print as a bonus. I can pick up the bed to get at the electronics now and then lower it without worrying whether or not the string is still on the idler. (I haven't actually tested it on Wally but my wife and I did some pretty funny play acting. It seems pretty effective.)<br><br><img src=\"files/099cba99820a/WALLY_IDLER.PNG\" alt=\"WALLY_IDLER.PNG\" loading=\"lazy\"><br><br><img src=\"files/e71c9606a56e/WALLY_IDLER.jpg\" alt=\"WALLY_IDLER.jpg\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "WALLY_IDLER.PNG",
+     "size": 76355,
+     "listed_size": "74.57 KiB",
+     "file": "files/099cba99820a/WALLY_IDLER.PNG",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "WALLY_IDLER.jpg",
+     "size": 48752,
+     "listed_size": "47.74 KiB",
+     "file": "files/e71c9606a56e/WALLY_IDLER.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 782,
+   "author": "a9k",
+   "date": "2014-02-05T21:44:00Z",
+   "body": "As on Jan 26th rev: I found that scaling up by 10X makes z_pulley_holder and z_idler_insert fit together.",
+   "attachments": [
+    {
+     "name": "idler-asmbly.JPG",
+     "size": 85993,
+     "listed_size": "87.98 KiB",
+     "file": "files/e25788ee500f/idler-asmbly.JPG",
+     "link": null,
+     "address": null,
+     "caption": "z idler assembly",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001206/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 783,
+   "author": "Nicholas Seward",
+   "date": "2014-02-06T19:24:00Z",
+   "body": "I believe I have fixed the scaling issues.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 787,
+   "author": "Cozmicray",
+   "date": "2014-02-07T00:37:00Z",
+   "body": "new pulley<br>When I import the .stl into sketch up<br>the size is wrong<br><br>What is a good reference measurement 3mm hole?<br><br>I have to get it in to a CAD to lengthen arm for my set up<br>Get the pulley kinda centered in slot.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 789,
+   "author": "Nicholas Seward",
+   "date": "2014-02-07T00:55:00Z",
+   "body": "What file exactly?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 791,
+   "author": "Cozmicray",
+   "date": "2014-02-07T20:51:00Z",
+   "body": "All the files I import have wrong size<br>a sketchup problem<br><br>specific<br><br>Z-Pulley.stl",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 792,
+   "author": "Nicholas Seward",
+   "date": "2014-02-07T21:01:00Z",
+   "body": "Okay. None of the holes are exactly 3mm or 8mm so don't use them. Even the bearing holes are 22.1mm. I would use the arm cross section as a reference. It should be exactly 25x25mm.<br><br>BTW, I just downloaded sketchup to see what is going on and there is no native way to import an STL. How are you importing?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 798,
+   "author": "Cozmicray",
+   "date": "2014-02-07T23:40:00Z",
+   "body": "I use Sketchup 8.0.16846<br>Under File there is \"Import\"<br><br>I installed plugins to export stl<br>Import plugin may be<br>Jim's STL importer<br><br><a href=\"http://sketchuptips.blogspot.com/2012/02/small-update-to-stl-importer.html\">http://sketchuptips.blogspot.com/2012/0 ... orter.html</a><br><br>there is Sketchup Make I'll have to download that to see what is different?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 807,
+   "author": "Cozmicray",
+   "date": "2014-02-09T17:11:00Z",
+   "body": "Really file is Z-Pulley_holder.stl<br><br>Want to have pulley stick out more from table to<br>get it into slot?<br><br>The tab that goes out to table is NOT square?<br>so can't be 25 x 25?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 808,
+   "author": "Nicholas Seward",
+   "date": "2014-02-09T20:35:00Z",
+   "body": "I was saying that you could pull in an arm and check the scale on it and then apply the same scaling to the pulley holder.<br><br>How much more do you need it to stick out? It would be quick for me to make you a custom STL.<br><br>Thanks,<br>Nicholas Seward",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 809,
+   "author": "Cozmicray",
+   "date": "2014-02-10T19:08:00Z",
+   "body": "Z-Axis adjuster I made up<br><br>Twist the screw to get a little up/down on bed<br><br><img src=\"files/475b0f3ad76a/Z_Adjuster.jpg\" alt=\"Wally Z_Axis adjuster\" loading=\"lazy\"><br><br>:?:",
+   "attachments": [
+    {
+     "name": "Z_Adjuster.jpg",
+     "size": 37643,
+     "listed_size": "38.6 KiB",
+     "file": "files/475b0f3ad76a/Z_Adjuster.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Z_Axis adjuster",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 810,
+   "author": "Nicholas Seward",
+   "date": "2014-02-10T19:26:00Z",
+   "body": "That is nice! You can also use a tuner. It is important to note that you will need to keep adjustments very small or you have to completely redo your calibration table.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30&start=30",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171213/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=4657d0a9fcbd5f7464907864891f7c18&start=30",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30",
+  "captured": "2016-07-29",
+  "archive": "https://web.archive.org/web/20160729171217/http://forum.conceptforge.org/viewtopic.php?f=7&t=30&sid=c61d355c0975e4aad1862488885d52be",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=30"
+}

@@ -1,0 +1,137 @@
+{
+ "id": 97,
+ "board": 6,
+ "title": "Repetier-Firmware Settings",
+ "author": "Nicholas Seward",
+ "date": "2014-02-12T17:50:00Z",
+ "posts": [
+  {
+   "id": 892,
+   "author": "Nicholas Seward",
+   "date": "2014-02-12T17:50:00Z",
+   "body": "Here are the settings I used for my setup.<pre><code>#define ENDSTOP_PULLUP_X_MIN true\n#define ENDSTOP_PULLUP_Y_MIN true\n#define ENDSTOP_PULLUP_Z_MIN true\n#define ENDSTOP_PULLUP_X_MAX true\n#define ENDSTOP_PULLUP_Y_MAX true\n#define ENDSTOP_PULLUP_Z_MAX true\n#define ENDSTOP_X_MIN_INVERTING false \n#define ENDSTOP_Y_MIN_INVERTING false\n#define ENDSTOP_Z_MIN_INVERTING false\n#define ENDSTOP_X_MAX_INVERTING false\n#define ENDSTOP_Y_MAX_INVERTING false\n#define ENDSTOP_Z_MAX_INVERTING false\n#define MIN_HARDWARE_ENDSTOP_X true\n#define MIN_HARDWARE_ENDSTOP_Y true\n#define MIN_HARDWARE_ENDSTOP_Z true\n#define MAX_HARDWARE_ENDSTOP_X false\n#define MAX_HARDWARE_ENDSTOP_Y false\n#define MAX_HARDWARE_ENDSTOP_Z false\n#define INVERT_X_DIR true\n#define INVERT_Y_DIR true\n#define INVERT_Z_DIR true\n#define X_HOME_DIR -1\n#define Y_HOME_DIR -1\n#define Z_HOME_DIR -1\n#define min_software_endstop_x false\n#define min_software_endstop_y false\n#define min_software_endstop_z false\n#define max_software_endstop_x false\n#define max_software_endstop_y false\n#define max_software_endstop_z false\n#define ENDSTOP_X_BACK_MOVE 5\n#define ENDSTOP_Y_BACK_MOVE 5\n#define ENDSTOP_Z_BACK_MOVE 5\n#define ENDSTOP_X_RETEST_REDUCTION_FACTOR 2\n#define ENDSTOP_Y_RETEST_REDUCTION_FACTOR 2\n#define ENDSTOP_Z_RETEST_REDUCTION_FACTOR 2\n#define ALWAYS_CHECK_ENDSTOPS true\n#define X_MAX_LENGTH 3000\n#define Y_MAX_LENGTH 3000\n#define Z_MAX_LENGTH 3000\n#define X_MIN_POS -3000\n#define Y_MIN_POS -3000\n#define Z_MIN_POS -3000\n#define MAX_INACTIVE_TIME 0\n#define MAX_FEEDRATE_X 200\n#define MAX_FEEDRATE_Y 200\n#define MAX_FEEDRATE_Z 200\n#define HOMING_FEEDRATE_X 80\n#define HOMING_FEEDRATE_Y 80\n#define HOMING_FEEDRATE_Z 80\n#define MAX_ACCELERATION_UNITS_PER_SQ_SECOND_X 400\n#define MAX_ACCELERATION_UNITS_PER_SQ_SECOND_Y 400\n#define MAX_ACCELERATION_UNITS_PER_SQ_SECOND_Z 400\n#define MAX_TRAVEL_ACCELERATION_UNITS_PER_SQ_SECOND_X 400\n#define MAX_TRAVEL_ACCELERATION_UNITS_PER_SQ_SECOND_Y 400\n#define MAX_TRAVEL_ACCELERATION_UNITS_PER_SQ_SECOND_Z 400\n#define MAX_JERK 20.0\n#define MAX_ZJERK 20.0\n#define EEPROM_MODE 1</code></pre>Depending on your setup some of these values may need to be changed. In actuality I tweak the stepper direction until all the arms contract when you increase the position.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 893,
+   "author": "Guizmo",
+   "date": "2014-02-12T18:39:00Z",
+   "body": "Excellent :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 910,
+   "author": "Guizmo",
+   "date": "2014-02-13T21:39:00Z",
+   "body": "I just got an important question. How many steps per mm should we set and where? I don't see that in the table.<br><br>Thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 911,
+   "author": "Nicholas Seward",
+   "date": "2014-02-13T23:13:00Z",
+   "body": "You need to calibrate them. Give them placeholder values. Find the real and virtual distance between two positions. From there I adjust the placeholder steps/mm by multiplying by (virtual/real). I will try to remember to get the values I have when I get home. However, after we put in calibration data for each arm this will cease to be as important.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 912,
+   "author": "Guizmo",
+   "date": "2014-02-13T23:18:00Z",
+   "body": "Ok, thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1068,
+   "author": "Guizmo",
+   "date": "2014-02-28T15:02:00Z",
+   "body": "The number I came up with is 123.622 for X and Z and 121.260 steps/mm for Y. I have not seen Nicholas' number but apparently they are very similar. I can almost touch the bed at (133,133,133) while I see in his Segmentize positions list that he is very close at (133.2,133.2,133.1). So, while every machine could have a diferent number, this will put you in the ballpark.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1133,
+   "author": "Guizmo",
+   "date": "2014-03-12T00:07:00Z",
+   "body": "@Nicholas<br><br>Can you please tell us your slicer settings please?<br><br>I've been having a lot of issues and I believe they're related to the slicing settings. I got to follow an example that works until I find my onw best settings.<br><br>Thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1134,
+   "author": "Nicholas Seward",
+   "date": "2014-03-12T14:34:00Z",
+   "body": "I use the default settings for the most part.<br><br>.4mm nozzle<br>195C hot end temp<br>70 bed temp<br>Set middle of the build area to 0,0<br>.2mm layer height<br>~.25 infill<br>retraction depends on the drag in the bowden tube~ Mine is at 1.5-2mm<br><br>If I touch anything else it is to slow down the speeds. During testing, I often set all the speed categories down to 30mm/s.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1136,
+   "author": "Guizmo",
+   "date": "2014-03-12T17:20:00Z",
+   "body": "Thanks! :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505225913/http://forum.conceptforge.org/viewtopic.php?f=6&t=97&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=97"
+}

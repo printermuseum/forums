@@ -1,0 +1,33 @@
+{
+ "id": 208,
+ "board": 6,
+ "title": "Cheap linear encoders",
+ "author": "jwm",
+ "date": "2015-10-31T01:07:00Z",
+ "posts": [
+  {
+   "id": 2487,
+   "author": "jwm",
+   "date": "2015-10-31T01:07:00Z",
+   "body": "So Dave Cook found these surplus calipers converted for industrial use with a serial interface and metric mounting holes<br><a href=\"http://www.robotroom.com/Digital-Indicator-1.html\">http://www.robotroom.com/Digital-Indicator-1.html</a><br><br>They are going for 5 bucks each right now. They look like the perfect size to strap across GUS's elbows for calibration or closed loop control.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=208",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233712/http://forum.conceptforge.org/viewtopic.php?f=6&t=208&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=208",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505233712/http://forum.conceptforge.org/viewtopic.php?f=6&t=208&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=208"
+}

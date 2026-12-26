@@ -1,0 +1,46 @@
+{
+ "id": 190,
+ "board": 11,
+ "title": "CoreXZ Firmware/Preprocessor",
+ "author": "Matt Michalka",
+ "date": "2015-03-12T12:39:00Z",
+ "posts": [
+  {
+   "id": 2208,
+   "author": "Matt Michalka",
+   "date": "2015-03-12T12:39:00Z",
+   "body": "Is there a python script to process the gcode for the XZ setup or firmware that does it on the fly? Also, what are your firmware settings (the stuff stored in the eeprom)? If you happen to have the old settings before you added all the extra bearings, I would appreciate that as well.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=190",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505091104/http://forum.conceptforge.org/viewtopic.php?f=11&t=190&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2209,
+   "author": "Nicholas Seward",
+   "date": "2015-03-12T13:31:00Z",
+   "body": "Repetier has support for a 1:1 CoreXZ but I have never tested it.<br><a href=\"http://forums.reprap.org/read.php?267,392590\">http://forums.reprap.org/read.php?267,392590</a><br><br>I have hacked together a version of Marlin that has the 3:1 reduction on the Z with no end stop support.<br><br>I also have a preprocessor for the 1:1 machine on my GitHub.<br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/CoreXZ%20(PROTO%20FILES\">https://github.com/NicholasSeward/Conce ... TO%20FILES</a>)/GCODE%20PREPROCESSOR/CoreXZ%20transform.py<br><br>eeprom: I start with conservative values and then increase them until I have failure and then divide by 2.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=190",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505091104/http://forum.conceptforge.org/viewtopic.php?f=11&t=190&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=190",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505091104/http://forum.conceptforge.org/viewtopic.php?f=11&t=190&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=190"
+}

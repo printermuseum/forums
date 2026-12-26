@@ -1,0 +1,281 @@
+{
+ "id": 77,
+ "board": 6,
+ "title": "Screws placement",
+ "author": "Guizmo",
+ "date": "2014-01-26T20:53:00Z",
+ "posts": [
+  {
+   "id": 661,
+   "author": "Guizmo",
+   "date": "2014-01-26T20:53:00Z",
+   "body": "Hello Guys-Gals<br><br>I have assembled most of the mechanics, but there are some screw sizes that seem to fit for the same pourpose and now I have some 'extra' screws :oops:<br><br>Is there a list of which screws to use for the different places?<br><br>For the M8's there is no problem, but there are several sizes of M3 and I'm afraid I used some where they do not belong.<br><br>I appreciate any help.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 664,
+   "author": "Nicholas Seward",
+   "date": "2014-01-26T22:00:00Z",
+   "body": "I gave you extras. As a general rule, use the shortest one that will work. No list except for seeing what inventor uses. For those that don't have inventor, there is <a href=\"http://usa.autodesk.com/adsk/servlet/pc/index?id=10535296&amp;siteID=123112\">inventor viewer</a>.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 675,
+   "author": "Guizmo",
+   "date": "2014-01-27T16:09:00Z",
+   "body": "Perfect.<br><br>Thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 708,
+   "author": "imrahil",
+   "date": "2014-01-28T19:51:00Z",
+   "body": "<blockquote><cite>Guizmo wrote:</cite>Is there a list of which screws to use for the different places?</blockquote>do you think that something like that will be helpful for anyone?<br><a href=\"https://docs.google.com/drawings/d/1e378zPSbcBgMvqcO65xV2uNQ1V_mxWRtffw5AvpXAv8/edit?usp=sharing\">https://docs.google.com/drawings/d/1e37 ... sp=sharing</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 710,
+   "author": "Guizmo",
+   "date": "2014-01-28T21:18:00Z",
+   "body": ":mrgreen: Of course yes!<br><br>Everything that helps a \"common person\" to build a Simpson is good for everybody. Documentation is always good. Great job!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 711,
+   "author": "imrahil",
+   "date": "2014-01-28T22:05:00Z",
+   "body": "thanks!<br>there are 3 exploded views with descriptions:",
+   "attachments": [
+    {
+     "name": "Shoulder_details.png",
+     "size": null,
+     "listed_size": "84.23 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=124",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "Motor_arm_details.png",
+     "size": null,
+     "listed_size": "109.94 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=123",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "Slave_arm_details.png",
+     "size": null,
+     "listed_size": "110.55 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=125",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 713,
+   "author": "Guizmo",
+   "date": "2014-01-28T22:10:00Z",
+   "body": "Much, much better. This is gonna be extremely useful. Thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 714,
+   "author": "tommythorn",
+   "date": "2014-01-28T23:01:00Z",
+   "body": "I'm just shopping vitamins so this is very helpful. Two quick questions (I can't easily run Inventor Viewer):<ul><li>where do the M2 bolts go? I assume the hub.</li><li>how is the pulley secured? with two M3X8s I assume, but the BOM only lists 2 M3 nuts?</li></ul>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 715,
+   "author": "Nicholas Seward",
+   "date": "2014-01-28T23:06:00Z",
+   "body": "The M2's hold on the limit switch and hold down the tuner.<br><br>I need to list some more nuts for the pulley. The first design just threaded into the plastic but nuts are cheap.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 717,
+   "author": "Guizmo",
+   "date": "2014-01-29T00:24:00Z",
+   "body": "@Imrahil<br><br>There is a small mistake. The screw holding the eccentric stop should be an M2. Besides that, I don't see the limit switch and screws. :o",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 719,
+   "author": "Nicholas Seward",
+   "date": "2014-01-29T01:28:00Z",
+   "body": "@Guizmo: I use an M3 on the eccentric stop.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505210929/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 720,
+   "author": "tommythorn",
+   "date": "2014-01-29T02:08:00Z",
+   "body": "Sorry, are the M3X8s and M3X20s screws, bolts, ..? (I assume they aren't SHCS). What can I say, I'm new to this.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505210929/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 721,
+   "author": "Nicholas Seward",
+   "date": "2014-01-29T02:39:00Z",
+   "body": "SHCS=Socket Head Cap Screw<br>HHCS=Hex Head Cap Screw<br><br>All my M2 and M3s are SHCS. All the M8s are HHCS.<br><br>To me bolts are usually machine screws. On the other hand when I hear screw I don't know if it is a wood screw or a machine screw.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505210929/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 724,
+   "author": "imrahil",
+   "date": "2014-01-29T09:46:00Z",
+   "body": "<blockquote><cite>Guizmo wrote:</cite>Besides that, I don't see the limit switch and screws. :o</blockquote>other side of motor arm",
+   "attachments": [
+    {
+     "name": "Motor_arm_v2_-_desc.png",
+     "size": null,
+     "listed_size": "96.1 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=127",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505210929/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 730,
+   "author": "Guizmo",
+   "date": "2014-01-29T14:52:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>@Guizmo: I use an M3 on the eccentric stop.</blockquote>Sorry, my mistake :oops:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505210929/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 764,
+   "author": "imrahil",
+   "date": "2014-01-31T14:37:00Z",
+   "body": "exploded hub",
+   "attachments": [
+    {
+     "name": "Hub_desc.png",
+     "size": null,
+     "listed_size": "51.73 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=129",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505210929/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506020433/http://forum.conceptforge.org/viewtopic.php?f=6&t=77&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=77"
+}

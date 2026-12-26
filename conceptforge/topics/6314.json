@@ -1,0 +1,33 @@
+{
+ "id": 6314,
+ "board": 6,
+ "title": "Optimizing Parameters",
+ "author": "Nicholas Seward",
+ "date": "2017-02-21T05:02:00Z",
+ "posts": [
+  {
+   "id": 9266,
+   "author": "Nicholas Seward",
+   "date": "2017-02-21T05:02:02Z",
+   "body": "I have a student that has analyzed and optimized Simpson. We came up with a formula that will let you solve for the optimal base diameter, max arm length, or mechanical advantage given the other two assume normal design constraints of a 3D printer. I will be sure to link the paper here once he finalizes it. For now, check out the attached STL that represents the whole print volume of a Simpson where the speed and precision are acceptable. I would include a picture but they don't do it justice. You really need to open it up and rotate the view.<br><br>PS Great work to all of you pushing on without me. I have to get through another semester of grad school and then I plan to jump back in.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=6314"
+}

@@ -1,0 +1,85 @@
+{
+ "id": 6316,
+ "board": 11,
+ "title": "Single linear rail polar printer concept",
+ "author": "FMPrime",
+ "date": "2017-04-16T02:48:24Z",
+ "posts": [
+  {
+   "id": 9275,
+   "author": "FMPrime",
+   "date": "2017-04-16T02:48:24Z",
+   "body": "I'm back with another paint sketch!<br>This design takes inspiration from the reprap tuga (Scott-Russell linkage) and various polar printers.<br>single linear rail design.png<br>The two grey carriages move up and down a single linear rail. The height of the end effector is equal to the height of the lower carriage. The forward travel of the end effector is equal to the distance between the two carriages.The yellow box shows the build area. The blue and violet arms form a parallelogram. The orange arm is not strictly necessary.<br><br>The polar axis is not illustrated here. A turntable can be added to the build area, or the whole tower can be made to rotate similar to a scara arm.<br><br>As far as low parts counts go, I think this may be a winner.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9276,
+   "author": "Nicholas Seward",
+   "date": "2017-04-16T05:28:29Z",
+   "body": "Love it. In fact, to cancel are the torsion on your pylon you could make this a duplicator printer. You could have some number of arms arrayed radially around the pylon.<br><br>Also you could switch the top 2 bar for more bars. <a href=\"https://www.youtube.com/watch?v=RyFk4B26dDk\">https://www.youtube.com/watch?v=RyFk4B26dDk</a><br><br>That will compress the z.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-06-30",
+    "archive": "https://web.archive.org/web/20180630043116/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9277,
+   "author": "FMPrime",
+   "date": "2017-04-16T06:43:14Z",
+   "body": "A scissor-lift mechanism is a great way to increase build area! (proportionally)<br>single linear rail design 2.png<br>Also, perhaps instead of a single rail, two lead screws can be used in similar fashion to your Ecstock concept.<br><br>I'm not quite sure what you mean by a duplicator type printer. Searching comes up with cheap Cartesian printers.<br><br>Adding radial arms sounds more like a delta bot to me, though I can imagine something in between that would eliminate the polar platform.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-06-30",
+    "archive": "https://web.archive.org/web/20180630043116/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9281,
+   "author": "FMPrime",
+   "date": "2017-05-11T05:48:31Z",
+   "body": "By duplicator you mean multiple print heads? That'd be great for printer farms.<br>single linear rail design 3.png<br><br>The rail length is similar to delta printers.<br>Here: rail length = build height + build width + carriage height + print head height.<br>Delta: printer height = build height + diameter of build platform + carriage height + print head height.<br><br>...I wonder if delta printers could somehow use a scissor arm arrangement to reduce overall height?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-10-06",
+    "archive": "https://web.archive.org/web/20181006080357/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9282,
+   "author": "Nicholas Seward",
+   "date": "2017-05-11T13:51:21Z",
+   "body": "That is exactly what I was talking about!<br><br>I have thought of a few ways to use scissor arms on a a delta but nothing clean enough to be worthy of a mention.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=6316"
+}

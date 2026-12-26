@@ -1,0 +1,85 @@
+{
+ "id": 6315,
+ "board": 3,
+ "title": "Kinematics for single axis solar tracking array?",
+ "author": "Dejay",
+ "date": "2017-04-08T03:11:06Z",
+ "posts": [
+  {
+   "id": 9269,
+   "author": "Dejay",
+   "date": "2017-04-08T03:11:06Z",
+   "body": "Warning: This idea has been niggling around in my head for for a while now so I mostly just wanted to \"get it out of my system\" and dump it here. I might be over thinking this or reinventing the wheel or maybe I'm just on the wrong track. Nothing to do with 3D printing either of course (except you could build it using 3D build parts and similar construction methods) but I think there is a bit of overlap in interest in photovoltaics and 3D printing and in kinematics from this forum especially (:<br><br>Solar panels can be 30% more effective if they track the sun in a single axis, or 36% if they track in two axis. But solar tracking is somewhat expensive. So I'd love to get some feedback or ideas on this idea:<br><br>A solar tracker that takes a single axis input but maps this movement to a curved path of the panels face instead of a linear one. A simple one axis solar tracker mounted on a single rotating axis would describe a linear path across the sky, not a curved one (You would still loose some efficiency between winter or summer because of the change in inclination but not as much).<br>Also the tracking is done via spectra lines (or rope resistant to UV and weather) so you would only need a single motor and no gears or linear joints.<br><br>[insert sketches of ideas for such a system...]<br><br><a href=\"https://en.wikipedia.org/wiki/Solar_tracker\">https://en.wikipedia.org/wiki/Solar_tracker</a><br><br><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Solar_declination.svg/555px-Solar_declination.svg.png\">https://upload.wikimedia.org/wikipedia/ ... on.svg.png</a><br><br><a href=\"https://upload.wikimedia.org/wikipedia/commons/f/f1/Solargraph_from_Sashegy_-_Budapest%2C_2014.01.01_-_2014.12.31_%281%29.jpg\">https://upload.wikimedia.org/wikipedia/ ... 281%29.jpg</a><br><br>Notes:<br><br>At the start of each season you could manually change the height of one joint of the panel mount to account for change in latitude height of the sun. Of course this requires roof access and maybe it's just enough to optimize for winter only, since it's then that you get the least overall solar energy and you spend the most energy on heating, light and staying indoors (computer). Over a single day, since you have a battery for mornings and evenings, optimizing for the least available energy might be optimal already.<br>Or maybe with an array of 5 or more panels the additional cost for a cleverly designed two axis tracking system might be negligible? Or maybe just group enough panels into a single plane?<br><br>Linear joints vs rotational joints, cost, maintenance, cleaning dirt.<br><br>Tangling of lines when panels tilt? Safety during strong winds?<br><br>Balance design for panel density with tracking space (max power), costs for tracking, economic and environmental costs of additional panels, and equalized power availability during morning / evening with tracking.<br><br>No sensors needed: system only needs to know the date. Adjustments for latitude and orientation to south need to be done mechanically, e.g. lengthen or shorten the arms of the tracking system to match the right date.<br><br>Personally I'm thinking about a flat roof surface to mount the solar panels (container home) but ideally it should work for slanted roofs as well.<br><br>A single motor and spectra line could drive a linear array of solar panels all at once. Environmental costs of parts should be kept low.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9271,
+   "author": "Nicholas Seward",
+   "date": "2017-04-08T03:40:08Z",
+   "body": "As cheap as panels have gotten, I personally would probably go for a static mount. Paying a 30% premium for no worries seem reasonable.<br><br>That said...if you are going to actuate it then you can actually help yourself in a few areas. Wind and cleaning are two areas that actuation can help you out. The actuation could also move the panels to a stored position that is safe from wind/hail while also wiping this surface free of dust. I would keep them defaulted to the stored position and only bring them out when the sun is bright enough (not storming) and the wind is gentle enough.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-01-24",
+    "archive": "https://web.archive.org/web/20180124175612/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9272,
+   "author": "Dejay",
+   "date": "2017-04-08T05:43:45Z",
+   "body": "Probably right, although I haven't compared prices. Of course I should also check the environment CO2 balance of manufacturing an additional solar panel vs manufacturing tracking and the additional battery capacity to even out a more \"spiky\" day. Environmentally a tracker might be better for the energy balance.<br><br>And I've thought about a stored position for strong winds as well as an advantage, although with fixed panels you probably have to worry about that less than with more simple fixed attachment. With conventional trackers you really only can make them horizontal at best. Any linear actuator is much more expensive than rotation and would get old and dirty fast. You could suspend them from 4 spectra lines for 2D tracking, driving multiple panels from the same 4 motors, and lower them on the roof when there is wind. But that is complicated and not secure in wind at all.<br><br>My initial thought was that the single axis rotation leading to a straight path is a problem, but reading more now that impact is really rather minimal. And due to airmass even with a 2D tracker you only get like 50% of the energy in the morning and evening compared to midday, compared to 25% with a fixed panel. Nothing you can't fix with more panels and batteries.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-01-24",
+    "archive": "https://web.archive.org/web/20180124175612/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9273,
+   "author": "Cozmicray",
+   "date": "2017-04-09T22:55:12Z",
+   "body": "Let the sun and shade do it for you<br><br>DIY solar tracking with pressure differential<br><br><a href=\"http://www.motherearthnews.com/diy/solar-tracker-zmaz77ndzgoe?slideshow=1\">http://www.motherearthnews.com/diy/sola ... lideshow=1</a><br><br>:o",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-02-27",
+    "archive": "https://web.archive.org/web/20180227082423/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9274,
+   "author": "Dejay",
+   "date": "2017-04-10T05:40:04Z",
+   "body": "Haha that is a pretty ingenious and a cute solution! Thanks a lot for the link :)<br><br>It does use a linear actuator, but it's a very simple one compared to reprap. And it saves on gears and motors and electronics. Their practical implementation shows that it works and it probably doesn't require any more maintenance than anything electronic. And you don't have to outdoor proof your electronics.<br><br>You could even expand it to two axis tracking with a tilt-top and two independent hydraulic cylinders and using ball joints. Or you could replace one more complex double acting hydraulic cylinder with two simpler ones that are opposite of each other. Probably also best to turn the cylinder upside down so any water or dust falls away from the shank.<br><br>Only small downside is that it requires some \"unfamiliar\" manufacturing and tech (soldering copper, hydraulics, freon) but this is almost like the perfect project to learn more about this stuff and expand your horizons. And that it makes your solar panel slightly bigger, which would require you to space solar panels slightly further apart to avoid shading in a grid.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-04-28",
+    "archive": "https://web.archive.org/web/20180428125750/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=6315"
+}

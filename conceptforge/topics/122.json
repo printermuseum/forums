@@ -1,0 +1,46 @@
+{
+ "id": 122,
+ "board": 7,
+ "title": "i want to build my wally 3d printer",
+ "author": "monamour",
+ "date": "2014-03-22T03:23:00Z",
+ "posts": [
+  {
+   "id": 1208,
+   "author": "monamour",
+   "date": "2014-03-22T03:23:00Z",
+   "body": "hi<br>i want to build my wally 3d printer<br>may you help me and tell me any instructions to build wally ??<br>and can i print with speed 500 mm/s ?? and HDPE filament materiel ??<br>I’m waiting for your reply",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=122",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703175641/http://forum.conceptforge.org/viewtopic.php?f=7&t=122&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1210,
+   "author": "Nicholas Seward",
+   "date": "2014-03-22T16:36:00Z",
+   "body": "It will be very hard to print at those speeds. I think 100mm/s would be a good practical limit.<br><br>There are no formal instructions as of yet. In the GitHub, is a BOM and all the parts you need to print. There are some wooden boards you will need to fabricate. It is a very experimental project.<br><br>As you have specific questions, we can answer them here and that will help add to the knowledge base and instructions for future builders.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=122",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703175641/http://forum.conceptforge.org/viewtopic.php?f=7&t=122&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=122",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703175641/http://forum.conceptforge.org/viewtopic.php?f=7&t=122&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=122"
+}

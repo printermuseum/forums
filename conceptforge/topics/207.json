@@ -1,0 +1,137 @@
+{
+ "id": 207,
+ "board": 3,
+ "title": "Idea for self-calibration",
+ "author": "jwm",
+ "date": "2015-10-21T17:50:00Z",
+ "posts": [
+  {
+   "id": 2480,
+   "author": "jwm",
+   "date": "2015-10-21T17:50:00Z",
+   "body": "Hi all.<br><br>So I was thinking that a somewhat (mechanically) simple and very low cost way to calibrate non-linearities with a SCARA bot would be just to put an accelerometer chip at the print head. Accelerometers with 3 perfectly orthogonal channels are quite cheap, less than a dollar, two bucks will get you one on a breakout board you can wire directly to your uC.<br><br>Then, during calibration, the machine would step around its bed verifying that its movements in X and Y only generate accelerations in the appropriate channel of the accelerometer, recording anywhere it deviates to update its internal model of itself.<br><br>There are a few other cool things you could do in the firmware with an accelerometer in the head.<br><br>Many types of errors such as massive missed steps, a belt falling off, movement constrained by an external force (like the rest of your bot because your endstop fell off) could easily be detected at run-time as they would cause gross differences in the accelerometer output vs what is expected and the printer can stop and alert you if something is wrong. Or at least avoid tearing itself apart due to a faulty endstop connection. It can probably replace the need for outer limit endstops completely which will more than make up the cost for a properly robust design.<br><br>By trying movements at different speeds and seeing how long it takes to stop due to inertia, the firmware can automatically develop some sense of the intertia/mass of the print head and the maxium speeds it can safely do or how gentle it needs to make its acceleration curves to keep the head from overshooting.<br><br>The bot would be able to detect (by looking at gravity axis after letting it settle at different points in the space) whether the head is causing the frame to bend slightly at full extension. with a trig calc (it knows angle and how far the head has extended so can figure out z offset) it can automatically adjust the z axis to make up for gravities effect on the frame. So, you can use heavier print-heads with less than perfectly rigid bots and it would be able to compensate to a degree for any droop due to gravity.<br><br>The nice thing is that there are no manual steps here at all for calibration, it is something the bot can do in a completely automated way on its own.<br><br>Thoughts?<br><br>John",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2481,
+   "author": "Nicholas Seward",
+   "date": "2015-10-21T20:24:00Z",
+   "body": "That is a great idea. I have thought about using it also as a touch probe. It would be very easy to see the first instant we get a spike in the z acceleration (impact with bed). You could also use this for crash detection and for using hard stops like end stops. (I know it sounds crazy to have the machine run into something to detect it but with a fast enough controller combined with a gentle approach you should be fine. )<br><br>It seems like with a stable (over at least a period of hours) bot and a sufficiently long calibration procedure you could conceivably characterize the whole geometry up to a scale. (We are talking where the bed is, where you have collisions of any kind, etc.) The scale could be had by measure a print.<br><br>Here is the problem, accelerators are supper noisy on a good day. You will have to do a moving window average to make them semiusable. Beyond that you would need to do a ton of measurements to allow for a decent geometry fit. The worst of it would be the calibration of the sensor itself. I assume they make them with +/-10% tolerance or so. What one sensor may call .9g another will call 1.1g. That sounds worse than it is. They are usually very precise after you filter out the noise. We can solve that by slapping the sensor on a well behaved Cartesian bot for initial calibration.<br><br>Good idea but there is a few things that will cause a bump or two.<br><br>One last problem, this all gets infinitely harder if you allow the sensor to rotate. Sure you could add a gyro but that is a lot of stacked error. I don't think we could get to micron accuracy.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2482,
+   "author": "jwm",
+   "date": "2015-10-23T06:21:00Z",
+   "body": "Even if it can just replace endstops, I think it well worth it. A singe sub-dollar accelerometer chip vs 6 switches and the wiring needed seems like a win.<br><br>Plus, I think it can significantly improve the off the table experience even if it can't help with micron precision. It can make set-up signifigantly easier. You would no longer need to configure your firmware with which steppers are hooked to which channels or their polarity. it can auto-detect it. And when iterating designs a lot, having it 'self-calibrate' to even a rough degree will find any major errors in your build.<br><br>And it would immediately catch many of the common failure modes before it gets worse. Some things I have run into were my couplers delaminating, not immediately obvious to look at, but would easily be caught by even very rough interpretation of accel data. Or accidentally plugging in a motor backwards inverting an axis. or my magnetic base plate being not fully seated causing my print head to gouge a trail down it. or bumping my machine so an endstop no longer quite matches up. Pretty common errors among people actively iterating their designs.<br><br>I am not saying we need full closed loop control, but problems on repraps tend to escalate, the motors are very strong compared to the construction materials and a simple issue can turn into the machine tearing itself apart pretty easily. A simple \"hey something is wrong, stop pushing\" signal would do a lot to alleviate it.<br><br>It will be some firmware work, but it actually sounds like fun firmware work. Rotation will be harder, like with the LISA design, but it doesn't seem insurmountable. These are not calculations we have to do in realtime, just during calibration/self-test so brute force approaches will work.<br><br>The best part is that the idea is trivial for anyone to play with without modifications to their machine, just some tape, a dollar fify for the module and stick it to your print head.<br><br>The firmware could even potentially \"learn\" the geometry of the bot by trial and error. This could actually be a great game, contestants are provided with a bot with an unknown geometry and their firmware has to \"derive\" the geometry from just the acceleration data and control of the 3 steppers. Whoevers firmware can draw the best cube at the end of the day with no human interaction wins..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2483,
+   "author": "jwm",
+   "date": "2015-10-26T01:02:00Z",
+   "body": "Actually, I wasn't even thinking in terms of the auto-z-level problem, but that could be a killer feature.<br><br>It seems like it would be easier to test if you bonded the accelerometer to the print bed rather than the head if all you wanted to do was detect when it hit since you won't have to determine that the head didn't accelerate when you intended it too rather just that the bed moved at all.<br><br>I went ahead and ordered several different accelerometer chips ranging from 75 cents to ten dollars. the best of which have full IMUs. Even accel+gyro can be &lt; $2. Will hook them up to my prusa v1.5 in various ways and see what i can get. Z table leveling would dramatically improve the usability.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2484,
+   "author": "veng",
+   "date": "2015-10-28T15:45:00Z",
+   "body": "Any idea what the g-forces are for a Z-probe or a home switch?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2485,
+   "author": "jwm",
+   "date": "2015-10-29T00:05:00Z",
+   "body": "Going to find out when my accelerometers arive. I will be testing with a prusa i1.5, but I imagine that this will really be handy in delta/SCARA bots.<br><br>A few of the chips have built in 'tap detection' with a dedicated output line to detect finger taps for UI purposes. sounds perfect to detect the print head hitting the bed.<br><br>Found this, apparently the Tiko printer uses an accelerometer for self-calibration like described here so it does seem plausible:<br><a href=\"https://www.kickstarter.com/projects/tiko3d/tiko-the-unibody-3d-printer/description\">https://www.kickstarter.com/projects/ti ... escription</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2488,
+   "author": "tommythorn",
+   "date": "2015-11-01T23:30:00Z",
+   "body": "The Micro3D (<a href=\"https://printm3d.com\">https://printm3d.com</a>) also claims to have it in the print head but it appears that it isn't used [yet].",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2500,
+   "author": "veng",
+   "date": "2015-11-09T14:45:00Z",
+   "body": "It appears that the motion of the Zaxis has a magnitude similar or even greater than a light tap on a glass bed. The signal processing may be more complex than expected.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9270,
+   "author": "Dejay",
+   "date": "2017-04-08T03:28:14Z",
+   "body": "Oh this is a marvelous idea! If this works it would simplify construction and wiring and calibration of delta printers by a lot!<br><br>Simply by detecting end stops and bed leveling stops on a delta you can use numerical algorithms to determine the geometry. So you wouldn't need to use acceleration data for comparison to linear movement. But I love that idea as well!<br><br>Acceleration tracking of the print head (closed loop? Ideally position tracking like vive/rift) might allow for a lot of new 3D printer designs. A design with an robot arm that you know is elastic and droops like hell could just be measured. You would create a mathematical model to describe these effects depending on 3D position, current and previous acceleration and other factors like heat and then simply have an optimizing or machine learning algorithm create the parameters to compensate! After all our human musculature is inaccurate as hell but our brain creates pathways to compensate. So what if you measured wrong? Just learn to compensate :)<br>Probably not something new in robotics, and probably not usable for applications that require stiffness, but it might just do the trick for 3D printing where range and accuracy is more important.<br><br>Thanks for sharing :)<br><br>PS: I see this topic is more than a year old, anything ever come from this?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-01-24",
+    "archive": "https://web.archive.org/web/20180124175612/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506020522/http://forum.conceptforge.org/viewtopic.php?f=3&t=207&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=207"
+}

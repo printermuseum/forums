@@ -1,0 +1,163 @@
+{
+ "id": 185,
+ "board": 11,
+ "title": "CoreXZ Build",
+ "author": "cdsteinkuehler",
+ "date": "2015-02-17T19:07:00Z",
+ "posts": [
+  {
+   "id": 2120,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-17T19:07:00Z",
+   "body": "I'm gathering the remaining bits I need for a CoreXZ build, and I have a few questions:<br><br>Are the pulley spacers intended to be 3D printed and is their thickness critical? I may just cut them from some thinner flat stock (I'm having way too much fun playing with the laser cutter!).<br><br>There are 3D parts for the extruder in the CoreXZ assembly. Are these the actual files you used (ie: should I export STL and print these as-is) or should I be looking elsewhere? The design looks really elegant, but almost <em>too</em> simple!<br><br>Any comments on assembly order and potential \"gotchas\", or just caveat emptor? ;-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2127,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T05:17:00Z",
+   "body": "The 625vvs all have to be coplanar so the thickness is very important. Washers and laser cut shims should be sufficient. For me, the weight of washers actually started to add up so I opted for light 3D printed spacers.<br><br>The extruder is pretty decent. I used a 625vv to keep the filament inline but I don't know if that is necessary. I would like a stronger spring. It is quite easy for the filament to get stripped. I am not sure what I would do to improve that. The rocker arm needs a bigger ID for its pivot from my experience.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2135,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-18T23:12:00Z",
+   "body": "I'm going through the build steps (thanks for the pics!) and it looks like this is pretty easy vs. any of the other machines I've put together. Of course the first thing I need is the pulley spacers so I may just have to print them.<br><br>Anyway, a few questions if you can spare the time:<br><br>* Where did you source the bed heater and (boro?) glass? I haven't found anything that matches the sizes in the Inventor files...to get going I'll just use unheated plate glass but I'd like to get a heated bed at some point.<br><br>* The extruder looks setup for 1.75mm filament on the input side, but the output side is 4mm dia. Did you add some ptfe tubing or similar that isn't in the Inventor assembly?<br><br>* I may need a close-up of the effector string termination, but I think I can figure it out (or find something in one of your videos).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2136,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T23:53:00Z",
+   "body": "Pulley spaces thickness will need to be experimentally verified. Kerf of the laser cutter among other things will make this impossible to know before hand.<br><br>I used a QUBD heater but any 200x200ish heater will work. You will have to modify the cutout to match what you pick. <a href=\"http://www.robotdigg.com/product/99/MK2B-Dual-Power-Heatbed\">http://www.robotdigg.com/product/99/MK2 ... er-Heatbed</a><br><br>I would use some fiberglass to insulate and press the board against the glass.<br><br>I used boro glass from McMaster Carr. <a href=\"http://www.mcmaster.com/#8476K21\">http://www.mcmaster.com/#8476K21</a> 10\"x10\"<br><br>I use 2mm ID x 4mm OD PTFE tubing as an insert. The e3Dv5 will come with it.<br><br>The stringing on the effector is important. I will have to get you a picture. However, the newest design should have places to bolt the gantry and effector in place so stringing can be done with everything in the absolute middle. (Edit: the previous sentence is false for the files you have.) Meaning... install the spools with the two string ends coming off the middle of the spool. One tuning peg will pull both strings in. (the tensioner) One tuning peg will transfer string from one spool to the other. (the leveler)<br><br>tensioner: Both string tie off and then wrap a few times around in the CW direction.<br>leveler: Both strings tie off and one wraps a few times in the CW direction and the other wraps in the CCW direction.<br><br>The retainer.ipt is used to redirect the string to the tuning pegs.<br><br>Note: I just looked at the files online and I am not sure what version it is exactly so I may have told you a few incorrect things. For instance, the design online doesn't use an LM8LUUs but still uses the double LM8UU arrangement. I also notice that it is missing a printed part for redirecting the string to the the tuning pegs on the effector so the string stays straight. The good news is that I have verified this design. Let me review the design and see what I need to get you.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2137,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-19T01:49:00Z",
+   "body": "Thanks for the reminder, I forgot about the QUBD folks. Heater and glass ordered.<br><br>I'm probably going to stick with the dual bearings, as I don't have the LM8LUU's on-hand. If this turns out well we might make several more CoreXZ machines in a class for the Maker space, so I'd switch to the long bearings for that.<br><br>I'll have to put enough of the frame together I can measure for the pulley spacer thickness. It will give me something to do until the actual pulleys arrive. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2139,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-20T01:55:00Z",
+   "body": "First CoreXZ build tip:<br><br>1) Buy the proper length 8mm rails. I got apx. 15\" rods since they were the cheapest available from VXB (they cost less than the 13\" rods!?) and I couldn't find anything pre-cut to 290mm, but they are a pain to cut to length. Of course, if you're looking for an excuse to throw together a home-brew EDM... :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2160,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-24T03:11:00Z",
+   "body": "I got the bearings today, so I could start putting things together.<br><br>First step is assembling the gantry and attaching it to the backplate so I could figure out the required pulley spacers. Mounting the pulleys went OK, but when I tried to mount the LM8UU's I discovered my 8\" zip ties don't quite fit. A quick trip to Lowes and that's fixed (the 8\" Utilitech Nylon zip ties _just_ fit!).<br><br>With the zip tie issue resolved, I continued merrily along until I realized I installed the rods on the wrong side of the backplate (I even have the sides painted different colors, you'd think it wouldn't be that easy to mess up!). I fixed that and noticed the zip tie holes were getting kind of shredded. Yep, I forgot the reinforcement block that strengthens this area. After killing several innocent zip-ties, I finally managed to get it put together correctly (I think...no guarantees until it starts printing!).<br><br>The good news is I'm taking pictures and notes as I go along, which I'll write up into somewhat of an instruction manual so you don't have to make the same mistakes I did! :)<br><br>Oh...be careful when buying zip ties, not all of them are nylon. Most of the zip ties at Home Depot and Menards are some unnamed plastic (the word \"Nylon\" should be on the package somewhere) and are only rated for operation down to 32 degrees and they're pretty brittle. Real nylon zip ties are rated to -40 deg. (it usually says this somewhere on the packaging as well) and are virtually indestructible.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2161,
+   "author": "sandstone2",
+   "date": "2015-02-24T16:30:00Z",
+   "body": "This is great information, looking forward to seeing your pictures and notes! Specially looking forward to pictures of the stringing of the effector as I like the idea of using one tuning peg for tensioning and the other for leveling but can't quite figure this out from the movies, pictures and inventor files.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2461,
+   "author": "macmarty",
+   "date": "2015-06-26T02:09:00Z",
+   "body": "Hello, @cdsteinkuehler (and everbody else, for that matter)<br><br>I am working on a CoreXZ, (frame is complete,) and I would very much like to see any photos or notes that you may have compiled. They say it's smart to make \"only new mistakes\", I would very much like to hear your experiences in building your printer. Oh, and YOU TOO, Mr. Seward. :) Documents, notes, random photos on flckr, whatever you've got would be VERY much appreciated. We can learn only so much from that walkaround video.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2462,
+   "author": "Nicholas Seward",
+   "date": "2015-06-26T02:38:00Z",
+   "body": "<a href=\"https://goo.gl/photos/vCgg7Hsm3egN6P7Y7\">https://goo.gl/photos/vCgg7Hsm3egN6P7Y7</a><br><br>Good news! Here are some photos. Bad news! This is 2 version old from what I am building now. It is the version that is in my github.<br><br>I wish I had time to give this more time. I haven't been rushing to document this laser cut version because it isn't as friendly as a hand tool version. The laser cut version was more for me to crank out kits for my students.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2463,
+   "author": "macmarty",
+   "date": "2015-07-06T02:53:00Z",
+   "body": "Thanks for the photos, Nicholas, they are a great help.<br><br>@Sandstone 2, I think I have just had my own AHA moment on the stringing. Hopefully Nicholas will correct me if I'm wrong. The essence is that you need to tie off the left-side strings to the left-side tuning peg, and the right-side strings to the right-side tuning peg. The MAGIC is in the way you wind the strings around each peg.<br><br>Terminology first. There are two separate strings attached to the gantry, and a stepper for each. Let's call one string GREEN, and the other string RED. (Paint the imaginary steppers to match.) Grab the center of each string, and then wrap a few turns (I did 8) of each string around its own pulley, leaving a long tail hanging off each side. (Stated another way, we want to wrap the CENTER of the string around the pulley - not an END.<br><br>Route the strings around all all of the appropriate bearings. You will end up with the four tail ends resting near the effector.<br><br>Take one Red end, wrap it clockwise (CW) for four turns around a tuning peg, and then shove the loose end through the peg hole. Tie the Green string (from that same side) to the Red end with a nice square not, as close to the peg as possible. Cut off the remainder of Red-Green tail, and if you are dextrous, position that knot INSIDE the peg hole. Take the Green string, and wrap it another four turns CW. Congratulations, you have now completed the \"leveling\" peg. When you turn the handle, it will tighten one string and feed corresponding slack off the other side.<br><br>OK, now grab the remaining red-green pair, the ones that are on the far side of the stepper motor. Fiddle all of the slack out of the lines and pulleys. If you're like me, things will fall off once or twice, but eventually you'll get there. About an inch BEFORE the strings reach the tuning peg, tie the pair together with another square knot. DON'T cut off the remainder yet. Instead, shove that remainder (both colors) through the peg hole. Leave enough slack so that you can proceed to turn the peg handle and tighten string-pair for three or four turns. Again, congratulations, you have now completed the \"tensioning\" peg. When you turn the peg handle CW, you tighten both strings at once. When you turn that peg handle CCW, you loosen both.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070245/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505052345/http://forum.conceptforge.org/viewtopic.php?f=11&t=185&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=185"
+}

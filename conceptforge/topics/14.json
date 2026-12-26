@@ -1,0 +1,137 @@
+{
+ "id": 14,
+ "board": 10,
+ "title": "Metric?",
+ "author": "SheldonE",
+ "date": "2013-12-09T02:50:00Z",
+ "posts": [
+  {
+   "id": 51,
+   "author": "SheldonE",
+   "date": "2013-12-09T02:50:00Z",
+   "body": "For those of us in metric zones, what would be the appropriate measurements for the lead screws? 7/16\" is a bit over 11mm, so a 12mm might be the way to go, but what about the spec for the thread?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 52,
+   "author": "Nicholas Seward",
+   "date": "2013-12-09T03:53:00Z",
+   "body": "You have to find a supplier. If you can provide some local links I would be glad to pick what I think is the best option. Cost is usually a problem.<br><br>I found this <a href=\"http://cdn2.hubspot.net/hub/214143/file-52766815-pdf/Helix_Linear_Lead_Screw_Catalog.pdf\">UK link</a>. I have no idea what the cost is.<br><br>I would go with with a root diameter of 8mm or more to get the rigidity you need and a lead of 25mm or more to get the speed you need.<br><br>I found a 10mm 28-start with 1.25mm pitch. This gives you a lead of 35mm.<br>I also found a 12mm 5-starts with 6mm pitch. This gives you a lead of 25mm.<br><br>I am quite sure these will be very expensive when you include you nuts. You would also have to reverse engineer the thread form for the thread clamps.<br><br>Here is the really bad news. For fast travel threaded rods there is no such thing as a standard. Every manufacturer has their own standards. (You have to get the nuts and the thread from the same place.)<br><br>Options:<br>*We can use a standard 1-start trapezoidal thread and use a belt drive to speed it up. This obviously more expensive. It is also less efficient.<br>*Have the ROTON screws shipped from the US. It should be fairly reasonable shipping.<br>*Find a local fast travel screw provider. (Again, if you provide me links I will pick out screws that I think would work.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 61,
+   "author": "Nicholas Seward",
+   "date": "2013-12-09T16:02:00Z",
+   "body": "Okay. I did some sourcing and I am considering changing the design to make it more international friendly. IGUS has some sweet screws. They have a <a href=\"http://www.igus.com/wpck/7835/DryLin_Steilgewindemuttern\">10mm one with a lead of <strong>50mm</strong></a>. I have a RFQ out and I will let you know what they tell me. I am also unsure what the root diameter is of this but I suspect that it is good enough.<br><br>I also have requested that ROTON sponsor me so we will see how the dominoes fall. I figure with the simplicity of the build that 100s of people will build a LISA in the next year. I thought ROTON might like to slap their logo on my PVC uprights. After I paint everything to look cool of course.<br><br>What are your thoughts? What would be the best way to go for this design?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 63,
+   "author": "SheldonE",
+   "date": "2013-12-09T21:51:00Z",
+   "body": "Well, I was just looking for a suitable metric replacement lead screw. I wasn't really expecting to see a re-design and sponsership deals. If your comfortable with it, go for it. Personally, I'm still struggling to get a Prusa i3 together (I'm wood working challenged). I was planning on using it to build a Rostock, then I saw GUS, then LISA evolved. So I'm still kinda weighing my opions.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 65,
+   "author": "Nicholas Seward",
+   "date": "2013-12-09T22:23:00Z",
+   "body": "Currently LISA is the easiest one to operate and has the best dimensionality of its prints but it also costs the most. Of course it should be cheaper than a Rostock.<br><br>I just got off the phone with IGUS and they will have to order the parts from the factory so pricing is a little iffy. They quoted me $80 for a 600mm long 10mmx50mm lead stainless steel. The steel version could be much less. (1/2 as much if they price like everyone else.) If they come back with $40 then they are in line with ROTON. I also asked about nuts and what the backlash was. I should know more tomorrow. I have always been impressed with IGUS's pricing before. I am sure I can haggle with them. I will give them the ROTON price and ask them to beat it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 71,
+   "author": "Cozmicray",
+   "date": "2013-12-10T00:07:00Z",
+   "body": "I would vote for Metric Lisa.<br><br>Wally was all metric (I think) measurement and fasteners.<br><br>All my experience with a number of printers have all been metric<br><br>Marlin works in mm?<br><br>Standard in my sketchup is mm.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 72,
+   "author": "dannydefe",
+   "date": "2013-12-10T01:33:00Z",
+   "body": "I'm okay with metric depending on the price, Roton Seems to have good prices. I actually had the IGUS salesmen in my shop a while back exploring screws and slides, I came away with the overpriced burning feeling in my wallet.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 141,
+   "author": "Nicholas Seward",
+   "date": "2013-12-16T20:42:00Z",
+   "body": "I heard back from IGUS and that is a no go. You will be better off paying for the shipping from ROTON. Every individual screw and regular nut was quoted as about $100. The anti-backlash nut was quoted at $120. $600 just fro screws and nuts is not acceptable to me. Roton is less than 1/2.<br><br>Any other ideas on global screw providers? I would like this design to be metric.<br><br>(We really need to test the threadless ball screws. That is by far the cheapest solution.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 143,
+   "author": "SheldonE",
+   "date": "2013-12-16T21:53:00Z",
+   "body": "The threadless ball screw is probably the desired option if it works. There seems to be a few people posting videos on YouTube experimenting with them.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505050754/http://forum.conceptforge.org/viewtopic.php?f=10&t=14&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=14"
+}

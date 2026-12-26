@@ -1,0 +1,46 @@
+{
+ "id": 44,
+ "board": 10,
+ "title": "Lisa type math for Kossel/Rostock variant?",
+ "author": "qrius",
+ "date": "2014-01-02T09:34:00Z",
+ "posts": [
+  {
+   "id": 273,
+   "author": "qrius",
+   "date": "2014-01-02T09:34:00Z",
+   "body": "Hi Nicholas<br>Have you seen this thread on the delta forum?:<br><a href=\"https://groups.google.com/forum/?fromgroups#!topic/deltabot/KNuejGXg_rg\">https://groups.google.com/forum/?fromgroups#!topic/deltabot/KNuejGXg_rg</a><br><br>Are you able to chip in with some math to help with the debate on if it will work.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=44",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005755/http://forum.conceptforge.org/viewtopic.php?f=10&t=44&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 274,
+   "author": "Nicholas Seward",
+   "date": "2014-01-02T10:24:00Z",
+   "body": "It is funny that you mention it. I just got done with a simulation to show without a shadow of a doubt that the vertical arrangement will work just as well as the horizontal.<br><br><a href=\"http://www.youtube.com/embed/Of_CApwkqvk\">embedded media on youtube.com</a><br><br>BTW, it is straight Rostock math. I would be glad to help out. I just skimmed the thread. What are the hangups?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=44",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005755/http://forum.conceptforge.org/viewtopic.php?f=10&t=44&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=44",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505005755/http://forum.conceptforge.org/viewtopic.php?f=10&t=44&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=44"
+}

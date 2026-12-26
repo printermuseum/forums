@@ -1,0 +1,280 @@
+{
+ "id": 184,
+ "board": 7,
+ "title": "Wally Kinematics",
+ "author": "cdsteinkuehler",
+ "date": "2015-02-17T00:55:00Z",
+ "posts": [
+  {
+   "id": 2117,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-17T00:55:00Z",
+   "body": "I'm revisiting the Wally kinematics, and somehow they're no longer making sense to me. If you refer to the Python code and the inverse kinematics PNG file Nicholas posted, I no longer understand how the equations for the \"elbow angle\" (angles C and D on the drawing) are calculated.<br><br>Looking at this now, it seems like the elbow angle should vary between 0 and Pi, but the equations generating this angle with the acos function will only generate values between 0 and Pi/2. Also, the value fed to acos seems to be attempting to calculate a length using a^2 + b^2 = c^2, but there's no square root function.<br><br>So am I loosing my math skilz, or does this really not make sense?<br><br>I've switched my inverse kinematics to calculating the small angle using acos(leg length / 2x arm length) and then calculating C &amp; D using C = Pi - (2 * small angle), which seems to generate OK results, but I can't test for sure since I've got some other issues going on with the control software (related to not having forward kinematics available).<br><br>I've also made some progress on the forward kinematics, but I don't have anything actually working just yet. Holler if you're interested in helping and I'll post what I've got so far.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2123,
+   "author": "bloodyshadow13",
+   "date": "2015-02-18T04:50:00Z",
+   "body": "I too have been looking at the Wally kinematics ever since I found out about it.<br>So far what I have gotten is something along the lines of<br><br>C= 2*Asin(Sqrt(X^2+Y^2)/2l)<br>E= atan(-Y/X)<br>G-E {depicted on the diagram as (pi-c)/2} = Acos(Sqrt(X^2+Y^2)/2l)<br><br>Using the variables of <a href=\"http://forums.reprap.org/file.php?185,file=18866,filename=wally_diagram2.png\">http://forums.reprap.org/file.php?185,file=18866,filename=wally_diagram2.png</a><br>Not sure yet if that is simpler than what's being tried or not.<br>I also have no Idea how to code that at all. I am at best an amateur mathematician.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2124,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T04:55:00Z",
+   "body": "<img src=\"files/5761cfeb9b7e/INVERSE_20KINEMATICS.png\" alt=\"Image\" loading=\"lazy\"><br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/GCODE%20PREPROCESSOR/wally%20segmentize.py\">code</a><pre><code>...\n        left_leg=math.sqrt(x*x+y*y)\n        right_leg=math.sqrt((L-x)*(L-x)+y*y)\n        left_elbow=math.acos((left_leg*left_leg-2*l*l)/(-2*l*l))\n        right_elbow=math.acos((right_leg*right_leg-2*l*l)/(-2*l*l))\n...</code></pre>I don't exactly follow your problem. You can see above that I use sqrt. Additionally, acos will return a number from 0 to pi so that will match reality.<br><br>I should also note that the diagrams variable names were named in the order that they are solved for. a and b are needed for c and d. etc.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2128,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-18T14:20:00Z",
+   "body": "The only sqrt is in the calculation of a and b, which appears correct.<br><br>I'm confused by the calculation of c and d. Let's talk about c.<br><br>By inspection, the angle c can be between 0 and 180 degrees (or 0 to Pi rads). Since c is calculated using the acos function, in order to cover the desired range, the value fed to acos needs to be between 1 (returns c=0) and -1 (returns c=Pi). I do not see how the term (2l^2-a^2) / 2l^2 can ever be negative, since there is no way for a to be longer than 2l.<br><br>I switched to directly calculating the small angle [(Pi-c)/2 in your drawing] using acos:<br><br>small_angle = acos ( a / 2l )<br><br>...then calculating the elbow angle (c) as:<br><br>c = Pi - ( 2 * small_angle )<br><br>Am I missing something in how you're calculating c and d? I remember being confused by this when I first looked at it, but then I convinced myself it was correct...looking at it again I'm no longer able to figure out how it's supposed to work. :-/",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2129,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T15:51:00Z",
+   "body": "To calculate c I use law of cosines. I have all three sides l, l, and a. a_max=2*l<br><br>(a_max*a_max-2*l*l)/(-2*l*l)=((2*l)*(2*l)-2*l*l)/(-2*l*l)=(4-2)/(-2)=-1<br>(a_min*a_min-2*l*l)/(-2*l*l)=(-2*l*l)/(-2*l*l)=(-2)/(-2)=1<br><br>Does that help?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2130,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-18T16:11:00Z",
+   "body": "Thanks!<br>Yes, that helps, and I remember why I was confused previously.<br><br>The equation in the drawing is wrong (2l^2 - a^2) but it's fixed in the code (a^2 - 2l^2).<br><br>I lost the sheet last year with all the notes on it and forgot about this issue, and I was working from the equations on the drawing.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2131,
+   "author": "Nicholas Seward",
+   "date": "2015-02-18T16:41:00Z",
+   "body": "I think the drawing is correct. I just take the negative out of bottom.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2132,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-18T17:31:00Z",
+   "body": "&lt;sigh&gt; Sometimes math and I don't get along. :roll:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2152,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-22T23:12:00Z",
+   "body": "I've finally figured out the kinematics math (both Nicholas' and my modified version) has been correct all along. The problem I've been having is due to the handling of acceleration and velocity limits in Machinekit (inherited from LinuxCNC). When Wally is at specific locations it can require extreme speeds or accelerations on the joints (the actual stepper motor drive signals) to achieve very reasonable axis (XYZ or \"world\" coordinates) limits. This is similar to what happens with a delta printer as one of the arms gets close to horizontal. When this happens, the motion system throws \"following errors\" since the stepper motors can't keep up with the commanded path.<br><br>I have \"bandaged\" over this problem with an ugly hack for the time being, and I now have Wally properly obeying coordinated XYZ moves (including jogging) using live kinematics! I need to give my Wally a bit more love (some wires broke on our last adventure, and I still don't have him 100% back together), but I'll try to get printing and shoot some video soon!<br><br>The real fix for this issue is to take both world limits and joint limits into account. There's existing work that addresses a lot of this problem (known as the \"joints-axis\" branch since it separates mechanical joints from Cartesian axis), but that's still undergoing integration with Machinekit and likely won't be ready for the MRRF.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2153,
+   "author": "Nicholas Seward",
+   "date": "2015-02-22T23:22:00Z",
+   "body": "Can't wait to jog Wally like it is a Cartesian bot.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2172,
+   "author": "geristockreiter",
+   "date": "2015-02-25T11:21:00Z",
+   "body": "Hi,<br><br>the diagram above for the math is awsome. Are there a similar diagram for GUS?<br>Thanks,<br><br>Geri",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2173,
+   "author": "Nicholas Seward",
+   "date": "2015-02-25T11:28:00Z",
+   "body": "GUS uses the pythagorean theorem. All you have to do is calculate the distance from the effector (x,y,z) to the reference z at a pivot (xp,yp,z_ref). The linear nature of the arms makes it easy.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2179,
+   "author": "bloodyshadow13",
+   "date": "2015-02-26T23:15:00Z",
+   "body": "I hope that you don't mind the minor threadjacking, but did anyone ever figure out where the dlcj version of Wally's wrist points to? Another way of putting it is where does the line perpendicular to the dlcj point to? I'm trying to figure out where that would put the hotend.<br>Thanks in advance.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2180,
+   "author": "Nicholas Seward",
+   "date": "2015-02-27T00:07:00Z",
+   "body": "<blockquote><cite>bloodyshadow13 wrote:</cite>I hope that you don't mind the minor threadjacking, but did anyone ever figure out where the dlcj version of Wally's wrist points to? Another way of putting it is where does the line perpendicular to the dlcj point to? I'm trying to figure out where that would put the hotend.<br>Thanks in advance.</blockquote>It is not a constant. The wrist stays parallel to the line from elbow to elbow. Fun fun math",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2183,
+   "author": "bloodyshadow13",
+   "date": "2015-02-27T23:51:00Z",
+   "body": "That math is digusting. I think I'll keep the concentric mount unless anyone has a better idea for wally's wrist joint. Has no one tried putting Gus Simpson arms on wally? I'm trying to figure out if it would make the xy simpler maths for slightly more complex construction.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2184,
+   "author": "Nicholas Seward",
+   "date": "2015-02-28T01:05:00Z",
+   "body": "GUS arms would have super easy math. (Easy means no trig so it is easy to do on old hardware.). That is probably the best plan.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2185,
+   "author": "bloodyshadow13",
+   "date": "2015-03-02T00:28:00Z",
+   "body": "-snip for bad maths-",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2191,
+   "author": "bloodyshadow13",
+   "date": "2015-03-07T08:15:00Z",
+   "body": "So my previous post had several significant math errors in it and has been deleted accordingly. :oops:<br>Hopefully this post will have no math errors. If you find any, please point them out.<br>My idea at some point is to build Bob Wally with a bit of a twist. I'm going back to the DLCJ on the wrist, as well as a DLCJ on each shoulder.<br>This approach is very one sided, so I have reassigned the variables.<br>The line between the shoulders is Y=0.<br>Prime marks designate the far side arm.<br>A is the arm length.<br>B is the distance from the shoulder to the wrist joint.<br>C is the angle between the shoulder line and B.<br>D is the angle between B and the upper arm.<br>E is the distance from the elbow to the point(x,0).<br>F is the angle between the shoulder line and E.<br>G is the y-height of the elbow.<br>H is the distance of x (l-x on the far side) plus the x-length of the elbow.<br>K is the angle between the y axis and the extruder stub arm.<br>L is the distance between the shoulders.<br>M is the length of the extruder stub arm.<br>Xe is the X offset of the extruder.<br>Ye is the Y offset of the extruder.<br><br><img src=\"files/7d25599c8170/picture.gif\" alt=\"Image\" loading=\"lazy\"><br><a href=\"http://latex.codecogs.com/gif.latex?C%3Darccos%28%5Cfrac%7Bx%7D%7Bb%7D%29\">picture on latex.codecogs.com</a> derivative, not used<br><img src=\"files/cf4c2e8718c1/picture.gif\" alt=\"Image\" loading=\"lazy\"> derivative, not used<br><a href=\"http://latex.codecogs.com/gif.latex?E%3D%5Csqrt%7Ba%5E2&amp;plus;x%5E2-2ax%5Ccdot%20cos%28c&amp;plus;d%29%7D%20%3D%20%5Csqrt%7Ba%5E2&amp;plus;xy%5Csqrt%7B4a%5E2-b%5E2%7D%7D\">picture on latex.codecogs.com</a><br><a href=\"http://latex.codecogs.com/gif.latex?F%3Darcsin%28%5Cfrac%7Ba%5Ccdot%20sin%28c&amp;plus;d%29%7D%7Be%7D%29\">picture on latex.codecogs.com</a> derivative, not used<br><a href=\"http://latex.codecogs.com/gif.latex?G%3De%5Ccdot%20sin%28f%29%3D%5Cfrac%7Bb%5Csqrt%7B1-x%5E2%7D&amp;plus;x%5Csqrt%7B4a%5E2-b%5E2%7D%7D%7B2b%7D\">picture on latex.codecogs.com</a><br><img src=\"files/672959ecb8bf/picture.gif\" alt=\"Image\" loading=\"lazy\"><br><a href=\"http://latex.codecogs.com/gif.latex?K%3Darctan%28%5Cfrac%7Bg%7D%7Bh&amp;plus;h%7B%7D%27%7D%29\">picture on latex.codecogs.com</a> derivative, not used<br><a href=\"http://latex.codecogs.com/gif.latex?X_%7Be%7D%3D%5Cfrac%7Bmg%7D%7B%5Csqrt%7Bg%5E2&amp;plus;%28h&amp;plus;h%7B%7D%27%29%5E2%7D%7D\">picture on latex.codecogs.com</a><br><a href=\"http://latex.codecogs.com/gif.latex?Y_%7Be%7D%3D%5Cfrac%7Bm%28h&amp;plus;h%7B%7D%27%29%7D%7B%5Csqrt%7Bg%5E2&amp;plus;%28h&amp;plus;h%7B%7D%27%29%5E2%7D%7D\">picture on latex.codecogs.com</a><br><br>By my count (at 23:00 with work in the morning)<br>2 square roots, 4 multiplies, 2 addition that we have to do for free to drive the elbows. (B)<br>4 square roots, 12 multiplies, 2 addition, 2 subtraction (E) also gives us <a href=\"http://latex.codecogs.com/gif.latex?%5Csqrt%7B4a%5E2-b%5E2%7D\">picture on latex.codecogs.com</a> for later use.<br>2 square roots, 8 multiplies, 2 division, 2 addition, 2 subtraction (G) remember we have<a href=\"http://latex.codecogs.com/gif.latex?%5Csqrt%7B4a%5E2-b%5E2%7D\">picture on latex.codecogs.com</a> already.<br>2 square roots, 4 multiplies, 2 subtraction (H)<br>1 square roots, 4 multiplies, 2 division, 2 addition (Xe &amp; Ye) I only did H+Hprime and G^2+H+Hprime once each.<br>The total damage comes to :<br>11 square roots, 32 multiplies, 4 division, 8 addition, 6 subtraction<br>Using the figures in this blog: <a href=\"http://markdow.blogspot.com/2011/06/blink-of-eye-processing-on-arduino.html\">http://markdow.blogspot.com/2011/06/blink-of-eye-processing-on-arduino.html</a> I calculate that this will take a grand total of 1.12 milliseconds, or 892 operations/second if we use floating point math. Is this fast enough? Or do I need to do all of this in integers to achieve 0.638 milliseconds, or 1,560 operations/second?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2192,
+   "author": "cdsteinkuehler",
+   "date": "2015-03-07T12:15:00Z",
+   "body": "Over 1 millisecond for just the kinematics is probably too slow, but you could cheat (ie: do what the existing AVR delta firmwares do: run 100-200 kinematics calculations/s and linearly interpolate in between).<br><br>But I'd just recommend getting a faster CPU. If you don't want to jump to something as complex as Linux and a BeagleBone or x86 system running Machinekit (what I'm using), get one of the Cortex-M boards (Smoothie, Azteeg x5, R2C2, etc). Then you can (mostly) just write code, without having to carve out spare cycles from _somewhere_ to get it to run.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2215,
+   "author": "Doglo",
+   "date": "2015-03-20T16:37:00Z",
+   "body": "Hello! :)<br><br>Is it possible to control a wally with LinuxCNC without going through a BEAGLEBONE, installing the Wallykins.c kinematics with sudo comp --install wallykins.c ?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232816/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704055233/http://forum.conceptforge.org/viewtopic.php?f=7&t=184&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=184"
+}

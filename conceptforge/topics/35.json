@@ -1,0 +1,33 @@
+{
+ "id": 35,
+ "board": 10,
+ "title": "Granule hopper/feeder",
+ "author": "Jason Fisher",
+ "date": "2013-12-25T10:18:00Z",
+ "posts": [
+  {
+   "id": 231,
+   "author": "Jason Fisher",
+   "date": "2013-12-25T10:18:00Z",
+   "body": "Was just thinking about load cells and extruders (<a href=\"http://www.omega.co.uk/prodinfo/load-cells.html\">http://www.omega.co.uk/prodinfo/load-cells.html</a> ) with desires to print large.. and I can't help but always come back to the want for a granule feeder.<br><br>Maybe..<br><br>- Add a granule hopper that mounts on the top of LISA and feeds granules through a hole in the center of the top board<br><br>- Granules are held by a trap door that is mechanically opened by the extruder head parking against it<br><br>- Granules fill a magazine in the extruder head<br><br>- Extruder primes and continues<br><br>- Switch magazine out when you change color/to avoid bleed<br><br>- Multiple trap doors for different materials/colors/mixing?<br><br>- Magazine spring-extends automatically when empty, so it can catch the trapdoor again?<br><br>Maybe the magazines live in the trap door, and a heated basalt top is drilled out to contain them. At 50% of melt temperature? The magazine is taller than the top is thick, so the heat is directed to a strategic area.<br><br>Borosilicate glass chamber/pre-nozzle that downsizes through a small piece of high-temp silicone tubing and a nozzle? Plenty of borosilicate pipettes and pieces that are relatively affordable.<br><br>Do you run a screw or can you apply pressure? CO2 is cheap..<br><br>Apply a small current to a sleeve somewhere and we have a contact point for a calibration brush?<br><br>You are only heating and controlling a small amount of material.. but the devil is in making the details affordable. ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=35",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073220/http://forum.conceptforge.org/viewtopic.php?f=10&t=35&sid=10e657b37eff6e3180720960376802af",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=35",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505073220/http://forum.conceptforge.org/viewtopic.php?f=10&t=35&sid=10e657b37eff6e3180720960376802af",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=35"
+}

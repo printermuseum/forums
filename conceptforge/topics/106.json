@@ -1,0 +1,150 @@
+{
+ "id": 106,
+ "board": 3,
+ "title": "Force Sensing Resistors for Automatic Bed Leveling",
+ "author": "Jason Fisher",
+ "date": "2014-03-01T07:36:00Z",
+ "posts": [
+  {
+   "id": 1073,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T07:36:00Z",
+   "body": "Johann (Kossel) has successfully employed force sensing resistors under the bed, and they are relatively inexpensive at ~$8*3 .. a steal actually, if you consider the amount of time you've spent leveling beds. :)<br><br>Follow the original thread here:<br><a href=\"https://groups.google.com/forum/#!topic/deltabot/6fxnM20nYKc\">https://groups.google.com/forum/#!topic ... fxnM20nYKc</a><br><br>Johann's initial announcement, with videos/details/Marlin source:<blockquote>Instead of the retractable Z probe, now using Force Sensing Resistors<br>(FSR) sandwiched between the glass print surface and the triangle<br>frame, wired up to the unused heated bed thermistor input.<br><br>When the hotend pushes down on the print surface, their resistance<br>changes quickly from 500 kΩ to 50 Ω, depending on the force. The raw<br>ADC value on the Arduino changes from 1023 to under 200, and the bed<br>temperature display in Repetier-Host goes up from 0.0 to 240 Celsius.<br><br>This allows calibrating the print surface with 0.03 mm repeatability,<br>which is good enough for printing PLA on cold naked glass. This<br>prototype was created in one sleepless night. I think we can improve<br>the repeatability to better than 1 microstep using Newton's method.<br><br>At this point my retractable Z probe is completely obsolete, because<br>the manual calibration of the probe's X,Y,Z offset was way too<br>complicated, compared to touching the print surface with the actual<br>hotend.<br><br>Thanks to Steve Graber and others for showing that the hotend can be<br>used as the autolevel probe. The difference in my FSR design is that<br>the hotend mount is completely solid (no hinges and microswitches).<br><br>YouTube video: <a href=\"http://youtu.be/HcnhCNh2Ln4\">http://youtu.be/HcnhCNh2Ln4</a><br>Documentation: <a href=\"http://reprap.org/wiki/FSR\">http://reprap.org/wiki/FSR</a><br>FSR product details: <a href=\"http://www.phidgets.com/products.php?product_id=3104\">http://www.phidgets.com/products.php?product_id=3104</a><br>Source code: <a href=\"https://github.com/jcrocholl/Marlin/tree/fsr\">https://github.com/jcrocholl/Marlin/tree/fsr</a><br>Project history: <a href=\"http://deltabot.tumblr.com\">http://deltabot.tumblr.com</a><br><br>Cheers,<br>Johann</blockquote>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1074,
+   "author": "Nicholas Seward",
+   "date": "2014-03-01T08:02:00Z",
+   "body": "I love this idea. You could also use this to make a rough touch sensor. You can put a pause/resume button right on the bed. Using the ADC for the thermistor is pretty smart.<br><br>With the bolt through connection I have, it will be hard to do this. We need more of a floating plate. Thoughts?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1075,
+   "author": "NeoTheFox",
+   "date": "2014-03-01T11:19:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>I love this idea. You could also use this to make a rough touch sensor. You can put a pause/resume button right on the bed. Using the ADC for the thermistor is pretty smart.<br><br>With the bolt through connection I have, it will be hard to do this. We need more of a floating plate. Thoughts?</blockquote>You have already made something similar with lisa. I suggest longer screws to be inserted from the down side? with springs and terminal nuts:<br><img src=\"files/ba6df3b7b908/x0TsSzR.jpg\" alt=\"Image\" loading=\"lazy\"><br>(As horrible as I could)<br><br>This way it would be easy to adjust the bed, and if basalt bed have a good center of mass it should be able to push springs evenly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1080,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T17:52:00Z",
+   "body": "I think with the sandwich hub design that GUS uses, you might be able to work a FSR into a slightly compressible (sprung?) area of \"HUB CENTER\", so when the hot end hits the bed, the top arm acts as the compression backplane. This would let you get away with a single FSR, and keeps it away from the heated bed.<br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/STLs/HUB%20CENTER.stl\">https://github.com/NicholasSeward/Conce ... CENTER.stl</a><br><br>I really like the idea of having it on the bed also though. I feel like a combination of the two would allow you to resume a print after power-failure, after printing one of something successfully. (find \"TDC\" of the print on the platform, compare with bed FSR scale vs projected bed FSR using a generated table of extruded volume vs resistance)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1082,
+   "author": "Jason Fisher",
+   "date": "2014-03-01T18:13:00Z",
+   "body": "I could see an automated calibration process that does something like:<br><br>- find, calibrate the bed<br>- read resistance<br>- print ~5 layer height 10mm squares in a pattern around the bed (or maybe a single large geometric shape like a pentagon or venn diagram)<br>- read resistance<br>- allow time to cool<br>- read resistance<br>- find/calibrate against the test part<br><br>You would have a delta for evaporation loss for that material/shape, approximate printed layer height and a correction table for print geometries. You might need to repeat/average this process over a few runs.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1189,
+   "author": "Ralphxyz",
+   "date": "2014-03-19T15:37:00Z",
+   "body": "Doesn't anyone see a problem with using the extruder nozzle as your probe?<br><br>What if you use hair spray or ABS glue, you will be gunking up your nozzle.<br><br>Then there is the chance you could deform you brass nozzle.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1190,
+   "author": "Nicholas Seward",
+   "date": "2014-03-19T16:29:00Z",
+   "body": "Some nozzles are beefier than others. I would consider having a mic and just tapping on the glass with a Ubis nozzle. There is a large flat area around the nozzle. Others you could just look at wrong and the nozzle will get deformed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1201,
+   "author": "mateusz.p",
+   "date": "2014-03-20T18:12:00Z",
+   "body": "Hello,<br>Maybe it was already mentioned before in community before, but we could use IR sensors:<br><a href=\"http://www.pololu.com/product/1132/pictures\">http://www.pololu.com/product/1132/pictures</a><br>based on <a href=\"http://b.pololu-files.com/picture/0J2037.1200.png?ee12cc20248abc3ea6b27e65c7dea21f\">picture on b.pololu-files.com</a><br>It can detect when sensor went into its known range. Also when it left minimum range.<br>That can give not only bed leveling details but also Z calibration (on cartesian printers).<br>On delta printers it can calibrate all towers when using different spots on build platform to detect min/max of the IR sensor.<br><br>There are different range sensors that could be accommodated.<br><br>Sensor would be mounted on hotend - carriage",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1202,
+   "author": "Guizmo",
+   "date": "2014-03-20T21:04:00Z",
+   "body": "I suggested that same Sharp sensor on the Reprap forum and they said: no :oops: . I do believe it can be used.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1206,
+   "author": "Nicholas Seward",
+   "date": "2014-03-21T14:03:00Z",
+   "body": "@Guizmo: It would be a good but we do have an small offset problem. Nothing blocking.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505204704/http://forum.conceptforge.org/viewtopic.php?f=3&t=106&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=106"
+}

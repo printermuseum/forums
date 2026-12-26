@@ -1,0 +1,46 @@
+{
+ "id": 147,
+ "board": 10,
+ "title": "Effector platform for LISA and questions",
+ "author": "Dejay",
+ "date": "2014-05-27T12:40:00Z",
+ "posts": [
+  {
+   "id": 1594,
+   "author": "Dejay",
+   "date": "2014-05-27T12:40:00Z",
+   "body": "Hello! I really like the whole LISA design, especially the printed arms and simplicity of the movement. I want to build a large and precise 3D printer and I somehow like the idea of a static print bed. But have a couple of newbie questions, sorry if this has been discussed before!<br>NOTE: Ok I <strong>had</strong> a couple of newbie questions, but since reading through the whole reprap thread they mostly have been answered. I've learned a lot about screws, buts and bearings! I'll still post this, maybe this helps someone interested in the design, please correct me if I'm wrong! :)<br><br><strong>Is it possible to create a larger \"Kossel style\" effector platform for LISA? </strong><br>From what I understand from the pictures and design of Lisa Simpson the arms meet in the middle and rotate around one central axis, and one arm doesn't rotate to give the effector a fixed orientation. If you would attach the arms on a circle around the effector, and make one fixed as well, you would get kind of eccentric movements that might be hard to calculate. How hard would it be to calculate the IK for this for someone who never done inverse kinematics?<br>It would be great to mount quad extruders and fans, or add tool changing capability.<br>\"I have just recently made an experimental hub piece that will allow you to use any of the Kossel hot end mounts.\" (Nicholas)<br><br>ANSWER: \"LISA needs the concentric hub\" (Nicholas). I can't quite visualize it in my head but probably you can't just attach the arms outside of the center of the hub either because the forces would get too big or it would tilt or something. This probably limits the design to bottom mounted tools. Possibly a quad extruder could be mounted though, sacrificing build height.<br><br><strong>Is LISA a slow printer? Is it very precise?</strong><br>I was wondering what was meant with \"Cons: Speed (I have been able to go faster than my filament drive can go.)\". Does this mean that the movement of Lisa is too FAST or too SLOW? I would think that the direct connection of the motors with the threaded rods would create rather slow movement compared to a belt drive.<br>How big an issue is this?<br>How fast in mm/s did you manage to go?<br>Would it be best to use different threaded rods with a different pitch to increase / decrease speed?<br><br>ANSWER: You need special lead screws with a very high lead value (1\" or 25.6 mm with a 8 start vs. the usual 2 or 3 mm lead for the usual CNC lead screws.<br><br><strong>How good is precison and backlash?</strong><br>Wouldn't slow mean a very high precision?<br>And is backlash low? As there is no belt or string and the connections should be very ridgid.<br><br>ANSWER: Precision and backlash is probably better than normal kossels<br><br><strong>Threaded rod kinematics</strong><br>Another (stupid) little question about LISA, as the arms are rotating around the threaded rods they change height, so it's a bit different from the rostock kinematics. Even if one motor is not moving and the other two motors make the center rotate around that axis, the top of the arm would change height slightly. Has this been thought of in the firmware calculations or is this effect neglectable?<br>ANSWER: Of course this has been though of! :)<br><br><strong>How loud / noisy is LISA?</strong><br>In Nicholas \"First Good Print\" video it seems very loud and screeching but in dannydefe's video it seemed rather quite?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=147",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040633/http://forum.conceptforge.org/viewtopic.php?f=10&t=147&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1602,
+   "author": "Nicholas Seward",
+   "date": "2014-05-27T17:31:00Z",
+   "body": "<a href=\"http://www.youtube.com/embed/N5CgIq2YWps\">embedded media on youtube.com</a><br><br>This is one way you can have more than one extruder but it make the inverse kinematics and calibration more of a headache.<br><br>The noise is because I have these great resonators attached direction to the steppers. Some rubber washers and gaskets could make it much much quieter. (Now that I have all the screws tightened up and the machine has been broken in the noise is less than in the video. It is the loudest machine I have. I don't really worry about it since it isn't loud enough to keep me up at night when it is printing in the other room.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=147",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040633/http://forum.conceptforge.org/viewtopic.php?f=10&t=147&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=147",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505040633/http://forum.conceptforge.org/viewtopic.php?f=10&t=147&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=147"
+}

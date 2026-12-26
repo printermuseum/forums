@@ -1,0 +1,72 @@
+{
+ "id": 6317,
+ "board": 11,
+ "title": "Helios",
+ "author": "tommythorn",
+ "date": "2017-05-02T00:36:45Z",
+ "posts": [
+  {
+   "id": 9278,
+   "author": "tommythorn",
+   "date": "2017-05-02T00:36:45Z",
+   "body": "Hi Everyone,<br>I'm not sure why Nicholas didn't mention it himself, but he's apparently working on a new fabulous design that is tracked here: <a href=\"https://hackaday.io/project/21355-reprap-helios\">https://hackaday.io/project/21355-reprap-helios</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9279,
+   "author": "timrwilliams",
+   "date": "2017-05-03T17:44:01Z",
+   "body": "Thanks for the link.<br>I agree with your observation. What is even stranger is that in the Helios comments<br>Nicholas Seward states baldly, 'ConceptForge is no more'<br>Was it something we said?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-06-30",
+    "archive": "https://web.archive.org/web/20180630043116/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9280,
+   "author": "Nicholas Seward",
+   "date": "2017-05-05T07:11:21Z",
+   "body": "Oh no! What I meant was ConceptForge is no longer a company. I didn't want to burden the design with a connection to a company that has been dissolved. It has nothing to do with the members of this forum. In fact I encourage you to follow and help on Google+ or hackaday or even here. I am glad someone posted here.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2018-10-06",
+    "archive": "https://web.archive.org/web/20181006080357/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9283,
+   "author": "see3d",
+   "date": "2017-05-21T17:40:01Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Oh no! What I meant was ConceptForge is no longer a company.</blockquote>Nickolas, just make a name change to this forum to \"Nick's 3D printers and concepts\", and all will be good ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=6317"
+}

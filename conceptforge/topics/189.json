@@ -1,0 +1,85 @@
+{
+ "id": 189,
+ "board": 6,
+ "title": "Help with Segmentize",
+ "author": "icecube45",
+ "date": "2015-03-11T04:32:00Z",
+ "posts": [
+  {
+   "id": 2203,
+   "author": "icecube45",
+   "date": "2015-03-11T04:32:00Z",
+   "body": "Hello!<br>I finally got my GUS (mostly) done today, but when I went to run the postprocessing script, I recieved this error..<pre><code>Traceback (most recent call last):\n  File \"gustest.py\", line 198, in &lt;module&gt;\n    abcline=getABC(line)\n  File \"gustest.py\", line 113, in getABC\n    a1=MAX_LENGTH_1-math.sqrt((xs-x1)**2+(ys-y1)**2+(zs-z1)**2)\nTypeError: unsupported operand type(s) for -: 'str' and 'float'</code></pre>It seems that the \"xs\" variable is set to \"YZ\", a string..<br>I have no idea how this could have happened, yet it persists way back in the commits for the repository..<br>The ys and zs variables are fine..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233518/http://forum.conceptforge.org/viewtopic.php?f=6&t=189&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2204,
+   "author": "Nicholas Seward",
+   "date": "2015-03-11T04:55:00Z",
+   "body": "I bet you anything you have a gcode line that has<pre><code>... X YZ ...</code></pre>I would change the pass on line 182 to a print \"error\". If \"error\" prints then it is a gcode formatting problem. I used Slic3r to make my gcode and it puts space between each part. I was lazy and didn't try to generalize for the broader spec.<br><br>GOOD<pre><code>G1 X100 Y100 Z100 </code></pre>BAD (for me but not for most interpreters)<pre><code>G1X100Y100Z100</code></pre>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233518/http://forum.conceptforge.org/viewtopic.php?f=6&t=189&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2205,
+   "author": "icecube45",
+   "date": "2015-03-11T05:16:00Z",
+   "body": "Thank you so much! I was sending my homing command as G161 XYZ, I have now changed it to G161 X Y Z and segmentize worked perfectly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233518/http://forum.conceptforge.org/viewtopic.php?f=6&t=189&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2206,
+   "author": "Nicholas Seward",
+   "date": "2015-03-11T05:25:00Z",
+   "body": "I am surprised it works. I need to make any unrecognized command just pass through.<br><br>Happy printing!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233518/http://forum.conceptforge.org/viewtopic.php?f=6&t=189&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2207,
+   "author": "icecube45",
+   "date": "2015-03-11T05:26:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>I am surprised it works. I need to make any unrecognized command just pass through.<br><br>Happy printing!</blockquote>Currently heating up the extruder for my first dry print :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233518/http://forum.conceptforge.org/viewtopic.php?f=6&t=189&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505233518/http://forum.conceptforge.org/viewtopic.php?f=6&t=189&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=189"
+}

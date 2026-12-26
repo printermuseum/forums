@@ -1,0 +1,109 @@
+{
+ "id": 159,
+ "board": 10,
+ "title": "Flat LISA variation, wall mount...",
+ "author": "FMPrime",
+ "date": "2014-06-29T00:36:00Z",
+ "posts": [
+  {
+   "id": 1834,
+   "author": "FMPrime",
+   "date": "2014-06-29T00:36:00Z",
+   "body": "It looks to me that the Lisa Simpson design could be built with all three lead screws on one plane, say mounted against a wall. The pyramid would be skewed down to the extruder point. I think the motions still work out, but the math adds up differently.<br><br>Here is a quick paint sketch to illustrate my idea.<br><br>Being mostly flat, I think it would be handy as a wall mounted printer or possibly in a briefcase build.<br><br>Please let me know what you think. Is the concept even feasible? I may eventually try to build one, but I don't have any 3d printer hardware or experience. I do like twisting geometric concepts in my head though, so I should probably get a 3d printer.<br><br>Cheers,<br>~Dan",
+   "attachments": [
+    {
+     "name": "3d_printer_idea.png",
+     "size": null,
+     "listed_size": "6.94 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=288",
+     "caption": "Black: lead screws, Red: arms, Blue: hinges, Yellow: build platform.",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1835,
+   "author": "Nicholas Seward",
+   "date": "2014-06-29T01:01:00Z",
+   "body": "Great idea. This could fold up very easily. Let me know of you need any design help.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1895,
+   "author": "Dejay",
+   "date": "2014-07-25T06:13:00Z",
+   "body": "Wow nice idea! Would this work?<br>Why has nobody tried this before?<br><br>Shouldn't this even work with a rostock/kossel style wheel on extrusion carriage?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1898,
+   "author": "Nicholas Seward",
+   "date": "2014-07-25T07:06:00Z",
+   "body": "I tried to dig up a few videos of deltas with this arrangement but I couldn't track them down. It is most definitely possible. Extra care needs be taken with the singularities, work volume, and resolution.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1902,
+   "author": "sane",
+   "date": "2014-08-01T23:27:00Z",
+   "body": "Correct me if I'm wrong, but couldn't you mesh the two arms of Wally for the XY action and two lead screws for the height? And since the z speed would no longer be an issue you could go for a tighter thread.<br><br>Furthermore, couldn't you have a calibration laser/sensor to characterise any deviations in the lead screws with Z to allow for any old threaded screws? Maybe even just one screw? Sounds like that would be cheaper.<br><br>Wally+Lisa = Lilly ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1903,
+   "author": "Dejay",
+   "date": "2014-08-03T06:09:00Z",
+   "body": "I wonder if a \"flat gus\" variation would work, so you have a sort of robot arm instead of a enclosed space.<br><br>Not sure how the accuracy is with delta arms so long relative to the \"delta radius\". And to avoid a lot of torque on the lead screws, you might also have to have one arm longer than the others, or avoid positions where all three arms are flat horizontally.<br><br>Computer vision to track and measure the position / orientation of the effector could be great for calibrating away all sorts of errors. But it would require more CPU load on the controller even after CV calibration for the inverse kinematic. You'd either have to come up with a machine specific kinematic that accounts for wobbly lead screws and solve it, or use some kind of grid or interpolation scheme to adjust the errors. This could even adjust for something like robot arm droop.<br>This might be awesome if we ever come up with a way to 3D print a complete printer fully assembled including motors. The result might not be very precise, but you could calibrate the errors theoretically. Well except backlash maybe. But even backlash could be measured and maybe compensated for.<br><br>The STEM system (a motion capture system / 6DOF game controller) could be easier to use for this than CV (<a href=\"http://sixense.com/wireless\">http://sixense.com/wireless</a>). Probably won't work because it uses an electromagnetic field to measure the position.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505070216/http://forum.conceptforge.org/viewtopic.php?f=10&t=159&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=159"
+}

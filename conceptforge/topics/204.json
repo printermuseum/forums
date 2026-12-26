@@ -1,0 +1,93 @@
+{
+ "id": 204,
+ "board": 6,
+ "title": "I'm trying to modify the firmware to run as xyz machine",
+ "author": "z.kklt",
+ "date": "2015-08-11T06:43:00Z",
+ "posts": [
+  {
+   "id": 2467,
+   "author": "z.kklt",
+   "date": "2015-08-11T06:43:00Z",
+   "body": "I'm trying to modify the firmware base on marlin, I want the simpson can run as normal xyz machine and need't segementize. If success ,the calibration will be easy too.<br><br>I'v the second beta version ,but i need improve the limit to let three max arm length be the same.<br><br>It need simpson_size ,will be 250mm;max length of arm and home z height from bed.<br>simpson_tower1_x= -simpson_size/2.0; // front left tower<br>simpson_tower1_y= -simpson_size*sqrt3_6;<br>simpson_tower2_x= simpson_size/2.0; // front right tower<br>simpson_tower2_y= -simpson_size*sqrt3_6;<br>simpson_tower3_x= 0.0; // back middle tower<br>simpson_tower3_y= 2*simpson_size*sqrt3_6;<br>simpson_dz=MANUAL_Z_HOME_POS-sqrt(sq(SIMPSON_MAX_LENGTH)-sq(SIMPSON_SIZE/2.0/SIN_60));<br><br>Transform the Cartesian coordinates to simpson:<br><br>simpson_temp_z=sq(cartesian[Z_AXIS]-simpson_dz);<br><br>simpson[X_AXIS]=sqrt(sq(cartesian[X_AXIS]-simpson_tower1_x)+sq(cartesian[Y_AXIS]-simpson_tower1_y)+simpson_temp_z);<br>simpson[Y_AXIS]=sqrt(sq(cartesian[X_AXIS]-simpson_tower2_x)+sq(cartesian[Y_AXIS]-simpson_tower2_y)+simpson_temp_z);<br>simpson[Z_AXIS]=sqrt(sq(cartesian[X_AXIS]-simpson_tower3_x)+sq(cartesian[Y_AXIS]-simpson_tower3_y)+simpson_temp_z);",
+   "attachments": [
+    {
+     "name": "IMG_1105.JPG",
+     "size": null,
+     "listed_size": "1.75 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=469",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "IMG_1106.JPG",
+     "size": null,
+     "listed_size": "1.86 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=470",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=204",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022621/http://forum.conceptforge.org/viewtopic.php?f=6&t=204&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2475,
+   "author": "rustynoob",
+   "date": "2015-08-27T23:29:00Z",
+   "body": "I'm working on a similar problem but I put the origin in the middle of the bed. I'm not quite understanding what your meaning when you say you need to improve the limit to make the three max arm lengths the same though. Do you mean the limit switches don't go off at the same time or something completely different?<br>I have a variable for each arm's max length so that I can calibrate it with reality as needed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=204",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022621/http://forum.conceptforge.org/viewtopic.php?f=6&t=204&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2476,
+   "author": "z.kklt",
+   "date": "2015-08-28T07:46:00Z",
+   "body": "If the max length are the same, it will be simple to transfer from cartesian coordinates to simpson.<br><br>otherwise it need calculate dz for tower1\\2\\3,when transfer to simpson,it means more calculation.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=204",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022621/http://forum.conceptforge.org/viewtopic.php?f=6&t=204&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2477,
+   "author": "z.kklt",
+   "date": "2015-08-28T08:26:00Z",
+   "body": "I think about it just now ,and it seems that no need the same max lengh, and the calculation will be the same.<br>the difference of max length cause offset to bed center.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=204",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022621/http://forum.conceptforge.org/viewtopic.php?f=6&t=204&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=204",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506022621/http://forum.conceptforge.org/viewtopic.php?f=6&t=204&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=204"
+}

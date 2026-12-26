@@ -1,0 +1,85 @@
+{
+ "id": 181,
+ "board": 3,
+ "title": "Planning on building a CoreXZ",
+ "author": "cdegroot",
+ "date": "2015-02-04T16:59:00Z",
+ "posts": [
+  {
+   "id": 2095,
+   "author": "cdegroot",
+   "date": "2015-02-04T16:59:00Z",
+   "body": "Hi,<br><br>I am in the planning and material gathering phase of building a CoreXZ based on Nicholas' design here <a href=\"https://github.com/NicholasSeward/ConceptFORGE\">https://github.com/NicholasSeward/ConceptFORGE</a>.<br><br>There seems to be three versions of the design I have seen photos/videos/details of on the web, an early one with a direct drive extruder and XZ bearings on the inside, a second one with a bowden extruder and XZ bearings on the rear outer sider, and then these Inventor Fusion design files in GitHub which are a modification of this last option.<br><br>So my questions at this point are:<br>1. What do you recommend I base my design on? The design on Github seems mostly like the second design I see photos/videos on, but the Y axis bearings are not represented and the motor and tuner key locations have changed a lot.<br>2. Are there any other build blogs from others building this printer?<br>3. What improvements do you have in mind currently that I may want to consider?<br><br>Many thanks Chris.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014245/http://forum.conceptforge.org/viewtopic.php?f=3&t=181&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2096,
+   "author": "Nicholas Seward",
+   "date": "2015-02-04T17:13:00Z",
+   "body": "<a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/NEW_CoreXZ/CoreXZ\">https://github.com/NicholasSeward/ConceptFORGE/tree/NEW_CoreXZ/CoreXZ</a><br><br>I would suggest a version of this one. It is a slight modification on this one.<br><a href=\"http://www.youtube.com/embed/vp-ECU6ZiiU\">embedded media on youtube.com</a><br><br>I haven't merged this branch yet because I haven't built my second proto to make sure everything is in the right place. I have the laser cut pieces in my lab waiting for me to put them together.<br><br>The advantage is the 3:1 reduction in the z direction. This has a three fold benefit. 1) the z resolution is 3 times better. 2)Leveling isn't as sensitive. 3) The gantry doesn't fall when the power is cut.<br><br>I have seen a few recent CoreXZs that are using belts and go with the simple 1:1 ratio. It all depends on your goals.<br><br>Note: I ditched the bowden because I have 2 motors pushing the effector back in forth in the x direction. The one y motor has to move about the same mass in the y direction but with a 2:1 reduction. This arrangement makes for pretty balanced speed and acceleration settings for both directions. If you go with a bowden, all that extra x speed will be wasted on the slower y.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014245/http://forum.conceptforge.org/viewtopic.php?f=3&t=181&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2097,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-05T14:58:00Z",
+   "body": "What's the difference between the layout and layout overkill dxf files?<br><br>Our local makerspace is finally online, so I can start playing with the lasercutter as soon as I get signed off for the safety class! :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014245/http://forum.conceptforge.org/viewtopic.php?f=3&t=181&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2098,
+   "author": "Nicholas Seward",
+   "date": "2015-02-05T16:32:00Z",
+   "body": "<blockquote><cite>cdsteinkuehler wrote:</cite>What's the difference between the layout and layout overkill dxf files?<br><br>Our local makerspace is finally online, so I can start playing with the lasercutter as soon as I get signed off for the safety class! :)</blockquote>Layout has separate polylines for each shape so an decent CAD program can move profiles as a unit.<br><br>The overkill version has removed any line segment that is on top of another. (Kill lines that are over the bottom lines.) This is a typical step before you send it to the cutter. When you layout you parts you might want to save material by having them share an edge. That edge doesn't need to be cut twice.<br><br>Note: I can't stress enough that this is unverified.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014245/http://forum.conceptforge.org/viewtopic.php?f=3&t=181&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2114,
+   "author": "cdsteinkuehler",
+   "date": "2015-02-16T14:14:00Z",
+   "body": "So I <strong>FINALLY</strong> got my parts laser cut! My flat stock wasn't completely flat, but it seemed to cut OK (and a 4x8 sheet is enough for an entire second set of parts if needed).<br><br>I'm guessing there's nothing like a build log or instructions or BOM other than the inventor files, right?<br><br>If that's the case, I'll try to take photos as I go to document the build. My goal is to get the machine running by MRRF which is coming up fast!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014245/http://forum.conceptforge.org/viewtopic.php?f=3&t=181&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506014245/http://forum.conceptforge.org/viewtopic.php?f=3&t=181&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=181"
+}

@@ -1,0 +1,928 @@
+{
+ "id": 224,
+ "board": 6,
+ "title": "A redesign of the GUS Arm for easy external stringing",
+ "author": "Jfriesen",
+ "date": "2015-12-13T21:28:00Z",
+ "posts": [
+  {
+   "id": 2624,
+   "author": "Jfriesen",
+   "date": "2015-12-13T21:28:00Z",
+   "body": "Hey guys, I have been posting in the GUS v2 thread on some incremental design improvements I've been making with GUS. I first built GUS with some minor changes to the slave/motor arms. The primary change was the addition of V-cut bearings to reduce cable tension. This went a long way toward improving performance.<br><br>I still wasn't happy with it for a few reasons. The major problem was the actuators were extremely tedious to string up, so repair and or modification was a huge pain<br><br>To address this I created a new arm design, and have made a video demonstrating it here:<br><br><a href=\"https://youtu.be/TezuaR0LUQQ\">https://youtu.be/TezuaR0LUQQ</a><br><br>I'm currently printing out several more arms so I can test the full build but figured I'd start a thread for those who are interested. In a couple days I'm going to post all of my modified designs etc. to github. Over the holidays I'm going to focus on generating as much documentation as I can as well to try and give back. Would love to hear any feedback!",
+   "attachments": [
+    {
+     "name": "11132015132717.jpg",
+     "size": 154346,
+     "listed_size": "150.73 KiB",
+     "file": "files/6f32fa7fd30f/11132015132717.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2628,
+   "author": "ekaggrat",
+   "date": "2015-12-14T04:22:00Z",
+   "body": "cool, i downloaded your files and got hold of solidworks 2016 to have a look at them. good work i must say. i will make both the machines i guess now. :mrgreen: looking forward to seeing a print comparison..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2641,
+   "author": "maso",
+   "date": "2015-12-15T17:16:00Z",
+   "body": "I've been watching the GUS from the sidelines since this forum got started, waiting for something that looked like a good \"jumping in\" point.<br><br>I created a login to let you know that this is stellar!<br><br>I just finished building a printer of my own design a month ago, but after seeing your work I'm getting started on a plan to build a GUS. Thank god my wife is so patient.<br><br>Take your time getting things organized, but you've definitely got an interested party here.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2680,
+   "author": "rustynoob",
+   "date": "2015-12-20T02:56:00Z",
+   "body": "I like what you are doing. I have been planning on doing something similar with the hub. If I can find the right bearings I want to replace the printed bolt with a piece of the threaded tubing they use for lamps it looks like your doing something similar but I haven't found where you talk about your hub modification yet.<br><br>The other thing I am planning on doing that may be worth thinking about for the next major revision is replace all the 608 bearings with the same ones I use as pulleys. That way when buying parts your getting more of the same thing so you can buy them in larger bulk and get an even better deal. I don't think having the flanges, or v groves in your case, will be a problem and we can use smaller, lighter, bolts.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2715,
+   "author": "ekaggrat",
+   "date": "2015-12-24T02:33:00Z",
+   "body": "i printed out most of the parts ( the arms are from the previous design ).. I am redesigning the hub using a brass tube with tread on both sides. once i get it done and assemble it i will post the files .. :geek:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2723,
+   "author": "Jfriesen",
+   "date": "2015-12-24T22:14:00Z",
+   "body": "Thanks for the feedback guys. Busy with holiday stuff but I created a cleaned up CAD repository:<br><br><a href=\"https://github.com/Jfriesen222/GUS_CAD_Files\">https://github.com/Jfriesen222/GUS_CAD_Files</a><br><br>The step and iges files were too large so I need to modify them to be smaller. BOM and documentation will follow soon.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2725,
+   "author": "ekaggrat",
+   "date": "2015-12-25T01:52:00Z",
+   "body": "did you get it running? i was looking forward to a new timelapse video :mrgreen:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2729,
+   "author": "Viproz",
+   "date": "2015-12-25T10:16:00Z",
+   "body": "I love your work on GUS !<br><br>For the repo I would suggest GNU since it's the license of the original GUS (<a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/LICENSE\">https://github.com/NicholasSeward/Conce ... er/LICENSE</a>).<br>Also I think it would be a good thing that you find her a little name to be able to differentiate it from original GUS, it will be better for search engines and everything, if you keep the same name people could get confused when looking up the name.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2736,
+   "author": "Jfriesen",
+   "date": "2015-12-26T01:03:00Z",
+   "body": "I have most of the components printed, but I'm visiting family for the holidays so I won't be back in town to finish the build and shoot some video until the first, so probably expect to see some progress sometime around the fourth or fifth.<br><br>The prints for the new parts are coming out great (our lab recently picked up a TAZ 5, works awesome), really looking forward to getting it all built a second time.<br><br>As soon as it isn't Christmas I'll update the licensing stuff, thanks for the suggestion. I also agree some kind of name modification would be useful, but I haven't thought enough on it yet. Let me know if anyone has any ideas. In my spare time I'll try to get this BOM together with purchasing links and pricing.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2774,
+   "author": "ekaggrat",
+   "date": "2015-12-30T07:42:00Z",
+   "body": "what bolts did you use for your build? are they standard m8 half threaded bolts? these bolts are 7.7 - 7.8 mm in diameter and the bearing are 8.1 -8.15mm in diameter. Do your bolts fit snug tight or is there some lateral movement which goes away when you tighten them?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "captured": "2018-06-18",
+    "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2789,
+   "author": "Jfriesen",
+   "date": "2016-01-01T02:10:00Z",
+   "body": "There is a bit of wiggle on mine, I just tighten them down pretty snug. Didn't caliper them though so Ican't say for sure.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2848,
+   "author": "Jfriesen",
+   "date": "2016-01-08T00:50:00Z",
+   "body": "Created a stringing tutorial for the arm:<br><br><a href=\"https://youtu.be/9Rdmrz0fNj8\">https://youtu.be/9Rdmrz0fNj8</a><br><br>Let me know your guys thoughts!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2850,
+   "author": "ekaggrat",
+   "date": "2016-01-08T03:06:00Z",
+   "body": "super cool.. by the way what string you are using and where did you source it from?<br><br>nice video !! makes everything very clear :mrgreen:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2851,
+   "author": "rustynoob",
+   "date": "2016-01-08T03:07:00Z",
+   "body": "Nice video and I really like your design, I'm eager to see your finished printer working. Keep up the good work and you may convince me to switch back from belts to cables. I'm not personally a big fan of screwing into the plastic but it looks like it's working okay. I use captured nuts on mine, it allows me to not have to worry about stripping out the hole or splitting since I can leave a little more clearance on the holes.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2858,
+   "author": "Jfriesen",
+   "date": "2016-01-08T19:55:00Z",
+   "body": "As far as screwing into plastic goes I generally agree, which is why I try and really get the screws sunk into the plastic about 5mm or more. Another option is to use plastite screws which our lab has found to be very reliable to screw into 3d printed parts with much less stripping. This is the closest size mcmaster has to m3 though:<br><br><a href=\"http://www.mcmaster.com/#plastite-screws/=10lgkof\">http://www.mcmaster.com/#plastite-screws/=10lgkof</a><br><br>I bought about 8 different types of string from amazon and the one I like the best is this one:<br><br><a href=\"http://www.amazon.com/gp/product/B00EUWBQ70?psc=1&amp;redirect=true&amp;ref_=oh_aui_detailpage_o07_s01\">http://www.amazon.com/gp/product/B00EUW ... ge_o07_s01</a><br><br>It's a huge spool though, you may want to browse around for a smaller one. I also don't love the green color which tends to rub off onto things. But the string has very low surface friction, seems durable and is relatively cheap which is nice.<br><br>I strung an actuator up with 1mm steel cable a couple weeks ago and it was incredibly stiff but still smooth motion, but the cable rub made some horrible noises and I imagine the wear associated with said noises would break the cable pretty quick. I was considering testing out some nylon coated steel cable such as this:<br><br><a href=\"http://www.mcmaster.com/#8930t54/=10lgjvk\">http://www.mcmaster.com/#8930t54/=10lgjvk</a><br><br>But it's a lot pricier and I'm not entirely convinced of the benefits. Also we are pretty far under the minimum bend radius of the cable so I'd have concerns about cable life. On top of all that the cable load is 30lb (with a factor of safety of 5 I think).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2879,
+   "author": "ekaggrat",
+   "date": "2016-01-22T17:37:00Z",
+   "body": "Does the new arm have issues? I see that you have made changes to the shoulder part.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2881,
+   "author": "Jfriesen",
+   "date": "2016-01-23T20:08:00Z",
+   "body": "No real issues. Just some small improvements. Changes to the shoulder part was just to improve how it prints. I made an additional change to the motor arm which I still need to commit to the repo to reduce the number of pulleys needed per arm from 16 to 12. So only 36 pulleys total instead of 48. I'm re-printing it all now for testing so once I test I'll commit the changes.<br><br>I'd say in 1-2 weeks I'll have a reassembled GUS which I can run testing on.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2886,
+   "author": "Viproz",
+   "date": "2016-02-05T13:28:00Z",
+   "body": "I've been turning around 3D printers for a fairly bit of time so now I'd like to build one, do you think that your model is precise enough and ready for reproduction ? (I'll be able to find someone to print me the part once but later I'll need to be able to print my own parts)<br><br>I think I'm going to start buying parts in two weeks, I don't really have a budget but I'm expecting to end up around 300€, I'll do some more precise calculations.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2895,
+   "author": "Jfriesen",
+   "date": "2016-02-10T07:23:00Z",
+   "body": "It should be good. I have some small improvements to the CAD which I will commit to the repository in the next few days. I think it will be difficult to build and stay below 300€ but you may be able to if you source carefully and give up certain features like the heated build plate, LCD controller and any frills. I'd say a no nonsense build might still be as much as 350€ or 400€ but it all depends on what kind of deals you can find on key components (hot end, electronics, bearings, motors).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2896,
+   "author": "Viproz",
+   "date": "2016-02-10T16:03:00Z",
+   "body": "All right happy to hear it !<br><br>Yeah for the price I was low, I did a little BOM to estimate the cost and 300€ would be really hard, here is where I'm at : <a href=\"https://docs.google.com/spreadsheets/d/1cNbHE4pzCqxluRCtvDMU7hiQInlrkZW2vLQoOt7ZkUo/edit?usp=sharing\">https://docs.google.com/spreadsheets/d/ ... sp=sharing</a><br><br>420€ with a smoothieboard and an LCD display but I'm sure that I forgot plenty of parts (like the laser cut plates) so 300€ is definitely not a realistic budget.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020326/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=4d16b7ce1084b794f9b15b402da7cd94&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2897,
+   "author": "ekaggrat",
+   "date": "2016-02-26T15:41:00Z",
+   "body": "Project dead?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2898,
+   "author": "tommythorn",
+   "date": "2016-02-26T23:50:00Z",
+   "body": "Hopefully not!<br><br>I just came here to let Jeff know that I appreciated the stringing video and I might just build the assembly without committing to building the whole GUS. However, I'd like to know if there's changes in the pipeline that I should wait for.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9143,
+   "author": "Jfriesen",
+   "date": "2016-03-06T22:01:00Z",
+   "body": "Not dead! I am just in the process of building another robot (high DOF cable-ddriven shoulder joint) and it has required lots of prints so I haven't had the time to reprint the new GUS parts. Just a temporary slow down. I'm going to get back up and running on GUS soon. Then I'll have more printers as well :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9144,
+   "author": "Jfriesen",
+   "date": "2016-03-06T22:08:00Z",
+   "body": "There is only really one change I implemented that I haven't committed to the repository. The gist of the change is to reduce the required string pulley count from 16 to 12 per arm. Otherwise the current CAD should be functional. This change isn't really critical though, but I'll go ahead and commit it ASAP so that people can have the final version. I can't remember now which computer I modified the CAD on, I'll track down the changes and commit.<br><br>Thanks for the words of encouragement by the way!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9145,
+   "author": "Jfriesen",
+   "date": "2016-03-06T22:29:00Z",
+   "body": "OK CAD changes should be committed, the major change is going to be the MOTOR_ARM STL. I'll make a new string routing vid soon to show the new layour for the strings. It is essentially very similar as before but the middle pulleys used for crossing over the strings from one side to the other are used twice by wrapping around each side. It's pretty hard for me to explain well in type, and I'm too lazy to make a figure at the moment, but if anyone is urgently trying to string one up let me know and I will figure out a better way to convey the info.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9166,
+   "author": "tommythorn",
+   "date": "2016-03-07T01:14:00Z",
+   "body": "Thanks Jeff, I saw the github update. I'll try your latest revision as soon as I have fixed a few problems with my very modded TwoUp. Looking forward to seeing what else you are up to.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9167,
+   "author": "ekaggrat",
+   "date": "2016-03-07T05:55:00Z",
+   "body": "cool ,, good to know.. i finished assembling the printer as per the first set of arms you had designed. NOw i am playing around with marlin to get the firmware to work.<br><br>One thing that has stumped me is that i am getting position error which is +- 0.4 mm. I moved the arms ( individually ) for every 10mm and measured them with a vernier and found the there is a error and not all 10 mm movements end up being 10mm ( some are 9.8, 9.6 , 10.1). I don't know if the print is not upto the mark or something else is wrong .. the pulleys are perfect since i have used them before on a delta bot..<br><br>What kind of error did you have on your first arms ?<br><br>Also is it normal when you grab any corner joint and push it side ways the whole bot can wiggle?<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9174,
+   "author": "Jfriesen",
+   "date": "2016-03-08T04:00:00Z",
+   "body": "Hmm, I had some minor error, but they were very reproducible. Can you explain how you measure the 0.4 mm error? Is it a consistent error? Have you double checked the set screws on the aluminum pulleys? That was a constant issue for me, I eventually replaced the set screws.<br><br>Yes the entire assembly does have some compliance, but this is true of most 3d printers. Even our quite sturdy taz 5 will deform considerably if you apply pressure to the print head, fortunately fdm printing doesn't require large forces! I never noticed problems due to assembly compliance, obviously stiffer the better though.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9175,
+   "author": "ekaggrat",
+   "date": "2016-03-08T05:56:00Z",
+   "body": "i used a vernier and paced the arms 10 mm..<br>these are the values i got<pre><code>x   delta x      y   delta y      z   delta z\n98.07   9.66      94.34   10      91.32   9.58\n107.73   9.69      104.34   9.65      100.9   10.11\n117.42   9.86      113.99   9.47      111.01   10.09\n127.28   9.82      123.46   9.49      121.1   9.8\n137.1   9.69      132.95   10.01   130.9   9.75\n146.79         142.96         140.65   \n                     \n215.23   9.62      210.57   9.57      215.56   10\n224.85   9.67      220.14   9.62      225.56   9.55\n234.52   9.6      229.76   9.99      235.11   9.65\n244.12   9.94      239.75   10.35   244.76   9.91\n254.06   9.96      250.1   10.09   254.67   10.07\n264.02   10.28   260.19   9.46   264.74   10.01\n274.3   9.3      269.65   10.31   274.75   10\n283.6         279.96         284.75   \n                     </code></pre>i have aluminum pulley so the set screw is not a issue..<br>i will try printing soon and see how it goes.. the prints are done on my mendelmax which is accurate much as a mendelmax can be<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9178,
+   "author": "Jfriesen",
+   "date": "2016-03-08T06:49:00Z",
+   "body": "I was having problems with the set screw that came stock with my aluminum pulleys from trid 3d printing. It was hard to tighten them enough with such a tiny allen wrench. My calipers showed much better results for linearity in regards to the arms extending/contracting by steps, though I should have saved the data it is on a notepad somewhere in the lab. I'll redo this test sometime in the next few days on my new arm design and post results for comparison.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232426/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9184,
+   "author": "Jfriesen",
+   "date": "2016-03-11T02:40:00Z",
+   "body": "Okay, finally had time to print the newest arm design and make some measurements. I used my calipers, took a ballpark guess on steps per mm and took even increment step commands of 30mm. I then measured between the output bolts of the actuator. Here is the resulting data:<br><br>21.25, 59.36, 97.47, 135.67, 173.66, 212, 250.21, 288.57<br><br>The differences between that:<br><br>38.1100 38.1100 38.2000 37.9900 38.3400 38.2100 38.3600<br><br>And the differences between the differences:<br><br>0 0.0900 -0.2100 0.3500 -0.1300 0.1500<br><br>So my biggest error was 0.35 mm over a range of 30 mm or about 1% error. Honestly, I'm not entirely sure how accurate my caliper job was, so it's hard to take anything too conclusive from this. If I did measure correctly, it's hard to guess where these errors are coming from, but for now I'm not going to worry too much just yet. I want to get the printer assembled again and take a look at how it performs there, then I'll revisit this if the prints are inaccurate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9185,
+   "author": "Jfriesen",
+   "date": "2016-03-11T03:05:00Z",
+   "body": "I decided to take another more refined data set to more directly compare with your results. I improved my measurement method and I calibrated my steps per mm a bit more accurately and took 10 mm steps then took a sweep of data for the entire range of the actuator. Here are the lengths:<br><br>data= [26.0 36.25 46.33 56.57 66.56 76.56 86.49 96.53 106.57 116.53 126.55 136.45 146.38 156.4 166.49 176.4 186.58 196.53 206.49 216.44 226.6 236.47 246.56 256.62 266.49 276.3 286.29]<br><br>And the differences:<br><br>10.2500 10.0800 10.2400 9.9900 10.0000 9.9300 10.0400 10.0400 9.9600 10.0200 9.9000<br>9.9300 10.0200 10.0900 9.9100 10.1800 9.9500 9.9600 9.9500 10.1600 9.8700 10.0900 10.0600 9.8700 9.8100 9.9900<br><br>Then instead of differencing this I just subtracted the mean from all entries and plotted it. Plot is attached.",
+   "attachments": [
+    {
+     "name": "ErrorPlot.png",
+     "size": 43840,
+     "listed_size": "42.81 KiB",
+     "file": "files/6749c08df2c5/ErrorPlot.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9186,
+   "author": "ekaggrat",
+   "date": "2016-03-11T17:24:00Z",
+   "body": "great . your error is better than mine and is in the range of 0.1-0.3 mm. i am also not confident on the accuracy of my vernier. Untill i print i dont know how it will affect the print. i had a dry run using segmentize and default marlin and it ran just fine without any wobbling around.<br><br>i should be able to print next week so will then put more updates. i wont be able to use a smoothie a it is difficult to source the original one on my side of the globe. So for now i will stick with marlin and ramps.<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9188,
+   "author": "ekaggrat",
+   "date": "2016-03-12T07:37:00Z",
+   "body": "hi<br><br>i have a question about the config you have used for your smoothieware.<br><br>when you home your axis what is the max point set as? 0,0,0 or max,max,max? i am trying to get the marlin version of gus to work but there is something wrong with the config.. I wanted to compare it with your config for smoothie . The kinematic equations are similar but i still can't get to work properly.<br><br>the marlin equations :<br><a href=\"https://github.com/Fiacha/GUS_Marlin\">https://github.com/Fiacha/GUS_Marlin</a><pre><code>delta[X_AXIS] = max_arm_length[X_AXIS] - sqrt(sq(cartesian[X_AXIS] - delta_tower1_x) +\n                       sq(cartesian[Y_AXIS] - delta_tower1_y) +\n                  sq(cartesian[Z_AXIS] + shoulder_height[X_AXIS]));\n  delta[Y_AXIS] = max_arm_length[Y_AXIS] - sqrt(sq(cartesian[X_AXIS] - delta_tower2_x) +\n                       sq(cartesian[Y_AXIS] - delta_tower2_y) +\n                  sq(cartesian[Z_AXIS] + shoulder_height[Y_AXIS]));\n  delta[Z_AXIS] = max_arm_length[Z_AXIS] - sqrt(sq(cartesian[X_AXIS] - delta_tower3_x) +\n                       sq(cartesian[Y_AXIS] - delta_tower3_y) +\n                  sq(cartesian[Z_AXIS] + shoulder_height[Z_AXIS]));</code></pre>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9190,
+   "author": "Viproz",
+   "date": "2016-03-14T11:47:00Z",
+   "body": "Hello,<br><br>I took the time to make a detailed BOM of the new GUS, here it is : <a href=\"https://docs.google.com/spreadsheets/d/1cNbHE4pzCqxluRCtvDMU7hiQInlrkZW2vLQoOt7ZkUo/\">https://docs.google.com/spreadsheets/d/ ... QoOt7ZkUo/</a><br>I think you forgot to convert HUB TOP to stl.<br><br>It's a bit messy cause I didn't mix everything, parts for the arm are with the arm and so on.<br><br>Please tell me if you see anything missing or have some remark about it",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9192,
+   "author": "Jfriesen",
+   "date": "2016-03-27T14:57:00Z",
+   "body": "<strong>In response to ekaggrat:</strong><br><br>This one took me forever to figure out in smoothie (lots of testing) And I have no idea if it is the same in marlin. But basically I had to set the homed position to be what it was in TRANSFORMED COORDINATES. So if the center of your build plate is 0 0 and all arms home to same max length, I had to set the home positioned to the coordinates (0,0,MAX_HEIGHT) where max height is just how far the tip of the extruder is from the build plate. You are probably aware already, but I also have a repo for the smoothieware if you'd like to take a look:<br><a href=\"https://github.com/Jfriesen222/Smoothieware\">https://github.com/Jfriesen222/Smoothieware</a><br>I'll update this soon with config changes.<br><br><strong>To Viproz:</strong><br><br>I'm going to give this a more detailed look later today, but it looks great at first glance. It'll take me awhile to really pour through it and I'll probably still forget something. I'll add that stl to the repository as well and update the readme as well. Thanks for jumping on this! At some point we should add this BOM to the repository also.<br><br><strong>General status update:</strong><br><br>I have had my new GUS working for about a week now, and I must say the prints are pretty awesome (YAY). I'm much happier with its consistency. I have some videos that I was planning on posting but was out of the country last week taking a much needed vacation, and ran out of time to upload. I am also still honing in on the calibration and was considering waiting until it is all dialed in and beautiful before I show it off haha. But I think maybe it's better to keep everyone up to date instead of waiting.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9193,
+   "author": "Jfriesen",
+   "date": "2016-03-27T15:40:00Z",
+   "body": "Ok I commented up Viproz' BOM a bit. I think one problem is we might want to have different columns or versions of the BOM depending on what continent/country you are in. This is only really relevant for certain items though and perhaps we should leave it to the discretion of the purchaser.<br><br>one thing I noticed was missing (I think?) was the central axis tube I used where the three hub pieces meet. I used this guy:<br><a href=\"http://www.mcmaster.com/#50415k34/=11q09z9\">http://www.mcmaster.com/#50415k34/=11q09z9</a><br><br>At some point I should really find alternate purchasing places for all mcmaster prices as they are overpriced for fast turnaround when prototyping.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9194,
+   "author": "Viproz",
+   "date": "2016-03-28T19:17:00Z",
+   "body": "Thanks for the comments<br><br>I added the tube (and bought it, an aluminium version in a local store) and replied to some comments.<br>I'm still trying to decide what I want to do for the bed, I might want to use a heated bed and use a glass bed so I'll need to find a solution to clamp it to the bed.<br><br>About the motors I might buy the ones you listed, does it need all that power ?<br><br>I'm starting to buy stuff but I can't buy the bulk of it cause I'll be away in two weeks for a week so I don't want anything to arrive during that time.<br><br>By the way I don't know if you saw but there are tabs on the bottom, one in which I have the detailed version of the BOM, the fist page is just an auto-generated summary.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9195,
+   "author": "Jfriesen",
+   "date": "2016-03-28T22:06:00Z",
+   "body": "Yes, I looked through both tabs. I think a glass bed sounds good to me in all ways except that I'd personally like to use an inductive sensor for auto-bed leveling. If you used a 10\" glass disk instead of 12\" for the build plate it might be easier to fit in there with a clamping mechanism. Any kind of mechanism you design for holding the plate should ideally have some give to it in the z-direction (I use springs) in the event of tip collisions.<br><br>In terms of the motors, I am running mine at 1.5 amps when they are 2 amp motors. If I go significantly below 1.5 amps (say 1 amp) I start to see them skipping during very fast movements (homing for instance) when there is a significant amount of pretension in the system. like to keep my pretension high because it increases rigidity of the mechanism at the cost of added friction. I also like to underate the current because my motors are mounted directly to a PLA piece and if they run past 60-70 C (probably will at full current) the PLA in my arms are going to start getting squishy.<br><br>I went through all the STLs on the github and oriented them correctly for printing and renamed some of them. for those who didn't see I have posted a video of GUS rev2 (I think I'll call it this for now to differentiate) doing its first print which went reasonably well:<br><br><a href=\"https://www.youtube.com/watch?v=kZmMZmhuAY0\">https://www.youtube.com/watch?v=kZmMZmhuAY0</a><br><br>Since this video I have swapped out the blue tape on my build plate for a PEI sheet, and dialed in my calibration a bit more and am taking a time lapse of a print as I type this. I'll post soon. Next steps are to implement an automatic bed leveling using the z-grid offsets (so I can start printing larger parts) and eventually a more algorithm based approach to directly parametrize the mechanism geometry.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9196,
+   "author": "tommythorn",
+   "date": "2016-03-31T20:25:00Z",
+   "body": "I saw the 1st print and scull videos. Very impressive! I must build this version.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505214604/http://forum.conceptforge.org/viewtopic.php?f=6&t=224&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9206,
+   "author": "Jfriesen",
+   "date": "2016-04-08T17:25:42Z",
+   "body": "OK, did some research and I think I agree that a cycloid gear profile makes sense here.<br><br>Just to be more clear, what was used on gus was the intersection of an epicycloid and a hypocycloid. Descriptions and equations are listed here:<br><br><a href=\"http://mathworld.wolfram.com/Hypocycloid.html\">http://mathworld.wolfram.com/Hypocycloid.html</a><br><a href=\"http://mathworld.wolfram.com/Epicycloid.html\">http://mathworld.wolfram.com/Epicycloid.html</a><br><br>I was able to CAD up a gear using these parametric equations in solidworks. I think one of the biggest problems previously was that I used the same gear profile used on the regular GUS arms but I scaled the gear to be much larger. A normal GUS arm was designed with a 30 tooth gear profile. I scaled the arm by 125% so I think I am going to use a 40 tooth profile to get back closer to the original tooth size without having a bunch of messy numbers.<br><br>I attached an image of the sample profile I plan on testing today. Would love feedback!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6",
+    "captured": "2016-05-02",
+    "archive": "https://web.archive.org/web/20160502211954/http://forum.conceptforge.org/feed.php?f=6",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9207,
+   "author": "Jfriesen",
+   "date": "2016-04-09T01:03:17Z",
+   "body": "Alright guys, I finished my redesign cleaned it up and pushed to the repository:<br><br><a href=\"https://github.com/Jfriesen222/GUS_CAD_Files\">https://github.com/Jfriesen222/GUS_CAD_Files</a><br><br>I still have yet to print and test this new design so use at your own risk for now. I feel pretty confident about the changes but if you wait a few days I can print and confirm functionality. Results will be posted soon, Enjoy!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6",
+    "captured": "2016-05-02",
+    "archive": "https://web.archive.org/web/20160502211954/http://forum.conceptforge.org/feed.php?f=6",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9208,
+   "author": "Jfriesen",
+   "date": "2016-04-10T23:37:42Z",
+   "body": "Okay I got my first arm printed/assembled and I re-did the test described on the previous page to estimate actuator error using my calipers. I'd put my measurement error at at least around 0.05-0.1 mm because the calipers aren't mechanically attached to the arms ( I actuate the arm out of assembly and measure from the inside of the motor arm bolt to the inside of the slave arm bolt, pressing the calipers gently between these two bolts). The plot shows a marked improvement in accuracy! The maximum error in my previous test was +- 0.25 mm and it is now down to +- 0.15 mm. That's a 40% improvement so I'm very satisfied.<br><br>The arm also has a much higher apparent stiffness as the new gear profiles seem to produce a stiffer mate. Anyway I think I have finally arrived at my final design but we will wait to see how the calibration cube print goes!<br><br>Let me know if any of you have other thoughts on tests evaluations concerns etc.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9209,
+   "author": "ekaggrat",
+   "date": "2016-04-11T05:41:21Z",
+   "body": ":mrgreen: great cant wait to see the prints.!! one question .. how do you ensure that your hotend is perfectly vertical to the hub? if it is not i affects the print as the hot end twists with the position of the arms.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9210,
+   "author": "Viproz",
+   "date": "2016-04-19T20:38:05Z",
+   "body": "Quick update on my build with a quick question.<br>So I bought everything and exploded my budget (<a href=\"https://docs.google.com/spreadsheets/d/1cNbHE4pzCqxluRCtvDMU7hiQInlrkZW2vLQoOt7ZkUo/edit#gid=838216683\">https://docs.google.com/spreadsheets/d/ ... =838216683</a>) quite a lot of stuff already arrived, I'm going to start printing the pieces in a few days, I think I'm going to start with the things like the wade, the small parts and the hubs and I'll end with the arms.<br><br>Do you recommend waiting to print the arms that you finalized them or can GUS print them without too much issue ? (My main concern is that I won't be able to print too much stuff with the printer I'm going to use to print the printer so I'd like to be sure that I'll be able to print replacement parts with my printer)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9211,
+   "author": "Jfriesen",
+   "date": "2016-04-19T21:11:39Z",
+   "body": "I have run multiple prints on GUS and I think the last commit to the GUS repository is probably going to be my final revision to the arms. I haven't yet print a GUS arm on GUS but I did print the first few layers of a GUS arm and it looked great. I need to buy some more PLA before I print a GUS arm with GUS.<br><br>The one thing I will say is I noticed you order the 623v pulleys which will be incompatible with the latest arms which has screw holes for m4 screws instead of m3. I strongly advise to switch to the U604ZZ pulleys I am using as their quality is significantly better. I picked mine up off amazon which was a bit pricey (you need 48 of them) here:<br><br><a href=\"http://www.amazon.com/FORWORD-10pcs-Printer-Extruder-U-groove/dp/B016KH8C3S?ie=UTF8&amp;psc=1&amp;redirect=true&amp;ref_=oh_aui_detailpage_o03_s00\">http://www.amazon.com/FORWORD-10pcs-Pri ... ge_o03_s00</a><br><br>But it appears you can also order them from multiple places on alie-express, this one looked reasonable to me but I can't vouch for the quality:<br><br><a href=\"http://www.aliexpress.com/item/4mm-Walking-guide-rail-groove-U-groove-604UU-4-13-4mm-3D-printer-dedicated-feeding-roller/32576544984.html?spm=2114.30010308.3.107.F9xDVH&amp;ws_ab_test=searchweb201556_0,searchweb201602_2_10017_10005_10006_10034_10021_507_10022_10020_10018_10019,searchweb201603_1&amp;btsid=2eef9c9f-381d-4406-85d8-30c79d31b4ef\">http://www.aliexpress.com/item/4mm-Walk ... c79d31b4ef</a><br><br>If you want to try with your current 623v pulleys you could easily edit the arm files in solidworks to reduce the hole size again. If you aren't able to edit let me know I can modify and add STLs for m3 bolt arms.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9212,
+   "author": "Jfriesen",
+   "date": "2016-04-20T00:52:33Z",
+   "body": "Here is a quick timelapse of a print with the latest GUS rev2.5:<br><br><a href=\"https://youtu.be/yPdXjGgnkIU\">https://youtu.be/yPdXjGgnkIU</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9213,
+   "author": "tommythorn",
+   "date": "2016-04-20T06:37:53Z",
+   "body": "Wow that looks really good. How does calibration cubes fare? Straight and dimentionally accurate?<br>If I'm not mistaken, the extruder isn't part of your github STL collection, right? If so, which are<br>you recommending? (My very modded QU-BD TwoUp have been revived and improved so I'll be<br>starting my prints soon).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9214,
+   "author": "Jfriesen",
+   "date": "2016-04-20T06:48:21Z",
+   "body": "The cubes aren't quite perfectly straight along the sides but they are close enough that the sides only stray from true by about 0.4 mm maximum. And the over all cube is squared up and coming out dimensionally accurate within about 0.3 mm error margin. I'll post some pictures tomorrow. I have been printing 75 mm cubes by the by.<br><br>I use the e3d v6 hotend but any hotend with the same form of attachment should work more or less the same.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9215,
+   "author": "Viproz",
+   "date": "2016-04-20T06:54:53Z",
+   "body": "The extruder is in the STL folder, here it is : <a href=\"https://github.com/Jfriesen222/GUS_CAD_Files/blob/master/STL/jonaskuehling_gregs-wade.stl\">https://github.com/Jfriesen222/GUS_CAD_ ... s-wade.stl</a> + biggear + smallgear. And here is an approximate BOM for it <a href=\"https://docs.google.com/spreadsheets/d/1cNbHE4pzCqxluRCtvDMU7hiQInlrkZW2vLQoOt7ZkUo/edit#gid=920633918\">https://docs.google.com/spreadsheets/d/ ... =920633918</a> (in the bottom on the tab \"Detailed BOM\", I'm not 100% sure hat I have all I need I'll see when I'll build it and I'll update the list if I find anything wrong).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9216,
+   "author": "Jfriesen",
+   "date": "2016-04-20T07:22:26Z",
+   "body": "Ah yes you said extruder not hotend... clearly I'm tired. I just use the very common wade extruder. I don't love the bowden extruder setup though. Even with large retraction settings I'm still getting some strings off of the prints. I am going to look for some advice on cleaning up the bowden setup or maybe see if I can get away with something closer to a direct drive.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9217,
+   "author": "ekaggrat",
+   "date": "2016-04-21T08:41:12Z",
+   "body": "i have been using a bowden for some time on my delta . the only ratio that works well is a 1:3 . the wades edtruder is 1:5 so that causes difficulty in quick retract. i have a belted version for my delta and for the gus i used a 1 :3 gear set which fits on any wades extruder . if you need that i can share it .",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9218,
+   "author": "tommythorn",
+   "date": "2016-04-21T20:34:37Z",
+   "body": "Thank y'all, I misread the file names (read biggearmod_fixed.stl as \"bigger mod\" :) )<br><br>I asked because I had a lot of trouble with the original GUS' extruder (and franky even with the direct extruder on my current printer). Wade looks promising, but I think I've seen versions with better gears (lulzbot perhaps). A belt driven one sounds very interesting, please tell us more!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9219,
+   "author": "Viproz",
+   "date": "2016-04-28T12:00:04Z",
+   "body": "Printing goes along nicely, I now want to start printing the arms but I have a few questions :<br><br>How do you print them in general ? I'm guessing with support material but everywhere or just for the big overhang ?<br><br>I saw that on the extruder they used a neat way to facilitate printing the part, in all holes that become smaller later in the print they use a little wall so that the slicer can make a bridge there and by doing that they eliminate the use of support material.<br><br>I wanted to get your input before starting editing it in the part file since there seems to be a lot of operations on the arms (it's going to take me a bit of time to edit every hole).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9220,
+   "author": "Jfriesen",
+   "date": "2016-04-28T17:44:51Z",
+   "body": "I just used auto generated support in Cura. I set the break away support to everywhere and support infill to 20%. I also used 1.5 mm wall thickness and 1 mm top and bottom thickness with 0.25 mm layer height. My regular infill percent was 30% and my printer nozzle was 0.5mm. With these settings in Cura the arms came out great on my taz5 printer, hope that helps.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9230,
+   "author": "Viproz",
+   "date": "2016-05-12T18:34:22Z",
+   "body": "It seems like there are some issues in the assembly file with parts, I am writing them as I go here : <a href=\"https://docs.google.com/spreadsheets/d/1cNbHE4pzCqxluRCtvDMU7hiQInlrkZW2vLQoOt7ZkUo/edit#gid=621368198\">https://docs.google.com/spreadsheets/d/ ... =621368198</a><br><br>Also I see thet the spool holder is different in the assembly compared to the stl, which one work better ?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9237,
+   "author": "Jfriesen",
+   "date": "2016-05-20T04:57:52Z",
+   "body": "Sorry I've been out of the game again for a bit. FYI my printer is still working very reliably with no apparent cable wear. As far as the spool mount goes, both work fine. I created the new one to let the spool sit a bit lower. Feel free to use either!<br><br>Thank you for compiling this list. I will address all these issues in a few days and update the repository.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806101555/http://forum.conceptforge.org/feed.php?f=6&t=224",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9284,
+   "author": "ekaggrat",
+   "date": "2018-01-02T02:25:05Z",
+   "body": "ok getting bak to revising gus for the new arms.. i had built it according to the first arms and after a lot of head scratching realised that these arms are not compatible with 18mm aluminium drive spool and hence had a lot of string overlapping which was causing the the errors and it made it impossible to calibrate<br><br>so now i am reprinting the new arms.. is the repository upto date?<br>also the pulleys are now 604zz ? right? :?:<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9285,
+   "author": "ekaggrat",
+   "date": "2018-02-11T02:37:11Z",
+   "body": "i think this forum is dead / inactive for a long time.. but anyways this is my gus 2.5 in progress<br><br>WeChat Image_20180211103222.jpg<br><br>WeChat Image_20180211103222.jpg<br><br><a href=\"https://www.instagram.com/p/BfCVYqLnPBU/?taken-by=mectok\">https://www.instagram.com/p/BfCVYqLnPBU/?taken-by=mectok</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9286,
+   "author": "maso",
+   "date": "2018-02-12T16:35:38Z",
+   "body": "I still think the GUS is one of the most fun-to-watch printer, and I've got a custom-cut aluminum bed waiting for me to undertake it some day.<br>So thanks for posting your progress, @ekaggrat!<br><br>How are you finding the accuracy of yours so far? It looks like the spiral vase is working well for you, but do you think you'd be able to, say, print a GUS arm with it?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9287,
+   "author": "ekaggrat",
+   "date": "2018-02-21T11:17:24Z",
+   "body": "still struggling with getting the bed flat .. right now it is moving in a bowl shape. i can manage to print in the center. my 50 mm cube came out to be 48 x 48 x 50. approximately. still dialing in the calibration . i am in contact with jeff on youtube and he is helping me out a lot.. the print quality is as good as a delta but it is still not ready for prime time.<br><br>you can see a lot of my progress on the instagram.<br><br><a href=\"https://www.instagram.com/mectok/\">https://www.instagram.com/mectok/</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9288,
+   "author": "Jfriesen",
+   "date": "2018-03-07T22:46:10Z",
+   "body": "Hello! I think one reason the forum has such low activity is new people have had trouble joining from my understanding. Anyways I try to check back on this thread from time to time but with n activity for so long I got lax.<br><br>ekaggrat, yes I use pulleys with 4mm bore. I do use 18mm aluminum spools you have to get the stringing just right to get good spooling without overlap. Did you get thosee owrking eventually?<br><br>I'll try to keep an eye out for questions/suggestions here :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9289,
+   "author": "tommythorn",
+   "date": "2018-05-14T17:17:20Z",
+   "body": "FWIW, I'm still following this project and think that all traffic, not least controller/software issues, are welcome.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9290,
+   "author": "ekaggrat",
+   "date": "2018-07-09T02:20:09Z",
+   "body": "i am back on gus once again after shelving it for some time. i had shelved because i could not find the cause of it lifting the nozzle on the x corner. i finally found the cause yesterday when i was documenting it. apparently the new arm crashes into the hub if you try to make the nozzle go below a certain level..﻿<br><br>Screenshot_5.jpg",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9291,
+   "author": "Jfriesen",
+   "date": "2018-07-09T02:33:46Z",
+   "body": "Ah an interesting oversight in the design. Thanks for sharing!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9292,
+   "author": "ekaggrat",
+   "date": "2018-07-24T10:25:36Z",
+   "body": "ok got it mostly running .. i have given up getting the level completely flat. It prints fine in the center 70-80 mm.. Right now i cant justify the cost of a smoothie and marlin is just a PITA to figure out where the max height variable is being used.<br><br><a href=\"https://www.instagram.com/p/BlFiwUCg1gW/?taken-by=mectok\">https://www.instagram.com/p/BlFiwUCg1gW/?taken-by=mectok</a><br><br><a href=\"https://www.instagram.com/p/BlHIfAng_lV/?taken-by=mectok\">https://www.instagram.com/p/BlHIfAng_lV/?taken-by=mectok</a><br><br><a href=\"https://www.instagram.com/p/BlNQxaJAFGW/?taken-by=mectok\">https://www.instagram.com/p/BlNQxaJAFGW/?taken-by=mectok</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9293,
+   "author": "Jfriesen",
+   "date": "2018-07-24T15:44:37Z",
+   "body": "I actually checked my hub design and I don't get any rubbing during any motion of the printer at the indicated location, Think maybe its because my print bed is a bit higher? It doesn't even come very close to hitting though.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9294,
+   "author": "ekaggrat",
+   "date": "2018-07-25T10:47:31Z",
+   "body": "yes your print bed is a lot higher.. i am using 3mm steel plate and i made it a lot more sleeker.. anyways i redesigned the hub based on the older version as i found it more stiffer than the one you have .. i dont know why.. now the arms are a lot more sturdier but not as stiff as version 1.5 was ! BUt overall it is a lot of fun . :mrgreen:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2019-04-23",
+    "archive": "https://web.archive.org/web/20190423160222/http://forum.conceptforge.org:80/feed.php?",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 20,
+  "ids": [
+   9265
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+  "captured": "2018-06-18",
+  "archive": "https://web.archive.org/web/20180618024549/http://forum.conceptforge.org/viewtopic.php?f=6&t=224",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=224"
+}

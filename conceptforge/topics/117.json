@@ -1,0 +1,703 @@
+{
+ "id": 117,
+ "board": 3,
+ "title": "Ah, *THAT* was what was coming",
+ "author": "tommythorn",
+ "date": "2014-03-16T06:22:00Z",
+ "posts": [
+  {
+   "id": 1163,
+   "author": "tommythorn",
+   "date": "2014-03-16T06:22:00Z",
+   "body": "This just so damn cool: <a href=\"http://hackaday.com/2014/03/15/mrrf-corexz/\">http://hackaday.com/2014/03/15/mrrf-corexz/</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1164,
+   "author": "Nicholas Seward",
+   "date": "2014-03-16T12:45:00Z",
+   "body": "I will see if I can put a video on youtube today.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1183,
+   "author": "Guizmo",
+   "date": "2014-03-18T14:17:00Z",
+   "body": "Congratulations. Certainly, you have a very prolific mind.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1184,
+   "author": "Dpharris",
+   "date": "2014-03-19T00:21:00Z",
+   "body": "Did I miss the YouTube?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1185,
+   "author": "Nicholas Seward",
+   "date": "2014-03-19T00:59:00Z",
+   "body": "<a href=\"http://www.youtube.com/embed/aPxX8slszdE\">embedded media on youtube.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1186,
+   "author": "tommythorn",
+   "date": "2014-03-19T01:33:00Z",
+   "body": "Besides the rods (length?) and bearings, these look like standard Nicholas vitamins :)<br><br>If you're releasing the design, I'll start collecting the parts now. What do you mean by fewer steppers than the typical RepRap? Surely you must have four. A bed probe would be a nice addition.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1187,
+   "author": "Nicholas Seward",
+   "date": "2014-03-19T01:49:00Z",
+   "body": "I am going to release the design.<br><br>Here is a quickly made list.<br><br>6- 8mm x 290mm rods<br>12- LM8UU<br>3- <a href=\"http://www.amazon.com/Chrome-Guitar-String-Tuning-Machine/dp/B00BJTGILG/ref=sr_1_1?s=musical-instruments&amp;ie=UTF8&amp;qid=1395193453&amp;sr=1-1\">Guitar Tuners</a><br>3- <a href=\"http://www.tridprinting.com/Mechanical-Parts/#3D-Printer-Spool\">Spools</a><br>8-9\" Hot Bed<br>Hot End<br>10\" Glass<br>MK7 Hobbed Pulley<br>4mmx2mm PTFE Tube<br>Controller<br>PSU<br>4 Steppers<br>Random Hardware<br>Zip Ties<br>(I am sure I forgot about lots.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1264,
+   "author": "Matt Michalka",
+   "date": "2014-04-02T10:36:00Z",
+   "body": "After my failures with Simpson yesterday, I'm tempted to (temporarily) move his parts over to one of these. When will the dxf's be available? I have a cnc routing table ready to go and I'm one click from making the necessary hardware purchases.<br><br>The one item I noticed missing from the BoM<br>22 - 608 bearings<br><br>BTW the additional items I'll have to purchase comes to about $100. But I did a rough estimate of costs for a fresh build and it looks like it'll be about $350.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1266,
+   "author": "Nicholas Seward",
+   "date": "2014-04-02T12:30:00Z",
+   "body": "I want to go through another iteration. It will probably be 2-4 weeks until it gets tested. I can post as is and line out the issues if you want.<br><br>One thing I need to add is something to keep the gantry from falling.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1267,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-02T13:23:00Z",
+   "body": "I'd appreciate a list of the as-is status. I'm tired of fussing with my MendelMax and have been wanting to build one of these.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1268,
+   "author": "Nicholas Seward",
+   "date": "2014-04-02T14:36:00Z",
+   "body": "[*]I need to make access slots so I can easily tighten the spools.<br>[*]I can't access the Y stepper mount screws so I will have to make some access holes under the heater pad.<br>[*]The spools are a little big if you really care about fine details.<br>[*]I need to add a second tuner on the other side of the effector for gantry tilt adjustment.<br>[*]The lip that has the Y bearings is poorly supported and has much flex. I am going to move the z rails and the y bearings back so they are perfectly supported.<br>[*]The last issue requires some major rework of the laser cut pieces so I will try to decrease the overall width and height of the printer. I want to fit everything on 16\"x24\" boards. (My school is getting a laser of those dimensions.)<br>[*]The gantry board needs a big access hole in it so I can get to the back of the effector to string and tighten screws.<br>[*]I need to fix the bowden tube so it can be removed. I had to melt a nut connected to the tube into the effector. (It was a quick and effective way for me to get it up and running for the MRRF. However, it isn't a good solution.)<br>[*]I need to better support the bowden tube at the pusher side. (This is true for all my printers.)<br>[*]I want a better carrying handle<br>[*]I will have to move the spool to the outside and want to make a fold down holder.<br><br>There is probably more. This is just what is on the top of my head. I would classify most issues as minor issues.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1269,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-02T18:57:00Z",
+   "body": "Sounds like everything but the bearing support is pretty minor, but it's probably worth waiting for new design files. I'll see if I can't get the vitamins I'm missing headed this way, it looks like a fun build!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1270,
+   "author": "Nicholas Seward",
+   "date": "2014-04-02T19:04:00Z",
+   "body": "Oh, I forgot that say that the gantry falls at the end of a print and after a power failure. (That is a major issue.) I am going to solve this with a laser cut piece with a sawtooth profile that has gravity lightly pressing it against the gantry board. To lower you just swing the board away.<br><br>The flex from the lip for the y-bearings is actually not really an issue after testing but I want the design above reproach. :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1271,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-02T19:27:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Oh, I forgot that say that the gantry falls at the end of a print and after a power failure. (That is a major issue.) I am going to solve this with a laser cut piece with a sawtooth profile that has gravity lightly pressing it against the gantry board. To lower you just swing the board away.</blockquote>Or park the gantry at the top after a print and hold it there with magnets.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1272,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-02T19:33:00Z",
+   "body": "<blockquote><cite>cdsteinkuehler wrote:</cite>Or park the gantry at the top after a print and hold it there with magnets.</blockquote>...or a ledge/hook at an upper corner of the travel range.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1273,
+   "author": "Nicholas Seward",
+   "date": "2014-04-02T19:37:00Z",
+   "body": "Don't forget about the loss of power situation. Last time the hot end buried itself in the part and the part cooled around the hot end. It was very hard to remove.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1274,
+   "author": "Matt Michalka",
+   "date": "2014-04-03T00:43:00Z",
+   "body": "That bearing issue sounded like the only one that wasn't minor, but you quelled my fears about that. The rest seem like they can be solved by drilling/cutting later. Worst case scenario is re-milling a new sheet of mdf. At $15, I'm not really worried. I already put together a BoM and I'll email it to you later tonight to verify it's everything I'll need. The sooner the dxf is up, the sooner I can help you solve these problems. Also, you should probably start a forum for the CoreXZ instead of continuing it in the General forum.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1275,
+   "author": "Nicholas Seward",
+   "date": "2014-04-03T01:13:00Z",
+   "body": "Agreed.<br><br>BTW, I am using .255\" thick (.25\" with a coating) flatstock. You will have to modify to deal with other flatstock.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1276,
+   "author": "tommythorn",
+   "date": "2014-04-03T08:17:00Z",
+   "body": "Bringing back on old topic, I wonder if looping the fishing line around the axis of an encoder could be made accurate enough to replace the steppers with geared DC motors? It would require some form of reduction to allow for a coarse cheap encoder.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1382,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-17T14:20:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>BTW, I am using .255\" thick (.25\" with a coating) flatstock. You will have to modify to deal with other flatstock.</blockquote>What exactly are you using for the flatstock material? Also, do you have rough dimensions (max. X/Y size of the uncut stock)? I'm trying to figure out if it will fit/cut on our (low-power) office laser-cutter or if I can maybe cut the pieces on a mill. I've got the vitamins heading this way, so hopefully a Beta version of the panel DXFs will be coming soon? :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505201614/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1384,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-17T15:00:00Z",
+   "body": "One more question: How many 608 bearings? They weren't on your list (unless they are random hardware?), but I think I've got enough already on-hand.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1389,
+   "author": "Nicholas Seward",
+   "date": "2014-04-17T18:35:00Z",
+   "body": "My new design will probably need 21 608s. The proto used 17 608s. I will put the proto on GitHub in the next hour or two so you can take a look at the measurements. I want to drastically reduce the wood usage and the outer dimensions on the next version.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1390,
+   "author": "Nicholas Seward",
+   "date": "2014-04-17T19:53:00Z",
+   "body": "<a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/master/CoreXZ%20(PROTO%20FILES)\">GitHub</a><br><br>InventorView is free and will let you measure things.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1391,
+   "author": "cdsteinkuehler",
+   "date": "2014-04-17T20:05:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>InventorView is free and will let you measure things.</blockquote>Thanks for the files! I tried InventorView, and it was totally crashy/buggy. I just signed up for the full version which is free if you mentor (I work with some kids at the local high school). Much better. :)<br><br>What material are you using for the flat stock? IIRC, it looked like acrylic? If so, I think I may be able to cut on the feeble laser-cutter we have at the office, assuming it's bed is big enough.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1393,
+   "author": "Nicholas Seward",
+   "date": "2014-04-17T20:20:00Z",
+   "body": "I used one-side melamine coated MDF. I would have preferred two-sided melamine coated ply.<br><br>Any flatstock will do.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1435,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-01T01:56:00Z",
+   "body": "I've been reviewing the design files and ordering parts. Now it's question and random thought time:<br><br>Bearing support:<br>* Do you think the design is OK as-is or do you think additional support for the bearing bolts is mandatory (ie: would you build another one just like what you've got)?<br><br>* If you feel more support is needed, what about just cutting another face plate and extending the sides to make more of a box frame? This seems pretty easy, although likely wastes material (and makes it harder to string). I'm not that worried about either of those issues right now, but they are important for a cheap printer for the masses.<br><br>Locking when powered off:<br>* It seems like what you want for locking is something like an elevator brake that fails safe (locked). You could put teeth (or rubber, or whatever) on the pulleys and have a magnet that pulled a locking wedge into place when no power was applied. If you wrap some wire around the ferrous material the magnet is pulling towards, you could pass some current through it to generate an opposite field and push the magnet away when power is applied. This should be cheap in bulk (or if you make your own windings), but could be expensive in low volume unless you find a good pre-wound coil.<br><br>* You could apply the same principle to clamping the string instead of the pulleys, but then you don't get a positive mechanical lock. I'm not sure if you really need that, but it seems better if it actually keys mechanically rather than just relying on pressure to keep things from moving.<br><br>Keep thinking outside the box!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1450,
+   "author": "Nicholas Seward",
+   "date": "2014-05-01T23:30:00Z",
+   "body": "*The bearing bolts are fine. The y linear bearings are poorly supported. It will bug people more than it is a problem. (Interpretation, it is OK as-is.)<br><br>*I finally have a plan. I will basically be doing what you have said. Wood usage is a side concern. My main concern is rigidity followed by overall printer dimensions. The solution will use more wood but will address my main concerns. (Wood is cheap.)<br><br>*I am planning on moving my z rod mounts to the side boards with a slot around the rod. I will put a sawtooth pattern on that with a 5mm-ish pitch. I will print a springy piece of plastic that will save me from falls. I will make it so I can remove it or slide it over for 3D path printing.<br><br>*The Wally subforum has some tangentially relevant discussion about shorting the stepper coils when you loose power to at least make the falls be super slow and graceful.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1460,
+   "author": "Matt Michalka",
+   "date": "2014-05-05T06:39:00Z",
+   "body": "I finally have the frame cut out, painted, and put together. Now just to mount all the other parts and string it up. Hopefully I'll have it printing by the end of next weekend.",
+   "attachments": [
+    {
+     "name": "20140504_235323_1_.jpg",
+     "size": null,
+     "listed_size": "1.79 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=253",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1461,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-05T10:02:00Z",
+   "body": "Where did you get the coated flatstock you used for your CoreXZ?<br><br>I'm looking for something similar, but can't find anything locally. So far the best option seems to be some 1/4\" maple plywood from one of the box stores. I'd like something I don't have to finish, but am not sure where to look for the melamine coated sheets.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1462,
+   "author": "Nicholas Seward",
+   "date": "2014-05-05T15:08:00Z",
+   "body": "Looks good. I better hurry up with the redesign.<br><br>Check around at lumber supply companies. There is one local called <a href=\"http://acadianwoodproducts.com/\">Arcadian</a> that I can get it from. I have to call ahead and give them time to pull a sheet or two but they don't mind working with me. I also use them to get interior grade plywood that can be cut on a laser. Lowes/Home Depot wood is no good for a laser.<br><br>Cabinet shops usually get the wood delivered so ask around and see who their suppliers are. To make life easier have them order a sheet and give them a little money for the trouble.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020455/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1464,
+   "author": "Nicholas Seward",
+   "date": "2014-05-06T02:48:00Z",
+   "body": "<a href=\"http://forums.reprap.org/read.php?14,350879\">http://forums.reprap.org/read.php?14,350879</a><br><br>What do you guys think about this idea?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1465,
+   "author": "Dpharris",
+   "date": "2014-05-06T13:14:00Z",
+   "body": "You could mount the additional pulleys on the same axle as the previous ones. In fact buying such might be cost effective. Many sailboats use such pulley system to give mechanical advantage. I did buy some bearings with grooves, so I may try it out. Stretch might be a problem.<br><br>David",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1466,
+   "author": "Nicholas Seward",
+   "date": "2014-05-06T15:50:00Z",
+   "body": "You technically have to keep the string in 1 plane to keep the length of it constant. If I go with 625vv's, it should be doable. I think what I might do is keep this arrangement but trade in the 608 stacks for 625vv's to make it lighter and more compact. It will only be slightly more expensive. I calculate that it will only be $8 more expensive to go with the specialty bearings.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1467,
+   "author": "Nicholas Seward",
+   "date": "2014-05-06T17:26:00Z",
+   "body": "I am thinking this might just be enough to let the static friction of the system prevent a crash when power is lost. Unfortunately, I won't know this until I build it. Looks like I will have to prototype another version before I go to the final design.<br><br>I know that the 608 stack was my innovation and motivation to make this design but what do you guys think about the move to a <a href=\"http://www.ebay.com/itm/10-PCS-5x16x5mm-5mm-V-Groove-Sealed-Guide-Pulley-Rail-Ball-Bearing-625VV-V625ZZ/171073491353?_trksid=p2047675.c100005.m1851&amp;_trkparms=aid%3D222003%26algo%3DSIC.FIT%26ao%3D1%26asc%3D21396%26meid%3D6712549137477508807%26pid%3D100005%26prg%3D9409%26rk%3D1%26rkt%3D6%26sd%3D231128454414&amp;rt=nc\">625vv</a>. It will be lighter and more compact.<br><br>Judging only by the pictures, some 625vv's have different groove depths. 0.5mm seems to be in the majority. That could be a problem. I can just put a note on the BOM that indicates the groove depth should be .5mm. (I suppose a machine designed for a .5mm groove will work without complaint with a .75mm groove but the misalignment will hurt my soul.)<br><br>Side note: I am thinking that the 625vv may be used for my new GUS arm.<br><br>Side side note: There are even cheaper <a href=\"http://www.ebay.com/itm/20pcs-623VV-V-Groove-Sealed-Ball-Bearings-Vgroove-3-X-12-X-4mm-Free-Shipping/261267986838?_trksid=p2047675.c100005.m1851&amp;_trkparms=aid%3D222003%26algo%3DSIC.FIT%26ao%3D1%26asc%3D21396%26meid%3D6712761313151256704%26pid%3D100005%26prg%3D9409%26rk%3D2%26rkt%3D6%26sd%3D300798127601&amp;rt=nc\">623vv</a>'s. I don't like them for GUS but they might be great here. Thoughts?",
+   "attachments": [
+    {
+     "name": "corexz.png",
+     "size": null,
+     "listed_size": "73.72 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=255",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1468,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-06T18:49:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Judging only by the pictures, some 625vv's have different groove depths. 0.5mm seems to be in the majority. That could be a problem. I can just put a note on the BOM that indicates the groove depth should be .5mm. (I suppose a machine designed for a .5mm groove will work without complaint with a .75mm groove but the misalignment will hurt my soul.)<br><br>Side note: I am thinking that the 625vv may be used for my new GUS arm.<br><br>Side side note: There are even cheaper <a href=\"http://www.ebay.com/itm/20pcs-623VV-V-Groove-Sealed-Ball-Bearings-Vgroove-3-X-12-X-4mm-Free-Shipping/261267986838?_trksid=p2047675.c100005.m1851&amp;_trkparms=aid%3D222003%26algo%3DSIC.FIT%26ao%3D1%26asc%3D21396%26meid%3D6712761313151256704%26pid%3D100005%26prg%3D9409%26rk%3D2%26rkt%3D6%26sd%3D300798127601&amp;rt=nc\">623vv</a>'s. I don't like them for GUS but they might be great here. Thoughts?</blockquote>I like the idea of smaller and lighter bearings, but a quick search shows that the groove depth on these parts seems to be anything but standard. I sense recipe for disaster (or at least mass confusion, and much pain for Nicholas' soul). :)<br><br>What about instead of using a grooved bearing, you laser-cut some string guides out of the waste panel stock and use plain bearings? The OD appears to be substantially more \"standard\" than the groove depth!<br><br>It will probably be easier to string this version, as the guide slots in the flat-stock will likely hold the string in-place with no tension better than the grooved bearings. You could even make \"L\" or \"S\" shaped slots to discourage the string from wandering about until you tension it.<br><br>Overall this ought to be cheaper than grooved bearings, and you could use the guide pieces as part of the structure to make more of a keyed box truss if you need to support the bearings on both sides.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1469,
+   "author": "Nicholas Seward",
+   "date": "2014-05-06T19:03:00Z",
+   "body": "@cdsteinkuehler: I don't know if I fully understand but I feel that it will be harder to string. A diagram may be needed.<br><br>I will do a full box structure for the next go around.<br><br>I could do a double stack of a smaller bearing but every other bearing is more expensive than a 608.<br><br>If I go with the 625vv's, the grooves seem to be anywhere between .5mm and .75mm. It probably won't matter which ones they get. However, I can put a big warning on the BOM with suggest suppliers. I haven't looked at the others to see what I range of groove depths I get.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1470,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-06T19:31:00Z",
+   "body": "OK, perspective drawing and I don't get along well, but something like this:<br><br>The round thing is a standard bearing.<br>The rectangular thing is a laser-cut string guide.<br>The red thing is the string.<br><br>The string guide slots I have drawn as straight, but they could have angles or curves to help keep the string from coming out of the slot until tension is applied to keep everything in place.",
+   "attachments": [
+    {
+     "name": "BearingGuide.png",
+     "size": null,
+     "listed_size": "17.01 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=256",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1471,
+   "author": "Nicholas Seward",
+   "date": "2014-05-06T21:12:00Z",
+   "body": "I see. I think that could work. The downside is having a lot more laser cut parts. Grinding could happen that could weaken the string and cut unintended grooves in the wood. Any misalignment would eventually end in failure. While I think this would take a long time to fail, I think I want to stick with the grooved bearings or the double stack 608s to remove these failure modes.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1472,
+   "author": "tommythorn",
+   "date": "2014-05-06T21:14:00Z",
+   "body": "$8 or so is trivial compared to making it easier to build.<br><br>All things equal, I really like the deep groves of the 623vv. I would find one or more good sources and design around their part(s). If need be, you could parametrize the design files or offer a couple of variants for the most common grove dimensions.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1473,
+   "author": "Nicholas Seward",
+   "date": "2014-05-06T22:25:00Z",
+   "body": "@tommythorm: One bad thing about the 623vv is that I can't just throw a M3 washer between the bearing and the mount board. I have seen others use laser cut spacers out of thin acrylic. That really isn't a show stopper but it offers some barriers to DIYers. You can always print a spacer.<br><br>I have also found that the depth of the groove is of no real importance. The one and only time that you would care would be during stringing and that is infinitely easier than with GUS. (For the proto I made my life hard by not leaving an access hole for tying on the strings. I will fix that.)<br><br>I am leaning towards the 625vv because I can just purchase M5 washers and be done with it. Additionally, they are also what I currently want to use for GUS. I am also playing around with the idea of using 628vv's because they could match my M3/M8 scheme and GUS would benefit from having a bearing with a large ID.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=30",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015047/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1474,
+   "author": "see3d",
+   "date": "2014-05-07T00:21:00Z",
+   "body": "Do the bearings have to be lined up so that the strings are exactly vertical between them? If the bearings could be pushed together (in the X plane), and the strings angled a bit between them, they would not take quite as much extra width.<br><br>Would you preload the bearings if you have a double bearing?<br><br>I kind of like the V groove, well not exactly a V, since there is a flat bottom. The flat needs to be very concentric and the string no so big that it does not touch the bottom of the groove.<br><br>Would a wobbly single bearing introduce positioning errors?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1475,
+   "author": "Nicholas Seward",
+   "date": "2014-05-07T00:32:00Z",
+   "body": "The string has to be vertical.<br><br>What do you mean preload?<br><br>One wobbly bearing will mess it all up but it should be easy to find problems bearings.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1476,
+   "author": "see3d",
+   "date": "2014-05-07T01:16:00Z",
+   "body": "I was thinking some kind of very thin springy material like a wavy washer between the two bearings inner races at the post, but perhaps there is not enough room between the bearings inner races because the outer races are pushed together.<br><br>Hmmm, I wonder if a magnetic preload of a single bearing is possible? Perhaps a bit too exotic for this simple machine.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1477,
+   "author": "Nicholas Seward",
+   "date": "2014-05-07T02:01:00Z",
+   "body": "The act of the string trying to pull between the 608s should do a decent job of removing the play from the bearings. (I could never get the string to actually slip between.)<br><br>If I go with the single bearing with the integrated groove the play should be axial and that shouldn't matter.<br><br>Either way, the tension in the string should remove any play that matters.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1478,
+   "author": "Dpharris",
+   "date": "2014-05-07T05:55:00Z",
+   "body": "I bought some 624s. <a href=\"http://www.ebay.com/itm/261230886924?ssPageName=STRK:MEWNX:IT&amp;_trksid=p3984.m1439.l2649\">http://www.ebay.com/itm/261230886924?ss ... 1439.l2649</a><br><br>David",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1532,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-19T14:41:00Z",
+   "body": "Any progress on a design update? How is the first prototype working out after getting some hours on it?<br><br>I'm heading to Corporate HQ next week and will have access to several laser cutters. I want to try and cut a few sets of panels while I'm there. I'll do at least one set of the original design (probably more unless cut time is really long), and would love to cut a new version prototype design as well! :)<br><br>I also just got a decent CNC router I can probably press into service to cut out some panels, but it really looks like they want to be cut with a laser.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1533,
+   "author": "Nicholas Seward",
+   "date": "2014-05-19T16:58:00Z",
+   "body": "I only have about 40 hours on the proto but it shows no signs of needing any maintenance except a little string tensioning.<br><br>The new version is mostly set in my head which is the hard part. Now I need 4 hours of free time to turn that into a model and then a few days to find mistakes. Before you posted I had already given myself a deadline of this coming weekend so I will see what I can do. BTW, the new design will use around 24 625vv's. I hope to have some early renderings soon.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1534,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-19T18:08:00Z",
+   "body": "No rush on my account, but if I can't cut material next week it might be a month or so before I get a chance to use the laser cutter again. But it's not like I don't have enough other projects to keep busy! :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1539,
+   "author": "Nicholas Seward",
+   "date": "2014-05-19T19:24:00Z",
+   "body": "Well, if you are brave then I am going to take advantage of getting you to do some testing. It will be very likely that I will have the design done but I will have done no physical testing by next week.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1540,
+   "author": "cdsteinkuehler",
+   "date": "2014-05-19T19:46:00Z",
+   "body": "I'm brave, particularly since the material is cheap and I only have limited access to the laser cutter.<br><br>I can't commit to making a working mechanism, but if I manage to get the laser cutter functioning properly (there are several available, all typically in various states of [dis]-repair) I can at least report if the pieces fit together as expected. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505233339/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff&start=40",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505220708/http://forum.conceptforge.org/viewtopic.php?f=3&t=117&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=117"
+}

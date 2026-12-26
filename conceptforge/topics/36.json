@@ -1,0 +1,163 @@
+{
+ "id": 36,
+ "board": 10,
+ "title": "Alternate top/bottom plates - aluminum tooling plates",
+ "author": "Jason Fisher",
+ "date": "2013-12-27T08:36:00Z",
+ "posts": [
+  {
+   "id": 238,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T08:36:00Z",
+   "body": "Found these pre-drilled aluminum tooling plates on eBay, and at a glance it looks like the holes are pre-drilled in the correct arrangement and the plate might make a good alternative to MDF/plywood? ~$20 for 14 3/4\" diameter or ~$40 for 16 9/16\" diameter and very thick..<br><br><a href=\"http://www.ebay.com/itm/1-Aluminum-Disc-5-8-thick-x-16-9-16-dia-Mic-6-Cast-Tooling-Plate-Disk-/110859721986?pt=LH_DefaultDomain_0&amp;hash=item19cfc11d02\">http://www.ebay.com/itm/1-Aluminum-Disc ... 19cfc11d02</a><br><br><a href=\"http://i.ebayimg.com/t/1-Aluminum-Disc-5-8-thick-x-16-9-16-dia-Mic-6-Cast-Tooling-Plate-Disk-/00/s/MTM4NFgxNjAw/z/imgAAMXQQQZRyx4k/$(KGrHqFHJF!FG3+JipWNBRy)4kj97!~~60_12.JPG\">picture on i.ebayimg.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 239,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T08:51:00Z",
+   "body": "Maybe a pizza pan would work for the top plate? Available in aluminum or stainless.<br><br>19 - 22\" for ~$20 - $40<br><br><a href=\"http://www.ebay.com/itm/American-Metalcraft-HA4019-19-Straight-Sided-Pizza-Pan-Heavy-Weight-Aluminum-/121182589708?pt=LH_DefaultDomain_0&amp;hash=item1c370b930c\">http://www.ebay.com/itm/American-Metalc ... 1c370b930c</a><br><br><a href=\"http://www.ebay.com/itm/American-Metalcraft-HACTP22-22-Coupe-Pizza-Pan-Heavy-Weight-Aluminum-/131002123929?pt=LH_DefaultDomain_0&amp;hash=item1e8055c699\">http://www.ebay.com/itm/American-Metalc ... 1e8055c699</a><br><br><a href=\"http://i.ebayimg.com/t/American-Metalcraft-HACTP22-22-Coupe-Pizza-Pan-Heavy-Weight-Aluminum-/00/s/NTAwWDUwMA==/z/QzUAAOxy9ERSQeF7/$T2eC16F,!yUFIb2pt!lOBSQeF7,4)g~~60_12.JPG\">picture on i.ebayimg.com</a><br><br><a href=\"http://www.ebay.com/itm/American-Metalcraft-HATP18-18-Wide-Rim-Pizza-Pan-Heavy-Weight-Aluminum-/400578745481?pt=LH_DefaultDomain_0&amp;hash=item5d445a9489\">http://www.ebay.com/itm/American-Metalc ... 5d445a9489</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 240,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T09:04:00Z",
+   "body": "Water heater pans are a bit larger -- 26\"-30\" diameter $30 - $60. Water heaters are actually probably a good maximum size for an indoor printer .. and a junked one may make an interesting heated LISA enclosure? Mount the water-heater off the ground a bit so the steppers/electronics can sit underneath.. if you use PLA/something acetone friendly for printed parts, maybe you could feed acetone vapors into the enclosure for ABS part smoothing.<br><br><a href=\"http://www.amazon.com/Oatey-34187-Aluminum-Fitting-26-Inch/dp/B000BPF964/ref=sr_1_18?ie=UTF8&amp;qid=1388137104&amp;sr=8-18&amp;keywords=oatey+water+heater+pan\">http://www.amazon.com/Oatey-34187-Alumi ... heater+pan</a><br><br><a href=\"http://www.amazon.com/Camco-20860-Aluminum-Heater-Fitting/dp/B001Q49R9E/ref=wl_mb_wl_huc_clickstream_4_dp\">http://www.amazon.com/Camco-20860-Alumi ... tream_4_dp</a><br><br><a href=\"http://www.oatey.com/img/sku/34104.jpg\">picture on oatey.com</a><br><br><a href=\"http://www.ebay.com/itm/Oatey-34103-28-inch-Aluminum-Water-Heater-Pan-/370966585608?pt=LH_DefaultDomain_0&amp;hash=item565f54e108\">http://www.ebay.com/itm/Oatey-34103-28- ... 565f54e108</a><br><br>Water heater capacity to dimensions conversion chart, sizes likely generic but this could be brand specific:<br><a href=\"http://www.sussexrec.com/images/Tank%20Dimensions.JPG\">picture on sussexrec.com</a><br><br>I want a 75-gallon LISA. :)<br><br><img src=\"files/8e00cfa7260f/75-gallon-water-heater-scottsdale.jpg\" alt=\"Image\" loading=\"lazy\">",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 241,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T09:35:00Z",
+   "body": "26\" diameter steel saucer sled, 6 lbs, available in colors, $35 with free shipping:<br><br><a href=\"http://www.amazon.com/Flexible-Flyer-26-Metal-Saucer/dp/B001RKFN9K/ref=sr_1_1?ie=UTF8&amp;qid=1388136800&amp;sr=8-1&amp;keywords=26+inch+metal+saucer\">http://www.amazon.com/Flexible-Flyer-26 ... tal+saucer</a><br><br><a href=\"http://media1.onsugar.com/files/2013/12/03/742/n/24155406/1ccec131f6a6fb2a_oer-the-hills-saucer-sled-and-helmet.preview.jpg\">picture on media1.onsugar.com</a><br>Handles are nice. And that helmet is probably right within the usable build area. ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 242,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T10:01:00Z",
+   "body": "55-gallon drum lids are probably relatively inexpensive for their thickness.<br><br>$30-$40, 24\" diameter, 9lbs, 18ga steel<br><br><a href=\"http://images.newpig.com/wcsstore/NewPigUSCatalogAssetStore/Attachment/images/prdImgs_zoom/DRM538_W1_Z.jpg\">picture on images.newpig.com</a><br><br><a href=\"http://www.newpig.com/pig/US/unlined-replacement-drum-lid-with-gasket-drm538?cm_cat=shop_by_product\">http://www.newpig.com/pig/US/unlined-re ... by_product</a><br><br>Buy a 55-gallon steel drum, build the LISA so it suspends from the lid, put the electronics on top of the lid and then you can lower it all into the bucket for a heated enclosure. ;)<br><br>On a side note, I've always wanted to design a printer that attached to opposite ends of the rim of a drum/bucket, with wheels that drove a single axis in circles while the head moves from one end of the axis to the other and drops with a screw to print off the bottom of the container. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 246,
+   "author": "Nicholas Seward",
+   "date": "2013-12-27T20:12:00Z",
+   "body": "Any flatstock will do. I like the thick aluminum in your first post.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 298,
+   "author": "uncle_bob",
+   "date": "2014-01-03T19:11:00Z",
+   "body": "So.... is the cast aluminum tooling plate flat enough / smooth enough to use as a heated bed? For the moment lets ignore the number of KW it would take to heat it and other minor issues....",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 299,
+   "author": "Nicholas Seward",
+   "date": "2014-01-03T19:32:00Z",
+   "body": "I would assume they are flat enough.<br><br>FYI, the lead screws on 1X LISA are positioned 300mm apart. That puts them on about a 13.75\" diameter circle.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 300,
+   "author": "uncle_bob",
+   "date": "2014-01-03T20:47:00Z",
+   "body": "I'm aiming for an oversized build, so a fairly large disk would work in my case, diameter wise. Whether or not there is a practical / rational / cost effective way to mount and heat a 35 lb slab of aluminum is TBD....",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 301,
+   "author": "Nicholas Seward",
+   "date": "2014-01-03T21:00:00Z",
+   "body": "It doesn't matter how big it is. If you thermal epoxy <a href=\"http://store.qu-bd.com/category.php?id_category=19\">one of these</a> to the bottom and then throw some insulation below that you will be great. Mass and specific heat affect heat of times but the exposed surface area is only thing that will change your max temp. (Well, not quite but close enough.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 308,
+   "author": "uncle_bob",
+   "date": "2014-01-04T01:36:00Z",
+   "body": "It looks like the seller isn't interested in selling me one of the large disks. I'm not real sure that buying a pair is the best way to go....<br><br>.....hmmm ... or maybe not ....<br><br>Thermally conductive epoxy and heater wire is not an issue. I've got buckets of one and rolls of the other.<br><br>--------<br><br>The plate came in today. It's got a very nice surface finish. The stuff that looks like it might be scratches in the picture is simply dirt.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005652/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505073848/http://forum.conceptforge.org/viewtopic.php?f=10&t=36&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=36"
+}

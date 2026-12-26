@@ -1,0 +1,384 @@
+{
+ "id": 68,
+ "board": 3,
+ "title": "cheapest 3D printer?",
+ "author": "tommythorn",
+ "date": "2014-01-21T08:48:00Z",
+ "posts": [
+  {
+   "id": 503,
+   "author": "tommythorn",
+   "date": "2014-01-21T08:48:00Z",
+   "body": "In the Wally-0 thread,<blockquote><cite>Nicholas Seward wrote:</cite>@tommythorn: I can raise my glass to that. Closed loop machines are coming soon to a cheap hobby machine near you. I actually want to one up that. I want to have a machine which is initially unaware of its geometry and may only only have repeatability over a small time scale. The theory goes that you could build your approximate work space map when you start and it can continually refine/correct its internal model during a print. Cardboard 3D printers with $1 DC motors anyone?</blockquote>Is cardboard much of a saving over printed plastic? Looking to QU-BD's One-Up, clearly the upper limit for the electronics is &lt; $200. Using the list price, it seems that the four steppers + drivers make up about half of that. I have been toying with some ~ $2 28byj-48 w/drivers. Slow as heck and weak too, but delightfully cheap. I find it difficult to imagine that a DC would be much better.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 506,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T11:14:00Z",
+   "body": "The only way that makes sense is in the not too distant future. The controller's cost will have to be on the same price scale as the mechanicals. I would say less than $20. The currently imaginary controller would have to have some closed loop scheme that would allow it to transduce the location of the effector with micron precision. I personally want this transducer to be contactless but this can be done with string and spring loaded spools. Anyways, the details aren't the point here. My point is I look forward to the future when someone assembles existing technology into a dirt cheap closed loop controller with the processing power needed.<br><br>Let's spec out one possible solution. We will need to control 4 dc motors. We would also need magnetic rotational encoders for the spring loaded spools. We would need a low power hot end and its thermistor. All of that is super cheap to control and interface with including a decent ARM chip if you build your own.<br><br>You could mass produce 3D printers like these and they could be essentially disposable. It might not be cheap enough to put in a happy meal but each filament manufacturer would be glad to give one away if you order enough plastic.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 507,
+   "author": "TBog",
+   "date": "2014-01-21T12:36:00Z",
+   "body": "There is this kickstarter project <a href=\"http://www.kickstarter.com/projects/1222995568/rapy-the-worlds-first-dc-motor-3d-printer\">http://www.kickstarter.com/projects/122 ... 3d-printer</a><br>They say that DC motors are not only faster and more powerful, but also cheaper, smaller and lighter. Most robots in automobile assembly line and highly advanced humanoid robots employ DC motors.<br>The printer in by no means cheap, but maybe it gives you some more insight in DC motors...",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 511,
+   "author": "see3d",
+   "date": "2014-01-21T14:22:00Z",
+   "body": "It has always been the precision transducer that is the most expensive part of a DC servo system. A low cost precision transducer needs to be \"invented\". The low inertia brushless DC motors specifically designed for maximum performance servos can also be expensive, but they do not need to be for a low end bot.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 513,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T15:38:00Z",
+   "body": "They already exist but just not in a cheap complete package.<br><br>The actual components for a precision transducer can cost less than $5. You can use many different methods. I am partial to magnetic angular encoders. I recall a cheap one mentioned in the original Simpson thread on the RepRap forum that had 12 bit precision. That is good enough for our purposes.<br><br>They usually cost a lot more because you are paying for a more complete solutions and your average joe doesn't have the ability to do the electronics and the firmware. Time for open source hardware to step in.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 517,
+   "author": "tommythorn",
+   "date": "2014-01-21T18:04:00Z",
+   "body": "Thanks for the pointer to the Rappy kickstarter. I'm a bit skeptical of their claims as<blockquote>RC planes and drones use DC motor because of its high power and light weight.</blockquote>is inaccurate; RC planes and drones (except the Parrot) use <em>Brushless</em> DC motors, which are explicitly commuted, just like steppers.<br><br>The DC motors Rappy show are (AFAICT) brushed, which the industry appear to be moving away from for noise, efficiency, and reliability reasons.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 555,
+   "author": "Dpharris",
+   "date": "2014-01-23T02:13:00Z",
+   "body": "Electronics are getting cheaper, too. 32 bit mpus are plentiful. Eg the Teensy3.1 is pretty sweet at $20. <a href=\"http://www.pjrc.com/teensy/teensy31.html\">http://www.pjrc.com/teensy/teensy31.html</a><br><br>:o",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 571,
+   "author": "Jason Fisher",
+   "date": "2014-01-23T23:16:00Z",
+   "body": "<a href=\"http://www.stellamove.com/#!pump-board/c2pi\">http://www.stellamove.com/#!pump-board/c2pi</a><br><br>More pictures of their \"PUMP Board\" DC motor controller. Are they only using one of these or one per motor?<br><br><a href=\"http://www.stellamove.com/#!auto-leveling/c1609\">http://www.stellamove.com/#!auto-leveling/c1609</a><br><br>It looks like they are auto leveling with a marker or pen, but I wonder if that is just there to cause resistance without damaging the nozzle/board (i.e. felt-tipped), that is then measured by the motor controller?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 574,
+   "author": "see3d",
+   "date": "2014-01-24T01:35:00Z",
+   "body": "The lack of technical information is very disappointing. It also does not look like it will be an open source project. So far, all I got from it is that they use a cheap brushed DC motor with a high gear ratio. Nothing about where their position feedback comes from. Based on the pictures, I am going to say that the position feedback comes directly off the back of the motor, before the gear reduction. That would give the highest resolution, and does not get the feedback whipped by gear backlash or mechanical resonances. They might load the gears, or just accept the gear backlash as within acceptable tolerance. The encoder is likely a quadrature magnetic or optical system. I think the magnetic Hall ones are lower cost. The mechanism looks like a small UltiMaker 2. The KS price is reasonable for a small assembled unit.<br><br>The demo of the bot being shaken and still printing was not an indication that the feedback was compensating for this. It just shows that a high gear ratio is stiff.<br><br>It would be interesting to know what servo motor they are using, and if they are surplus or new, and what they cost.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 576,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-24T02:07:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>The actual components for a precision transducer can cost less than $5. You can use many different methods. I am partial to magnetic angular encoders. I recall a cheap one mentioned in the original Simpson thread on the RepRap forum that had 12 bit precision. That is good enough for our purposes.</blockquote>But what good does an angular encoder do? Maybe you can eliminate some of the slop of a stepper system (belt/string stretch, etc), but what you really want to know is the actual position of what you're trying to control: the extruder nozzle. I was traveling today, which gave me time to think about position sensing while sitting on the plane. I think you want something non-mechanical, or you just push the expense and complexity from one place (the drive side) to another (the position sensing).<br><br>So for non-contact sensing, you can do (at least) acoustic, RF, and optical. Optical is probably off the table given the current state of (inexpensive) electronics, but GHz RF (think mm wave radar) and acoustic could probably be managed with fairly low-cost systems. RF will require much more hardware support, but acoustic positioning could be implemented mostly in software (especially if a DSP is available, or perhaps using some FPGA gates). Of course absolute positioning is a problem since you have to account for the varying speed of sound, but it occurred to me this could perhaps be calibrated out by appropriate setup of the transducers and microphones. If one got _really_ crafty, it might even be possible to generate signals and place microphones such that standing waves were produced that could be used to directly sense position error.<br><br>I'll keep thinking about this...if anyone has any good ideas for sensing position inexpensively, please share!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 577,
+   "author": "see3d",
+   "date": "2014-01-24T02:53:00Z",
+   "body": "Glad you are thinking about this. I have thought about these things for 30 or so years, off and on. Way back then, the processing power was not available to do this for low cost.<br><br>Here is what I might experiment with. Rather than try to bounce a signal off the effector and measure the time like Radar, place a speaker (Piezo) on the effector and two microphones (same Piezo) widely separated at fixed locations (this is really better suited for Wally X,Y). The electronics knows when a tone pulse was generated, and can measure when that tone was received by the mic. Take the difference in time to the mics and triangulate the position of the speaker. Actually I would measure the time from when the tone stop being sent. Much more reliable. The precision will be based on the timer resolution. The update rate will be based on the tone frequency. Reflections could pose a problem if they are strong, so a surface treatment for things (like a Wally backboard) might need to be made. You would want updates to be faster than the fastest \"step rate\". Do some math.<br>What clock rate would be needed in the timer for the speed of sound and 5 micron position resolution?<br>What could you do with a 20KHz tone?<br>How much would the Doppler effect the received tone when moving at full speed?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 578,
+   "author": "cdsteinkuehler",
+   "date": "2014-01-24T03:40:00Z",
+   "body": "<blockquote><cite>see3d wrote:</cite>Rather than try to bounce a signal off the effector and measure the time like Radar, place a speaker (Piezo) on the effector and two microphones (same Piezo) widely separated at fixed locations (this is really better suited for Wally X,Y).</blockquote>Actually, I was thinking about multiple emitters placed at known locations on the bed, and receiver(s) placed on the effector (although these could be reversed if it makes things simpler). If the signals were crafted properly, it might be possible to use a simple low-pass of the microphone(s) to generate an error feedback signal for the motors. I'm also not thinking so much about using impulses and timers as frequencies or Soliton pulses (then post-processing the standing waves or locating the center of the pulse). I'll have to figure out what is easiest to generate and process given the available hardware, and what provides the best bandwidth and resolution.<br><br>With stereo 24-bit 192 KHz ADC/DAC chips costing less than $1, it ought to be possible to direct synthesize and analyze some pretty complex waveforms for not much money, as long as the latency of the delta-sigma converters can be dealt with.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 581,
+   "author": "see3d",
+   "date": "2014-01-24T04:25:00Z",
+   "body": "It depends on if you want relative or absolute position feedback also. I was only looking at absolute position.<br><br>Frequency detectors are a simple bandpass filter. Timers are in every chip made in the world today. Why make it any harder than that, if it turns out to be good enough?<br><br>Let's see, it would take a 14 MHz clock counter to resolve distance to 25 micron resolution. That is in the practical realm. A 16 bit counter would have a 1.5 meter max distance at that resolution.<br><br>If the effector was traveling at 1 meter/S, we would need to get updates at 40 KHz to see every 25 micron position change. That does not seem to be good for 20 KHz tone. The 20 KHz tone should be bumped up as much as practical.<br><br>We would have a lag based on absolute speed of movement. That could be dealt with, since inertia would not allow the speed to change that quickly, and acceleration can be controlled.<br><br>Did I get the math right? :?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 584,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T04:44:00Z",
+   "body": "This is good stuff guys! I have been wanting to do the RF, sound, etc trick for a long time. I want to make this happen and I am willing to throw some money at R&amp;D.<br><br>That said there are two ways you can use something like this. (well more but 2 that I will talk about) 1) Mapping the work envelope of an arbitrary robot that has good repetability but is a calibration challenge. (Wally) 2) Real time positioning of an arbitrary robot that might not even have good repetability. (DC motor Wally)<br><br>In the first scenario the latency doesn't matter. :-) In the second, you guys have already talked about the limitations.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 598,
+   "author": "see3d",
+   "date": "2014-01-24T18:16:00Z",
+   "body": "Of course an acoustic feedback device would be many times easier on a cartesian bot, where each axis can be measured in a straight line independently.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 599,
+   "author": "see3d",
+   "date": "2014-01-24T18:18:00Z",
+   "body": "<blockquote><cite>Jason Fisher wrote:</cite>http://www.stellamove.com/#!pump-board/c2pi<br>More pictures of their \"PUMP Board\" DC motor controller. Are they only using one of these or one per motor?</blockquote>I did get some more information about this. The Servomotor is a DC brush motor with an incremental encoder built in. This means that it is functionally the same thing as a stepper motor as long as the proper control electronics are supplied.<br><br>The disadvantage is it is a brush motor, which will wear out, and generate sparking electrical noise.<br><br>The advantage is that it does not lose steps, it takes much less power to hold a position, and it can apply maximum torque to keep trying to move to the next position.<br><br>With servo feedback, you can also detect when you run into a hard stop and use this for calibration without any limit switches or probes. You can also detect when one axis is not keeping up, and slow down the other axis to keep the X,Y,Z in the proper place.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 601,
+   "author": "tommythorn",
+   "date": "2014-01-24T18:39:00Z",
+   "body": "Brushed DC motors have next to no torque so I assume that they have a gearbox. As long as the encoder sits after that, it <em>may</em> be possible to compensate for the backlash. Interesting. I'd still like to see how the speed/torque/cost compares to an equivalent stepper based solution. Also, a servo motor holding its position of course does so by correcting when the position deviates by more than a delta. Making the delta too small and the motor will be constantly try to correct its position, too large and you loose precision.<br><br>I'd agree that you can use the encoder to calibrate the bed size (running at very slow speed), but I would not rely on them as end stops. Crashing into the end at full tilt is a great way to wear out .. everything. However, once you know the bed size, you can avoid crashing or at least slow down when you get close.<br><br>I'm intrigued. A quick googling/eBaying around for \"DC motor encoder\" I haven't found anything particularly cheap compared to a stepper and furthermore, they all appear to have the encoder at the motor end!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 606,
+   "author": "owens-bill",
+   "date": "2014-01-24T19:12:00Z",
+   "body": "I was guessing that the reason they appear to have two motors on each axis is that one of them is the actual motor, and the other is the position encoder. That doesn't explain the extruder, which appears to have just one motor, though perhaps it has a built-in encoder since the precision required isn't as high.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 621,
+   "author": "tommythorn",
+   "date": "2014-01-24T22:54:00Z",
+   "body": "Ah, it's starting to make slightly more sense. An encoder on the screws of LISA should be fairly easy. For Wally it might be good enough if they could be added on the XY pulleys. I'm not sure if encoding the GUS pulleys would be good enough.<br><br>Regardless, I'm still at a loss for the mythical $1 gear motors. The cheapest eBay (*) have are actually steppers, 28BYJ-48 to be exact, which might indeed be more useful with an encoder but probably are too weak. I found only one cheap brushed DC motor with gearbox: <a href=\"http://www.ebay.com/itm/Large-Torque-12V-120RPM-35mA-DC-Geared-Motor-/251348098051?pt=LH_DefaultDomain_0&amp;hash=item3a85839c03\">http://www.ebay.com/itm/Large-Torque-12V-120RPM-35mA-DC-Geared-Motor-/251348098051?pt=LH_DefaultDomain_0&amp;hash=item3a85839c03</a>. Highlists: 12 V, 2.5kgf.cm @ 30 rpm, in other words, half as strong as our \"standard\" NEMA 17 stepper and a great deal slower.<br><br>Disclaimer: I admit I dislike geared DC motors for one more reason: noise.<br><br>It seems like I'm missing something here. Are there really no better option?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 622,
+   "author": "see3d",
+   "date": "2014-01-24T22:56:00Z",
+   "body": "I found out that the encoder is in the motor before the gear box. I ask about backlash, and they say it is a problem and too large currently. They are working on software and hardware solutions.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020444/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 628,
+   "author": "tommythorn",
+   "date": "2014-01-25T00:33:00Z",
+   "body": "FWIW, clearly the Rotational Position Sensor to get is this one, AMS AS5132. Digikey have them for $6.3 (less in volume): <a href=\"http://www.digikey.com/product-detail/en/AS5132-HSSM/AS5132-HSSMCT-ND/3586463\">http://www.digikey.com/product-detail/en/AS5132-HSSM/AS5132-HSSMCT-ND/3586463</a>. Highlights 14 bits precision over SPI/I2C. Just attach a magnet to the rotating part and precisely position the AS5132 below.<br><br>It occurred to me that Nicholas may have intended to forgo the gearbox entirely and get the mechanical advantage with printed parts, for example using pulleys and strings. That would change things significantly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 630,
+   "author": "see3d",
+   "date": "2014-01-25T02:12:00Z",
+   "body": "That is quite an interesting little part. A 1 degree resolution angular detector. 360 \"steps\" per revolution. Better than a 1.8 degree stepper, but of course, no micro-stepping. It would need a 16:1 ratio on top of the the other ratio being used with a stepper to get the same resolution if it was directly substituted for a stepper.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 635,
+   "author": "tommythorn",
+   "date": "2014-01-25T07:14:00Z",
+   "body": "Ooops. Sorry, I linked to the wrong part. Unfortunately this is twice as expensive, but more useful.<br><a href=\"http://www.digikey.com/product-detail/en/AS5048B-HTSP-500/AS5048B-HTSP-500CT-ND/3188619\">http://www.digikey.com/product-detail/en/AS5048B-HTSP-500/AS5048B-HTSP-500CT-ND/3188619</a>. <em>This</em> has the 14-bit resolution I claimed. There might be alternatives I'm missing.<br><br>However the cost proposition becomes dubious. An acceptable NEMA 17 stepper can be had for $12 and an Allegro stepper driver for about $3, both on eBay.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 800,
+   "author": "phonx",
+   "date": "2014-02-08T02:54:00Z",
+   "body": "Wow I just started the same conversations on reprap forum - obviously there is a common interest to drive the price down further and there are so many ready throw away printers that we could savage and if there is a opensource solution like rerrap based 3d printer to the problems. I think we could save many thrown away inkjet, laser and office combo printers that clutter the landfills around the world. The printers enclosure are mainly made up of either pc/abs, abs, and other recyclable plastics so they could also be turned into filament too??? :twisted: 8-) :mrgreen: :geek:<br><br>Let's get start - open source way",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2038,
+   "author": "Jeramy1Patraw",
+   "date": "2014-11-27T01:04:00Z",
+   "body": "If you need any information about the <strong><a href=\"http://www.detectorall.com/categories/Radio-Frequency-Detector/\">frequency meter</a></strong>,then you can come to have a look at it. It can be your optimal choice for you .",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2042,
+   "author": "Dpharris",
+   "date": "2014-11-30T21:28:00Z",
+   "body": "I don't think anyone has mentioned (I may have missed it) the $100 Peachy Printer: <a href=\"https://www.kickstarter.com/projects/117421627/the-peachy-printer-the-first-100-3d-printer-and-sc/description\">https://www.kickstarter.com/projects/11 ... escription</a><br><br>This uses light-sensitive resin which floats on a slowly rising layer of water, and is set by a laser-beam which is targeted with an x-y hinged mirror arrangement that is driven from stereo audio output from a PC.<br><br>As usual the punters are restless as the team works through the problems. The mirror arrangement is improving with voice-coil drive on properly hinged front-reflection mirrors, and how to implement gaps in the laser-beam.<br><br>Regards,<br>David",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2059,
+   "author": "tommythorn",
+   "date": "2014-12-05T18:18:00Z",
+   "body": "I think the implied constraint was RepRap, which I don't see Peachy ever attaining.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2067,
+   "author": "Feign",
+   "date": "2014-12-09T16:50:00Z",
+   "body": "<blockquote><cite>tommythorn wrote:</cite>I think the implied constraint was RepRap, which I don't see Peachy ever attaining.</blockquote>As much as I love the Peachy and eagerly await mine in the mail, I have to agree. Even in the newest update, they admit themselves that the prints have somewhere between 2 and 5 percent skew in the x-y axis and occasionally get up to 20% deformation in the z-axis unpredictably. Apparently the good news is that even with that kind of inaccuracy, the prints no longer have holes, and don't fail even with the unpredictable z-axis.<br><br>Basically, it's a printer for art, not for function.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506014658/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506013553/http://forum.conceptforge.org/viewtopic.php?f=3&t=68&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=68"
+}

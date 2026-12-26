@@ -1,0 +1,279 @@
+{
+ "id": 169,
+ "board": 6,
+ "title": "Early Planning stages for GUS build",
+ "author": "ajiau",
+ "date": "2014-09-15T01:45:00Z",
+ "posts": [
+  {
+   "id": 1984,
+   "author": "ajiau",
+   "date": "2014-09-15T01:45:00Z",
+   "body": "I've discussed with a few people, and been advised to NOT build a GUS as my first 3D printer, but I'm going to throw caution to the wind and do it anyway. I just think it's an awesome looking printer, and I love its highly 3D printed nature.<br><br>I have a lot of tech support from my local hackerspace, and I'm a professional software developer, so between all that and forums like that, I'm hoping I can get it running.<br><br>I'll be printing a few test pieces soon, my plan is to get to stage one by just building a functioning single arm and work out all the kinks there before rebuilding a clean set of three. Are there any caveats I should watch out for? I'll be printing (hopefully) on a prusa mendel at the local hackerspace, is this going to be a problem?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1985,
+   "author": "Nicholas Seward",
+   "date": "2014-09-15T02:05:00Z",
+   "body": "Building 1 arm as a test is a great idea.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1988,
+   "author": "GrahamHolt",
+   "date": "2014-09-16T12:50:00Z",
+   "body": "@ajiau<br>I would have been warned against this model had I mentioned it first to my 3D Printer Mentor, but I wanted a challenge, and I wanted the chance to participate in something exciting. It's really gratifying to be part of an open source project like this; which is something I've never done before. Nicholas is a talented guy, and I've learned a lot from him and from the community.<br><br>My small part mostly has to do with cleaning up the documentation as I go through the build, but as I learn more I've been able to chime in here and there on some of the technical stuff. I hope that the arm build goes well. So far the only problem I've had is with the spool. Those now take two M3 captive lock nuts and two m3 8 screws though the documentation hasn't quite caught up with that yet.<br><br>It's a great group with a lot of questions covered, so I've found the search function invaluable. Everyone is friendly as well, so welcome aboard.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1991,
+   "author": "ajiau",
+   "date": "2014-09-23T05:01:00Z",
+   "body": "So here's where I'm at at the moment... I've ordered all the electronics and motors, just waiting for those to arrive. In the next week, I'll try printing an arm.. Although the printer at my local techspace is a bit flakey, so might need a few goes at it before I can get it right.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1998,
+   "author": "timrwilliams",
+   "date": "2014-09-28T10:25:00Z",
+   "body": "@ajiau-<br><br>I quite understand your urge to start building, lots of us have felt the same. All success to you.<br><br>Nicholas' list of Mark2 objectives covered a lot of points. Some would need basic design changes but there are some which could be incorporated into a NEW Mark1 build.<br><br>Those I tried (and have posted about) are -<br><br>Running strings in grooved teflon bushes (GUSs1)<br>This really has to be done during construction and does need some specialised tools/parts.<br>This reduces friction and keeps the strings clear of each other and away from the bolt/arm edge.<br>I did do some crude bench tests on this during construction.<br><br>Using strong (or no) springs. I would have saved hours of calibration time if I had done this from the start.<br><br>The other thing I did during construction was to give the herringbone teeth two layers of clear acrylic varnish. This seemed to stabilise a few loose fragments. (In fact if they were really loose, I used epoxy!)<br><br>One change I did NOT use but have tried out since, is to true up a printed pulley by grinding.<br>If you have, or have access to a lathe, this takes 10 minutes, but if not?<br>GUSp2 shows a low - tec method I tried. This was all set up by eye and improved run out (0.55mm down to 0.15mm)<br>I think the method is fairly obvious but I can post more if there is any interest.<br>I have only bench tested this. I can't quite face a complete restring!<br>I expect some of you will have notice my deliberate mistake.<br>I forgot to shield the stepper top bearing - Another senior moment I am afraid!.<br><br>I hope your build goes well.",
+   "attachments": [
+    {
+     "name": "GUSs1.JPG",
+     "size": null,
+     "listed_size": "273.9 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=315",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "GUSp2.JPG",
+     "size": null,
+     "listed_size": "385.54 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=314",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1999,
+   "author": "GrahamHolt",
+   "date": "2014-09-30T16:41:00Z",
+   "body": "@timrwilliams<br>Those are some great additions. Did you modify un-grooved bushings or did you find those someplace? I checked with google and it was confused. I'm not looking forward to seeing how out of whack my spools are. I was thinking about having them made on a fancier 3D printer, maybe out of Nylon. I couldn't find mention of that in the threads, but I might have missed it.<br><br>I did go the route without springs, so we'll see what happens there.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2000,
+   "author": "timrwilliams",
+   "date": "2014-09-30T18:09:00Z",
+   "body": "@GrahamHolt<br><br>Thank you.<br><br>The PTFE bushes were specially made.<br>I do have a lathe, but for this project I have been trying not to use it to make construction more universally applicable. I failed with the bushes. There is so little room and machining and fitting was fiddly, and of course it made stringing even more of a task!<br><br>However I am in the process of completing some bench work on a single trial arm, trying to address some of the points Nicholas raised in his GUS V2 thread. This uses proper deep grooved bearings off Ebay. If I can find my camera in the workroom, I will posts some details soon on that thread. These bearings would be too large to retrofit to a V1 arm.<br>My only misgiving about using more off-the-shelf solutions is that it gets a bit further away from the Rep of RepRap. But there you go, its a compromise.<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2070,
+   "author": "ajiau",
+   "date": "2014-12-17T05:08:00Z",
+   "body": "I printed the Motor Arm on the weekend, and I'm printing the Slave Arm and Spool tonight. Going to assemble and test tonight. I've attached a pic of the nearly completed Motor Arm from Saturday. ;-)",
+   "attachments": [
+    {
+     "name": "IMG_20141213_160027.jpg",
+     "size": null,
+     "listed_size": "785.03 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=331",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2071,
+   "author": "ajiau",
+   "date": "2014-12-17T05:31:00Z",
+   "body": "A few comments on the process so far....<br><br>As I'm only printing \"trial arms\", I've used 15% infill. Pretty hollow, but structurally seems fairly solid. Probably going to go with 30% for the final. What have others used?<br><br>Regarding the eventual print accuracy.. Is it the issue that the arms / linkages just don't have the mechanical tolerances required, or are the kinematics a bit off still? I'm hoping it's the latter, as I'm fairly confident I can handle software a lot better than hardware. ;-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2072,
+   "author": "timrwilliams",
+   "date": "2014-12-17T10:23:00Z",
+   "body": "A Good looking print, nice work.<br>I had to look up infill value, - I used 25% which seemed to give a robust print. However if I spotted any suspect layers I used epoxy to reinforce. I also gave the gear teeth a couple of coats of clear acrylic. I don't know if it made any difference, but it made me feel happier. As Nicholas mentioned in his analysis of Mk1, printing the gears radially means the final teeth, which also get a lot of wear, are decreasingly small layers.<br><br>As regards the overall mechanical performance, I think most of us would agree that hysteresis is a problem.<br>Quite a lot has been posted on reducing this (strong/no springs, lowering string friction). Spool concentricity is another issue. As you have not done the stringing yet (a treat to come!), it might be worth looking at that.<br><br>Keep up the good work.<br><br>Regards to all",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2073,
+   "author": "ajiau",
+   "date": "2014-12-17T23:37:00Z",
+   "body": "Did the stringing last night, and got first movement!! At first I thought the stringing was going to be easy, then I realised I'd done it wrong and had to redo all over. :-/. After first movement, I noticed some of the strings are overlapping in a weird way. I need to restring again. Will get it right eventually!!!.<br><br>This is only the \"prototype arm\". I plan to play with it until I'm happy that I understand all the issues with friction, hysteresis etc before moving onto the next step.<br><br>I'm thinking of getting a micrometer to test repeatability, linearity etc too.<br><br>All-in-all a good night last night. :-)<br><br>Will follow up with assembled pics later.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225243/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2075,
+   "author": "ajiau",
+   "date": "2014-12-22T05:57:00Z",
+   "body": "I'll see what I can do on my arm to get friction as low as possible.<br><br>On hysteresis. The Marlin firmware has the ability to handle hysteresis correction in software, but I assume this is only of limited use due to the fact GUS is a 'delta style' printer?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225243/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2076,
+   "author": "ajiau",
+   "date": "2014-12-23T08:39:00Z",
+   "body": "Assembled Arm after 3rd stringing attempt. ;-)",
+   "attachments": [
+    {
+     "name": "IMG_20141223_182348.jpg",
+     "size": null,
+     "listed_size": "142.8 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=333",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "IMG_20141223_182202.jpg",
+     "size": null,
+     "listed_size": "171.64 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=332",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225243/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2077,
+   "author": "timrwilliams",
+   "date": "2014-12-23T10:13:00Z",
+   "body": "Thats impressive.<br><br>It looks as if you are running Spectra over threaded M8 studding. Thats interesting. I have just been trying it out on a spare bit of studding. It seems to work quite well, especially if you can clean up the studding thread first. I guess its then a trade-off between stopping lateral drift in the Spectra and friction of the threaded studding.<br>It also looks as if you have kept the tensioning simple. I used zip ties in a trial arm. It sounds and looks crude, but its very easy to adjust and cheap and easy to replace.<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225243/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2078,
+   "author": "ajiau",
+   "date": "2014-12-23T12:24:00Z",
+   "body": "Yes it's running on thread at the top but normal shaft at the bottom. That's mainly because of the things I had on hand at the time. I think using v grooge bearings is the way to go ideally but make the build cost higher and more complex. I like the idea of the PTFE bushing. Might try it but need to find the right size bush. I also noticed the spectra rubs on the inside of the motor arm, and catches on itself when spooling. Perhaps the spool should have a threaded groove to guide the line into place?",
+   "attachments": [
+    {
+     "name": "IMG_20141223_184000.jpg",
+     "size": null,
+     "listed_size": "1.94 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=334",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505225243/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505224844/http://forum.conceptforge.org/viewtopic.php?f=6&t=169&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=169"
+}

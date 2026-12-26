@@ -1,0 +1,98 @@
+{
+ "id": 49,
+ "board": 3,
+ "title": "FILAMENT DRIVE!",
+ "author": "Nicholas Seward",
+ "date": "2014-01-04T23:04:00Z",
+ "posts": [
+  {
+   "id": 311,
+   "author": "Nicholas Seward",
+   "date": "2014-01-04T23:04:00Z",
+   "body": "I will be uploading some pictures but I just committed a simple direct filament drive to github that uses a MK7 or similar hobbed pulley. I added mounts for Wally, LISA, and GUS.<br><br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/master/FILAMENT%20DRIVE/STLs\">Filament Drive</a><br><br>I included mirror version of the BLOCK and the ARM. This is so you can mount it the way that you want. Wally requires the mirror version.<br><br>There are some pictures in this <a href=\"topic:32\">thread</a>.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1433,
+   "author": "tommythorn",
+   "date": "2014-04-30T16:45:00Z",
+   "body": "I searched, but couldn't find; I recall a discussion about the rounding of the latch mechanism. I have that problem: my socket heads tends to pop out of the holes. Was there a fix or workaround? (I'm trying out an E3D with Bowden drive on my Two Up: <a href=\"http://www.thingiverse.com/thing:308597\">http://www.thingiverse.com/thing:308597</a> - it has proven quite challenging).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1434,
+   "author": "Nicholas Seward",
+   "date": "2014-04-30T17:26:00Z",
+   "body": "@tommythorn: I haven't fixed it. I have had a few ahas about how to redesign it but no time. I think I don't get any time to myself for another month. (Then it is summer and I get to play!)<br><br>The two main things I want to change are...<br>1) Allow each end of the bowden tube to have a quick release. (I am going to move from using one M4 nut to using two on each end. I am also going to have a place to put a bearing for designs like Wally that have a rotating head. I will make an H style housing to fit around all that so I can operate it with one hand. I know this makes no sense after reading it.)<br>2)I will make the extruder body closeable with one hand. (I have a few ideas. I am not quite satisfied with what I have in my mind so I will keep thinking on it.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1451,
+   "author": "NeoTheFox",
+   "date": "2014-05-02T15:42:00Z",
+   "body": "I believe a good thing you can adopt from another extruders is shaft bearing at the top. It sure is useful addition, because it removes angular load from the shaft. I have a geared stepper on this extruder, and the gearbox shaft is a good example how angular load may f-up the extruder.<br><br>This is my setup right now:<br><img src=\"files/b77707a5884a/ssQooFN.jpg\" alt=\"Image\" loading=\"lazy\"><br><br>I am in a process of building another 2 printers right now, one of them I compiled myself also have a bowden extruder, and I am using the same gearbox, the bearing have tendency to improve infill and perimeters quality drastically.<br><br>Here is how it looks like:<br><img src=\"files/b894b53f54f4/airtrippers-direct-drive-extruder-v3-assembled-front.jpg\" alt=\"Image\" loading=\"lazy\"><br><br>Sure when you have no gearbox you may not see drastic improvements, but is is right thing to do, since it essentially lowers the load on the shaft, also you may just ignore this bearing if you feel like you don’t need it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1452,
+   "author": "Nicholas Seward",
+   "date": "2014-05-02T17:50:00Z",
+   "body": "I don't think I would be able to tell the difference with just the stepper shaft. However, this is an easy thing to add and as you mentioned the bearing can be left out. I should be incrementing my filament drive in a month or two and I will be sure to include the bearing seat.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1983,
+   "author": "GrahamHolt",
+   "date": "2014-09-09T16:49:00Z",
+   "body": "<blockquote><cite>tommythorn wrote:</cite>I searched, but couldn't find; I recall a discussion about the rounding of the latch mechanism. I have that problem: my socket heads tends to pop out of the holes.</blockquote>The m3 screws that I'm using were giving me the same problem. I removed the two M3s and took a lighter to the end of each one. I used the heated screw head to create a slight indentation in the drive block so that there was a place for each screw to rest securely. Definitely practice on a piece of scrap but this worked for me.<br><br>My filament drive is now held securely together, and everything is moving through smoothly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505213605/http://forum.conceptforge.org/viewtopic.php?f=3&t=49&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=49"
+}

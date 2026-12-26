@@ -1,0 +1,46 @@
+{
+ "id": 20,
+ "board": 7,
+ "title": "Wally's Extruder",
+ "author": "Cozmicray",
+ "date": "2013-12-12T23:40:00Z",
+ "posts": [
+  {
+   "id": 108,
+   "author": "Cozmicray",
+   "date": "2013-12-12T23:40:00Z",
+   "body": "How does Wally's extruder go together?<br><br>1. UHMW must be milled<br>2. Hobbed gear necessary<br><br>3. Assembly drawing<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=20",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150621/http://forum.conceptforge.org/viewtopic.php?f=7&t=20&sid=d2ad9c2ae5f87d1f21d80a84b07b37ae",
+    "via": "page"
+   }
+  },
+  {
+   "id": 112,
+   "author": "Nicholas Seward",
+   "date": "2013-12-12T23:54:00Z",
+   "body": "@Cozmicray: I am using a modified MBE. The BOM in the GitHub has a link to QU-BDs UHMW block.<br><br>That said...I would suggest you pick any other filament drive. There are tons on thingiverse. I just happen to have a large stock of the direct drive blocks for the beta run and I would like to unload them. I am sure at some point I will model a more appropriate filament drive.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=20",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150621/http://forum.conceptforge.org/viewtopic.php?f=7&t=20&sid=d2ad9c2ae5f87d1f21d80a84b07b37ae",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=20",
+  "captured": "2016-04-15",
+  "archive": "https://web.archive.org/web/20160415150621/http://forum.conceptforge.org/viewtopic.php?f=7&t=20&sid=d2ad9c2ae5f87d1f21d80a84b07b37ae",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=20"
+}

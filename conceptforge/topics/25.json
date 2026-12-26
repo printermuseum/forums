@@ -1,0 +1,431 @@
+{
+ "id": 25,
+ "board": 6,
+ "title": "Exploded views",
+ "author": "imrahil",
+ "date": "2013-12-14T23:17:00Z",
+ "posts": [
+  {
+   "id": 131,
+   "author": "imrahil",
+   "date": "2013-12-14T23:17:00Z",
+   "body": "Hi,<br>My name is Jarek and I'm from Poland. I'm big fan of GUS design :)<br><br><strong>EDIT: new, better versions available here - <a href=\"topic:25:613\">viewtopic.php?f=6&amp;t=25#p613</a></strong><br><br><strong>EDIT 2: versions with descriptions available here - <a href=\"topic:77:711\">viewtopic.php?f=6&amp;t=77&amp;p=711#p711</a></strong><br><br>First of all: I'm not familiar with Autodesk Inventor but I was curious how GUS is build and where screws, nuts and bearings (and other small parts) from BOM are located.<br>So I installed 30-days demo of Inventor and converted the whole scene to STL and then I created some exploded views in Blender.<br><br>I think it can be helpful for other beginners like me :)<br><br>Larger versions of images are available in <a href=\"https://plus.google.com/photos/106870725148865771636/albums/5970307546848795825\">my G+ album</a><br><br>Cheers!",
+   "attachments": [
+    {
+     "name": "GUS_render01.jpg",
+     "size": null,
+     "listed_size": "16.43 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=20",
+     "caption": "Shoulder",
+     "inline": false
+    },
+    {
+     "name": "GUS_render02.jpg",
+     "size": null,
+     "listed_size": "31.02 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=21",
+     "caption": "Motor arm",
+     "inline": false
+    },
+    {
+     "name": "GUS_render03.jpg",
+     "size": null,
+     "listed_size": "24.66 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=22",
+     "caption": "Slave arm",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 485,
+   "author": "Guizmo",
+   "date": "2014-01-20T15:37:00Z",
+   "body": "This is what I needed. Thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 590,
+   "author": "Guizmo",
+   "date": "2014-01-24T15:41:00Z",
+   "body": "I would like to point out some part misplacements to avoid confusion, though:<br><br>Picture 1 .- The washer shown below the bolt has to be a plastic washer (I'm sure it is, but the gray color is confusing). The lower bearing and washer are shown below the lower plate, but in fact, the bearing must be inserted in the elbow and the washer goes between the bearing and the lower plate. The nut goes past the lower plate, with no washer, although I think using a washer would be a good idea so not to damage the surface of the plate (unless I'm unaware of some facts). Also, the upper plate is not shown, but only the heated bed. Upper bed should be immediately below the heated bed (shown in black), with the circular pocket (silicon heater holder) facing the heated bed.<br><br>Picture 2.- What looks like a plastic peg in the lower part of the arm is in fact a metal bolt. Actually, both bearings shown and the nut are part of the elbow (they should be in picture 1 but are not). Washer is in correct position, between elbow and motor arm.<br><br>Picture 3.- The bolt shown in fact goes first through the corresponding hub part with its bearings and all. The motor holding screws are shown yellow in their working position.<br><br>I wish I could create some exploded views but the Inventor version I use is 2010 and cannot open the 2013 files. I only have the free viewer.<br><br>Feel free to make corrections if I'm wrong.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 592,
+   "author": "imrahil",
+   "date": "2014-01-24T16:14:00Z",
+   "body": "Hi! Don't treat this exploded views as build instruction or something :)<br><br>I created them super fast when I was super excited about Simpson and I had no knowledge about Inventor. Now I'm even more excited so I'm learning how to do the same in Inventor's module for exploded views.<br><br>I promise to provide better images this weekend.<br><br>BTW: anyone can register as \"student\" and download full version of Autodesk Inventor 2014",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 594,
+   "author": "Guizmo",
+   "date": "2014-01-24T17:32:00Z",
+   "body": "No problem.<br><br>I just wanted to help too. This is normal, I've been corrected many times and that's good because you keep learning. ;)<br><br>Probably you don't intended this images to be used as instruction, but believe me, they will.<br><br>Great if you can provide more accurate images!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 597,
+   "author": "Jason Fisher",
+   "date": "2014-01-24T18:06:00Z",
+   "body": "Interesting. I think we should be able to script the blender engine to create exploded views automatically for us. Basically scan the space with a collision box, pick out adjacent parts with a distance modifier, group adjacent parts. Detect explosion orientation by identifying rods/axles/bolt orientation (hide everything else, analyze dimensions, collision detect for a bolt head or long rod shape) and assign a center/orientation to the grouping. Expand space between groupings and then explode groupings. When a grouping has more than N or % objects, it is given subgroups wth tighter locality constraints and expanded and exploded again, like a self-organizing flow chart/mind-mapping tool might.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 603,
+   "author": "Guizmo",
+   "date": "2014-01-24T18:51:00Z",
+   "body": "That sounds good Jason!<br><br>That way anyone can create an exploded view of any assembly. Do you know how to do it?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 613,
+   "author": "imrahil",
+   "date": "2014-01-24T21:12:00Z",
+   "body": "New, fixed versions from Autodesk Inventor! :D<br>BTW: I added Inventor presentation files to my fork on Github - <a href=\"https://github.com/imrahil/ConceptFORGE/tree/master/GUS%20Simpson/INVENTOR%20FILES\">https://github.com/imrahil/ConceptFORGE ... OR%20FILES</a> (maybe someday Nicholas merge them into main repo :mrgreen: )<br><br>Larger versions of images are available in <a href=\"https://plus.google.com/photos/106870725148865771636/albums/5970307546848795825\">my G+ album</a>",
+   "attachments": [
+    {
+     "name": "SHOULDER_exploded.png",
+     "size": null,
+     "listed_size": "301.59 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=103",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "MOTOR_ARM_exploded.png",
+     "size": null,
+     "listed_size": "336.13 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=104",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "SLAVE_ARM_exploded.png",
+     "size": null,
+     "listed_size": "230.04 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=106",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 617,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T21:32:00Z",
+   "body": "@imrahil: Send me a pull request and I will add it in. Thanks!!!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 623,
+   "author": "Guizmo",
+   "date": "2014-01-24T23:14:00Z",
+   "body": "Excellent!<br><br>Not they CAN be used a an assembly aid :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 646,
+   "author": "ChrisK",
+   "date": "2014-01-25T18:43:00Z",
+   "body": "Awesomely helpful Jarek, thank you.<br>I nominate this thread for stickidom, should really be one of the first ports of call for new builders.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 651,
+   "author": "epicepee",
+   "date": "2014-01-26T00:44:00Z",
+   "body": "Question: It seems that the 608s fit onto the m8 bolts, but mine seem to have play. Is this normal?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 653,
+   "author": "Nicholas Seward",
+   "date": "2014-01-26T00:52:00Z",
+   "body": "You will have play. When you tighten everything the play will go away. You can also shim around the bolts if you want to take this up a notch. However, there are much greater sources of error that need to be addressed first like the printed spools.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 670,
+   "author": "brandonh",
+   "date": "2014-01-27T03:47:00Z",
+   "body": "Nice, these match how I put things together! Maybe I got it right.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 763,
+   "author": "imrahil",
+   "date": "2014-01-31T14:36:00Z",
+   "body": "exploded hub<br><br>version with description - <a href=\"topic:77:764\">viewtopic.php?f=6&amp;t=77&amp;p=764#p764</a>",
+   "attachments": [
+    {
+     "name": "HUB_exploded_.png",
+     "size": null,
+     "listed_size": "51.06 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=128",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 977,
+   "author": "tommythorn",
+   "date": "2014-02-22T05:42:00Z",
+   "body": "I think these are great and it would be helpful to add the .png files to the documentation directory. I can prep a pull request, but you made have plan for this already and possible updated versions.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 979,
+   "author": "Nicholas Seward",
+   "date": "2014-02-22T06:25:00Z",
+   "body": "I would appreciate a pull request. I think for the most part they are correct and something is better than nothing.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 986,
+   "author": "Niggle",
+   "date": "2014-02-22T19:23:00Z",
+   "body": "These pictures have been extremely helpful and I thank you for creating them.<br><br>I have been matching the BOM to the pictures and there are things that remain unclear, at least to me.<br>How the guitar tuners and the string tensioning springs are mounted<br>How the spools are mounted<br>How the motors are mounted<br>How the hotend is mounted<br><br>I guess that the motors are mounted with M3x6's, the spools with M3x8's and the hotend with two of the M3x20's.<br><br>That leaves me wondering what the last three M3x20's, the 3 M3x16's and 3 of the M2x16's are for.<br><br>The BOM lists 2 FILAMENT DRIVE-SPRING made of PLA, which I suspect is not quite right. From the STL files for the filament drive I suspect that the BOM is missing 4 M3x20 for attaching the motor, one M3x25 plus lock nut to carry the bearing and two M3x35 plus plain nuts to carry the springs loading the bearing arm.<br><br>A diagram of the filament drive might be a useful addition to the set. Showing how the GUS SHOULDER MOUNT is used would be helpful although my preference is to find a different motor mount that I can bolt to the underside of the top plate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 988,
+   "author": "Nicholas Seward",
+   "date": "2014-02-22T20:05:00Z",
+   "body": "<blockquote><cite>Niggle wrote:</cite>How the guitar tuners and the string tensioning springs are mounted<br>How the spools are mounted<br>How the motors are mounted<br>How the hotend is mounted</blockquote>The guitar tuners are mounted with the M2x16. The tuners I bought actually come with screws which would also work.<br><br>The spools are mounted with 2 M3x8s. I use nyloc nuts.<br><br>The motors are mounted with M3x6s.<br><br>The hot end is now mounted with M3x25s.<br><br>The filament drive springs are steel.<br><br>The BOM and the assembly by extension needs a little TLC.<br><br>Here are some <a href=\"topic:32\">pictures</a> of the shoulder mount in action.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 989,
+   "author": "Niggle",
+   "date": "2014-02-22T21:43:00Z",
+   "body": "Thanks Nicholas,<br><br>I finally got Inventor Viewer to install and run so I saw a bunch of answers there, especially the screw into plastic ones.<br><br>Trying to collect the nuts and bolts locally has proven interesting. M8x100's have been hard to find and I may replace them with 5/16 carriage bolts with the heads underneath the bottom plate. M3's were available in an R/C hobby store and an unusually well supplied hardware store. M2 SHCS do not seem to be available, but having seen the inventor files, I can use button head instead and I think that I saw those in a couple of places.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506001741/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 990,
+   "author": "Nicholas Seward",
+   "date": "2014-02-22T21:48:00Z",
+   "body": "5/16\" bolts can be used a lot of places as a direct replacement for M8s. I only used metric to be more internationally friendly. The carriage bolts would work well.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193546/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1277,
+   "author": "GrahamHolt",
+   "date": "2014-04-03T18:59:00Z",
+   "body": "I'm slowly gathering components to build a GUS Simpson. Is there anywhere on the design that 5/16\" bolts won't work?<br><br>Thanks,<br>Graham",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193546/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1279,
+   "author": "Nicholas Seward",
+   "date": "2014-04-03T20:14:00Z",
+   "body": "I use M8s so that 5/16 can be used with no problem. It is actually a bit frustrating because I have some buckets of bolts that have both in them. :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193546/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1306,
+   "author": "Niggle",
+   "date": "2014-04-08T05:32:00Z",
+   "body": "I have a minor problem with the views/BOM.<br><br>The BOM lists 33 M8 Nyloc Stop Nuts.<br><br>The views show M8 Nuts.<br><br>Having finally printed a full set of arms, I tried to install the M8x60 screws. The nut traps would not take the Nyloc nuts. So, I suggest that the BOM is wrong and needs to specify 12 M8 flat nuts and 21 M8 Nyloc nuts and that the Exploded views should be updated to distinguish between Nyloc and flat nuts.<br><br>A more pertinent question is, 'Do we need Nyloc nuts, or could we replace them with a flat nut plus lock washer?'",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193546/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1310,
+   "author": "Nicholas Seward",
+   "date": "2014-04-08T12:37:00Z",
+   "body": "I use all nyloc. For the bolts the strings go around, I put the nut on the normal way to thread the nylon and then flip it. I am using the bell end of the nuts to protect the string.<br><br>Locknuts and plain nut could be used instead of some of the nyloc nuts. It is up to the builder.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193546/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1313,
+   "author": "Niggle",
+   "date": "2014-04-08T18:07:00Z",
+   "body": "Thanks. I can give that a try.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193546/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505195215/http://forum.conceptforge.org/viewtopic.php?f=6&t=25&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=25"
+}

@@ -1,0 +1,278 @@
+{
+ "id": 195,
+ "board": 11,
+ "title": "RepRap NICOLA",
+ "author": "scipione205",
+ "date": "2015-04-21T13:38:00Z",
+ "posts": [
+  {
+   "id": 2327,
+   "author": "scipione205",
+   "date": "2015-04-21T13:38:00Z",
+   "body": "Hello,<br><br>I would like to start a new collaborative project for the next printer. I choosed to call the project 'Nicola' after a man who worked hard for the Socializzation of the Enterprises, and was killed at the end of the WW2.<br>The goals of the self-replicating machine and personal fabrication are pretty close to the goals of the socializzation.<br><br>However, the machine must meet this requirements:<br><br>- simple to source parts (printed and vitamins)*;<br>- apart from printed parts, eeryone will be able to build the machin with very basic and simple tools;<br>- high rate of self-replication;<br>- cheap price (less than 200$/€ will be perfect)**;<br>- capable to print at least PLA and ABS;<br>- very good precision and repeatibility;<br>- good speed.<br><br>I have to explain something:<br>* please consider that some items are HARD TO FIND or even IMPOSSIBLE TO FIND in certain places; for examples, in the US you can buy sch40 PVC pipes and fittings for few bucks everywhere, but in Europe not (and in italy where I live, it's impossible); some pieces such as precision shafts can be quite hard and expensive to source.<br>** the key of the real third revolution is the acces to this technology. There are a lot of people which could do very much with the acces to those printers, but they can't afford the price. For example, I live in SOuth Italy and I am in a sort of vicious circle so that I don't have any money (any... don't speak about 400 or more euros) because I can't find a job and when I work they even don't pay me (I worked for SA Group for six months and they didn't paid me), or if someone pay me they pay very little (sometimes I work as DP or as Camera Operator and DP - yes, operator and DP at the same time... - and I receive 50€ for 8-10 hours of work, less than a third of the actual value...).<br>I feel very bad for this condition and I think that there are a lot of other people like me (and in those days a lot of them died in the sea while trying to reach Italy from Africa, and it happens very often).<br><br>I have some ideas... maybe the 'cross screw drive' (but I don't know how to easily and cheaply source the screw axis) or something like the LISA. I know that the design must be rid of linear shafts and linear bearings (and also the linear bearings obtained by arranging skate bearings, because of backlash).<br><br>Any idea?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2328,
+   "author": "Nicholas Seward",
+   "date": "2015-04-21T14:59:00Z",
+   "body": "First,<pre><code>fast\n|\\\n| \\\n|  cheap\n| /\n|/\nprecise</code></pre>Typically, you can pick one edge of the triangle above. For a $200 machine, I would drop the fast requirement. Remember that robots can do work without humans so who really cares how fast they go.<br><br>I do have an idea that is fully Cartesian but uses no rails. It could really be made out of a bucket of 608 bearings and some scrap wood. You might need two springs (rubber bands could work in a pinch).<br><br>I don't have time to draw it up for a few days but it is a variant of the RepRap Tuga. Lay it on its back. Have the arms roll on the table itself instead of slide on rails. Put the bed on a box with rollers. Obviously, you will have to use your imagination with that \"wonderful\" description.<br><a href=\"https://www.youtube.com/embed/VRkYpnTxO_M\">embedded media on youtube.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2329,
+   "author": "scipione205",
+   "date": "2015-04-21T15:54:00Z",
+   "body": "Hi Nicholas,<br><br>thank you for the suggestion. I will clarify about the speed.<br><br>By saying 'good speed' I don't mean 150 mm/s ( xD ) but something around 50. I know that robots can work without humans, but I can't wait to see printed a set of gear for tests... :D<br><br>I understood: the arms rolls in someway like a parallel robot, moving the end effector on X-Z, and the bed rolls on Y axis.<br><br>The springs are for preload?<br><br><a href=\"https://www.youtube.com/embed/wQRgcA13sQY\">embedded media on youtube.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2331,
+   "author": "Nicholas Seward",
+   "date": "2015-04-21T18:16:00Z",
+   "body": "This is my basic idea. It is 100% Cartesian but doesn't need rails. The effector is on the top most point pointing into the screen. You can see that this is made to slide along a table. Accelerations will have to be kept down to keep from losing contact with the ground. However, all the parts cost almost nothing and can be made from almost anything.<br><br>Feel free to ditch this idea. It has just been sitting around in my head and I thought this would be a good time to get it out.",
+   "attachments": [
+    {
+     "name": "CARTESIAN.png",
+     "size": null,
+     "listed_size": "62.93 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=414",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2332,
+   "author": "see3d",
+   "date": "2015-04-21T18:43:00Z",
+   "body": "You need to hone the reasons for your goals better. Already a $200 retail 3D printer is being developed called Tiko. It is a Kickstarter project right now. The way they are achieving this is by simple design with cheap parts and high volume production. The cost of their parts is $70. I doubt they are the only ones trying to bring down the cost of 3D printing below $200. So, now that the psychological price barrier is broken, perhaps the thinking should be in terms of less than $150 (for a &lt; 150mm^3 volume printer).<br><br>Another critical factor that is needed for an FDM 3D printer is a stable supply of power for days at a time. Most of the 3rd world does not have reliable electrical power. How does this figure into your goals?<br><br>What about the tools to design parts to be printed? Free browser based CAD tools are available, but you need to have long periods of access to the internet to use them.<br><br>I am not trying to dissuade you from proceeding, just challenging you to be as aggressive as you can imagine with your goals. Having RepRap as a goal is fun, but may involve a tradeoff with other goals.<br>Do you want to have fun with this?<br>Do you want to stretch your imagination?<br>Do you want to gain new skills?<br><br>These are personal goals, not societal goals. Often the personal goal must be included or nothing practical comes about other than dreams. Dreams proceeds action but does not equal action.<br><br>Engineering often revolves around how to design things within the practical constraints of the engineer's access to tools and materials. What supplies do you have access to within your budget constraints. Can you obtain some things for free? What tools do you have access to for designing parts, for software? For materials (electronics, mechanics, bearings, etc.)?<br><br>I think there is lots of room for new and unique low cost 3D printer designs.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2334,
+   "author": "scipione205",
+   "date": "2015-04-21T20:12:00Z",
+   "body": "see3d, yes I have also other concerns such as energy (not only for developing country, and I have some ideas to address that) and PLM (not only CAD or CAE or CAM, but PLM) software (I would like to start a project of a parametric CAD/CAE software like CATIA but fully open-source which could became a full PLM some day).<br><br>I want to free this technology and also the world, and doing that sure I want to learn, discover and have fun. I think that this machine can help people to work, innovate, discover etc.<br><br>I just saw the Tiko project. First of all, I was talking about a fully open source machine, and I don't think Tiko is open source (maybe in the future they could disclose some files).<br><br>I already thought about a delta, and now after the dinner I will study all the previous thread discussion about LISA here on sourceforge and also on the RepRap forum to understand some things.<br><br>I thought that a Delta without linear motion and with preload on the lead nuts could be cheap, simple but still precise and accurate (even if slow).<br><br>I don't trust the Tiko's linear motion design... I'm very afraid of plays and backlash, but I'm sure we could find a solution (hey, the humans just flew 3 times the speed of sound and landed on the Moon...).<br><br>I either considered a delta manipulator without linear rail nor leadscrew. Common stepper motors coul be used, with a reduction gearbox. The gearbox could be very cheap (gears printed by other printers) but still precise and backlash-free, using anti backlash gears. It's not that difficult, just a gear split into two with a spring... I've been in those gears for more than a year (not only spur, but also bevel, miter, and right angle helical) because I worked on a follow focus for more than a year... but only in SolidWorks and CATIA because I never had acces to a 3D printer to test my stuff..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2337,
+   "author": "see3d",
+   "date": "2015-04-21T21:27:00Z",
+   "body": "The Tiko is not open source. But that does not mean that we can not learn from them. For instance, they use a geared stepper that only costs $1, or $2 with a driver electronics in quantities of 5-10. It is cheap because they were designed to be made by the millions by automation for actuators in air handling. That is one of the ways in which I have found to make things less expensive -- cross purpose parts that are made in high volume for some other industry. You have to work within the limitations of those parts though.<br><br>Tiko designers say that they have figured out a method and have eliminated the play and backlash. They have shown it printing and the precision looks good. If you have gravity working for you in a delta, you can use it to get rid of play. I think that is what they did. Still, the motors are not the only source of play. The universal ball joints need to operate without much friction or play. I am not so sure their production design will work first time for that. I am not saying that a delta design is the best one, only that it has been used by many as the basis for a low cost design. I am sure other ways of doing a low cost mechanism have not been exhausted.<br><br>Check out Onshape for a free (for those who do open source designs), parametric CAD. Onshape is not open source, but it going on 100 million dollars so far to create it and support it. No OS project will be able to match that with the current OS development models. People would have to dedicate their lives to such a thing for free. That can only happen with a complete change in models, where the OS developers physical needs are supported by governments (i.e. society). The world is not currently headed that way, but it is a viable model. I happen to believe that an OS model along those lines with the added motivation of friendly competition could work better (faster innovation), than the private ownership business for profit model.<br><br>Some of the fastest innovation advances happen during war. Large segments are given the incentive to work together quickly to preserve their society. The race to space was similar -- without war. It is all a matter of getting priorities aligned and goals set. It takes directed resources to make advances. Strong governments can direct large resources to a goal. Large corporations can direct large resources, but not as much as strong governments. Wealthy individuals can direct some resources to a limited number of goals.<br><br>How do OS projects gain the kind of resources to compare to those? Just part time volunteer labor, or retired persons who have their needs taken care of? It is possible, but the scope of the project has to be limited to the reality of the resources.<br><br>One advantage of an OS community though, is the barriers to entry are much reduced, since the open source is available as the starting point for further innovation. That means that a whole society based on OS rather than patents and trade secrets can bootstrap itself much faster in overall \"business\" progress.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2340,
+   "author": "scipione205",
+   "date": "2015-04-22T08:14:00Z",
+   "body": "<strong>@see3d</strong><br>Yes I really like the cross-purpose thing you said, however I didn't understood what kind of motor they used.<br><br>Yes the gravity can work for you against the play in some circumstances (like a preload), but only for travel which are exactly vertical (and I saw the Tiko carriage, there would be play also normal to the travel axis), and this only when there aren't such accelerations to overcome the gravity's one.<br><br>However, the backlash in a leadscrew is fairly simple... just two nuts with a spring, is not that difficult nor expensive. However I am really scared about the linear motion because I know that even in very high-end applications there is always play. I'm paranoid.<br><br>Regarding Onshape, I will discover it; I always liked Jon Hirschtick, I will check Onshape out and understand if it's free for us.<br><br>Regarding the cost of developing a non-profit opensource CAD/CAE/CAM, yes I understand that it will cost 100M$ or more, but please consider the Blender case: it certainly costed more than 5M$ (now I can't tell how exactly), and Ton Roosendaal raised the funds with Open Movie Projects: in every OMP the Blender Foundation paid artists and developers, so that new improvements and functionalities has been implemented. We could do the same with a PLM software.<br><br>I think that we will destroy the intelelctual property someday.<br><br><strong>@everyone</strong><br><br>I was considering to get a loan from a friend to build an Ultimaker from scratch (becase he and other people are massively asking me to build them Filmmaking Equipment which I already designed - of course I will release everything as open source hardware :D ) , and I asked a quote for the linear shafts to IGUS (for me it's very hard to source linear rods and bushing, then I discovered igus).<br>I was surprised that they quoted me 14.59€ including VAT (which in Italy is 22%) for all the linear rods required for the Ultimaker Original+. So that I thought &lt;&lt;ok I will ask them for samples so I will not have to pay for linear bearings and bushing&gt;&gt;.<br><br>Then I discovered this: <a href=\"http://www.igus.com/wpck/11723/N14_4_1_iglidur_TriboFilament\">http://www.igus.com/wpck/11723/N14_4_1_iglidur_TriboFilament</a><br><br>Maybe in the future we could print ourselves bearings, bushings and lead nuts, using this \"tribofilament\".",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2346,
+   "author": "see3d",
+   "date": "2015-04-23T03:04:00Z",
+   "body": "They use a small 5V plastic gear stepper motors with about 2048 or 4096 neighborhood steps per revolution. Driving the motors in a bipolar way with 12V driver makes them much more powerful. It is not clear if they do this or just use the cheap 5V unipolar drive. Even that cheap way can be improved by using a 12V kick +5V drive. I would expect they would do at least that much. I designed those kind of drivers 40 years ago.<br><br>The new filament is interesting for wear parts, like gears or racks. The rest of the specifications will have to be checked out.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2347,
+   "author": "scipione205",
+   "date": "2015-04-23T09:49:00Z",
+   "body": "which kind of motor is it? where do can I find it? I would need it for some experiments...",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2351,
+   "author": "see3d",
+   "date": "2015-04-23T17:45:00Z",
+   "body": "<a href=\"http://www.ebay.com/itm/5PCS-5V-Stepper-Motor-28BYJ-48-Drive-Test-Module-Board-ULN2003-5-Line-4-Phase-/400694963634?pt=LH_DefaultDomain_0&amp;hash=item5d4b47edb2\">http://www.ebay.com/itm/5PCS-5V-Stepper ... 5d4b47edb2</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2353,
+   "author": "Nicholas Seward",
+   "date": "2015-04-23T18:18:00Z",
+   "body": "Wow. $12 for everything. I should hook this up to a parallel port and see what happens. I found torque for a similar motor and it was an order of magnitude off from the nema17's we use even with the reduction. However, I think I can work with 1/10th the torque.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2354,
+   "author": "see3d",
+   "date": "2015-04-23T18:30:00Z",
+   "body": "Also look at some of the other things they are offering. I see that they have an H-bridge driver setup for this motor also (costs a lot more, but should get 2x-4x the torque at speed. There are also You Tube videos about this motor for a teardown, operation, and how to convert it for H-Bridge operation and torque tests both ways. The only reason to get excited about this stepper is the cost (and small size). They are likely to wear out in a 3D printer, but if the replacement cost is $1, then just call it an expendable part and make it easy to replace.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2355,
+   "author": "Nicholas Seward",
+   "date": "2015-04-23T18:54:00Z",
+   "body": "@see3D: You could almost make a disposable printer at this cost. Granted you can't go very fast.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2356,
+   "author": "see3d",
+   "date": "2015-04-23T22:26:00Z",
+   "body": "With a motor this small and light, you could make the case for putting them on the arms. For making them go fast, you need an H-bridge driver and perhaps running everything on 24V to get the current rise faster at speed. The only issue would if they can take the heat. It would be interesting to base the whole printer design around the limitations of these motors.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2357,
+   "author": "scipione205",
+   "date": "2015-04-24T01:00:00Z",
+   "body": "<strong>@see3d</strong><br><br>I know that this motor can provide more torque at highr voltage, however I already readed some posts saying that the gearbox is very sloppy, and other posts saying that the exact angle of the steps (or steps/revolution) isn't constant even for motors of the same supplier.<br><br>Yes they are interesting, very low cost and promising, but I'm paranoid with the backlash.<br><br><img src=\"files/2c1aadd7959c/vyqjav.jpg\" alt=\"Image\" loading=\"lazy\"><br><br>I would substitute the gearbox with an anti-backlash one, but it would ruins the main reason you proposed that motor (its cost). I already tought about a stepper-servo (a planetary gearbox with an encoder, to have a closed-loop, high resolution, high torque and high speed blablabla but I need a 3d printer for test it...).<br><br>However I thought that the smal motor traveling inside the carriage with the gummy belt on the sides (like in the following picture) could compensate for backlash in lateral axis respect to travel, because of the gummyness of the belt (and if we could manage to insert an anti-backlash pulley - which is two pulleys with a preload - could be even better).<br><br>However I'm thinking about building a small LISA using M8 instead of torqsplines (i have 5 NEMA23 and a lot of 608ZZ/608RS ....) so If I could start to print I could be more helpful with you in developing the NICOLA.<br><br><strong>@Nicholas Seward</strong><br><br>Could you explain more about the design you proposed? I didn't understood much :D<br>Right now I'm studying the LISA discussions and then I will do the same for GUS, I'm trying to understand if the NICOLA could be an even less expensive iteration of one of them.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2358,
+   "author": "see3d",
+   "date": "2015-04-24T03:15:00Z",
+   "body": "@scipione205<br>Yes, the gears have play. However, I have seen videos and sample prints of the Tiko printer that uses these motors and there is no problem the way they designed it. So, there is a way to do it. I don't know the exact method they used, but all it takes is a bias such that the gears are always loaded in the same direction during operation. Generally speaking, that is not hard to do, but is simplest when you can let gravity be the spring load, like I expect they did. Their motor travels up and down a stationary rack. You can imagine how that loads the gears.<br>If your goal is to make a good 3D printer, rather than the lowest cost 3D printer, then there are plenty of proven designs already. If you want to make your own design, then it will cost you 2x what you think the parts will cost (do to having to redesign more than once), and it will not work as good as others the first time, and it will take 4x - 8x as long as you imagine. It will take trying, experimenting, improving, more experimenting... etc., until you have success. This is how it always goes with inventing something new. As I said before, get your goals straight. Make sure you are striving for the goals you truly desire. Have no emotionally conflicting goals, or you will get nowhere.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2388,
+   "author": "scipione205",
+   "date": "2015-04-27T15:12:00Z",
+   "body": "@see3d<br><br>in fact I think I will realize a LISA with IGUS threated rods instead of the ROTON's (and also with something else instead of the PVC pipes - the PVC pipes here are different and sucks).<br><br>I will recover from a very difficult medical examination tomorrow then I will start to work :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2439,
+   "author": "scipione205",
+   "date": "2015-05-14T16:54:00Z",
+   "body": "I put this on hold because right now I found a FabLab at 40km away from my town, and thei allows me to use for free a Laser Cut router and a Sharebot NG (the SHarebot NG is an italian comemrcial printer - it has some issues but I can fix that), and now I will focus on realize a 3D printer and a CNC milling machine so I can be able to experiment an do reasarch without having to travel 40 Km every day.<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505064425/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505060621/http://forum.conceptforge.org/viewtopic.php?f=11&t=195&sid=d4547e877258eeb923033b3ec6138e61",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=195"
+}

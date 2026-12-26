@@ -1,0 +1,215 @@
+{
+ "id": 182,
+ "board": 10,
+ "title": "Calibration problem",
+ "author": "Thottiflette",
+ "date": "2015-02-16T12:28:00Z",
+ "posts": [
+  {
+   "id": 2113,
+   "author": "Thottiflette",
+   "date": "2015-02-16T12:28:00Z",
+   "body": "Hello,<br><br>In first place, sorry for my English I’m French.<br><br>I have built my own Lisa but I have lot of problem for calibrate my printer. When I go to +x axis my hot head go down and when I go to –x axis my hot head go up at begin and go down after. Same thing on y axis.<br>Somebody have had this problem? And how resolve it.<br><br>Thanks for your help<br><br>I put some photos of my build<br><br><a href=\"https://imageshack.com/i/eyAFpFVgj\">picture on imageshack.com</a><br><br><a href=\"https://imageshack.com/i/iddpbfdTj\">picture on imageshack.com</a><br><br><a href=\"https://imageshack.com/i/p52dvCvFj\">picture on imageshack.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2115,
+   "author": "Nicholas Seward",
+   "date": "2015-02-16T23:19:00Z",
+   "body": "I don't understand. (One note: end stops won't work without writing a custom homing scheme.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2142,
+   "author": "Thottiflette",
+   "date": "2015-02-21T17:45:00Z",
+   "body": "I have taking 3 videos<br>First when I homing:<br><a href=\"http://www.youtube.com/embed/pRUCK9ZqxsA\">embedded media on youtube.com</a><br>Second when I go to right (+x axis)<br><a href=\"http://www.youtube.com/embed/gX5UPD2ol5w\">embedded media on youtube.com</a><br>Third when I go to left (-x axis)<br><a href=\"http://www.youtube.com/embed/BMmRoFvKyZw\">embedded media on youtube.com</a><br>I use Marlin for controlling, but I have tried Repetier.<br>My value in Marlin are:<pre><code>// Center-to-center distance of the holes in the diagonal push rods.\n#define DELTA_DIAGONAL_ROD 199.17 // mm\n\n// Horizontal offset from middle of printer to smooth rod center.\n#define DELTA_SMOOTH_ROD_OFFSET 173 // mm\n\n// Horizontal offset of the universal joints on the end effector.\n#define DELTA_EFFECTOR_OFFSET 53.67 // mm\n\n// Horizontal offset of the universal joints on the carriages.\n#define DELTA_CARRIAGE_OFFSET 38.125 // mm\n\n// Effective horizontal distance bridged by diagonal push rods.\n#define DELTA_RADIUS (DELTA_SMOOTH_ROD_OFFSET-DELTA_EFFECTOR_OFFSET-DELTA_CARRIAGE_OFFSET)</code></pre>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2143,
+   "author": "Nicholas Seward",
+   "date": "2015-02-21T17:50:00Z",
+   "body": "LISA doesn't use normal delta firmware. There is a preprocessor in my github.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2144,
+   "author": "Thottiflette",
+   "date": "2015-02-21T17:57:00Z",
+   "body": "Ok,<br><br>So have you a tuto for use it?<br><br>Thanks for your help.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2145,
+   "author": "Nicholas Seward",
+   "date": "2015-02-21T18:31:00Z",
+   "body": "Note: it isn't that firmware can't be written. It will be tricky on the non-ARM hardware but possible.<pre><code>\"\"\"PARAMETERS\"\"\"\nshoulder_offset=37.5\nhub_offset=50\narm_length=200\nscrew_spacing=300\nscrew_angles=[150,270,30]\nstart_positions=[253.2,252.9,253.2] #G92 X253.75 Y253.75 Z253.75</code></pre>Most of these values should be close for you.<br><br>1) Change your firmware to be standard Cartesian.<br>2) After you home figure out what (a,b,c) machine coordinates get you to 0,0,0. Your start_position will be [-a,-b,-c]. Alternatively, make the start_position (0,0,0) and manually move the nozzle to (0,0,0) before the print.<br>3) Download python 2.7<br>4) Run <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/LISA%20Simpson/GCODE%20PREPROCESSOR/simpson%20segmentize.py\">segmentize</a>. Feed your cartesian gcode through the program.<br>5) Take the output code and run it on your machine.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2147,
+   "author": "Thottiflette",
+   "date": "2015-02-22T17:25:00Z",
+   "body": "Hi,<br>Thanks for the tuto.<br>I don’t know why but it have an error in transform_raw function<br>This return that error:<pre><code>C:\\LISA&gt;python segmentize.py\nInput File: My.gcode\n(0.0, 0.0, 0.0)\nOutput File: Mu.gcode\n0 128.626 25.15\nTraceback (most recent call last):\n  File \"segmentize.py\", line 123, in &lt;module&gt;\n    abcline=getABC(line)\n  File \"segmentize.py\", line 38, in getABC\n    a1,b1,c1=transform(xs,ys,zs)\n  File \"segmentize.py\", line 28, in transform\n    a,b,c=transform_raw(x,y,z)\nTypeError: 'NoneType' object is not iterable</code></pre>I think it is about the exception",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2148,
+   "author": "Nicholas Seward",
+   "date": "2015-02-22T17:44:00Z",
+   "body": "What is the x,y, and z range of values in your input gcode? (0,0,0) should be dead center touching the build platform.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2149,
+   "author": "Thottiflette",
+   "date": "2015-02-22T17:58:00Z",
+   "body": "I don't know where find that.<br>This is the begin of my gcode :<pre><code>; generated by Slic3r 0.9.9-dev on 2015-02-21 at 19:12:58\n\n; layer_height = 0.4\n; perimeters = 3\n; top_solid_layers = 3\n; bottom_solid_layers = 3\n; fill_density = 0.4\n; perimeter_speed = 30\n; infill_speed = 60\n; travel_speed = 130\n; nozzle_diameter = 0.5\n; filament_diameter = 3\n; extrusion_multiplier = 1\n; perimeters extrusion width = 0.53mm\n; infill extrusion width = 0.53mm\n; solid infill extrusion width = 0.53mm\n; top infill extrusion width = 0.53mm\n; first layer extrusion width = 0.70mm\n\nG21 ; set units to millimeters\nM107\nM104 S200 ; set temperature\nG28 ; home all axes\nG1 Z5 F5000 ; lift nozzle\n\nM109 S200 ; wait for temperature to be reached\nG90 ; use absolute coordinates\nG92 E0\nM82 ; use absolute distances for extrusion\nG1 F1800.000 E-1.00000\nG92 E0\nG1 Z0.350 F7800.000\nG1 X71.220 Y64.530\nG1 F1800.000 E1.00000\nG1 X71.610 Y64.160 F540.000 E1.01749\nG1 X72.030 Y63.820 E1.03507\nG1 X72.710 Y63.380 E1.06142\nG1 X73.190 Y63.130 E1.07903\nG1 X83.830 Y58.700 E1.45401\nG1 X84.110 Y58.600 E1.46369\nG1 X84.670 Y58.450 E1.48255</code></pre>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2150,
+   "author": "Nicholas Seward",
+   "date": "2015-02-22T20:56:00Z",
+   "body": "It looks like 0,0 isn't in the middle of your print. In Slic3r modify the printer settings so 0,0 is NOT in the lower left hand corner as it is by default.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2157,
+   "author": "Thottiflette",
+   "date": "2015-02-23T19:48:00Z",
+   "body": "Hi,<br><br>Sorry but it is my first printer thanks to help me.<br>this is a picture of my slicer option, i have change the print center but the error is the same<br><a href=\"https://imageshack.com/i/id9Sx0U2p\">picture on imageshack.com</a><br><br>I have also try to change z offset.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015320/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2158,
+   "author": "Nicholas Seward",
+   "date": "2015-02-23T20:07:00Z",
+   "body": "Send me your gcode at [e-mail removed] and I will try to track down the error.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015320/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2168,
+   "author": "Thottiflette",
+   "date": "2015-02-25T08:16:00Z",
+   "body": "hi,<br><br>Have you received my gcode ?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015320/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2169,
+   "author": "Nicholas Seward",
+   "date": "2015-02-25T09:07:00Z",
+   "body": "Yeah. I just haven't gotten around to debugging.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015320/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2170,
+   "author": "Nicholas Seward",
+   "date": "2015-02-25T09:10:00Z",
+   "body": "Looking at the gcode the x values are centered around 100mm. They need to be centered around 0. Change your print center to 0,0.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015320/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505015229/http://forum.conceptforge.org/viewtopic.php?f=10&t=182&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=182"
+}

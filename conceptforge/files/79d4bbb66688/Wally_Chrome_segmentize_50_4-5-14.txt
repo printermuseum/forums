@@ -1,0 +1,274 @@
+import math,copy,turtle,sys
+
+try:
+    import numpy
+except:
+    print "Download numpy."
+    raw_input("PRESS ENTER TO EXIT PROGRAM")
+    sys.exit()
+
+try:
+    import scipy.optimize
+    import scipy.interpolate 
+    
+except:
+    print "Download scipy."
+    raw_input("PRESS ENTER TO EXIT PROGRAM")
+    sys.exit()
+    
+#for Wally_Chrome 16 mar 2014 with E3D hotend
+    
+print "Wally_Chrome 19 mar 2014 with E3D hotend"
+print "Parameters 77,150,250,34,1039"
+
+#various machine coordinate sets where the effector barely touches the bed
+touch_points=[(1000,1000,107.6),(1300,1300,107.2),(800,1400,106.7),
+              (1400,800,107.6),(1200,1200,107.3)]
+
+#CALIBRATION DATA FOR THE BED HEIGHT
+z_machine_actual=[(0,0.29) , (5,5.10) , (10,10.11) , (15,14.79) , 
+(20,19.79) , (25,24.85) , (30,29.93) , (35,34.86) , 
+(40,40.32) , (45,45.26) , (50,50.20) , (55,55.39) , 
+(60,60.43) , (65,65.23) , (70,70.43), (75,75.32) , 
+(80,80.06) , (85,85.16) , (90,90.23) , (95,95.07) , 
+(100,100.19) , (105,105.64) , (110,110.57) , (115,115.71) , 
+(120,120.87) , (125,126.53) , (130,131.64) , (135,137.63) , 
+(140,142.48) ]
+
+
+
+#the z height where the bed arms are at 90 degrees
+square_z=77.00
+#LENGTH OF ARMS
+l=150
+
+#DISTANCE BETWEEN SHOULDERS
+L=250
+
+#DISTANCE FROM BED ARM ATTACHMENT TO THE CENTER OF THE BED IN THE Y DIRECTION
+y_offset=34
+
+#Using "G1 X? Y?" to find the machine coordinates that make the arms colinear
+straight_forearms=1039
+
+
+machine_z=numpy.array([i for i,j in z_machine_actual])
+actual_z=numpy.array([j for i,j in z_machine_actual])
+square_z=float(square_z)
+l=float(l)
+L=float(L)
+y_offset=float(y_offset)
+straight_forearms=float(straight_forearms)
+mechanical_advantage=(straight_forearms/200.0*math.pi+math.asin(1-L/2.0/l)+math.asin(L/4.0/l))/(math.pi-math.acos(1-L/2.0/l))
+
+
+
+
+
+def interpolate2(v,leftLookup=True):
+    try:
+        x=machine_z
+        y=actual_z
+        if leftLookup:
+            f = scipy.interpolate.interp1d(x, y)#, kind='cubic')
+        else:
+            f = scipy.interpolate.interp1d(y,x)
+        return float(f(v))
+    except:
+        return 0
+
+    """total_weight=0
+    new_v=0
+    table.sort()
+    for m,a in table:
+        if not leftLookup:
+            m,a=a,m
+        if m!=v:
+            weight=1.0/(m-v)**2
+        else:
+            weight=100.0
+        new_v+=weight*a
+        total_weight+=weight
+    return new_v/total_weight"""
+#print interpolate2(0)
+
+
+
+def machine2reference((x,y,z)):
+    zprime=interpolate2(z)
+    def func((i,j)):
+        (x2,y2,z2)=reference2machine((i,j,0))
+        return (x-x2)**2+(y-y2)**2
+    xprime,yprime=scipy.optimize.fmin(func,(100,-100), xtol=0.000001, ftol=0.000001,disp=False)
+    return xprime,yprime,zprime
+    
+def reference2machine((x,y,z)):
+    try:
+        zprime=interpolate2(z,False)
+        initial_angle=math.acos(L/(4*l))
+        left_leg=math.sqrt(x*x+y*y)
+        right_leg=math.sqrt((L-x)*(L-x)+y*y)
+        left_elbow=math.acos((left_leg*left_leg-2*l*l)/(-2*l*l))
+        right_elbow=math.acos((right_leg*right_leg-2*l*l)/(-2*l*l))
+        left_small_angle=(math.pi-left_elbow)/2
+        right_small_angle=(math.pi-right_elbow)/2
+        left_virtual=math.atan(-y/x)
+        right_virtual=math.atan(-y/(L-x))
+        left_drive=left_small_angle+left_virtual-initial_angle
+        right_drive=right_small_angle+right_virtual-initial_angle
+        left_stepper=-left_drive+(math.pi-left_elbow)*mechanical_advantage
+        right_stepper=-right_drive+(math.pi-right_elbow)*mechanical_advantage
+        return left_stepper*200/math.pi,right_stepper*200/math.pi,zprime
+    except:
+        return 0,0,0
+
+def refPlane():
+    ref_points=[(machine2reference(p)) for p in touch_points]
+    #print ref_points
+    def func((a,b,c,d)):
+        v=0
+        for x,y,z in ref_points:
+            v+=(a*x+b*y+c*z+d)**2
+        return v
+    a,b,c,d=scipy.optimize.fmin(func,(1,1,1,1),disp=False)
+    return a,b,c,d
+
+print "Finding bed level from touch points.  This may take a while."
+ap,bp,cp,dp=refPlane()
+#print ap,bp,cp,dp
+
+#print machine2reference((1000,1000,100))
+#print reference2machine((125,125,100))
+def actual2reference((x,y,z)):
+    bed_angle=math.asin((z-interpolate2(square_z))/l)
+    leg_offset=l*math.cos(bed_angle)
+    yprime=y+y_offset-leg_offset
+    xprime=x+L/2
+    zero_z=(-dp-ap*xprime-bp*yprime)/cp
+    #print xprime,yprime,zero_z
+    zprime=zero_z-z
+    return xprime,yprime,zprime
+#print actual2reference((0,0,0))
+
+def reference2actual((x,y,z)):
+    pass
+
+def transform(x,y,z):
+    return reference2machine(actual2reference((x,y,z)))
+#print transform(0,0,0)
+
+def testcode(x,y,z):
+    a,b,c=transform(x,y,z)
+    #print transform(x,y,z)
+    return "G1 X"+str(a)+" Y"+str(b)+" Z"+str(c)+" F9000"
+#print testcode(0,0,0)
+
+def getABC(position1):
+    global coord
+    if "X" not in position1:
+        return position1
+    position=copy.deepcopy(position1)
+    d=distance(coord,position)
+    f=position["F"]
+    a1,b1,c1=transform(coord["X"],coord["Y"],coord["Z"])
+    a2,b2,c2=transform(position["X"],position["Y"],position["Z"])                                                     
+    virtual_d=math.sqrt((a1-a2)**2+(b1-b2)**2+(c1-c2)**2)
+    fnew=f*1.0
+    if d!=0:
+        fnew=f*virtual_d/d
+
+    position['X']=a2
+    position['Y']=b2
+    position['Z']=c2
+    position['F']=fnew
+    coord=position1
+    return position
+#print testcode(0,0,0)
+
+
+def distance(start, end):
+    try:
+        x1,y1,z1=start['X'],start['Y'],start['Z']
+        x2,y2,z2=end['X'],end['Y'],end['Z']
+        return math.sqrt((x1-x2)**2+(y1-y2)**2+(z1-z2)**2)
+    except:
+        return 0
+#print testcode(0,0,0)
+
+
+def interpolate(start, end, i, n):
+    x1,y1,z1,e1=start['X'],start['Y'],start['Z'],start['E']
+    x2,y2,z2,e2=end['X'],end['Y'],end['Z'],end['E']
+    middle={}
+    for c in end:
+        if c in end and c in start and c in "XYZE":
+            middle[c]=(i*end[c]+(n-i)*start[c])/float(n)
+        else:
+            middle[c]=end[c]
+    return middle
+
+
+def segmentize(start,end,maxLength):
+    l=distance(start,end)
+    if l<=maxLength:
+        return [end]
+    else:
+        output=[]
+        n=int(math.ceil(l/maxLength))
+        for i in range(1,n+1):
+            output.append(interpolate(start,end,i,n))
+        return output
+            
+    
+
+f=file(raw_input("Input File: "))
+coord={"X":0,"Y":0,"Z":0, "E":0, "F":0}
+prefixes="MGXYZESF"
+commands="MG"
+f2=file(raw_input("Output File: "),"w")
+f2.write("G92 X0 Y0 Z0 E0\n")
+program=[]
+move_count=0
+for line in f:
+    line=line.strip()
+    chunks=line.split(";")[0].split(" ")
+    stuff={}
+    for chunk in chunks:
+        if len(chunk)>1:
+            stuff[chunk[0]]=chunk[1:]
+            try:
+                stuff[chunk[0]]=int(stuff[chunk[0]])
+            except:
+                try:
+                    stuff[chunk[0]]=float(stuff[chunk[0]])
+                except:
+                    pass
+        if "X" in stuff or "Y" in stuff or "Z" in stuff:
+            move_count+=1
+            for c in coord:
+                if c not in stuff:
+                    stuff[c]=coord[c]           
+    if move_count<=3 and len(stuff)>0:
+        program+=[stuff]
+    elif len(stuff)>0:
+        segments=segmentize(coord,stuff,1)
+        program+=segments
+    for c in coord:
+        if c in stuff:
+            coord[c]=stuff[c]
+for i in range(len(program)):
+    line=program[i]
+    if i%100==0:
+        print str(i*100.0/len(program))+"%"
+    abcline=getABC(line)
+    for letter in prefixes:
+        if letter in abcline and letter in commands:
+            f2.write(letter+str(abcline[letter])+" ")
+        elif letter in abcline:
+            f2.write(letter+str(round(abcline[letter],3))+" ")
+    f2.write("\n")
+
+
+
+f2.close()
+print "done"

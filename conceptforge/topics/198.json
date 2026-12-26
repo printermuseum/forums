@@ -1,0 +1,488 @@
+{
+ "id": 198,
+ "board": 11,
+ "title": "meet Lander, the multi-configuration 3d printer",
+ "author": "realthor",
+ "date": "2015-05-08T18:30:00Z",
+ "posts": [
+  {
+   "id": 2426,
+   "author": "realthor",
+   "date": "2015-05-08T18:30:00Z",
+   "body": "I wanted so much to have a Wallly until i learned Nic is not working on him anymore and that the math was too complicated for the cheap electronics used in Cartesian 3d printers.<br><br>GUS looked great and simple but lacked the dimensional accuracy to print itself rep-rap style.<br><br>Then I found Morgan, the single arm SCARA bot that looked so alien while being so friendly... but it used linear rails and a lot of metal inside its center pole.<br><br>I needed something else. I could have waited for the next versions of the mentioned printers or some forks but why not try to learn something until such a time and design one that suits my needs. Understanding 3d printers will be important for engineers in the future.<br><br>This is how after many posts in the \"Ideas for the next Wally\" section I ended up creating a new thread for this project.<blockquote>I introduce you Lander, the bot that can land on your desk, on the floor or on the wall or can print in a continuous fashion on even ground. It's a Lander, it must cope with on-grid, off-grid and other adverse conditions and must have everything on board.<br><br>This is the nomad offspring of Wally and Morgan.<br><br>The goals for this project are:<ul>1) rep-rap to the bones<br>2) no specialized or hard to find parts (linear rails, linear bearings, aluminum extrusions, etc)<br>3) low vitamin count, preferably more of the same kind than different ones (for emergency replacements/etc)<br>4) no timing belts, until we can print them, fishing line or other type of strong thread will be used instead<br>5) large printing area<br>6) multiple configurations and enhanced mobility: on the wall / off the wall, folded for transportation<br>7) as little metal as possible because of its energy intensive extraction and processing<br>8) precision over speed (complicated printed parts are allowed if precision permits; this is to ensure self replicability)<br>9) can be easily scaled up by modifying a small number of components (grow the double parallelogram arms and lengthen the SCARA arms )</ul></blockquote>This is an initial sketch that I will use as a reference while refining it:<blockquote><img src=\"files/231742797830/screenshot.200.png\" alt=\"screenshot.200.png\" loading=\"lazy\"></blockquote>As the solution I have chosen:<br><br>1) a single arm SCARA that functions just like Morgan, being constrained on the left or on the right of the possible printing area, so that I can reuse Morgan's firmware,<br><br>2) and a Z movement via a winch and a double parallelogram system.<br>- The double parallelogram is built with a Double Lamina Compliant Joint to force a controlled symmetrical movement<br>- The winch will be designed in such a way as to prevent the triangulation errors associated with the way the cable is spooled. In commercial winches this is not a priority while for a 3d printer this is a must. As a consequence, there will be a limited length of wire that will be possible to spool but this works well within the scope of a 3d printer (20-30cm Z).<br><br>3) there is no solution chosen yet for the other functional elements of the bot like extruders, electronics, power source, etc. These will come as I go but the intention is that this bot can eventually print with different materials in the same print, possibly through the same nozzle.<br><br>Note: bear in mind that i am learning as I go, I am not an everyday maker, my engineering skills are limited and I have to learn pretty much everything as I go. Moreover English is not my first language and a lot of this engineering lingo is making knots in my brain. I will try to learn as much as I can from the people that give me constructive feedback. Many thanks to Nic for his professional approach.",
+   "attachments": [
+    {
+     "name": "screenshot.200.png",
+     "size": 87434,
+     "listed_size": "85.38 KiB",
+     "file": "files/231742797830/screenshot.200.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2429,
+   "author": "Nicholas Seward",
+   "date": "2015-05-08T19:55:00Z",
+   "body": "I am a little curious about the horizontal continuous configuration. If you use the arm, then it isn't continuous is is? Can you clarify?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2430,
+   "author": "realthor",
+   "date": "2015-05-08T21:35:00Z",
+   "body": "This is something I realized is possible with this bot after I have gone through several design iterations and it's a long shot. This is this bot's nirvana :D . The idea for the continuous printing is a little fuzzy even for myself. I will try to explain:<br><br>I can take the bot off the wall and use the floor as a very long Z. The double parallelogram arms could be locked in place acting like a carriage's chassis. Depending on the availability, rollers or dolly tracks (pipes, rails) can be used to move the bot backwards as it prints. I don't exactly know how long an object can be horizontally printed until it's too heavy and will fall off but solutions can be found (base structures that are clamped after they are printed, etc)<br><br>The winch we have discussed about can be scaled in such a way to be able to roll quite a length of line. Let's say 100cm. But for long items the cross section is often similarly large so the bot will stay quite a long time printing one slice. On the last slice there will be enough time to have a procedure to unwind the bolt completely and anchor it again 100cm back.<br><br>I am thinking of objects maybe 50cm-1m long but using some other materials (new ones seem to pop up every week) larger structures can be achieved, pipes can be printed in remote locations, kayaks can be printed in one piece maybe, blades for household wind turbines, etc. I haven't thought that far :) but I have found this on the web while searching for similar concepts to exemplify:<br><br><a href=\"http://diy3dprinting.blogspot.ro/2014/12/freebot-mobile-3d-printer-concept-with.html\">http://diy3dprinting.blogspot.ro/2014/12/freebot-mobile-3d-printer-concept-with.html</a><br><img src=\"files/191ddb3a1a15/freebot_2B3d_2Bprinter_2Bangled_2Bextruder.jpg\" alt=\"Image\" loading=\"lazy\"><br><br>Please note that I've put this idea at the bottom of my sketch. It is not something I will focus on from the beginning and I don't know if it can be achieved at all with acceptable results. That is a goal set far away so achieving closer goals will seem easier :)<br><br>I say let's discuss this further when i have the first two configurations taken care of :)<br><br>Counter intuitively maybe my first configuration to achieve is the desktop mode. I have chosen that one because it is more prone to errors and I will learn a great deal about calibration and what not while trying to fix it. Bolting the SCARA arm to a wall and having the bed mobile will be easier. By the way, I understand that moving the printer will require each time a calibration. I will have at some point an automated bed leveling.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2431,
+   "author": "realthor",
+   "date": "2015-05-08T21:45:00Z",
+   "body": "You could even drive a set of rollers with the wormgear to avoid the string altogether for the \"on the floor\" configuration. I have quickly added them on my WIP sketch for exemplification:<br><br><img src=\"files/d6c9ac8c3e99/screenshot.201.png\" alt=\"screenshot.201.png\" loading=\"lazy\"><br><br>Ok, I'm done with the dreamworld stuff, you asked :)",
+   "attachments": [
+    {
+     "name": "screenshot.201.png",
+     "size": 66737,
+     "listed_size": "65.17 KiB",
+     "file": "files/d6c9ac8c3e99/screenshot.201.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2432,
+   "author": "Nicholas Seward",
+   "date": "2015-05-08T22:50:00Z",
+   "body": "<img src=\"files/961b0797e5e4/Image.jpg\" alt=\"Image.jpg\" loading=\"lazy\"><br><br>I wanted to model the whole thing but it is a bit tricky so I will leave you with this until I get more time.<br><br>Specifics on this model: Each part has an approximate outer diameter of 25mm. The worm has to be oriented with an approximate 3.5 degree angle from the perfect 90 degree orientation to meet the straight teeth at the correct angle. Every turn of the screw rolls up about 64mm of string. 1 turn of the stepper pulls in 4mm of string. That is 20um of string pulled in per full step. The pitch of the string wrap is about 10mm. For a 300mm travel you only need 5 wraps. That will make the winch fairly compact. It will be 50mm longer than the width of the static nut assembly. I would make that no wider than 50mm. So 50 mm wide with a 50mm buffer region on each side of the winch assembly for the screw to poke into.<br><br>It is most definitely printable. As drawn the string spiral aligns with the tilt of the worm so you could possibly see artifacts. It is an easy fix though, I will switch one of the spirals to a left handed spiral and then we should get smoother tooth engagement.<br><br>I can also make the spur gear section and the spool section two distinct sections. It would actually be a spur gear with a screw coming off both sides. We will have to experiment to see what works the best.<br><br>I do have some concerns about the ultimate accuracy. I will have to build a test rig to measure this.",
+   "attachments": [
+    {
+     "name": "Image.jpg",
+     "size": 25774,
+     "listed_size": "25.17 KiB",
+     "file": "files/961b0797e5e4/Image.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2433,
+   "author": "realthor",
+   "date": "2015-05-08T23:39:00Z",
+   "body": "Wow you are awesome! That looks nice... and printable. I will not exceed 50mm in-between nuts, in my sketch the stepper motor goes inside the case holding the nuts and that is 30-40ish mm wide.<blockquote><cite>Nicholas Seward wrote:</cite>As drawn the string spiral aligns with the tilt of the worm so you could possibly see artifacts. It is an easy fix though, I will switch one of the spirals to a left handed spiral and then we should get smoother tooth engagement.</blockquote>:( you lost me here.<br>1) Why see artifacts if the string rolls parallel with the worm (matches its tilt)? how would a left handed spiral generate a smoother tooth engagement?<blockquote><cite>Nicholas Seward wrote:</cite>I can also make the spur gear section and the spool section two distinct sections. It would actually be a spur gear with a screw coming off both sides. We will have to experiment to see what works the best.</blockquote>Hmm, yes, that was my first design but as long as we can print this I'd rather prefer the whole thing to be like in my last screenshot (and your render too). This would eventually allow for a longer Z at some point.<blockquote><cite>Nicholas Seward wrote:</cite>I do have some concerns about the ultimate accuracy. I will have to build a test rig to measure this.</blockquote>2) Can you explain a bit what could affect accuracy? I just need to understand, I am not challenging your experience :D<br><br>---------------<br>I am curious about how the nuts will look. Based on how wide the teeth tops look, if each nut would accommodate let's say 3-5 spirals, they would get pretty wide themselves. I guess that if you model the case with nuts and the spurred bolt it could be eventually printed and tested by many. I will print and test one myself on a friend's printer.<br><br>3) Regarding the string, in my sketch I have placed the wormgear on the diametrical opposing side of where the string is fed on the spool via a small pulley. Are the 3.5deg the wormgear is tilted away from the perpendicular position enough so that at the top of the worm it gets away from the centered feeding line?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2437,
+   "author": "realthor",
+   "date": "2015-05-11T21:41:00Z",
+   "body": "<blockquote>DCLJ - Double Lamina Compliant Joint :?:</blockquote>I have skimmed through the \"New arm design for Simpson style printer.\" on the reprap forums as I am trying to put together a design for the DLCJs in my double parallelogram linkage and I've read that a solution with Nylon strapping would be better.<br><br>Will a Nylon strapping-based DLCJ get rid of a method for adjusting the tension, like the guitar tuning peg for the braided line?<br><br>I have sketched a double parallelogram system using the DLCJ with braided line and no tensioner at this point. I want to start a discussion about this so I know which direction to take. It looks fairly complex to me and the number of bearing this would need is staggering :)<br><br><img src=\"files/a8d57be070c1/DLCJ.png\" alt=\"DLCJ.png\" loading=\"lazy\"><br><br>The spooling drums that would slot into the arm will have to have some 3d-printed grooves that would guide the line in an figure 8 pattern. Not sure this is an real issue though.<br><br>Is this overkill regarding the number of bearings? I hope it is and can be simplified but I don't yet see how.<br>@Nic: How could this be translated to what you refer to as \"boltless and bearingless solution\"? Mybe boltless not in this case but bearingless? Z movement is fairly slow and I don't think bearing are justified but a smooth movement without choppy jumps seems to be something a bearing can offer.<br><br>Sorry for not being patient enough until i get my previous post answered.<br><br>Thanks.",
+   "attachments": [
+    {
+     "name": "DLCJ.png",
+     "size": 563970,
+     "listed_size": "550.75 KiB",
+     "file": "files/a8d57be070c1/DLCJ.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2438,
+   "author": "realthor",
+   "date": "2015-05-12T00:01:00Z",
+   "body": "Spur-Bolt Update: All movements on the bot can be actuated by this spur-bolt system and it would somehow greatly simplify, even if only by repeating parts:<br><br>Regarding the SCARA Arms, the M8s that are necessary with the current design (using extending couplers) so that a proper MA of around 15 can be achieved aren't now the only option. There is reduction from the wormgear to the spur-bolt and then there is another reduction from the M8 (or whatever ends up in its place) to the SCARA drums/pulleys.<br><br>I am worried that this would not work due to the backlash issues associated with wormgears. For Z this is not an issue because the movement goes only in one direction which keeps the teeth of the worm and spur in permanent contact while for the SCARA Arms it will be back and forth. But I've seen wormgears used for Simpson in reprap forums. I don't quite understand yet how the \"preloaded passive joints\" can be applied to my design but I can think of the Anti Backlash Double-Roller Enveloping Worm Gear. At least some of the design features of this worm can be borrowed so they can work on a wide spur gear.<br><br>I found <a href=\"http://www.allytech.eu/index_fichiers/Backlashfreewormandwormwheel.php\">http://www.allytech.eu/index_fichiers/Backlashfreewormandwormwheel.php</a> to be a good read for anti-backlash wormgears. The spur gear seems to be fairly large compared to the worm which would work against my idea but experienced engineers can tell better. Could this be used in a 3D-printed solution that would work with the above design?<br><br><img src=\"files/d3326ee6d800/Roue_demi-vis.png\" alt=\"Image\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "screenshot.204.png",
+     "size": null,
+     "listed_size": "113.43 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=450",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2440,
+   "author": "realthor",
+   "date": "2015-05-16T10:17:00Z",
+   "body": "<blockquote>threaded spur gear stock :?:</blockquote>I started modeling the thing and it's not easy at all :) ... The thinking behind the dimensioning may be easier with experience but I have many questions. It seems to me that almost any worm design I would think of only touches the spurred bolt on one tooth at a time, so having beefy enough teeth for the \"bolt\" part is a must. As they are plastic, \"beefy\" gets new meaning when considering that I will carry the whole weight of the bot with this winch.<br><br>In the design below there are 3 components that need separate dimensioning:<br><br>1) The bolt has a 25mm root diameter, accommodating 78.5mm of string per revolution. The height of the threading is ~7.5mm, making for an outer diameter of 40mm. The pitch of the helix is 10mm.<br><br>2) The spur gear that is cut through the bolt's threads creates teeth that are about 8mmx5mm at the base with an ~7.5mm height. Seems beefy enough for me but I can't do a stress analysis yet. There are 12 teeth per revolution, with a ~8.5mm circular pitch.<br><br>3) The worm is a smaller diameter than the bolt's root, it is 14.5mm, with an identical thread profile. This throws me out of my mathematical comfort zone so I can't tell exactly how this would translate into mm/stepper motor step. I tried to tilt the worm so that a better contact can be done between the two gears and I got to a 10deg tilt that it seems to me would insure an almost continuous contact as the worm rotates, but this is eye-balling, no math for backing this up.<br><br><img src=\"files/6e64c9c456a1/screenshot.214.png\" alt=\"screenshot.214.png\" loading=\"lazy\"><br><br>I could start re-designing it with new values if they are suggested to me but with my current knowledge this is all I have. My next update will be a similar (if not identical) design with the motor support and the necessary nuts through which the spurred bolt moves. I want to get to a printable design.<br><br>PS: is there any open source or easy way to calculate a globoid (or Double Enveloping or Hour Glass) worm? I have played with one nice online calculator at me-bac.com and the result looks promising. I now need to learn how to design the globoid worm in CAD and appreciate the tilt for the best contact line.",
+   "attachments": [
+    {
+     "name": "screenshot.214.png",
+     "size": 93788,
+     "listed_size": "91.59 KiB",
+     "file": "files/6e64c9c456a1/screenshot.214.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2441,
+   "author": "Cozmicray",
+   "date": "2015-05-17T17:13:00Z",
+   "body": "Might the winch line get caught up in the gear teeth and not spool nicely?<br><br>Here is a stab at a KISS design?<br><br><img src=\"files/ad8ce4ccc6a0/winch_jpg.jpeg\" alt=\"winch possibility\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "winch_jpg.jpeg",
+     "size": 20790,
+     "listed_size": "20.47 KiB",
+     "file": "files/ad8ce4ccc6a0/winch_jpg.jpeg",
+     "link": null,
+     "address": null,
+     "caption": "winch possibility",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "captured": "2017-02-02",
+    "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2442,
+   "author": "realthor",
+   "date": "2015-05-17T18:44:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Might the winch line get caught up in the gear teeth and not spool nicely?</blockquote>I can't really tell that until there is a prototype tested in the wild. Z is moving so slowly I guess the line is not going to get caught in all those teeth if it is tight enough. The weight of the bot will keep it tight enough with this design.<br><br>As for your KISS variation, what is your solution to avoid triangulation? I've been battling this since the beginning and that is how I ended up with the spured-bolt solution. Are you thinking to compensate for that in software?<br><br>I have a solution similar to yours for the actuation of the SCARA Arms but that requires the drums/pulleys of the SCARA to be designed in such a way as to avoid triangulation. It has been discussed in the \"Ideas for next wally thread\":<br><br>With strings, triangulation is a bitch and there are few ways around it. No simple solution will do. Unless one is smart enough to compensate in software, but that has its own challenges to accurately predict what happens mechanically.",
+   "attachments": [
+    {
+     "name": "screenshot.153.png",
+     "size": null,
+     "listed_size": "13 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=453",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2443,
+   "author": "realthor",
+   "date": "2015-05-17T21:51:00Z",
+   "body": "I've been trying quite a lot to come with a worm gear assembly that would engage a larger surface of contact but it seems to me that a worm gear (the driven gear) with fewer teeth that are taller than the norm (to allow the spooling thread) is not helping.<br><br>I might be doing it wrong to have an identical tooth profile on the worm as I have on the worm gear but with this approach the point of contact between these two is effectively on only 2 radial teeth (first half of the image below). There is no contact on more than one tooth on the axial plane whatsoever (you can see it better in the second half of the image below):<br><br>And this is the end result with an 8deg tilt in the worm.I can't do more degrees unless the profile at the worm is thinner than the one on the worm gear. Is this how they design worms? And how thinner of a plastic profile can take the stress?<br><br>I am starting to think that worms are working as expected when there is a high number of smaller teeth that it can engage on the worm gear, so the total contact surface adds up to a sufficient amount. I will have to experiment in CAD to see how can I accommodate the spooled string with smaller teeth.<br><br>If you have experience with designing wormgears please weigh in.",
+   "attachments": [
+    {
+     "name": "screenshot.225.png",
+     "size": null,
+     "listed_size": "263.49 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=454",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2444,
+   "author": "Nicholas Seward",
+   "date": "2015-05-17T22:30:00Z",
+   "body": "Wow. There is a lot here that I haven't had a chance to respond to. I will start by saying that your worm has the wrong profile for optimal contact. The worm is essentially a rack with a twist. The worm will look like an ACME screw.<br><br>You are correct that there will be minimal contact. With this design it can only have a point contact. That is from math and can't be avoided. Normal worm setups allow the spur to arc around the worm but that can't happen here. I wouldn't worry about it until you test it in real life.<br><br>I personally would go with a larger diameter worm. The bigger it is the more the system will behave like the rack and pinion system we are trying to emulate.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2445,
+   "author": "realthor",
+   "date": "2015-05-17T22:59:00Z",
+   "body": "Yayyy!!! Nic is back :) . I can't even remember what questions are there left behind but feel free to answer, I've been banging my head around without your constant advice. Don't do that again:P ... kidding :)<blockquote><cite>Nicholas Seward wrote:</cite>I personally would go with a larger diameter worm. The bigger it is the more the system will behave like the rack and pinion system we are trying to emulate.</blockquote>I tried several variations of worm diameter and, if the thread profile is designed in such a way as to mesh with the worm gear's teeth (proper size), then the diameter of the worm seems to only be relevant to its strength. Maybe some adjacent axial teeth can be engaged when tilted... is this the advantage of larger diameter?<br><br>I'll try some ACME for the worm. What about the worm gear? It is a normal spur profile like the one I have here right? I've got this profile from Me-Bac.com .<br><br>Edit: here's an 29deg ACME profile for the worm (25mm root diam for both worm and worm gear). This allows about 5deg tilt of the worm. I don't see much of a difference, in section at least. It seems to be a point (more likely line contact) in both cases. The trapezoidal ACME seems to allow beefier thread.<br><br>What should I see improved with ACME compared to the previous involute profile?<br><br>Regards.",
+   "attachments": [
+    {
+     "name": "screenshot.228.png",
+     "size": null,
+     "listed_size": "160.06 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=455",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2446,
+   "author": "realthor",
+   "date": "2015-05-20T00:25:00Z",
+   "body": "A little update: I started designing in CAD since Inkscape can't help past a certain stage and I want to learn at least one CAD tool. I am currently using DS Mechanical as it is free but plan to start on ProE at some point.<br><br>I am back to square 1 with the SCARA actuation and will try to come up with a solution for the triangulation issue before I decide it is too bulky and go back to the extending couplers idea. So far I know that the drums/pulleys have to be quite tall to accommodate for the distance the string coils move on the M8 bolts.<br><br>I imagine that for every mm that the string coil travels up or down the bolt the same amount must be achieved on the big drums so that triangulation is kept to a minimum. I can't yet imagine how many coils are needed on the drums and the actual calculation is based on the assumption that there are going to be about 6-7 coils on the bolt.<br><br>Question: are we using the number of coils as a way to rotate the drums via friction?<br><br>Another area that is giving me headaches (which one doesn't :-s) is the DLCJs. As long as the ones presented by Nic on the wall-clamped Wally video are nowhere to be found, I am sure I am over-complicating the design. Will break the design up in the following posts.",
+   "attachments": [
+    {
+     "name": "screenshot.234.png",
+     "size": null,
+     "listed_size": "23 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=456",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2447,
+   "author": "Cozmicray",
+   "date": "2015-05-20T01:35:00Z",
+   "body": "Since the KISS mechanism is rotating and moving back and forth,<br>the winch line should be in the vertical all the time<br>with the right rotation and thread sync.<br><br>I just separated the two functions of your spur worm thread?<br><br>I guess I don't understand where the triangles are?<br><br>:?:<blockquote><cite>realthor wrote:</cite><blockquote><cite>Cozmicray wrote:</cite>Might the winch line get caught up in the gear teeth and not spool nicely?</blockquote></blockquote>As for your KISS variation, what is your solution to avoid triangulation? I've been battling this since the beginning and that is how I ended up with the spured-bolt solution. Are you thinking to compensate for that in software?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2448,
+   "author": "realthor",
+   "date": "2015-05-20T06:53:00Z",
+   "body": "In winch terminology it is called Fleet Angle and is the angle the winch line makes with the spool. At each turn this angle increases until the spool is full of coils, when the line starts creating a second coil over the first one and so on. At each change in angle, the distance on Z is a trigonometric function and must be calibrated from software so that the printer knows how many stepper steps must turn the z motor to increase z with the desired resolution.<br><br>The only other way to avoid the change in rope length is a tapered spool drum, which I don't like either:) .<br><br>Edit:<br>@Cozmicray: I just now realized what you meant with the sketch. Yes you are right, you are separating the functions, the same way I did by having half spur and half threaded bolt in one of my early sketches. In your case the whole motor moves by sliding on the rods.<br><br>This approach works but adds a whole bunch of undesired vitamins to the list (linear rods, linear bearings, anti-backlash nuts). And you are not listing all: the other end of the shaft should have a nut of sorts that would let the spooled string pass through or any other means of avoiding the shaft to bend and wiggle.<br><br>I started this whole project to avoid those. For some people this might just be the solution. I want a bit more rep-rap-ability and there is a chance we could print the whole Z mechanism (without motor and some nuts/washers/what have you).<br>Also with the printed \"threaded gear\" increasing Z is just a lengthier bolt away, another print, maybe with recycled plastic from this one:).",
+   "attachments": [
+    {
+     "name": "screenshot.235.png",
+     "size": null,
+     "listed_size": "157.37 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=457",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2449,
+   "author": "realthor",
+   "date": "2015-05-20T13:56:00Z",
+   "body": "This was exhausting and I hope I haven't done it wrong :).<br><br>I think I am starting to understand the logic of the correlation between the bolt coils travel and the drum coil(s) travel so that triangulation is kept to a minimum.<br><br>It goes like this: the coil on the bolt moves up or down with \"P-pitch\" mm at every bolt rotation so the coil on the drum must travel the same Z distance to keep the line between the two entities parallel at all times. Since only so much string can be accommodated by the bolt at a complete turn, the compensation on the drum is in the steeper angle of the \"imaginary\" groove (capstan groove?).<br><br>For example, an M8 bolt typically has a pitch of 1.25mm (coarse). The threading is a helix with a radius smaller than the 4mm, about ~3.325 actually, plus the radius of the spectra line used (ex: 0.32/2). I used the calculator at <a href=\"https://www.easycalculation.com/physics/classical-physics/helix.php\">https://www.easycalculation.com/physics/classical-physics/helix.php</a> and got a spectra helical length of ~23mm for a 3.45mm radius helix over 1.25mm of height at an angle of 60deg.<br><br>So for each rotation of the bolt the coil on the bolt travels 1.25mm on Z and winds or unwinds 23mm from the larger drum.<br><br>To keep up with this travel, the angle of the spectra line on the drum should accommodate 1.25mm in height for each 23mm, which translates to about 3deg of an angle (<a href=\"http://www.pagetutor.com/trigcalc/trig.html\">http://www.pagetutor.com/trigcalc/trig.html</a>). Also to be noted that the \"pitch\" on the drum is about 12.5mm which equals to 10 coils.<br><br>Here's a sketch of some of the math:<br><br>With 120mm drums, the Spectra helical length is about 422mm for 180deg of rotation. So the bolt will rotate 18.33 times for this 180deg swipe of the shoulder from side to side. Over these 18.33 rotations the coil will travel on the Z of the bolt 18.33*1.25=23mm. With an initial coil height of 12.5mm, it totals up to 35.5mm in Z height on the bolt, which should be the height of the shoulder drum.<br><br>@Nic: I know I got to a number we both previously agreed upon but I needed to understand the process mathematically. I hope I didn't screw up again :D . My sketch finally resembles yours provided in the Ideas for Next Wally thread but I didn't get it at the time.<br><br>I have two issues with this approach.<br>1) It's pretty bad news that 35.5mm+ will be the height of the drum, a lot more plastic than a solution with extended motor couplers but the bonus of less moving and potentially fragile parts.<br>2) The spectra line in the example above is a closed loop, resembling a belt and it is pretty difficult to tighten it or at least I don't know a good way to tension it because it moves up and down and no line end is fixed.<br><br>I got an idea though, which is inspired by your explanation in the other thread. If I was to split the coil and have half wound up in one direction at one end of the drum and the other half at the other side I would be left enough free space in the middle to use for the redirect line that drives the elbow pulley. I would also be able to use a tensioning mechanism that is away from the pulleys. Something like this:",
+   "attachments": [
+    {
+     "name": "screenshot.239.png",
+     "size": null,
+     "listed_size": "280.46 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=461",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "screenshot.240.png",
+     "size": null,
+     "listed_size": "51.14 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=462",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2450,
+   "author": "realthor",
+   "date": "2015-05-21T00:05:00Z",
+   "body": "Here is a CAD attempt at the previous stringing concept. I've modeled the drums/pulleys with the proper angle grooves and tried an arrangement to see how they fit on the bot. Looks pretty ugly so far but at least some proof of concepts can be visualized.<br><br>I got rid of the separated strings for the pulley redirect (that would have needed another tensioning system and another drum section) so I am left with two off-SCARA tensioning systems that will let the drums be very simple in design.<br><br>Edit: a similar concept to the shoulder drum rotation principle can be applied to the Z-winch for a <strong>backlash-free</strong> solution (gravity should take care of that but anyways, this is quite simple solution):<br><br>...and a little 3D candy:",
+   "attachments": [
+    {
+     "name": "screenshot.243.png",
+     "size": null,
+     "listed_size": "149.9 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=465",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "screenshot.255.png",
+     "size": null,
+     "listed_size": "104.93 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=467",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "screenshot.256.png",
+     "size": null,
+     "listed_size": "67.68 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=468",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2451,
+   "author": "realthor",
+   "date": "2015-05-23T10:22:00Z",
+   "body": "I went back the thread and gathered all the questions that are not answered and that I would need some advice for.<br><br>Here's one last printscreen collage with my WIP (sorry about the low quality, my laptop really struggles with CAD software running):<blockquote>Double Parallelogram / DLCJs:</blockquote><ul>1) @Nic: why did you say that probably letting the bot roll up and down the wall is better than relying on DLCJs?<br>2) The DLCJs would double the number of bed platform lifting arms in Wally. Considering that the DLCJs have 2 bearings for each end and the non-DLCJ use a similar design, the number of bearings for the Z alone is 16 bearings per side, that is 32 bearings for both double parallelograms. Are so many bearings needed? Maybe the non-DLCJ arms can only have one bearing per end and be thinner (say 12mm instead of 25mm). I need some advice on this one.<br>3) Should the bot be wider rather than narrower to increase stability? My current design has 150mm double parallelogram arms and 150mm SCARA arms. The volume of the bot with SCARA parked to side and the Z double parallelogram retracted is 326X340X207mm.</ul><blockquote>Threaded Spur Gear:</blockquote><ul>1) @Nic: why would there appear artifacts if the worm is tilted the same way the spectra line is rolling on the bolt?<br>2) how is a left handed thread helping and how would that look? maybe you can show a render of that, I don't really understand and my CAD skills are 1 week old :);<br>3) What are your concerns about ultimate accuracy? Are you still planning to build a testing rig?<br>4) Considdering that the teeth on the threaded spur are quite wide, how many threads are the printed nuts going to accommodate?2-3 would get the nuts alone to be 30mm wide. If the threaded spur gear is 15cm long with 5cm in between nuts, if the nuts are 6cm altogether, then only 4cm are left for play.<br>5) How would you approach the tilt in the motor mount? Embed it in the printed mount? I don't really see other option and a variable tilt motor mount was nowhere to be found during my searches.</ul><blockquote>SCARA:</blockquote><ul>1) what would be a simple tensioning mechanism that I can do off the drums. I have sketched an idea of how to take the tensioning off the arms. I find this useful for a number of reasons, one being that you don't have to touch the arms. Another is that the tensioning system can be bulkier, etc.<br>2) Is friction alone going to be enough for the two string loops that I have sketched in the previous post or should I think of embedding some sort of waved helix to provide more friction? I've noticed that Wally doesn't rely on friction and that the string loops are clamped to the drums, but with my designI can't really clamp the strings as they move position on the drums and there's also the redirect which I now have in one single piece.</ul><blockquote>Work Area:</blockquote><ul>1) The working area of this 1-Arm-SCARA is quite large compared to its compact dimensions. It is ~1300 square cm for printing on both sides and ~1037square cm when restricting the motion in one side only. Considering that Morgan FW has the capability to support the one-side-only configuration I will use that one for now. My question here is if there is any support in firmware for other-than-square working areas. The biggest square I could print with this bot is 180X180mm but I could take advantage of the rest of the surface if rectangle at least is possible.<br>What about a free-form shape? Is it possible in software to define an equation that would result in the actual possible printing area?</ul><blockquote>Overall design and simplification:</blockquote>As I have little to no experience with fabrication I will gladly accept design suggestions that would simplify and pretty-fy the current bulky sketch. Experience is key here and I have nothing to base my decisions upon but my imagination. Please pitch in with any suggestion.<br><br>I have also <a href=\"http://forums.reprap.org/read.php?185,513246\">created a project thread on reprap forums</a> to potentially get more coverage and maybe faster answers and advice to advance quicker through the design. It seems so lonely here lately, Nic must be very busy with his other projects :( .",
+   "attachments": [
+    {
+     "name": "screenshot.253.png",
+     "size": null,
+     "listed_size": "212.45 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=466",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093609/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2486,
+   "author": "realthor",
+   "date": "2015-10-30T18:21:00Z",
+   "body": "Hello everybody, just wanted to give a small update so that this thread doesn't appear dead. I am slowly advancing in my design but my time/skills/fabrication and quick iteration capabilities are very limited so this can take a long time to completion:).<br><br>Here is a video of the first moves of the prototype. I am currently doing a redesign of the couplers, threaded rod will be filed and set screws will be used also I have to keep it from falling down with time/vibrations.<br><br>Right now the Humerus and elbow threaded rod is 8mm variety which is actually 7.8 and has play with the 608 bearings I will have to use a shim or another clever idea. I have something in mind will report if successful.<br><br>I am redesigning a few other bits including the lower middle clamp in order to have it perform some drawing tests. After this I will re-print almost all of it with everything that went wrong replaced/improved and that one should be able to print. Still no Z, I am working to have the SCARA part done, maybe use it as a laser cutter until Z is ready :)<br><br>For the plotter test I am building a wooden frame with hinges and adjustable feet to be able to move it and put it on a large table where I can have a peper taped to the surface and work on the calibration/observation and software settings because right now I believe some of the functions are reversed and it is not \"drawing\" the exact thing that the G-code intends.<br><br>So, the link: Scara RepRap Lander First Moves<br><a href=\"https://www.youtube.com/watch?v=zFkgJ53w2DA\">https://www.youtube.com/watch?v=zFkgJ53w2DA</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198&start=20",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505062459/http://forum.conceptforge.org/viewtopic.php?f=11&t=198&sid=d4547e877258eeb923033b3ec6138e61&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+  "captured": "2017-02-02",
+  "archive": "https://web.archive.org/web/20170202151041/http://forum.conceptforge.org/viewtopic.php?f=11&t=198",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=11&t=198"
+}

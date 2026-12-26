@@ -1,0 +1,354 @@
+{
+ "id": 72,
+ "board": 6,
+ "title": "Current stringing diagram",
+ "author": "Guizmo",
+ "date": "2014-01-24T15:01:00Z",
+ "posts": [
+  {
+   "id": 588,
+   "author": "Guizmo",
+   "date": "2014-01-24T15:01:00Z",
+   "body": "Hey Guys,<br><br>Is this the most up to date stringing diagram? :<br><br>I read somewhere now it was needed to do 2 turns around the bolts.<br><br>Thanks!",
+   "attachments": [
+    {
+     "name": "STRING_ROUTING.png",
+     "size": null,
+     "listed_size": "29.32 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=101",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 589,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T15:20:00Z",
+   "body": "Do two loops instead of one.<br><br>It is not mission critical that you get everything just like this. What is important for tracking is that the active region of the spool is located as low as possible. I have it so that when I am completely closed that I have only 1 loop for one side of the string..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 591,
+   "author": "imrahil",
+   "date": "2014-01-24T16:07:00Z",
+   "body": "I think this topic should be pinned at the top of the forum :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 595,
+   "author": "Guizmo",
+   "date": "2014-01-24T17:40:00Z",
+   "body": "Ok, I think I was getting things wrong.<br><br>The 2 turns are in the spool right, like a string buffer?. I was thinking they were around <strong>the bolts</strong> :P<br><br>So the string route is correct, you just want to make sure there is enough string on the spool to be usable, but not too much to cause diameter changes.<br><br>BTW, the active region is the pulling side, right?<br><br>Thanks!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 602,
+   "author": "owens-bill",
+   "date": "2014-01-24T18:48:00Z",
+   "body": "The two turns are around each pair of bolts. Here's how I would describe the string path verbally:<br><br>- start at the guitar tuner<br>- wrap around the end of the arm and go under the nearest bolt (left bolt on the motor arm)<br>- go around the bolt above it (left bolt on the slave arm)<br>- go around the first bolt<br>- go around the bolt above it<br>- go 3/4 around the first bolt and under it, then under the other bolt on the motor arm (near the motor)<br>- go around the pulley, wrapping clockwise as seen from above, one wrap working downwards (I did two, too hard to hold with just one)<br>- go up through the vertical hole in the pulley<br>- wrap many times around the pulley, still clockwise, starting at the top and working down towards the middle (I think I did 11 wraps on each pulley)<br>- come off the pulley, go under the nearest bolt (right bolt on the motor arm)<br>- go over the bolt above it (right bolt on the slave arm)<br>- go around the neared bolt<br>- go over the bolt above it<br>- go 3/4 around the nearest bolt and under it, then under the other bolt (left bolt on the motor arm)<br>- wrap around the end of the motor arm and tie the string to the spring<br><br>I wrote that from memory, but after having strung all three arms twice each (once with the previous pulleys, then again with the current ones) I believe I have it right ;)<br><br>I've strung the arms both by starting at the pulley and working both strings through and around the bolts, and by starting at the tuner as I described above. I think starting at the tuner is better but it's probably a matter of taste; either way maneuvering the pulley and motor is difficult. Having the access hole in the side of the arm makes that a *lot* easier.<br><br>Also, the starting position is with the tips of the arms together; that way the left side bolts are as far apart as they're going to get, and having just a little string on the pulley for them is correct. Also also, my wrapping on the pulley is opposite-handed from Nicholas' diagram; I did it that way so I wouldn't have to reverse my steppers from how they were set up on the prototype. It doesn't matter, you just have to make sure that the arms move in the expected direction when you're done.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 604,
+   "author": "Guizmo",
+   "date": "2014-01-24T19:02:00Z",
+   "body": "Thanks Bill. Much clearer!<br><br>In your explanation: shouldn't it be 1/4 of turn instead of 3/4?<br><br>Or am I totally confused? :oops:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 605,
+   "author": "tommythorn",
+   "date": "2014-01-24T19:03:00Z",
+   "body": "Guizmo, kindly consider taking photos or video of the process when you figure it out :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 609,
+   "author": "Guizmo",
+   "date": "2014-01-24T20:10:00Z",
+   "body": ":lol: Yes!<br>In fact, I'm documenting with good pictures the whole process to make a formal assembly guide. That's why I'm asking everything.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 611,
+   "author": "Guizmo",
+   "date": "2014-01-24T20:36:00Z",
+   "body": "Ok,<br><br>Here is a rough modification. Am I right?:",
+   "attachments": [
+    {
+     "name": "STRING_ROUTING_B.png",
+     "size": null,
+     "listed_size": "30.6 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=102",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 615,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T21:16:00Z",
+   "body": "Perfect! Thanks!!!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 842,
+   "author": "Ralphxyz",
+   "date": "2014-02-11T17:48:00Z",
+   "body": "Sorry very fundamental question but does one string go to the spring and the other spring to the tuner?<br><br>Thanks,<br>Ralph",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 843,
+   "author": "Nicholas Seward",
+   "date": "2014-02-11T18:06:00Z",
+   "body": "Yes. Depending on how you do it you can have it where you have compliance away or toward the bed.<br><br>I go back and forth between which way is better. I have settled on putting the compliance toward the bed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1020,
+   "author": "ChrisK",
+   "date": "2014-02-23T18:13:00Z",
+   "body": "One of my arms has a limited range of travel. It won't fold back on itself as far as the others. I take it I don't have enough turns of string on the spool??",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1021,
+   "author": "Nicholas Seward",
+   "date": "2014-02-23T18:25:00Z",
+   "body": "I leave one loop on the spool on the side closest to the stepper when the arm is fully closed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1241,
+   "author": "imrahil",
+   "date": "2014-03-29T19:13:00Z",
+   "body": "It could be useful for others - my stringing setup :)<br><br>If you put both arms into vice you can easily operate with string, spool, tuner and spring.<br>Now I can wire whole arm in couple of minutes (not ~1 hour) :)",
+   "attachments": [
+    {
+     "name": "IMG_20140329_171349_.jpg",
+     "size": null,
+     "listed_size": "242.27 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=207",
+     "caption": "Notice dots - it's for correct connection between gears",
+     "inline": false
+    },
+    {
+     "name": "IMG_20140329_171403_.jpg",
+     "size": null,
+     "listed_size": "202.59 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=208",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1243,
+   "author": "imrahil",
+   "date": "2014-03-29T19:27:00Z",
+   "body": "one more thing! there is a small bug in stringing diagram!<br>wire from tuner is incorrectly drawn (it could be confusing for newbies...)",
+   "attachments": [
+    {
+     "name": "STRINGING_ILLUSTRATION.png",
+     "size": null,
+     "listed_size": "39.32 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=211",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1248,
+   "author": "Nicholas Seward",
+   "date": "2014-03-30T01:53:00Z",
+   "body": "Oh!!! Good catch. Fixed.",
+   "attachments": [
+    {
+     "name": "STRINGING_ILLUSTRATION.png",
+     "size": null,
+     "listed_size": "85.67 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=212",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1252,
+   "author": "imrahil",
+   "date": "2014-03-30T12:48:00Z",
+   "body": "sorry, but now it totally broken :)<br><br>I was talking about upper loops - there are two loops that are on the same side.<br>bottom loops were fine.<br><br>ps. sorry for being so lazy contributor :) tell me which file is a \"source\" (dxf or svg) and I fix it by myself",
+   "attachments": [
+    {
+     "name": "STRINGING_bug.png",
+     "size": null,
+     "listed_size": "61.61 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=216",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1253,
+   "author": "Nicholas Seward",
+   "date": "2014-03-30T16:00:00Z",
+   "body": "Oh!!! Fixed it again. BTW, here are the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/tree/master/GUS%20Simpson/DOCUMENTATION\">files</a>.",
+   "attachments": [
+    {
+     "name": "STRINGING_ILLUSTRATION.png",
+     "size": null,
+     "listed_size": "81.56 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=217",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020514/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 10,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505205122/http://forum.conceptforge.org/viewtopic.php?f=6&t=72&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=72"
+}

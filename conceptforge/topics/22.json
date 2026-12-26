@@ -1,0 +1,332 @@
+{
+ "id": 22,
+ "board": 7,
+ "title": "Wally's Electronics",
+ "author": "Cozmicray",
+ "date": "2013-12-13T00:03:00Z",
+ "posts": [
+  {
+   "id": 113,
+   "author": "Cozmicray",
+   "date": "2013-12-13T00:03:00Z",
+   "body": "RAMPS/MEGA<br>mounted in a place that makes it hard to get to.<br>Adjusting steppers<br>Plug / un-plug connections<br><br>Should include cooling fan for stepper drivers and MOSFETs<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 115,
+   "author": "Nicholas Seward",
+   "date": "2013-12-13T00:27:00Z",
+   "body": "Is this a question?<br><br>I am sure everyone has their own way they like to do electronics. I used an Azteeg X1 and it ran cool enough without fans. There is no reason you couldn't add one.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 150,
+   "author": "Cozmicray",
+   "date": "2013-12-17T23:23:00Z",
+   "body": "Is there a wiring diagram for Wally out there?<br>Where?<br><br>I'm using a mega with a RAMPS 4.1 on it<br><br>but what stepper motors go where would be helpful?<br><br>??Where is the firmware??<br><br>Tnx<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 152,
+   "author": "cdsteinkuehler",
+   "date": "2013-12-18T00:33:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>??Where is the firmware??</blockquote>Wally uses standard firmware, so pick your favorite flavor (Marlin, Sailfish, etc).<br><br>There is a gcode pre-processor you run on your sliced gcode to convert normal XYZ axis values into Wally's peculiar shoulder angle values. The pre-processor can be found in github, alongside the Wally design files. Nicholas hasn't specified how you set the units/gain (steps/degree, maybe?), but I assume it should be fairly obvious if you look at the gcode pre-processor source.<br><br>...unless, of course, you're as crazy as I am. I'm running LinuxCNC on a BeagleBone to control my Wally and Simpson, with custom real-time non-Cartesian kinematics (so I can use normal gcode, no pre-processing necessary). I'm still building and printing, however, so it will be a bit until I have kinematics modules uploaded to github.<br><br>But you said you're using Mega/RAMPS, so just use Nicholas' gcode pre-processor and the firmware of your choice. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 153,
+   "author": "Cozmicray",
+   "date": "2013-12-18T01:04:00Z",
+   "body": "Thanks<br>Looking for<br>Left XY motor ----- &gt;????? on RAMPS<br>Right XY motor -----&gt;?????<br>Z axis motor ------&gt; ?????<br>Extruder Motor -----&gt; ?????<br><br>I suppose I could guess and swap things around<br>but I thought I'd ask for what the real instruction might recommend.<br><br>So in Marlin there is a selection for \"WALLY\"<br><br>I am crazy running windoze XP 64<br>would like to use Repetier-Host<br>Linux on my Raspberry Pi but I am linux handicapped<br><br>DOAK<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 154,
+   "author": "cdsteinkuehler",
+   "date": "2013-12-18T01:40:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Looking for<br>Left XY motor ----- &gt;????? on RAMPS<br>Right XY motor -----&gt;?????<br>Z axis motor ------&gt; ?????<br>Extruder Motor -----&gt; ?????<br><br>I suppose I could guess and swap things around<br>but I thought I'd ask for what the real instruction might recommend.<br><br>So in Marlin there is a selection for \"WALLY\"<br><br>I am crazy running windoze XP 64<br>would like to use Repetier-Host<br>Linux on my Raspberry Pi but I am linux handicapped</blockquote>Left &amp; Right motors will be X and Y on your RAMPS, I'm not sure which is which so you may have to swap them. Z and E will be the Z and E0 axis on RAMPS, respectively.<br><br>There is no selection in Marlin for Wally, just select the physical board you're using (ie: Mega + RAMPS) so the pinout is correct.<br><br>You can use Windows to communicate with the printer, but you'll need some way to run the Python gcode pre-processor. IMHO, it's much easier to run Python scripts on Linux, but there are various Pythons available for Windows as well. Regardless, the platform you run the gcode pre-processor on has no bearing on what you use to communicate with the printer.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 155,
+   "author": "Nicholas Seward",
+   "date": "2013-12-18T03:53:00Z",
+   "body": "Left motor is X. Right motor is Y. Z and E as you would expect.<br><br>Set the xy steps/mm in such a way that the firmware thinks one rotation is 400mm.<br><br>I need to do that for z also and do all the tough math. For now just calibrate it to be about right.<br><br>Redoing the preprocessor is on my list. It is not right. The transformation is right but the speeds are not right. I am missing something obvious.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 160,
+   "author": "Cozmicray",
+   "date": "2013-12-20T00:22:00Z",
+   "body": "\"Set the xy steps/mm in such a way that the firmware thinks one rotation is 400mm.\"<br><br>What does this mean? In marlin you set steps/unit X, Y, Z, E<br>So what is it for Wally?<br><br>Right , Left facing Wally or from back of Wally?<br><br>I have put a Freaduino MEGA 2560 with RAMPS4.1 on my Wally<br><br>1. Can't find a driver for this for Win XP 64 (or any other 64bit system)<br>2. Plugged it in to a mac, loaded marlin<br>Used Repetier_Host to run it ---- all I get is motor buzz<br>wiring of phases seems right<br>driver pots set OK<br><br>Anybody have experience with this Freaduino MEGA 2560?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 161,
+   "author": "Nicholas Seward",
+   "date": "2013-12-20T01:23:00Z",
+   "body": "I have no experience with your controller.<br><br>Left when facing Wally.<br><br>Most steppers have 200 steps/rotation. Some are 400 steps/rotation. You need to multiply that by your microstepping mode to know how many microsteps/rotation. For instance, I use 1.8 degree steppers (200 steps/rotation) and 1/32 microstepping. That is 6400 steps/rotation. This translates to 16 steps/mm.<br><br>You can always use 32bit drivers when you can't find 64bit drivers.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 162,
+   "author": "Cozmicray",
+   "date": "2013-12-20T04:11:00Z",
+   "body": "What controller do you use?<br>What Firmware.<br><br>in Marlin<br>DEFAULT_AXIS_STEPS_PER_UNIT {78.7402,78.7402,200.0*8/3,760*1.1} //default<br><br>Right now on a Ordbot hadron I use 2760 steps / mm on Z-zxis M8 leadscrew<br>Steppers do 3200 steps /rotation<br>For timing belt drive about 78 steps/mm<br><br>Wally has 10mm X-Y pulley so 31.4mm circumference<br>It is impossible to get 400mm/rotation of X-Y pulley<br><br>But maybe I should use with Wally --- X-Y pulley 3200/31.4 = 101 steps/mm<br><br>confused<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 163,
+   "author": "Nicholas Seward",
+   "date": "2013-12-20T04:52:00Z",
+   "body": "I use an Azteeg X1 with Repetier firmware. (Any firmware will do.)<blockquote>Set the xy steps/mm in such a way that the firmware thinks one rotation is 400mm.</blockquote>For Wally the angle is important not any lengths. Therefore I had to pick what virtual distance would represent 1 rotation. I thought about 360mm as the virtual distance so that 1mm is really 1 degree. I opted for 400mm instead for the distance so that it would divide evenly into 6400 or 3200 or however many steps/rotation your setup has. There is one added benefit of using 400. In this case every 1 virtual mm is really a gradian. (Really. Why do we use degrees?)<br><br>I am guess you are using 1.8 degree steppers with 1/16 microstepper setup. In that case set your x and y steps/unit or steps/mm to 8. 8 steps/gradian.<br><br>The z is going to be weird but for now just get an approximate setting. Move it from the bottom to the top while you record how far the computer thinks you actually went. Use the virtual distance and the measured distance to adjust the steps/mm to make the two values match when you repeat this process. (Again, this is going to have to get more complicated to account for the triangulation errors but for now this is good enough to get some prints and verify your setup. Working on a better preprocessor. One that is hobbled together in a hotel room.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 169,
+   "author": "Cozmicray",
+   "date": "2013-12-21T19:02:00Z",
+   "body": "It moves!!!<br><br>Got my Wally moving - still waiting for hotend to arrive<br>Airtripper extruder which seems really great.<br><br>Marlin<br>Repetier-Host<br>Mac (still can't get it to run on PC Win XP 64)<br><br>Settings X Y Z E 8.8, 8.8, 166, 100<br><br>Seems to react OK (bed falls -stepper no longer holds - after 30 sec)<br>That maybe these crappy electronics?<br><br>Can you give me repetier settings?<br>Where is HOME?<br>How is home set without endstop switches<br><br>So I load stl into Python program<br>G-code output --- load to repetier-host<br>and it should work?<br><br>Thanks<br><br>One of these days I'll hack out of jungle and say \"Dr Wally I presume?\"<br><br>:o",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 176,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T00:13:00Z",
+   "body": "Why 8.8 instead of 8? Also you Z looks about twice as big as I would expect. (Check this calibration. To calibrate move the bed up 150mm (d) and then see what virtual distance (D) was. Multiply your step/mm by D/d. Repeat to verify. Also do this with your filament.)<br><br>There is a setting in firmware that will keep the steppers from turning off in 30 seconds. You can extend the time or turn it off. At least in Repetier firmware you can.<br><br>Zero is when the bed is at the bottom but the string is still in tension and the arms are touching their pulley stops. Make sure that positive not negative moves will move you away from the stops for all 3 axes. You can flip directions in firmware.<br><br>Assuming you have done all the above you are now ready to see what z height lets a piece of paper barely slip between the nozzle and the bed at both the front and the back of the bed. Put these values into the python program. You also need to measure the z height where the arms are at 90 degrees. Change the values below in the program.<pre><code>front_z=152.0\nback_z=151.5\nsquare_z=75\n...\nmechanical_advantage=9.5</code></pre>The mechanical advantage is approximately (big_pulley_diameter+string_diameter)/(small_pulley_diameter+string_diameter).<br><br>Assume you have done all the above. No you can use slic3r or CURA to make some gcode for your setup with 0,0 in the middle of the print. You can then take that gcode and pipe it through the python program. You can then run the outputted gcode. If you are using something like Repetier as your host software then put it in dry run mode so you can just see if you are close before you commit filament.<br><br>Good luck.<br><br>Notes: The z is not correctly handled in the python program. There needs to be a better mechanical advantage calibration routine. The speed scaling from the python program is way off.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 182,
+   "author": "Cozmicray",
+   "date": "2013-12-22T01:25:00Z",
+   "body": "You gave me 8.8<br>\"In that case set your x and y steps/unit or steps/mm to <strong>8. 8 steps/gradian.</strong>\"<br><br>\"Zero is when the bed is at the bottom but the string is still in tension and the arms are touching their pulley stops\"<br><br>What are pulley stops?<br><br>Big pulleys locked to forearms by bolts with stops against arms<br>( well what I think are stops?)<br>Z axis Pulley stop, where is it?<br><br>What is \"code\" for? What software does it get inserted in to?<br><br>Hope the Beta builders have a better plan?<br><br>Anybody else out there got a Wally built and workin?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 184,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T01:34:00Z",
+   "body": "Whoops.<br><br>\"In that case set your x and y steps/unit or steps/mm to 8[period] (for clarification) 8 steps/gradian.\"<br><br>That is confusing. 8 steps/gradian is what you need.<br><br>The big pulleys should have a raised portion that will stop the arms at 180 degrees.<br><br>The Z is zeroed when the bed is as low as it can go. No need for a pulley stop.<br><br>The code is a snippet from the <a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/Wally/GCODE%20PREPROCESSOR/wally%20segmentize.py\">preprocessor</a>. I just wanted to show you the variables you need to adjust.<blockquote>Hope the Beta builders have a better plan?</blockquote>What are you referring too? There is quite a bit that needs improvement.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 191,
+   "author": "Cozmicray",
+   "date": "2013-12-22T02:32:00Z",
+   "body": "<blockquote>\"Hope the Beta builders have a better plan?<br>What are you referring too? There is quite a bit that needs improvement.<br>Nicholas Seward\"</blockquote>Well this build is not intuitive.<br>I have built just about everything from log cabin to micro machine.<br>This is my first 3D printer build without hint of assembly drawing, wiki or anything.<br>Many a time --- wanted to put it out in dumpster<br><br>I hope to help out with instructions and build.<br>Hate asking you a million questions.<br><br>Hope Beta builders are Master tinkerers!<br>and have wiki, instructions, assembly drawing<br><br>I realize you are a designer and LISA is your project now.<br><br>But don't become like Trinitylabs (aluminatus A1)<br><br>Hope someone will write a firmware module for Marlin / Repetier-host to handle Wally<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 192,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T02:44:00Z",
+   "body": "No. LISA isn't my focus. The order of importance is wife, job, GUS/WALLY, etc.<br><br>Assembly instructions are in the works. Don't feel bad about the questions. I am glad to answer and help. Especially since I haven't documented everything to a point it is intuitive.<br><br>Remember that Wally was only born a few months ago.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 194,
+   "author": "see3d",
+   "date": "2013-12-22T02:51:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite><blockquote>Well this build is not intuitive.<br>I have built just about everything from log cabin to micro machine.<br>This is my first 3D printer build without hint of assembly drawing, wiki or anything.<br>Many a time --- wanted to put it out in dumpster<br>I hope to help out with instructions and build.<br>Hate asking you a million questions.<br>Hope Beta builders are Master tinkerers!<br>and have wiki, instructions, assembly drawing<br>I realize you are a designer and LISA is your project now.<br>But don't become like Trinitylabs (aluminatus A1)<br>Hope someone will write a firmware module for Marlin / Repetier-host to handle Wally<br>:?:</blockquote></blockquote>Cozmicray - you are a pioneer in Wally. Wally was not ready for most beta builders yet, and you moved forward on your own version ahead of Nicholas' schedule to support the beta builds. You are doing more like alpha build and much on your own with changing things. You are being a big help by asking the right questions and showing how you are solving the problems you find.<br><br>Thank you and don't give up. Just realize you are ahead of the real beta builds and instructions.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 196,
+   "author": "Cozmicray",
+   "date": "2013-12-22T03:06:00Z",
+   "body": "Wally Beta was closed out in Sept before NYC maker fair.<br>Wally rolled out in Sept at NYC MF.<br><br>How long is normal for design to Beta<br><br>With the difficult build<br>and<br>difficult firmware and software<br><br>Will there be more that 20 Wally's?<br><br>It won't be my main 3D printer!<br><br>And when HP hits the market with 3D printer<br><strong>SPLAT (are you bug or are you windshield)</strong><br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 199,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T04:01:00Z",
+   "body": "I believe I have been very honest with the community about the state of affairs. This is not my day job and you are not paying me. I am working hard to answer any questions that you have (Have you ever gone more than 24 hours without a response to a question?) and to develop the documentation you desire. Why do I get the impression you feel entitled to more?<br><br>This is an experimental machine and by definition going to be a more difficult to build and operate than an established design.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=10",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232736/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 209,
+   "author": "Dpharris",
+   "date": "2013-12-22T08:00:00Z",
+   "body": "I look on this as a great learning experience. This is cutting edge stuff, and not a commercial project (yet). @Cosmicray ... My hat is off to you. It sounds like you are very close to getting it all to work, so don't get frustrated.<br><br>As you likely know, available slicing software is designed for existing machines, either rectilinear or Rostock-type. They convert a solid 3d model into the paths for the printer-head to follow. To do this, they generate Gcode, which is low-level instructions for the printer, eg 'goto (x,y,z)'. The firmware in the electronics package then tells the stepper motors what to do in order to achieve each instruction, eg 'x-motor step (16), y-motor step (-45), z-motor step (0)'.<br><br>Wally's mechanics are different from existing printers, so Nicholas, instead of writing new firmware, has written a program in Python that converts the the generated Gcode coordinates to compensate for Wally mechanics. Unfortunately, although it is much faster to write the conversion code in Python than to change and debug new firmware, it does create an additional step in the processing. The Python code is hard to understand, and some extra explanation on the parameters would be useful ... but I can understand the limits on Nicholas's time.<br><br>The Python code does need some parameters set so it can do its calculations, and Nicholas has pointed these out. Do you need more help with that?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000809/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 222,
+   "author": "jon_bondy",
+   "date": "2013-12-23T21:05:00Z",
+   "body": "<blockquote><cite>cdsteinkuehler wrote:</cite>There is a gcode pre-processor you run on your sliced gcode to convert normal XYZ axis values into Wally's peculiar shoulder angle values.</blockquote>Repetier Host has a \"Post Slice Filter\" facility in the Advanced tab under Printer Settings. Perhaps one could rearrange the pre-processor to be a post-processor that is automatically invoked during the slicing process<br><br>Jon",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000809/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 223,
+   "author": "Cozmicray",
+   "date": "2013-12-23T23:34:00Z",
+   "body": "<blockquote>Nick Assume you have done all the above. No you can use slic3r or CURA to make some gcode for your setup with 0,0 in the middle of the print. You can then take that gcode and pipe it through the python program. You can then run the outputted gcode. If you are using something like Repetier as your host software then put it in dry run mode so you can just see if you are close before you commit filament.</blockquote><blockquote>JonBondy Repetier Host has a \"Post Slice Filter\" facility in the Advanced tab under Printer Settings. Perhaps one could rearrange the pre-processor to be a post-processor that is automatically invoked during the slicing process</blockquote>As I understand it, the python program is a \"post\" processor<br><br>WALLY print process<br>STL file --&gt; Slic3r --&gt; G-code-1 --&gt;Python program ---&gt; G-code-2 ---&gt; RH ---&gt; print<br><br>But until there are some instructions or I figure it out<br>not knowing Slic3r, Python program, RH settings --- who knows?<br><br>I saw it printing at NYC MF so it can work??<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000809/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 229,
+   "author": "Dpharris",
+   "date": "2013-12-25T06:12:00Z",
+   "body": "Yes, I think that is fit scheme. Tell us where you stick, and we can dig you out (if the aw inter metaphor holds).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22&start=20",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704000809/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704001214/http://forum.conceptforge.org/viewtopic.php?f=7&t=22&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=22"
+}

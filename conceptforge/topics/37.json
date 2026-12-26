@@ -1,0 +1,85 @@
+{
+ "id": 37,
+ "board": 10,
+ "title": "Alternate large-format parts",
+ "author": "Jason Fisher",
+ "date": "2013-12-27T10:53:00Z",
+ "posts": [
+  {
+   "id": 243,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T10:53:00Z",
+   "body": "I am digging around for lower cost alternatives to the Roton screws at 6' lengths (~5' in use?). My goal is a half-cost option that sacrifices speed primarily, and quality secondarily, for a use case that include larger nozzle diameters and post-print clean-up (vapor/sand/paint).<br><br>Then you can build two large LISAs. ;)<br><br>I am using this thread to store notes/findings as I go ..<br><br>Notes/Research:<br><br>DumpsterCNC anti-backlash Acme Assembly @ $35x3 = $105: <a href=\"http://www.cncrouterparts.com/product_info.php?products_id=36\">http://www.cncrouterparts.com/product_i ... ucts_id=36</a>{15}46<br><br>Above recommended for use with this 1/2\"-10 5 start 6' ACME screw @ $67x3 = $201: <a href=\"http://www.mcmaster.com/#99030a704/=pzku8x\">http://www.mcmaster.com/#99030a704/=pzku8x</a><br><br>425oz-in steppers @ $50x3 = $150:<br><a href=\"http://www.kelinginc.net/KL23H286-20-8B.pdf\">http://www.kelinginc.net/KL23H286-20-8B.pdf</a><br><a href=\"http://www.kelinginc.net/KL23H286-20-8B1.pdf\">http://www.kelinginc.net/KL23H286-20-8B1.pdf</a><br><a href=\"http://www.kelinginc.net/NEMA23Motor.html\">http://www.kelinginc.net/NEMA23Motor.html</a><br><br>Aluminum tubing for supports? What would be an appropriate size? Square or round? ~$40x3 = $120<br><a href=\"http://www.mcmaster.com/#standard-aluminum-hollow-tubing/=pzlmg7\">http://www.mcmaster.com/#standard-alumi ... ng/=pzlmg7</a><br><br>Polycarbonate tubing is available and relatively inexpensive. For arms or supports?<br><br>Running total: ~$1200+?<br><br><strong>Resources:</strong><br><br>Extrusion:<br><br>- Smaller variation of the Web4Deb extruder: <a href=\"http://reprap.org/wiki/Web4Deb_extruder\">http://reprap.org/wiki/Web4Deb_extruder</a> <a href=\"http://www.youtube.com/watch?v=anqKC0i0a7Y\">http://www.youtube.com/watch?v=anqKC0i0a7Y</a><br>- Smaller diameter auger bit and pipe - 1/2\" instead of 3/4\"?<br>- Stubby auger - <a href=\"http://www.amazon.com/Greenlee-60A-5-Stubby-Auger-8-Inch/dp/B0041FJ0H4/ref=sr_1_2?ie=UTF8&amp;qid=1388277777&amp;sr=8-2&amp;keywords=stubby+auger\">http://www.amazon.com/Greenlee-60A-5-St ... ubby+auger</a><br>- Improve thermal barriers<br>- Pipe fitting for final reduction to 1/4\" - 5/http://www.amazon.com/Adaptor-Adapter-Straight-Reducing-Coupling/dp/B008214L0Y/ref=pd_sim_sbs_indust_6<br>- Final ends/tips thread off of 1/4\" adapter<br>- Extruder priming/drip area outside of normal build zone?<br>- Amazon black steel pipe options - $5 for 5\" of 1/2\" pipe - <a href=\"http://www.amazon.com/Anvil-Fitting-Schedule-Seamless-Nipple/dp/B006N2VVE8/ref=sr_1_1?s=industrial&amp;ie=UTF8&amp;qid=1388279310&amp;sr=1-1&amp;keywords=anvil+steel+pipe+fitting+1%2F2%22\">http://www.amazon.com/Anvil-Fitting-Sch ... g+1%2F2%22</a><br>- Remove/swap out $5 pipe barrels quickly in case of jam/material change?<br><br>Controllers:<br><br>G650 controller?<br><a href=\"http://www.geckodrive.com/geckodrive-step-motor-drives/g540.html\">http://www.geckodrive.com/geckodrive-st ... /g540.html</a><br><a href=\"http://www.kelinginc.net/ControlSystem.html\">http://www.kelinginc.net/ControlSystem.html</a><br><a href=\"http://www.cnczone.com/forums/gecko_drives/147990-using_awesome_g540_3d_printing.html\">http://www.cnczone.com/forums/gecko_dri ... nting.html</a><br><br>Mach3 can drive extruders - $175:<br><a href=\"http://www.machsupport.com/shop/mach3/\">http://www.machsupport.com/shop/mach3/</a><br><br>Stand-alone extruder controllers:<br><a href=\"http://store.gnexlab.com/product.php?id_product=24\">http://store.gnexlab.com/product.php?id_product=24</a><br><br>Sanguino to Stepper Breakouts:<br><a href=\"http://www.ukcnc.net/forums/showthread.php?75-New-Sanguino-to-Stepper-Breakout-Version-2-0\">http://www.ukcnc.net/forums/showthread. ... ersion-2-0</a><br><br>Zero backlash coupler:<br><a href=\"http://www.cncrouterparts.com/oldham-zero-backlash-couplers-p-223.html\">http://www.cncrouterparts.com/oldham-ze ... p-223.html</a><br><br>Anti-backlash nuts, collars, zero backlash couplers, clamps, shaft adapters:<br><a href=\"http://www.dumpstercnc.com\">http://www.dumpstercnc.com</a><br><a href=\"http://www.cncrouterparts.com/acme-drive-parts-c-46_40.html\">http://www.cncrouterparts.com/acme-driv ... 46_40.html</a><br><br>Ball bearings:<br><a href=\"http://stores.ebay.com/ToolSupply?_trksid=p4340.l2563\">http://stores.ebay.com/ToolSupply?_trksid=p4340.l2563</a><br><br>Motors and controllers:<br><a href=\"http://www.kelinginc.net/NEMA23Motor.html\">http://www.kelinginc.net/NEMA23Motor.html</a><br><br>ACME Thread Guides:<br><a href=\"http://www.atimetals.com/products/Documents/TC_AcmeThreadforms.pdf\">http://www.atimetals.com/products/Docum ... dforms.pdf</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505012518/http://forum.conceptforge.org/viewtopic.php?f=10&t=37&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1343,
+   "author": "fidlerro",
+   "date": "2014-04-11T22:10:00Z",
+   "body": "I am building a larger version of the LISA also and I am a complete novice at this.<br><br>Looking to purchase stepper motors but an not sure what I am looking for?<br><br>I am building a 2 foot and 5 foot version of the LISA and am assuming the weight of the lead screw at different lengths will require a stepper motor that has more torque which requires more power and different stepper drivers.<br><br>I have seen a few posts around this topic but have a question about the differences between dual shaft and single shaft (other than the obvious answer of, \"it has an additional shaft coming out the other side\").<br><br>Any help would be much appreciated.<br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505012518/http://forum.conceptforge.org/viewtopic.php?f=10&t=37&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1344,
+   "author": "Nicholas Seward",
+   "date": "2014-04-11T23:40:00Z",
+   "body": "Dual or single shafted steppers should work great. Also depending on the pitch of the lead screw you can probably go pretty big with a normal nema17. It all depends on the design goals.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505012518/http://forum.conceptforge.org/viewtopic.php?f=10&t=37&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1345,
+   "author": "fidlerro",
+   "date": "2014-04-12T15:17:00Z",
+   "body": "Design Goals:<ul>1. Follow the original LISA design as close as possible</ul><ul>2. Use the same lead screw but find a cheaper version of it</ul><ul>3. Use the same firmware and slicer to keep implementation as simple as possible (if needed update firmware with custom code)</ul><ul>4. Detail/Quality is key, 5 foot construction will be used to print electric guitar bodies</ul><ul>5. Speed of printing is a second to Detail/Quality of print</ul><ul>6. Make frame and assembly as simple as possible (even a 10 year old could do it)</ul><ul>7. Print as many parts as possible (frame included)</ul><ul>8. Custom aluminum heatbed to meet custom design surface</ul><ul>9. Resizing Goals (quick resizing with as few modifications to design as possible):<ul>a. Adjustment to the vertical and horizontal aluminium 1\" square tubing to gain desired print area</ul><ul>b. Adjustment print arm size (arm from shoulder joint to wrist joint)</ul><ul>c. Adjustment custom aluminum heatbed (change dimensions and number of heat resistors)</ul><ul>d. Adjustment stepper motors based on length/weight of lead screw(stepper driver will be specific to stepper motor)</ul><ul>e. Adjustment power supply to match power consumption.</ul></ul>Can the dual shaft be removed? I am asking because of the space needed for the stepper motor would need to account for the additional shaft. Honestly, I still have no clue on what it's used for and would like to remove it but the cost of a dual shaft motor is cheaper than the single shaft (another confusing part of this).<br><br>Thanks again for any and all advice given,<br>Robert Fidler, Springfield, Missouri",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505012518/http://forum.conceptforge.org/viewtopic.php?f=10&t=37&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1349,
+   "author": "Nicholas Seward",
+   "date": "2014-04-13T01:18:00Z",
+   "body": "My suggestion would be to design around the dual shafts. In the original LISA design you would just have to drill a hole to have somewhere for the shaft to poke.<br><br>Disclaimer: As far as I know there are only two LISA in existence. Mine which gets pretty good results but there are some artifacts from wobbly screws and another one that isn't getting dimensional prints. I did LISA as a discussion piece more than a serious design so just know you will have a hard road to go with a LISA design.<br><br>All that said. It sounds like a cool project.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505012518/http://forum.conceptforge.org/viewtopic.php?f=10&t=37&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505012518/http://forum.conceptforge.org/viewtopic.php?f=10&t=37&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=37"
+}

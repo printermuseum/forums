@@ -1,0 +1,215 @@
+{
+ "id": 76,
+ "board": 6,
+ "title": "Noob UK build",
+ "author": "ChrisK",
+ "date": "2014-01-25T12:43:00Z",
+ "posts": [
+  {
+   "id": 1004,
+   "author": "ChrisK",
+   "date": "2014-02-23T00:22:00Z",
+   "body": "what baudrate do you use?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1005,
+   "author": "ChrisK",
+   "date": "2014-02-23T00:26:00Z",
+   "body": "dropped baud to 115200 and looks like I have some kind of connection in that it's connected and returning more info than usual and is reporting a thermistor error (I,ve disconnected everything and connected to my other computer while I top up my lappy batteries.<br><br>aha! This is good, my LCD screen is reflecting the manual commends even if nothing is connected.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1006,
+   "author": "Nicholas Seward",
+   "date": "2014-02-23T00:38:00Z",
+   "body": "I have been using 256000. Glad you are getting some traction.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1007,
+   "author": "ChrisK",
+   "date": "2014-02-23T00:50:00Z",
+   "body": "connected and have motor movement:) even in the one I took apart. I am only getting movement if the values are negative though. Thermistor is also returning a reading that looks fairly accurate.<br>I am getting an odd high pitch whistle from the board after a minute or so of run time but for tonight I'm happy enough to go to bed knowing I've got something cool to show my son tomorrow morning.<br>Thanks for helping me through.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1008,
+   "author": "Nicholas Seward",
+   "date": "2014-02-23T01:03:00Z",
+   "body": "It sounds like you have the current of your stepper driver set too high. The no negative movement is probably from limit switch settings in firmware.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1009,
+   "author": "ChrisK",
+   "date": "2014-02-23T01:13:00Z",
+   "body": "I think that whistle is coming from the screen and when I dropped it once it started whistling again.<br>To clarify my wooly description, I get movement in both directions but only if the values are in the minus ranges. So it will go from -10 to -50 and back from -50 to -10 but ignores moves, in any direction if the overall position is in the positive range as in +10 t0 +50<br>The fact that the host or firmware have no idea where the arms are in the general scheme of things probably aint helping and I'll have a look at the limits tomorrow. If I remember correct decreasing values move the arm away from the bed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1032,
+   "author": "ChrisK",
+   "date": "2014-02-25T09:53:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>Sounds like you know what you are doing.<br><br>Side note: Does it matter that some laptop power supplies are 19.5V?</blockquote>Found this thread on higher voltage supplies<br><br><a href=\"http://forums.reprap.org/read.php?219,196602\">http://forums.reprap.org/read.php?219,196602</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1570,
+   "author": "ChrisK",
+   "date": "2014-05-26T18:28:00Z",
+   "body": "After being stumped by all things the likkle terminals in the motor plugs I am back on this project. After ages trying to track down the right terminals I still couldn't manage to satisfactorily assemble the plugs. As my motors were a bit wrong anyways I threw in the towel and got some new motors. After a bit of messing about and erring and umming I finally rebuilt the arms with my new motors, cables and aluminium spools. Found out I can't use my dead posh screen and controller with Repetier firmware but for the mo I'm sticking with it. Motor testing would of been a dream with the controller but stuck being tethered to the computer.<br>Got all the motors moving nicely once I adjusted the stepper voltage.<br>I've noticed that under repetier manual control the z axis control, apart from being really slow seems to be reversed. Is that a software thing (the Z normally being platform height) or do I need to go into firmware or wiring to solve this?<br>I was wondering where do I check movement distance at to start checking and adjusting settings? Do I measure how far the head moves, how much string is wound or across some of the bolts?<br>Also, where is your starting point? ie when you start a job is the print head touching the base, up as far as it will go?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1572,
+   "author": "timrwilliams",
+   "date": "2014-05-26T19:30:00Z",
+   "body": "Glad to hear you are making progress. I sympathise about stepper plug/sockets. In times past I had to cut back the plastic housing on a motor and solder directly to the pins. NOT reccommended!<br><br>I can't help much with Repetier, but firmware set up for a Cartesian printer often does treat the Z axis differently to the X &amp; Y. Its worth checking the firmware for thing like 'Cal value, homing speed, bounce values'<br><br>As regards calibration, I measure the distance between the M8 bolts at the hinged ends of the Motor and Slave arms. It helps to have a stub of bolt sticking out on the same side, and the best measuring device is a 300mm Vernier Caliper. Not everyone may have one of these and it can be done with a steel rule, though its a bit less accurate. If you send a 'move arm x mm' from the host software and measure the actual distace moved, you can scale the 'Cal factor' by the sent/actual ratio.<br><br>The starting point for a print seems to be set by Segmentize. The Gcode it produces sends all arm very -ve, ie X-1000 Y-1000 Z-1000. It then sends a couple of G28 'home' commands which set the arms at an accurate zero position. After that the print seems to depend on the 'zero bed matrix' in Segmentize, which needs editing for each machine. There is quite a lot written about this in the Forum.<br>Hope building continues well .",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1585,
+   "author": "ChrisK",
+   "date": "2014-05-26T21:21:00Z",
+   "body": "You use Marlin don't you? You find that better? I guess you may be more familiar with it. Is there a way to share the config files between users? I'm wondering if I 'steal' yours will it land me kinda close. Obviously I will have to serious recalibrate the movement amounts as I'm using the pretty large alloy spools but being able to test using the controller would be really nice and eliminate any possibilities of the control software treating my Z axis differently.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1649,
+   "author": "ChrisK",
+   "date": "2014-06-11T21:50:00Z",
+   "body": "My arm calibration seems to be working out pretty well in that all arms are pretty close to each other. I'm a fair bit out and tomorrow I will hook up the computer to re-adjust the values. At the moment I'm getting 38.5mm movement for a 40mm command on x and z with 38.58 on y.<br>My J-head arrived yesterday and offering up I'm a bit befuddled. I always thought that the J-head should slide into the hub and the sideways bolt holds would be used to pass bolts through the groove in the top of the hot end but mine does not fit. Now I know that all holes should be gone over a bit with a drill but the difference is quite significant. I'm measuring up the hub ID as 15.6 and the hot end external diameter at 16. Should I try and drill out the hub or is the norm to use an adaptor?? I know Tim has used an adaptor and brandon, rather usefully, has linked to a few adaptors on another thread. Has anyone mounted their J-head in the hub?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=60",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022849/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1650,
+   "author": "Nicholas Seward",
+   "date": "2014-06-11T22:04:00Z",
+   "body": "I am pretty sure I made the ID 16.1mm. I will check.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=60",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022849/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1651,
+   "author": "timrwilliams",
+   "date": "2014-06-12T06:55:00Z",
+   "body": "I seem to remember my J head was rather a tight fit, and needed some hub filing work to get it to seat.<br>As you know, that wasn't the main reason I used an adaptor, that was cooling improvement.<br><br><a href=\"http://www.thingiverse.com/thing:33465/#files\">http://www.thingiverse.com/thing:33465/#files</a> from Piit79 (to whom - many thanks) was the design I used.<br>The SCAD file was helpfully provided, so I managed to adjust the stub end dimensions to be a sliding fit for the hub. Then a couple of filed grooves to take the fixing bolts.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=60",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022849/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2545,
+   "author": "ChrisK",
+   "date": "2015-12-02T10:56:00Z",
+   "body": "So, after a long spell away from my GUS I'm back on getting this to work even though I wimped out and bought an off the shelf cartasian printer (CTC).<br>I managed to find myself an Anubis hotend from a gent I met at one of the 3D printer meetups at Hackney Hackspace which now means my arms don't get near the singularity and collapse. My geometry now is probably very close to the norm.<br>I've fixed a few firmware settings such as setting my minimums to 0. Before that following a home command my printer would think it was well into the negatives and even a small positive move would result in the arms shooting out of bounds .<br>I'm still struggling with the bed levelling calibration in Segmentise. Firstly my co-ordinates were throwing up 'maths domain error' but now I have better values the g-code generated for some reason is in the negative domain. Running the unchanged, downloaded segmentise gives the right sort of movement but as you would expect not necessarily near the printer bed. A cheeky cheat I discovered to test values one by one for the maths errors is that even though segmentise expects 6 minimum values you can re-use the same value more than once. I used this trick to swap out readings one by one until I found the ones that broke the maths.<br>I do have a problem with my Y motor. Sometimes I can hear a rythmic light ticking which sometimes manifests as slight movement. If the arm is trying to move when this is happening it affects the movement causing moves to be disrupted, possibly what was causing my innacurate readings before the problem became bad enough to notice. On a related note I may well need a chipset fan as the thermal glue that holds the heatsinks on my stepper drivers liquefies.<br><br>At the moment I am using the GUS as a simple teaching delta robot building gcode routines by hand in Repetier. I am planning on using a model hotend file to make a number of tools such as hooks and stamp holders so the kids can use GUS to programme simple tasks like moving parts from point A-B and using stamps to mass produce X-mas cards :mrgreen:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=60",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022849/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2547,
+   "author": "timrwilliams",
+   "date": "2015-12-02T21:11:00Z",
+   "body": "A board fan is a good idea. I always fit one on new builds. It may solve your Y axis problem. I don't know what hardware you have, but most stepper drivers have over temperature protection which can cause strange effects.<br><br>On the subject of boards - I am starting to feel way out of date. I started with a Sanguinololu (how old is that, but it worked) and recently changed to RAMPS 1.4. But judging by reports, 32 bit is the way to go. I am not sure I can face another learning curve!<br><br>I too had some fun playing with Segmentize values. To challenge it, I tried 6 x mid position (122.4,122.4,122.4 in my case). It actually produced some fair gcode, the print lifted at one side, but was not too bad. It set me thinking and I realised I don't fully understand the maths.<br><br>Other posts on the forum suggest that GUS MK2 with in-firmware maths is close to a result. I look forward to more reports.<br>I think it likely that Mk1 will never produce really accurate prints and I like your idea of using the pick--n-place ability. As a delta robot GUS certainly has a WOW factor. I sometimes run it with M302 - (allow cold extrusion) just to sit and watch the action (Yes, I know I should get out more!)<br><br>Seasonal best wishes",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=60",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022849/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=60",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 50,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76&start=40",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505192858/http://forum.conceptforge.org/viewtopic.php?f=6&t=76&sid=84cff064598350e1261e4654eb73de4d&start=40",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=76"
+}

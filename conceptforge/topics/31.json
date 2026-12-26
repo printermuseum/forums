@@ -1,0 +1,124 @@
+{
+ "id": 31,
+ "board": 9,
+ "title": "Bugs Found and Lessons Learned - GUS Beta",
+ "author": "PeteD",
+ "date": "2013-12-21T23:08:00Z",
+ "posts": [
+  {
+   "id": 172,
+   "author": "PeteD",
+   "date": "2013-12-21T23:08:00Z",
+   "body": "I'm starting a thread for the beta testers to capture any bugs found, work around/fixes, and any tips or lessons learned while assembling and testing the GUS Simpson.<br><br>Bug:<br>While assembling the arms, I found a problem with the alignment of the holes for mounting the stepper motor. It seemed like all of the holes were slightly (~0.2mm) too close to the shaft/spool opening, so I could only get one bolt to align to the threaded hole on the stepper motor. I was able to work around it by drilling the holes on the arm wider. I'm using the original lower arm that Nicholas posted in November, and I know he updated the file since, but I did not see any mention that this particular bug was addressed.<br><br>Bug:<br>I could not apply enough pressure to drive the bolt that anchored the guitar tuning peg to the lower arm. The arch of the gear immediately above kept me from using a hex key wrench from above, and I could not apply enough pressure from the side to drive the bolt into the arm. I ended up drilling out the hole, coating the bolt with superglue, and press fitting it into the wider hole.<br>This may not be a problem for everyone. I have fat fingers and was only using long nosed pliers and a simple hex key wrench. Perhaps better tools or someone more nimble hands will make this a non-issue.<br><br>Lesson Learned:<br>If you are going to heat up your parts in an oven in order to easily push in the bearings, DO NOT handle the arms by the split gears. The soft plastic will deform and keep the gear teeth on the two arms from aligning properly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 174,
+   "author": "Nicholas Seward",
+   "date": "2013-12-21T23:38:00Z",
+   "body": "By any chance did you print with ABS. I have about 10 arms around here that all line up.<br><br>I want to fix the M2 tightening problem. Any suggestions?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 180,
+   "author": "PeteD",
+   "date": "2013-12-22T01:10:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>By any chance did you print with ABS. I have about 10 arms around here that all line up.</blockquote>Nope. I used a translucent red PLA for the arms. The plastic filament was cheap and had some problems with variation, but when I measured the parts after printing they matched the STLs. Is it possible they shrunk slightly when I baked them?<blockquote><cite>Nicholas Seward wrote:</cite>I want to fix the M2 tightening problem. Any suggestions?</blockquote>The problem is trying to screw in a bolt in restrictive space.<br><br>Changing the style of peg may help. There are versions of tuning pegs out there that use a stud instead of bolts to keep the peg from torquing, and a nut on the shaft to keep anchored. Unfortunately, these tend to get expensive. An example would be something like this:<br><br><a href=\"http://www.guitarcenter.com/Fender-Deluxe-Locking-Machine-Heads-100993658-i1130142.gc\">http://www.guitarcenter.com/Fender-Delu ... 1130142.gc</a><br><br>Another possibility is finding a peg with a bolt eye on the same side as the tuning key, which would at least bring the bolt closer to the side of the arm.<br><br><a href=\"http://www.amazon.com/Semiclosed-Guitar-Tuning-Tuners-Machine/dp/B009AQZM30/ref=sr_1_2?s=musical-instruments&amp;ie=UTF8&amp;qid=1387674476&amp;sr=1-2\">http://www.amazon.com/Semiclosed-Guitar ... 476&amp;sr=1-2</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 183,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T01:25:00Z",
+   "body": "It sounds like you are overdoing it in the oven. You might want to try the hot plate instead. Or stick then end in boiling water.<br><br>Good idea with the different pegs. I wish pegs were standardized so we didn't have to get locked in a particular brand. Maybe I can a mount block for the peg. This would allow the motor arm to be the same for every different type of peg. What do you think?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 202,
+   "author": "brandonh",
+   "date": "2013-12-22T04:23:00Z",
+   "body": "<blockquote><cite>PeteD wrote:</cite>I'm starting a thread for the beta testers to capture any bugs found, work around/fixes, and any tips or lessons learned while assembling and testing the GUS Simpson.<br><br>Bug:<br>I could not apply enough pressure to drive the bolt that anchored the guitar tuning peg to the lower arm. The arch of the gear immediately above kept me from using a hex key wrench from above, and I could not apply enough pressure from the side to drive the bolt into the arm. I ended up drilling out the hole, coating the bolt with superglue, and press fitting it into the wider hole.<br>This may not be a problem for everyone. I have fat fingers and was only using long nosed pliers and a simple hex key wrench. Perhaps better tools or someone more nimble hands will make this a non-issue.</blockquote>I also found this initially challenging, but eventually I got it with a ball driver. It could definitely be easier. Here are some possibilities:<br>(1) Add to the BOM a longer m2x20 screw. Then you can form the thread from the reverse direction, so that when inserting it from within the cavity, it goes in more easily.<br>(2) Similar idea to above, but enlarge the printbed-side hole to slightly larger than the m2 head diameter, so that the portion you thread remains just the length of the m2x10 screw Saves the need for a larger screw and reduce the time/hassle of threading a much longer hole.<br>(3) Add a slight taper to the top entrance of the m2 hole to make it easier to start.<br><br>The downside to all these is that they still require a ball driver, but that may be a minor issue.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 957,
+   "author": "ChrisK",
+   "date": "2014-02-20T23:52:00Z",
+   "body": "I used the short self tapper that came with the tuner and a jeweller's screwdriver. It was awkward but worked out easy enough.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1104,
+   "author": "Guizmo",
+   "date": "2014-03-05T16:31:00Z",
+   "body": "I'm having two issues that have stopped me from continuing:<br><br>1.- The hub screw is not holding well against the hub bottom. I believe this is due to the normal use, the orientation of printing and its dimensions. Apparently, it is a little bit loose against the bottom and after some use it cannot hold all the pieces together. I tried using teflon tape but didn't work. The thread just got too round and now it slides. I'm considering making the screw and bottom out of aluminum.<br><br>2.- In the extruder, I cannot maintain the bearing in the \"closed\" position. The heads of the screws with springs keep getting out of the place. IMO, the recess for the heads is too small/printing artifacts don't let the heads get totally inside. It kinda worked in the beggining (but never getting totally inside), but with the use, the borders of the recesses got round and don't work anymore. The design is very good, and I believe this can be easily solved redesigning just the recess. Probably making it very wide and using a washer would help a lot.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1106,
+   "author": "Nicholas Seward",
+   "date": "2014-03-05T17:39:00Z",
+   "body": "1) I would do a scale in the xy direction using something like OpenSTL.<br><br>2) The latching is not ideal. I will try to redesign it to be a draw latch. This will allow you to operate it with one hand. Not sure on the time line for the redesign. I will probably get it done before the <a href=\"http://midwestreprapfest.org/\">Midwest RepRap Festival</a>.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505043456/http://forum.conceptforge.org/viewtopic.php?f=9&t=31&sid=1198e76cb24dfb1955ab45d8eb795dac",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=9&t=31"
+}

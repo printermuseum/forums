@@ -1,0 +1,35 @@
+{
+ "id": 174,
+ "board": 6,
+ "title": "Simpson arm solution for Smoothieware/Smoothieboard",
+ "author": "imrahil",
+ "date": "2014-11-28T23:43:00Z",
+ "posts": [
+  {
+   "id": 2039,
+   "author": "imrahil",
+   "date": "2014-11-28T23:43:27Z",
+   "body": "Hi,<br>I just added Simpson arm solution for <a href=\"http://smoothieware.org/\">Smoothieware</a> which is firmware for 32-bits controller <a href=\"http://smoothieware.org/smoothieboard\">Smoothieboard</a>.<br><br><a href=\"https://github.com/imrahil/Smoothieware/tree/GUS_Simpson\">https://github.com/imrahil/Smoothieware ... US_Simpson</a><br><br>this file is crucial :)<br><a href=\"https://github.com/imrahil/Smoothieware/blob/GUS_Simpson/src/modules/robot/arm_solutions/SimpsonSolution.cpp\">https://github.com/imrahil/Smoothieware ... lution.cpp</a><br><br>I was based on code from user <strong>niggle</strong> - <a href=\"https://github.com/Fiacha/GUS_Marlin\">https://github.com/Fiacha/GUS_Marlin</a> - thanks!<br><br>Anyone who have this board and want to help with testing? :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195147/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 6,
+  "ids": [
+   2047
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2015-02-11",
+  "archive": "https://web.archive.org/web/20150211195147/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=174"
+}

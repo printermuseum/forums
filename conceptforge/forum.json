@@ -1,0 +1,83 @@
+{
+ "format": 1,
+ "id": "conceptforge",
+ "name": "ConceptFORGE",
+ "address": "http://forum.conceptforge.org/",
+ "platform": "phpBB 3",
+ "about": "The builder's forum for Nicholas Seward's ConceptFORGE printers, with boards for the GUS Simpson, Wally and LISA Simpson.",
+ "years": [
+  2013,
+  2018
+ ],
+ "boards": [
+  {
+   "id": 3,
+   "name": "General",
+   "description": "If you have a question or a comment that doesn't fit anywhere then start a topic here. As we get this forum up and running we will be adding more categories and liberally moving topics to the appropriate place.",
+   "category": "General",
+   "order": 1
+  },
+  {
+   "id": 6,
+   "name": "GUS Simpson",
+   "description": "",
+   "category": "Printers",
+   "order": 2
+  },
+  {
+   "id": 7,
+   "name": "Wally",
+   "description": "",
+   "category": "Printers",
+   "order": 3
+  },
+  {
+   "id": 10,
+   "name": "LISA Simpson",
+   "description": "",
+   "category": "Printers",
+   "order": 4
+  },
+  {
+   "id": 11,
+   "name": "New Printer/Machine Incubator",
+   "description": "",
+   "category": "Printers",
+   "order": 5
+  },
+  {
+   "id": 9,
+   "name": "BETA",
+   "description": "This is where you get to heckle me about the BETA run.",
+   "category": "BETA",
+   "order": 6
+  },
+  {
+   "id": 4,
+   "name": "General",
+   "description": "",
+   "category": "",
+   "order": 1004
+  },
+  {
+   "id": 5,
+   "name": "Printers",
+   "description": "",
+   "category": "",
+   "order": 1005
+  },
+  {
+   "id": 8,
+   "name": "BETA",
+   "description": "",
+   "category": "",
+   "order": 1008
+  }
+ ],
+ "stated": {
+  "posts": 5251,
+  "topics": 207,
+  "as_of": "2019-06-28",
+  "board_posts": 2680
+ }
+}

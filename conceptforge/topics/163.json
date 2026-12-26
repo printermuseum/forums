@@ -1,0 +1,85 @@
+{
+ "id": 163,
+ "board": 3,
+ "title": "Idea for calibrating wally / lisa / gus",
+ "author": "Dejay",
+ "date": "2014-07-25T06:57:00Z",
+ "posts": [
+  {
+   "id": 1896,
+   "author": "Dejay",
+   "date": "2014-07-25T06:57:00Z",
+   "body": "I've just read that wally is somewhat orphaned because of problems calibrating the XY, and thought that sounds really sad. Maybe this might be an idea for a solution:<br><br>I'm still working on calibrating my kossel mini. Because I'm mechanically very lazy I rather prefer writing code to auto calibrate it instead of adjusting parameters iteratively (although I seem to enjoy posting about ideas even more than actually implementing them). So the idea is to use the inverse kinematic formula for a printer and correlate physical positions with the position of the stepper motors relative to the homing position. For a delta printer (or lisa) this should work very nice, simply probe 13 points on your print bed, throw in the stepper motor positions and use non linear programming / numerical optimization to find the unknown variables.<br><br>Someone else had this idea first and implemented this in a maxima worksheet (algebraic math package). It's all explained in the worksheet.<br><a href=\"https://github.com/hercek/Marlin/blob/Marlin_v1/calibration.wxm\">https://github.com/hercek/Marlin/blob/M ... ration.wxm</a><br>I simply ported it to c using an LBFGS library (I really don't have a clue how it works lol)<br><a href=\"https://github.com/DejayRezme/DeltaAutoCalibration\">https://github.com/DejayRezme/DeltaAutoCalibration</a><br><br>The formula for delta inverse kinematic on Z=0 is this:<pre><code>A : (x-xa)^2 + (y-ya)^2 + (ta+α)^2 - r^2 = 0 $\nB : (x-xb)^2 + (y-yb)^2 + (tb+β)^2 - r^2 = 0 $\nC : (x-xc)^2 + (y-yc)^2 + (tc+γ)^2 - r^2 = 0 $</code></pre>If you eliminate x and y you can use that as an error function (sum over multiple probed points), that should be 0 if your rod length and delta radius is correct (please refer to the maxima worksheet comments). So if you plug in the wrong parameters into the error function it doesn't resolve to 0 for all points but you can use the derivative of the function to see in which direction you have to tweak the parameters to minimize / reduce the error. The LBFGS algorithm does that for you. It runs very fast on a PC. For delta this is especially nice because you only need to use a Z probe and sample enough points and you can calibrate all three axis dimensionally correct.<br><br>For wally, you'd first have to use different formula and create a different error function of course.<br>Also you'd probably have to print or draw cubes at various positions and measure the width / depth at different positions. The simplest math case would be to use a pen to draw an X/Y print with approximate values, measure the X/Y positions of the cross sections (they should be warped) and throw them into the error function. I don't know the formulas or how to set it up exactly.<br><br>Maybe this is a nice math homework for Nicholas students? :twisted:<br><br>I'm pretty sure this will work for deltas / lisa / gus (but not 100% sure), it might not be mathematically feasible for polar / scara arms. I'm not really that good at math, just wanted to share the general idea :)<br><br>PS: For windows, best use the version of the maxima worksheet in my repo because the original has problems loading with character encodings for α,β,γ",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020239/http://forum.conceptforge.org/viewtopic.php?f=3&t=163&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1897,
+   "author": "Nicholas Seward",
+   "date": "2014-07-25T07:03:00Z",
+   "body": "This is \"easy\" for a Rostock because it is only a 2D problem in the end. For Wally and GUS, you have to do it in 3D. However, I have done essentially what you have lined out for GUS with limited success. What we need is cheap micron level position transducers.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020239/http://forum.conceptforge.org/viewtopic.php?f=3&t=163&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1899,
+   "author": "Dejay",
+   "date": "2014-07-25T07:34:00Z",
+   "body": "Oh ok I see now in segmentize you use leastsq to get optimal values!<br><a href=\"https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/GCODE%20PREPROCESSOR/simpson%20segmentize.py\">https://github.com/NicholasSeward/Conce ... mentize.py</a><br><br>The only thing that might be relevant is that I found if you only use 7 points there exist multiple solutions (at least if the points sampled are concentric), while with more points there is only one global minima. In the c code I repeat running the algorithm with multiple randomized parameters, it sometimes converges to a local minima, sometimes doesn't converge at all. But with repeating it is easy to find the global minima. Maybe it is similar for gus.<br><br>I'm not sure what you mean with 2D vs 3D, since you probe at Z=0 it only looks 2D?<br><br>Cheers,<br>Dejay",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020239/http://forum.conceptforge.org/viewtopic.php?f=3&t=163&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1900,
+   "author": "Nicholas Seward",
+   "date": "2014-07-25T07:57:00Z",
+   "body": "GUS does only use touch points. We can get away with that because the system is more defined by those touch points than Wally points are.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020239/http://forum.conceptforge.org/viewtopic.php?f=3&t=163&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1901,
+   "author": "Feign",
+   "date": "2014-07-28T14:18:00Z",
+   "body": "From what I understand, the Wally calibration assumed that changing the length of Arm A would not change the length of Arm B. But mechanically it does, and in a non-contant way.<br><br>If the Wally arm motors were fixed to the arms rather than the base (the way the GUS motors are fixed to their respective arms) then the assumption would be correct and the Wally firmware woudl be able to work on some simple trig.<br><br>But they aren't, so it isn't, so it doesn't. :|",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020239/http://forum.conceptforge.org/viewtopic.php?f=3&t=163&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506020239/http://forum.conceptforge.org/viewtopic.php?f=3&t=163&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=163"
+}

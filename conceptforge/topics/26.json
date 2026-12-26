@@ -1,0 +1,72 @@
+{
+ "id": 26,
+ "board": 7,
+ "title": "Big Pulley & Forearm",
+ "author": "smooshed",
+ "date": "2013-12-15T18:08:00Z",
+ "posts": [
+  {
+   "id": 132,
+   "author": "smooshed",
+   "date": "2013-12-15T18:08:00Z",
+   "body": "It looks like the big pulley is supposed to be pinned to the forearm by driving an M3 X 16 bolt into the plastic of the forearm, yes? Did you think about using a split pin here?<br><br>Any other places where the bolts are supposed to be driven into the plastic?<br><br>Reason I ask is that it looks like you have M3 clearance holes at 3.1mm, which is kind of tight. A quick run through the clearance holes with a #29 drill should give a hole &gt;3.4 &lt;3.5 which is nice medium clearance for M3. Don't want to enlarge something that's not supposed to be :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=26",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233838/http://forum.conceptforge.org/viewtopic.php?f=7&t=26&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 133,
+   "author": "Nicholas Seward",
+   "date": "2013-12-16T00:39:00Z",
+   "body": "The small pulleys and the standoff for the Azteeg also have M3s threaded straight into the plastic.<br><br>Any way that you want to tie the pulley to the the arm works for me. If worse comes to worse you can get a long M3 and put a nut below it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=26",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233838/http://forum.conceptforge.org/viewtopic.php?f=7&t=26&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 235,
+   "author": "Cozmicray",
+   "date": "2013-12-26T18:55:00Z",
+   "body": "How do I mount Big Pulley<br>so stop \"Tabs\" are correct<br><br>Where should \"Tabs\" be<br>Top<br>Inside xy-wall arm?<br><br>Outside xy-wall arm?<br><br>Pinned to Ubis arm<br>Pinned to x-y forearm?<br><br>No pix of wally out there with new big pulley<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=26",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233838/http://forum.conceptforge.org/viewtopic.php?f=7&t=26&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 236,
+   "author": "smooshed",
+   "date": "2013-12-26T19:55:00Z",
+   "body": "Tabs face up, so that the big pulley only rotates 180 degrees before the tab hits the arm that comes out from the back plate. Tabs are towards the front.<br><br>Holes on the pulley line up with holes on the forearm, driving a screw or pin down through both fixes the pulley to the forearm, so that they rotate together.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=26",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233838/http://forum.conceptforge.org/viewtopic.php?f=7&t=26&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=26",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703233838/http://forum.conceptforge.org/viewtopic.php?f=7&t=26&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=26"
+}

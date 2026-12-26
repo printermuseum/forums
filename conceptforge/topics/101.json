@@ -1,0 +1,72 @@
+{
+ "id": 101,
+ "board": 3,
+ "title": "Solder-bot",
+ "author": "ChrisK",
+ "date": "2014-02-23T11:39:00Z",
+ "posts": [
+  {
+   "id": 1015,
+   "author": "ChrisK",
+   "date": "2014-02-23T11:39:00Z",
+   "body": "Considering the strong similarities between a soldering bot and a 3-d printer<br><img src=\"files/bedbf68d284c/Soldering-Robot-DH-200-.jpg\" alt=\"Image\" loading=\"lazy\"><br><a href=\"http://www.smtnet.com/media/images/TT-400%20PhotoNEW1.jpg\">picture on smtnet.com</a><br>does anyone know of any attempts to solder boards with a 3d printer? Either with solder or with conductive filament.<br>I guess it would be an important step in self replication, driving down the cost of the electronics a bit and also great for being able to publish electrical and mechanical projects as a download.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=101",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222446/http://forum.conceptforge.org/viewtopic.php?f=3&t=101&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1017,
+   "author": "NeoTheFox",
+   "date": "2014-02-23T13:39:00Z",
+   "body": "There is a way to make PCB with 3D printer, but it is not exactly like regualr one.<br><a href=\"http://www.instructables.com/id/3D-Printing-3D-Print-A-Solderless-Circuit-Board/\">Here it is.</a> I also think we should use not a conductive paint, but <a href=\"http://en.wikipedia.org/wiki/Wood%27s_metal\">Wood's metal</a>, because its melting temp is 70 deg., while PLA melts at 150-160deg.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=101",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222446/http://forum.conceptforge.org/viewtopic.php?f=3&t=101&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1018,
+   "author": "ChrisK",
+   "date": "2014-02-23T14:33:00Z",
+   "body": "I was thinking soldering the components onto and possibly even drilling standard pre-etched boards but that is pretty cool",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=101",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222446/http://forum.conceptforge.org/viewtopic.php?f=3&t=101&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1026,
+   "author": "Guizmo",
+   "date": "2014-02-24T15:21:00Z",
+   "body": "Wow. I've never seen those. They are very similar to a cartesian printer. I bet they could be easily transformed onto a 3d printer.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=101",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505222446/http://forum.conceptforge.org/viewtopic.php?f=3&t=101&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=101",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505222446/http://forum.conceptforge.org/viewtopic.php?f=3&t=101&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=101"
+}

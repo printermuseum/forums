@@ -1,0 +1,426 @@
+{
+ "id": 12,
+ "board": 7,
+ "title": "Battleship Wally",
+ "author": "smooshed",
+ "date": "2013-12-08T20:10:00Z",
+ "posts": [
+  {
+   "id": 47,
+   "author": "smooshed",
+   "date": "2013-12-08T20:10:00Z",
+   "body": "We are calling our Wally-To-Be \"Battleship Wally\", because we intend to make the frame from 1/2\" aluminum plate. These parts were printed for us by sgraber, I think they turned out great.<br><br>Questions and comments about assembly coming soon!<br><br><img src=\"files/5d738a2cc718/IMG_1708-1.jpg\" alt=\"Plastic Parts\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "IMG_1708-1.jpg",
+     "size": 42514,
+     "listed_size": "51.17 KiB",
+     "file": "files/5d738a2cc718/IMG_1708-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Plastic Parts",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 88,
+   "author": "smooshed",
+   "date": "2013-12-10T20:34:00Z",
+   "body": "I've finished mounting the bearings. Turns out I didn't have to heat the parts. I'm glad, because thinking about melting Wally parts made me nervous.<br><br>Our parts were close enough that all I had to do was take care of some high spots - - - -<br><br><img src=\"files/c44b1a874384/IMG_1709-1.jpg\" alt=\"Printing Artifacts\" loading=\"lazy\"><br><br>------- and some flash. I started by using a small half round file -------<br><br><img src=\"files/ad1a777c915a/IMG_1711-1.jpg\" alt=\"Arm and File\" loading=\"lazy\"><br><br>-- and once I had a handle on what needed to be done I moved on with a dremel. The dremel needs a *very* light touch, but all is good.<br><br>smooshed",
+   "attachments": [
+    {
+     "name": "IMG_1709-1.jpg",
+     "size": 48901,
+     "listed_size": "47.75 KiB",
+     "file": "files/c44b1a874384/IMG_1709-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Printing Artifacts",
+     "inline": true
+    },
+    {
+     "name": "IMG_1711-1.jpg",
+     "size": 58130,
+     "listed_size": "56.77 KiB",
+     "file": "files/ad1a777c915a/IMG_1711-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Arm and File",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 91,
+   "author": "owens-bill",
+   "date": "2013-12-11T18:24:00Z",
+   "body": "Nicholas will tell you that I was <strong>extremely</strong> skeptical of the oven heating trick when assembling the GUS prototype, but I'm convinced - it really does work. I prefer the hair dryer to the oven, though, both for finer control and keeping the heating concentrated on the area that needs it.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 93,
+   "author": "smooshed",
+   "date": "2013-12-11T19:01:00Z",
+   "body": "My backup plan was a heat gun. I have a \"hobby\" one that is meant for shrinking model airplane covering, I think it would have worked well. Then there is our industrial one, Master Appliance brand, lowest temp is 200F, some models go up to 1000F. It would make quick work of PLA :-) Really, though, there was very little to do before the bearings would just \"pop\" in.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 95,
+   "author": "Cozmicray",
+   "date": "2013-12-12T01:05:00Z",
+   "body": "I just used big screw, washers and nut<br>heating bearing helps with tight ones<br><br><img src=\"files/29ae878f5a5b/Wally_Bearing_Press_2.jpg\" alt=\"pressing in bearing on Wally arm\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "Wally_Bearing_Press_2.jpg",
+     "size": 15458,
+     "listed_size": "17.34 KiB",
+     "file": "files/29ae878f5a5b/Wally_Bearing_Press_2.jpg",
+     "link": null,
+     "address": null,
+     "caption": "pressing in bearing on Wally arm",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 98,
+   "author": "Ralphxyz",
+   "date": "2013-12-12T16:19:00Z",
+   "body": "Freeze the bearing!! That is what machine shops do!!<br><br>Ralph",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 102,
+   "author": "Nicholas Seward",
+   "date": "2013-12-12T17:24:00Z",
+   "body": "I would suggest freezing the bearing if it was an interference fit with ductile and/or strong enough metal. The plastic is low strength and fairly brittle. What I like about using heat to get the bearing into its socket is that it relaxes the part.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 103,
+   "author": "Cozmicray",
+   "date": "2013-12-12T17:44:00Z",
+   "body": "This is NOT metal - metal issue<br><br>Heating the bearing just heats the polymer up<br>a bit, evenly to expand hole a bit.<br><br>Heating bearing gives even heat up around polymer hole<br>expanding it for a bit to get bearing in.<br><br>The bearing outside is spherical so you get it by max diameter<br>of sphere.<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 210,
+   "author": "smooshed",
+   "date": "2013-12-22T14:56:00Z",
+   "body": "One of my compadres at Speco was busy inventing problems for our Wally build, and pointed out something interesting. It seems that if there is any variation in the length of the arms for the Z axis mechanism, \"interesting\" things will happen to the bed as it moves up and down.<br><br>So, I got curious, and wanted to see where we stood with respect to arm length variation -<br><br><img src=\"files/5f6310616aba/IMG_1722_1.jpg\" alt=\"Measuring across pins\" loading=\"lazy\"><br><br>Turns out that I was able to find four arms that measured to within .001\" of each other! I didn't expect that, but it means that at least for us there is no problem :-) . Bearing alignment is very good too, most of them are dead nuts on (technical term), a few are a little stiff. This was done with .314 pins, .315 was no-go.<br><br>smooshed",
+   "attachments": [
+    {
+     "name": "IMG_1722_1.jpg",
+     "size": 98410,
+     "listed_size": "105.71 KiB",
+     "file": "files/5f6310616aba/IMG_1722_1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Measuring across pins",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 451,
+   "author": "smooshed",
+   "date": "2014-01-17T14:11:00Z",
+   "body": "We're finally making some progress ! At least, we're simulating making some progress :)<br><br>Before we put a new job in one of the machining centers, Orlando, our part programming guru, runs a simulation of the g code to verify it. The simulation includes a high fidelity model of the machine tool, including fixtures. If there is a bug in the code, much better to crash into a simulated fixture than a real one.<br><br>This is the first operation for Battleship Wally's backboard.<br><br><a href=\"http://www.youtube.com/embed/SDJEfz7-ZcQ\">embedded media on youtube.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 452,
+   "author": "Cozmicray",
+   "date": "2014-01-17T17:39:00Z",
+   "body": "This appears to be insanity for a one off.<br>But looks like fun.<br><br>Are you going to produce thousands of these?<br><br>IMHO all the Wally's that will be built -- are already manufactured?<br><br>People will go to LISA Simpson 2 or others, easier build, simpler, firmware, software supported.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 453,
+   "author": "see3d",
+   "date": "2014-01-17T18:23:00Z",
+   "body": "Just as there are improved versions of the Simpson design in the works (GUS, LISA), there will be improved versions of the Wally design. Simpson and Wally have different strengths. For instance, a future Wally could have unlimited Z in a smaller footprint and lower cost than LISA. Wally might also be much easier to enclose the build area without overheating the important self replicated parts. Every design is an accumulation of tradeoffs between different goals. Change the goals and the optimum design changes with them. :ugeek:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 454,
+   "author": "smooshed",
+   "date": "2014-01-17T21:51:00Z",
+   "body": "We're making two sets of Wally frames. And yes, we are all nuts, but that's besides the point :-)<br><br>We do one offs using the same manufacturing procedures with aluminum plate quite regularly, it's how we produce a lot of our machining fixtures, so Wally is fitting right in to the workflow. But because Wally is a \"government job\", we had to wait a while to find some open machine time. Damn customers, always buying stuff and making us work.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 455,
+   "author": "Cozmicray",
+   "date": "2014-01-18T02:40:00Z",
+   "body": "Well I hope it gets better --- cause there are no Wally builders out there<br>and no help for Wally builders right now!<br><br>I have a built Wally -- but can't tweek the firmware or generate gcode to run it.<br>Probably shelve it for a year or so when there are other users?<br><br>By then HP and Epson will have user friendly 3D printers out????<br><br>:?:<blockquote><cite>see3d wrote:</cite>Just as there are improved versions of the Simpson design in the works (GUS, LISA), there will be improved versions of the Wally design. Simpson and Wally have different strengths. For instance, a future Wally could have unlimited Z in a smaller footprint and lower cost than LISA. Wally might also be much easier to enclose the build area without overheating the important self replicated parts. Every design is an accumulation of tradeoffs between different goals. Change the goals and the optimum design changes with them. :ugeek:</blockquote>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 456,
+   "author": "Dpharris",
+   "date": "2014-01-18T03:55:00Z",
+   "body": "Where are you stuck?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 457,
+   "author": "Cozmicray",
+   "date": "2014-01-18T04:34:00Z",
+   "body": "See Cozmicray's build<br><a href=\"topic:28:342\">http://forum.conceptforge.org/viewtopic.php?f=7&amp;t=28&amp;start=10#p342</a><br><br>1. My table only goes up to about 120mm (151mm in Python code now)<br>need change for python to accommodate that<br><br>2. Get it to remember where it is and where home is<br><br>3. Procedure / code to level bed<br><br>4. Need parameters for Marlin Firmware and R-H software. Width, Depth in Wally units?<br><br>5. Get Bowden to work reliably (tube holders a pain) Air -tripper and J-Head<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 464,
+   "author": "smooshed",
+   "date": "2014-01-18T23:03:00Z",
+   "body": "A bit more progress. This is the actual backboard part after the first machining operation, as shown in the simulation.<br><br><img src=\"files/8a80c5cae12c/IMG_1724-1.jpg\" alt=\"Wally Backboard\" loading=\"lazy\"><br><br>Setting up for the second operation, profiling. Notice that the actual machine tool is not nearly as pretty as in the simulation :-)<br><br><img src=\"files/94cfa9643e2d/IMG_1725-1.jpg\" alt=\"Second Op Setup\" loading=\"lazy\"><br><br>And finally, machining the profile of the part. The part was clamped and pinned to the plate in the chuck. Sorry about the poor picture quality, it's hard to get a good shot through the door with all the coolant spray.<br><br><img src=\"files/4e401d05aa61/IMG_1731-1.jpg\" alt=\"Profiling\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "IMG_1724-1.jpg",
+     "size": 105273,
+     "listed_size": "112.46 KiB",
+     "file": "files/8a80c5cae12c/IMG_1724-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Backboard",
+     "inline": true
+    },
+    {
+     "name": "IMG_1725-1.jpg",
+     "size": 206814,
+     "listed_size": "211.62 KiB",
+     "file": "files/94cfa9643e2d/IMG_1725-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Second Op Setup",
+     "inline": true
+    },
+    {
+     "name": "IMG_1731-1.jpg",
+     "size": 59272,
+     "listed_size": "67.53 KiB",
+     "file": "files/4e401d05aa61/IMG_1731-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Profiling",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 468,
+   "author": "smooshed",
+   "date": "2014-01-19T16:53:00Z",
+   "body": "After a bit more chip flinging, a frame for Battleship Wally appears! It's heavy, but so far the brackets are holding it together.<br><br><img src=\"files/0fa35035b530/IMG_1734_1.JPG\" alt=\"Battleship Wally Frame\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "IMG_1734_1.JPG",
+     "size": 104255,
+     "listed_size": "111.42 KiB",
+     "file": "files/0fa35035b530/IMG_1734_1.JPG",
+     "link": null,
+     "address": null,
+     "caption": "Battleship Wally Frame",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 486,
+   "author": "Cozmicray",
+   "date": "2014-01-20T17:25:00Z",
+   "body": "You may want to check to see the X , Y motors clear the cable holes<br>and don't require a sharp bend for wires.<br>If your controller is going to be out front, the X, Y cables can jusst drop down in front<br><br>Is the one hole at the bottom big enough for 4 motor cables and an AC power cable?<br>(I use 4 wire shielded cable for steppers)<br><br>Think about grommets or plastic inserts in wire holes to protect wires<br>plastic straws my be useful.<br><br>Think about a bolt sticking out the front above Z-slot to anchor Z-string<br><br>Your going to need a new bolt pattern for extruder mechanism.<br>See Air tripper design or SeeMeCNC Ezstruder<br><br>There really should be some water tight doors on Battleship Wally<br>I don't think there is room for 16\" guns?<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 487,
+   "author": "smooshed",
+   "date": "2014-01-20T18:42:00Z",
+   "body": "We have the short motors, so the wires should go straight out the back no problem. Heat shrink, sleeve, spiral wrap etc, will be all over the place, maybe grommets too, depending on where we put stuff. I don't think we are going to put electronics on the inside, they will be in back or on the side, perhaps in a separate box. That only leaves a future bed heater and hot end wiring to route inside. I'm guessing hot end wiring will go over the top with the bowden tube.<br><br>Not sure what you mean about Z-string anchor?<br><br>At the moment the plan is to use Nicholas's latest filament feeder, I believe it will mount on Wally using the existing mounting holes.<br><br>They won't be water tight, but Battleship Wally may get some doors as part of an enclosure, which is why we think the electronics should stay outside.<br><br>No guns, though. Well, maybe a nerf gun. Fire off a few rounds when the prints done to wake somebody up.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=10",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704003817/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 663,
+   "author": "smooshed",
+   "date": "2014-01-26T21:28:00Z",
+   "body": "We still have some parts to make/buy, but in the mean time we have most everything test fit. So far so good. Progress is going to slow down for a while, but I would really like to have Battleship Wally moving under his own power by March. We'll see.<br><br><img src=\"files/6f40e0eee2df/IMG_1737-1.jpg\" alt=\"Battleship Wally Test Fit\" loading=\"lazy\">",
+   "attachments": [
+    {
+     "name": "IMG_1737-1.jpg",
+     "size": 1446622,
+     "listed_size": "1.39 MiB",
+     "file": "files/6f40e0eee2df/IMG_1737-1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Battleship Wally Test Fit",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=20",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171209/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 665,
+   "author": "Nicholas Seward",
+   "date": "2014-01-26T22:04:00Z",
+   "body": "That is really clean looking!. Nice job.<br><br>Note: Even if you use a Ubis hot end (the longest out there) you will be just short of the hot end touch the build plate. I used a 1/2\" board under the basalt to place the hot bed in.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=20",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171209/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 674,
+   "author": "smooshed",
+   "date": "2014-01-27T13:28:00Z",
+   "body": "Yes, one of the things that we are missing is the board (bed) for under the basalt. Didn't want to use aluminum, the idea of putting a heat sink under the heater wasn't appealing :-)<br><br>Just for fun, was thinking about getting a piece of DURABOARD LD FIBER BOARD -<br><br><a href=\"http://www.sunshineglass.com/rcol/b_fusing/kilns-furn.htm\">http://www.sunshineglass.com/rcol/b_fusing/kilns-furn.htm</a><br><br>(scroll down the page a bit)<br><br>Great insulator, and supposedly easily workable in the un-fired state. $16 for 1/2\" thick 12\" X 12\" piece. Only question is how strong it is when it's not fired. Too crumbly perhaps?<br><br>Otherwise, I'm sure I can find a piece of plywood around here and use the basalt as a template for a quick bed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12&start=20",
+    "captured": "2016-07-29",
+    "archive": "https://web.archive.org/web/20160729171209/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d&start=20",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704005046/http://forum.conceptforge.org/viewtopic.php?f=7&t=12&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=12"
+}

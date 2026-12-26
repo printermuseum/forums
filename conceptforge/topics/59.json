@@ -1,0 +1,33 @@
+{
+ "id": 59,
+ "board": 7,
+ "title": "Python Conversion SW",
+ "author": "Cozmicray",
+ "date": "2014-01-11T22:13:00Z",
+ "posts": [
+  {
+   "id": 396,
+   "author": "Cozmicray",
+   "date": "2014-01-11T22:13:00Z",
+   "body": "My max table height is 120mm<br>Calibrated Z-axis, 0 table at bottom, thread under tension +Z is up<br>Can't figure out why it is different from your build?<br><br>Your python program sets table start at 151.<br>If I change the 151 in the python code in wally segmentize.py to 120<br>I get errors and no output generated<br><br>I am using the 05mm-thin-wall.stl calibration item as input (20x20x10 hollow cube 1 layer wall)<br>Using Slic3r with your Slic3r.ini file (Slic3r.Wally_0.3.ini)<br>The slic3r.ini when loaded doesn't seem to populate all the configuration settings?<br><br>With my extruder extender and Bed build-up I'll never be able to<br>use max table height of 151, so I need a fix<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=59",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232826/http://forum.conceptforge.org/viewtopic.php?f=7&t=59&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=59",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703232826/http://forum.conceptforge.org/viewtopic.php?f=7&t=59&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=59"
+}

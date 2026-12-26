@@ -1,0 +1,242 @@
+{
+ "id": 180,
+ "board": 6,
+ "title": "Geris Vienna Build",
+ "author": "geristockreiter",
+ "date": "2015-01-16T02:08:00Z",
+ "posts": [
+  {
+   "id": 2085,
+   "author": "geristockreiter",
+   "date": "2015-01-16T02:08:00Z",
+   "body": "Hi to all in this wonderfull forum.<br><br>My Name is Gerald, i am from Vienna, Austria so please be patient with my quirky English ;)<br>I am also lurking around here for weeks (now for month) and felt in Love with GUS.<br>So here is a Photo of what have done until now:<br><br>this is th highest position of the arms.<br><br>The Hotend is a dummy, i plan th put a E3D into GUS.<br><br>I use RAMPS 1.4 and Repetier Firmware 0.83 with Mr. Sewards Settings. I have wirded up xyz and the endstops to RAMPS and i can moving the arms.<br><br>So what should i do next and how is the calibration done? Is there a HowTo anywhere around ? This is my first 3d printer build and i want the other side of \"utter havoc\" :D<br><br>Greetings from vienna, Geri",
+   "attachments": [
+    {
+     "name": "WP_20150116_02_46_17_Pro.jpg",
+     "size": null,
+     "listed_size": "1.51 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=339",
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "WP_20150116_02_58_07_Pro.jpg",
+     "size": null,
+     "listed_size": "1.22 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=340",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2086,
+   "author": "ajiau",
+   "date": "2015-01-16T06:53:00Z",
+   "body": "Congratulations, that's a very impressive result! I see you have the same relatively lower power steppers as I have. Were you able to get fairly fluid movement without friction?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2087,
+   "author": "geristockreiter",
+   "date": "2015-01-16T08:49:00Z",
+   "body": "Thank you ajiau. looking on your previous posts i see that my spools are mounted in the wrong direction ;)<br>i will correct this asap. the movement of my arms is relative smooth and i use no springs at this time but i must fairly say that my tests are not very accurate. when i open/close the arm manually with the motor installed i feel 2 points where i must use a little more force to go over this points. i dont have exact measured<br>this force it is only my personal feeling and the spools are mounted wrong.<br><br>Grüsse, Geri",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2088,
+   "author": "timrwilliams",
+   "date": "2015-01-16T20:20:00Z",
+   "body": "I agree, a good looking build.<br>I don't think it matters which way round the spools are mounted. Mine are the same as yours with the spool grub screws lined up with the holes in the motor arm.<br>The first part of calibration is the arm movement value, steps/mm. I use Marlin, but I'm sure Repetier will have XYZ values for this. These values are adjusted so that the arm movement measured across the axis of the two arm end bolts equals the value sent by software (or LCD panel). A big Vernier caliper is useful for this but it can be done using a good quality ruler.<br>The second part of calibration is getting bed zero values, but this is probably best done when you have a permanent hot end fitted.<br>I wish you good progress.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2089,
+   "author": "ajiau",
+   "date": "2015-01-19T01:18:00Z",
+   "body": "Mine is now set up so that the grub screw holes lineup with the holes on the motor arm, however the shaft of my stepper is too short, but the screws don't even do anything! It's still better to the this way up though, because of the alignment of the thread holes on the spool. I was having problems with threads crossing over when the spool was upside-down, even though I could correctly tighten the grub screw that way round. ;-/<br><br>I still have not got repeatable movement on mine, and I thing it's mainly a problem with friction. It it worth putting grease on the thread?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2090,
+   "author": "geristockreiter",
+   "date": "2015-01-19T04:18:00Z",
+   "body": "Thank you tim, yesterday my GUS did his first cordinated move and homing. For now, i dont have screwed my spools and have only one mounted in the correct way. I did homing with g1 x-1000 y-1000 z-1000. It helps a lot that i have installed my endstops in the right way. now i think it is time to collect some values for the bed.<br>I dont have a problem with friction, have 3 wraps around the spool downsides and 4 wraps upside.<br><br>Gruesse, Geri",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2108,
+   "author": "geristockreiter",
+   "date": "2015-02-10T11:47:27Z",
+   "body": "Hi,<br><br>today GUS prints for the first Time. And as you can see a first result.<br>WP_20150210_030.jpg<br>I am absolutly happy :D<br>WP_20150210_036.jpg<br><br>Greetings from Vienna,<br><br>Geri",
+   "attachments": [
+    {
+     "name": "WP_20150210_030.jpg",
+     "size": null,
+     "listed_size": "1.48 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=341",
+     "caption": "GUS print his first squirrel",
+     "inline": false
+    },
+    {
+     "name": "WP_20150210_036.jpg",
+     "size": null,
+     "listed_size": "1.31 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=342",
+     "caption": "GUS print his first squirrel a few minuites later",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2015-02-11",
+    "archive": "https://web.archive.org/web/20150211195141/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2109,
+   "author": "timrwilliams",
+   "date": "2015-02-10T13:15:00Z",
+   "body": "Thats a great looking first print. A squirrel if I am not mistaken!!<br>I had many distorted and failed prints before I got anything near that quality.<br>Good work.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2110,
+   "author": "ajiau",
+   "date": "2015-02-10T23:54:00Z",
+   "body": "Wow! Great work! I'm still messing around with my first arm, getting movement to be reliable, low friction etc. Still a *long* way off a finished machine. Can you answer a few questions?<br><br>- What size / model motors do you have?<br>- Did you end up getting the grub screws to fit to the motor shaft correctly?<br>- Can you please take several close up shots of shaft, spool, threading around the bolts, etc for me to use as a reference?<br>- How did the print turn out when finished? Any problems with scale, distortions to shape, skipped steps etc?<br><br>Overall, great work, it's really made me want to get mine finialised and working now!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2111,
+   "author": "geristockreiter",
+   "date": "2015-02-11T11:26:00Z",
+   "body": "Hi.<br><br>Thanks a lot for the compliments :D<br>Unfortunately a few minutes after my posting yesterday the bowdentube went out of the hotend and the print of the squirrel failed. Fixed this and tody i try to print another squirrel with scale 66% 20%infill and 0.3mm Layerheight. ABS 230°C and i put UHU Stic on capton tape. See the results here: <a href=\"https://plus.google.com/u/0/photos/115808320400210208371/albums/6114519250165741281\">https://plus.google.com/u/0/photos/1158 ... 0165741281</a><br><br>ajiau - Standard NEMA17 motors. i have to adjust the motor current in the way that when one arm is closed to the max, the two other arm are open (endstop). then i tried to open the closed arm. If i heard and see missing steps (the spools shrugs) i turn the little pot an my stepper driver a little bit clockwise.<br>- no<br>- i have a lot of photos from my build and i think i can share them via Gogle+ or so.<br>- the print has a lot of errors but it is one of the first prints on my GUS and iam absolutly happy with the results.<br><br>Greetings, Geri",
+   "attachments": [
+    {
+     "name": "WP_20150211_10_16_09_Pro.jpg",
+     "size": null,
+     "listed_size": "1.41 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=344",
+     "caption": "2nd Squirrel",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2112,
+   "author": "ajiau",
+   "date": "2015-02-11T13:03:00Z",
+   "body": "Brilliant! I'm very happy for you. Looks very good!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505211035/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2164,
+   "author": "GrahamHolt",
+   "date": "2015-02-24T18:05:00Z",
+   "body": "This is amazingly good work. It's making me feel like I need to finish my build on the sooner side. Thanks for a much needed kick in the pants.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505211035/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2166,
+   "author": "ajiau",
+   "date": "2015-02-24T22:05:00Z",
+   "body": "You've inspired me too! I bought my own 3D printer (a 2nd hand Prusa Mendel) last week so I can get full-steam into doing my gus! Only AUD$300 so a real bargain too! ;-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505211035/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180",
+  "captured": "2016-05-06",
+  "archive": "https://web.archive.org/web/20160506015018/http://forum.conceptforge.org/viewtopic.php?f=6&t=180&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=180"
+}

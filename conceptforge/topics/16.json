@@ -1,0 +1,66 @@
+{
+ "id": 16,
+ "board": 7,
+ "title": "About the printers",
+ "author": "Nicholas Seward",
+ "date": "2013-12-10T02:00:00Z",
+ "posts": [
+  {
+   "id": 73,
+   "author": "Nicholas Seward",
+   "date": "2013-12-10T02:00:00Z",
+   "body": "You can get all the files here <a href=\"https://github.com/NicholasSeward/ConceptFORGE\">GitHub</a>.<br><br><strong>GUS Simpson</strong><br><br><img src=\"files/2cf0b6150ef1/Simpson.jpg\" alt=\"Simpson.jpg\" loading=\"lazy\"><br><br>GUS is designed to be highly printable and very cheap. I want to make him the desktop standard. He is the most compact of them all but has a respectable 200mm diameter by 150mm tall build volume.<br><br><strong>LISA Simpson</strong><br><br><img src=\"files/9fbce12c6277/LISA.png\" alt=\"LISA.png\" loading=\"lazy\"><br><br>LISA is about $180 more than GUS but has twice the volume. This is the current best in terms of usability. LISA is slower than GUS or Wally.<br><br><strong>Wally</strong><br><br><img src=\"files/9eb5ef74d0f1/Wally.jpg\" alt=\"Wally.jpg\" loading=\"lazy\"><br><br>Wally is just as cheap as GUS but has the advantage of being easier to calibrate for flat prints. Wally and GUS are actually almost the same in every way except geometry.<br><br>Ask questions below and I will flesh this out.",
+   "attachments": [
+    {
+     "name": "Simpson.jpg",
+     "size": 84432,
+     "listed_size": "83.41 KiB",
+     "file": "files/2cf0b6150ef1/Simpson.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "LISA.png",
+     "size": 298439,
+     "listed_size": "291.44 KiB",
+     "file": "files/9fbce12c6277/LISA.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    },
+    {
+     "name": "Wally.jpg",
+     "size": 81224,
+     "listed_size": "80.28 KiB",
+     "file": "files/9eb5ef74d0f1/Wally.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=16",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703232426/http://forum.conceptforge.org/viewtopic.php?f=7&t=16&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 5,
+  "ids": [
+   4337
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=16",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703232426/http://forum.conceptforge.org/viewtopic.php?f=7&t=16&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=16"
+}

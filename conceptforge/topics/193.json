@@ -1,0 +1,85 @@
+{
+ "id": 193,
+ "board": 10,
+ "title": "Silly Idea: GT2 Belt instead of Leadscrews",
+ "author": "CleverUsername",
+ "date": "2015-04-15T19:36:00Z",
+ "posts": [
+  {
+   "id": 2290,
+   "author": "CleverUsername",
+   "date": "2015-04-15T19:36:00Z",
+   "body": "I understand this may sound somewhat ridiculous, but would it be possible and, more importantly, effective to use the same LISA arm and hub kinematics, but replace the expensive Leadscrews with some cheap timing belt, a couple of 3d printed IGUS-style linear bearings and some smooth rods?<br>Wouldn't that cut down the cost a considerable amount?<br><br>I understand that many would suggest going with a Rostock build because it's \"essentially\" the same, but that's not the reason I want to build a LISA with belts. I really do enjoy the look and general \"rad-ness\" of LISA's kinematics. That being said, I'm a student with a pretty thin wallet, so the idea of a LISA with belts is very monetarily appealing.<br><br>I do have a few points/questions regarding a build like this:<br><br>1. Is it even possible/worth it?<br><br>2. Since I would be using belts, the preprocessor would need even MORE math to configure, as I would not be using any screws at all. Would that completely bone the entire idea?<br><br>3. Wouldn't using belts speed up print times?<br><br>4. Are there any other *big* pros/cons that I would be overlooking with this build?<br><br>5. (bonus) Does LISA stand for anything in particular?<br><br>I've lurked on these forums quite a bit, and I'd love to see more activity on here again.<br>What do you think? :D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040425/http://forum.conceptforge.org/viewtopic.php?f=10&t=193&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2291,
+   "author": "Nicholas Seward",
+   "date": "2015-04-15T19:46:00Z",
+   "body": "1) Yes and maybe<br>2) Use standard delta firmware instead. No preprocessor required. (I think... I will have to think harder on this.)<br>3) Maybe (There are lots of factors.)<br>4) The big con is that the single LISA arms aren't as rigid as the standard rostock arms.<br>5) LInear Simpson Alternative<br><br>I will stop here and let you ask more questions.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040425/http://forum.conceptforge.org/viewtopic.php?f=10&t=193&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2293,
+   "author": "CleverUsername",
+   "date": "2015-04-15T20:53:00Z",
+   "body": "Well that sounds great, and I'm currently printing some slightly modified pieces and hope to have a working build sometime soon! I don't think I have any other questions (other than Do you have anything new in the works? :P ) so thank you so much!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040425/http://forum.conceptforge.org/viewtopic.php?f=10&t=193&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2294,
+   "author": "Nicholas Seward",
+   "date": "2015-04-15T21:01:00Z",
+   "body": "I am finally verifying my parametric CoreXZ so I can use it during 3D printer build sessions for students. I am about to build a 1-arm SCARA. That is about it for now.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040425/http://forum.conceptforge.org/viewtopic.php?f=10&t=193&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2301,
+   "author": "Dejay",
+   "date": "2015-04-16T08:34:00Z",
+   "body": "I've thought about the same thing! Mostly because I like how the LISA arms look. They can be printed without requiring \"special\" joins and rods. They LOOK more stable but I guess they aren't. :|<br><br>Instead of smooth rods I would think about openbeam or V-Slot with wheels so the belts always move straight without twisting.<br><br>But then you still have the rather small hub of the Lisa.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505040425/http://forum.conceptforge.org/viewtopic.php?f=10&t=193&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505040425/http://forum.conceptforge.org/viewtopic.php?f=10&t=193&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=193"
+}

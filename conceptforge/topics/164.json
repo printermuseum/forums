@@ -1,0 +1,35 @@
+{
+ "id": 164,
+ "board": 6,
+ "title": "Anybody home?",
+ "author": "Rasputin73",
+ "date": "2014-08-20T03:10:00Z",
+ "posts": [
+  {
+   "id": 1905,
+   "author": "Rasputin73",
+   "date": "2014-08-20T03:10:39Z",
+   "body": "I hesitate to post this but I'm saddened by the lack of activity on here lately. This project, like so many of Nicholas' designs, is innovative and mesmerizing to watch. More importantly, it's also the most RepRap-able design I've seen to date. There is so much potential here.<br><br>So, where has everyone gone? It''s been 2 1/2 weeks since the last post to the forum. I haven't heard of any issues that make me question the usefulness of the GUS. At least none that are 'deal breakers'. Sure there are issues with the printed spools, the need for software pre-processing, string tension, and print scaling accuracy but those are all loose ends. The major engineering is solid. This will never be the dominant 3D printer in the market, but I'm convinced it's the RepRap of the future. That will only happen if it doesn't stall out and loose momentum.<br><br>So whats it going to take?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2014-10-25",
+    "archive": "https://web.archive.org/web/20141025032156/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 9,
+  "ids": [
+   1919
+  ]
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2014-10-25",
+  "archive": "https://web.archive.org/web/20141025032156/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=164"
+}

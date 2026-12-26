@@ -1,0 +1,98 @@
+{
+ "id": 116,
+ "board": 7,
+ "title": "WallyKins",
+ "author": "cdsteinkuehler",
+ "date": "2014-03-13T09:30:00Z",
+ "posts": [
+  {
+   "id": 1142,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-13T09:30:00Z",
+   "body": "I got my first prints out of Wally tonight, so I thought I'd start a \"buildlog\" thread. Everyone seems to be giving their printers names, so I'm calling mine WallyKins. Mostly because I plan on implementing real-time kinematics using LinuxCNC. And it's a cute name. :)<br><br>The first print was done using trivial kinematics and the segmentize.py program, to make sure everything works.<br><br><a href=\"http://www.youtube.com/embed/8DEyW6nI_nE\">embedded media on youtube.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1146,
+   "author": "Nicholas Seward",
+   "date": "2014-03-13T14:08:00Z",
+   "body": "TSA loves to break Wally's. I would suggest unmounting the xy arms. Everything else after being taped down should survive.<br><br>Awesome work. I love the name.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1148,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-13T14:23:00Z",
+   "body": "Thanks, I've been meaning to ask you about the best way to box a Wally. Do you just remove the arms at the shoulder joint (meaning I have to re-string when putting back together), or pull the whole arm/shoulder assembly off the backboard?<br><br>I also have to take at least one flat-screen monitor with me (fingers crossed). At least it was a $10 state surplus special if it turns back into sand. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1149,
+   "author": "Nicholas Seward",
+   "date": "2014-03-13T14:30:00Z",
+   "body": "Restring is the way I would go. It gets much easier as you do it over and over.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1150,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-14T01:13:00Z",
+   "body": "UPDATE: I just got the inverse kinematics working with LinuxCNC. It's <strong>way</strong> too much fun to do coordinated jogs in X and Y and watch both arm motors move! Video to come in a bit...",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1154,
+   "author": "cdsteinkuehler",
+   "date": "2014-03-14T15:43:00Z",
+   "body": "<blockquote><cite>cdsteinkuehler wrote:</cite>UPDATE: I just got the inverse kinematics working with LinuxCNC. It's <strong>way</strong> too much fun to do coordinated jogs in X and Y and watch both arm motors move! Video to come in a bit...</blockquote>False alarm. I did pretty much get this going, but there seem to be some issues with either my math or the LinuxCNC support for inverse only kinematics. So I took an unexpected detour and had to code up forward kinematics. I gave up on a closed form solution, my math mojo just isn't up to the task given the available time. Instead, I'm using \"simple\" wally kinematics, where I assume the arm position doesn't affect the motor drive (as if the motor was mounted on the shoulder arm). Then it's just intersect the two circles to get a predicted XY, use the predicted XY to calculate the arm positions, calculate a the new effective drive command based on the current arm position, lather-rinse-repeat until the error from one step to the next is below your threshold. So far it's taking about 25-30 iterations to get below 0.05mm error.<br><br>Now I've got to pack, so Wally with full kinematics looks like a show-floor activity. Nothing like working in demo mode! :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703190514/http://forum.conceptforge.org/viewtopic.php?f=7&t=116&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=116"
+}

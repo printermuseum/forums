@@ -1,0 +1,85 @@
+{
+ "id": 141,
+ "board": 3,
+ "title": "New: GUS or WALLY?",
+ "author": "kingoddball",
+ "date": "2014-05-05T00:40:00Z",
+ "posts": [
+  {
+   "id": 1456,
+   "author": "kingoddball",
+   "date": "2014-05-05T00:40:00Z",
+   "body": "Hello!<br>I'm not new to the 3D Printers, but to this style, yes!<br>So far I love the GUS.<br>Mostly just because it looks crazy!<br>I have built many of the standard Cartesian style printers and looking for a new type to build and these look fun!<br><br>Now, what would be the best one to build GUS or WALLY?<br>I am building it just \"because I can\" and shock value - They look crazy-awesome. :o<br><br>Unfortunately my current printer only has a small build area of 12*12*12cm...<br>Will this be ok to print other of these?<br><br>Can anyone recommend either style over the other?<br><br>Are these functional/good quality printers?<br>Not an insult at anything or anyone, just wanting to know if these also have the good quality of the standard (i2/i3 type) repraps?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193104/http://forum.conceptforge.org/viewtopic.php?f=3&t=141&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1457,
+   "author": "Nicholas Seward",
+   "date": "2014-05-05T01:29:00Z",
+   "body": "Well, I would have to say both are not ready for prime time. Wally is likely to get replaced with a 1-Arm Scara and GUS isn't printing dimensionally accurate parts yet.<br><br>The good news is that I am about to enter into my summer break and I will be able to spend 80 hours+ a week continuing my work. One of my main goals for this summer is to get a Simpson style printer to self-replicate.<br><br>I am pretty sure all the STLs are good. Several people have printed parts. Give me some links and I will verify those files.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193104/http://forum.conceptforge.org/viewtopic.php?f=3&t=141&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1458,
+   "author": "Nicholas Seward",
+   "date": "2014-05-05T01:36:00Z",
+   "body": "120x120 will be too small for the current designs. However, I will try to target that or smaller for the future.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193104/http://forum.conceptforge.org/viewtopic.php?f=3&t=141&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1459,
+   "author": "kingoddball",
+   "date": "2014-05-05T02:13:00Z",
+   "body": "Thank you for the honest reply!<br>Brilliant.<br>I had a look at the files, I feel I can cut them and rebuild using acetone.<br>I will hopefully post up some images when I start building :)<br><br>Thank you for taking the time.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193104/http://forum.conceptforge.org/viewtopic.php?f=3&t=141&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1463,
+   "author": "Cozmicray",
+   "date": "2014-05-05T22:12:00Z",
+   "body": "I am builder/owner of Wally Chrome.<br>I think one of maybe 3 out there.<br>Very developmental and perhaps concept only<br>I am NOT able to print anything that is reasonable accurate.<br>You must use a Python program to convert gcode to wally gcode.<br>Z axis lift bed a real pain.<br>If you do a Wally consider a different Z axis mechanism.<br><br>I don't think there will be much of a Wally community.<br>but<br>Orphans are cool?<br><br>:cry:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505193104/http://forum.conceptforge.org/viewtopic.php?f=3&t=141&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505193104/http://forum.conceptforge.org/viewtopic.php?f=3&t=141&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=141"
+}

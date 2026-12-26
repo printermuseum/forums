@@ -1,0 +1,59 @@
+{
+ "id": 3,
+ "board": 6,
+ "title": "String configuration",
+ "author": "Samuel",
+ "date": "2013-12-02T20:42:00Z",
+ "posts": [
+  {
+   "id": 4,
+   "author": "Samuel",
+   "date": "2013-12-02T20:42:06Z",
+   "body": "Just a general thread concerning the arm string, to continue from the reprap forum.<br><br>First question: has anyone had any difficulties with string friction / wearing around the bolts? From looking at it, it doesn't seem like it would be too much of a problem, but has anyone tried putting a plastic/metal sleeve over the bolt to wrap the string around instead? It could be an improvement, though maybe not enough to warrant an extra piece.<br><br>I could see it being more important on the pure-plastic Simpson though.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 38,
+   "author": "Ralphxyz",
+   "date": "2013-12-07T17:14:42Z",
+   "body": "That bearing is definitely cool,but wouldn't you have to drastically reduce the size of it?<br><br>Ralph",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 39,
+   "author": "Nicholas Seward",
+   "date": "2013-12-07T19:13:33Z",
+   "body": "Nope. I can have the outer race integrated with sides. The inner race can extend out and be my \"bearing\".",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org:80/feed.php",
+    "captured": "2013-12-09",
+    "archive": "https://web.archive.org/web/20131209001635/http://forum.conceptforge.org:80/feed.php",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 4,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "captured": "2013-12-09",
+  "archive": "https://web.archive.org/web/20131209001651/http://forum.conceptforge.org:80/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=3"
+}

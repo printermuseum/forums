@@ -1,0 +1,44 @@
+{
+ "id": 78,
+ "board": 6,
+ "title": "Azteeg X1 wiring",
+ "author": "Guizmo",
+ "date": "2014-01-27T16:52:00Z",
+ "posts": [
+  {
+   "id": 676,
+   "author": "Guizmo",
+   "date": "2014-01-27T16:52:00Z",
+   "body": "Following Tbog's link:<br><br>Extremely useful. Best to have it here.",
+   "attachments": [
+    {
+     "name": "X1_wiring.jpg",
+     "size": null,
+     "listed_size": "85.44 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=120",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=78",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505073912/http://forum.conceptforge.org/viewtopic.php?f=6&t=78&sid=10e657b37eff6e3180720960376802af",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=78",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505073912/http://forum.conceptforge.org/viewtopic.php?f=6&t=78&sid=10e657b37eff6e3180720960376802af",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=78"
+}

@@ -1,0 +1,220 @@
+{
+ "id": 171,
+ "board": 10,
+ "title": "My Build of the LISA",
+ "author": "fidlerro",
+ "date": "2014-09-23T21:58:00Z",
+ "posts": [
+  {
+   "id": 1992,
+   "author": "fidlerro",
+   "date": "2014-09-23T21:58:00Z",
+   "body": "Design Goals:<ul>1. Follow the original LISA design as close as possible</ul><ul>2. Use the simular lead screw/anti-backlash nut but find a cheaper version of it(.5\" 5 start)</ul><ul>3. Use the same firmware and slicer to keep implementation as simple as possible (if needed update firmware with custom code)</ul><ul>4. Detail/Quality is key, 5 foot construction will be used to print electric guitar bodies</ul><ul>5. Speed of printing is a second to Detail/Quality of print</ul><ul>6. Make frame and assembly as simple as possible (even a 10 year old could do it)</ul><ul>7. Print as many parts as possible (frame included)</ul><ul>8. Custom aluminum heatbed to meet custom design surface</ul><ul>9. Resizing Goals (quick resizing with as few modifications to design as possible):<ul>a. Adjustment to the vertical and horizontal aluminium 1\" square tubing to gain desired print area</ul><ul>b. Adjustment print arm size (arm from shoulder joint to elbow joint)</ul><ul>c. Adjustment custom aluminum heatbed (change dimensions and number of heat resistors)</ul><ul>d. NEMA23 KL23H256-20-6A stepper motors so the length/weight of lead screws will not be a concern when re-sizing (within reason, 10 foot lead screws are not in reason)</ul><ul>e. Strong enough power supply 12V 30A so during re-sizing power consumption isn't an issue.</ul></ul>Here is my current progress:<br><br>I am stuck on the arms. I'm looking for a simple equation to determine the optimal arm length.<br><br>So, any help in this matter would be much appreciated. In the meantime, my thought is to review the firmware to see if I can determine how it's calculating the coordinates. My guess is that the arm length will be important in these calculations. :)<br><br>Again, any help, comments, and/or concerns with my approach is appreciated,<br>Robert Fidler, Springfield, Missouri",
+   "attachments": [
+    {
+     "name": "WP_20140914_001.jpg",
+     "size": 888931,
+     "listed_size": "898.62 KiB",
+     "file": "files/6f661aa314b1/WP_20140914_001.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Current Progress",
+     "inline": false
+    },
+    {
+     "name": "WP_20140923_002.jpg",
+     "size": 1284322,
+     "listed_size": "1.25 MiB",
+     "file": "files/52666171a911/WP_20140923_002.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Arm Length Issue",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1993,
+   "author": "Nicholas Seward",
+   "date": "2014-09-24T02:40:00Z",
+   "body": "There is no LISA firmware (I use a preprocessor that transforms the gcode from spatial coordinates to motor coordinates.) and it won't be easy to put on a standard AVR controller. (This is not your standard delta kinematics.) Any of the new ARM controllers running Smoothieware should make it easy to put in the kinematics. (No firmware also means no automated leveling.)<br><br>The arm length is more of a personal thing. Longer arms keep the speed from dropping around the perimeter. Shorter arms get you more height. If you would like a minimum, calculate the length of the arm needed to get the effector to the far side of the print area if the arm is horizontal. Take that length and add 15% to keep the arm at least 30 degrees from horizontal.<br><br>Torsional stability of the arms is key to effector rigidity. Make sure your arms have no torsional play. Even with rigid arms, I am pretty sure the effector's rigidity is going to seem less than ideal. I was concerned but it didn't seem to mess with the prints. I think double shear joints would be better than my single sided arms. If you are going to use square tubing this will be appropriate. Just print 4 yolk pieces and then make sure the clamp the crap out of the tubing.<br><br>The screw is a huge weak point of the design. It is likely that you will have some screw wobble. Even if the screw is withing 100um of straight this will cause differences of 200um because of the rotation of the screw. 200um doesn't sound like a lot either but that might change the position of the effector by more than that. The result will be subtle waves in the print. For me, it is not an issue but I wouldn't accept this in a product. A more patient person than me could straighten the problematic screws.<br><br>Great progress so far. It looks very clean. I can't wait to see it move. Let me know if there is anything you need help with.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2019,
+   "author": "fidlerro",
+   "date": "2014-10-13T00:43:43Z",
+   "body": "Thanks for the quick reply and sorry the the delayed response.<br>Been a busy 2 weeks :)<br>1016829_10152775687358516_4950828116857642173_n.jpg<br>10665751_10152775686623516_5515300164743163345_n.jpg<br>10649562_10152775687008516_1337512712152728729_n.jpg<br><br>I am looking at using Repetier-Firmware to run the printer, adding 6 end-stops and a custom aluminum heated bed.<br><br>Thanks again for all the assistance.<br>Robert Fidler, Springfield, Missouri",
+   "attachments": [
+    {
+     "name": "1016829_10152775687358516_4950828116857642173_n.jpg",
+     "size": 59336,
+     "listed_size": "58 KiB",
+     "file": "files/135d6c73eccb/1016829_10152775687358516_4950828116857642173_n.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Top View",
+     "inline": false
+    },
+    {
+     "name": "10665751_10152775686623516_5515300164743163345_n.jpg",
+     "size": 60155,
+     "listed_size": "58.8 KiB",
+     "file": "files/ff79cda06b85/10665751_10152775686623516_5515300164743163345_n.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Front Right",
+     "inline": false
+    },
+    {
+     "name": "10649562_10152775687008516_1337512712152728729_n.jpg",
+     "size": 61720,
+     "listed_size": "60.33 KiB",
+     "file": "files/499fb6636ecc/10649562_10152775687008516_1337512712152728729_n.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Back",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=10&t=171",
+    "captured": "2016-08-06",
+    "archive": "https://web.archive.org/web/20160806155235/http://forum.conceptforge.org/feed.php?f=10&t=171",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2020,
+   "author": "Nicholas Seward",
+   "date": "2014-10-13T01:07:00Z",
+   "body": "Unless you write some custom Firmware the 6 end stops won't do you much good except protect you against crashes. It isn't as simple as turning a motor until you hit a limit switch to home. Once one is homed, you lose that position as soon as any other motor turns. You would need a relatively fancy homing procedure.<br><br>1) Move all arms up until one hits<br>2) Move all arms back down by one turn<br>3) Then dance like below<pre><code>backoff=1\nacceptable_error=.001\nwhile backoff&gt;acceptable_error:\n    for motor in motors:\n       motor.driveToEndstop()\n       motor.drive(backoff)\n    backoff=backoff/4</code></pre>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2021,
+   "author": "Feign",
+   "date": "2014-10-13T19:30:00Z",
+   "body": "Yeah, the Lisa seems like such a simple, straightforward machine until you start taking everything into consideration, and then the horror sets in. :P",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2022,
+   "author": "Nicholas Seward",
+   "date": "2014-10-13T20:14:00Z",
+   "body": "@Fidlerro: Wait, is that Superman's cape? Is there a LISA in the Fortress of Solitude?<br><br>@Feign: Yeah, the design was never meant to be taken too seriously. It all stems back to a forum post about using screws for a Rostock. I said that was a dumb idea for many reasons. I felt bad. I decided to come up with possibilities that using screws would provide that belts would not. Using the screw as a pivot and a linear guide was what I came up with. LISA was my best stab even though I knew full and well that it would have a few issues. (Backlash, wobble, stability, control) I really had no intention to ever build her but my students wanted to take it on as a project and I already had her fully modeled.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2079,
+   "author": "fidlerro",
+   "date": "2015-01-02T02:26:00Z",
+   "body": "Yes, Nicholas Seward; that is my superman cape. :D<br><br>Sorry for taking so long to reply, work's been keeping me busy.<br><br>I ended up revamping the arms with Rostock arms and platform.<br><br>I am using Repetier-Host and it's firmware. This is taking for ever, not sure on some of the values needed. As of now, I am moving VERY slowly but moving. It appears to move about 10 mm for every 100 mm it should be moving.<br><br>So I still have a lot of tuning to go.<br><br>If you have any thoughts of why it's scale is so drastically off, please let me know. :)<br><br>Thanks again for everything,<br>Robert Fidler,<br>Springfield, Missouri",
+   "attachments": [
+    {
+     "name": "alive001.jpg",
+     "size": 52351,
+     "listed_size": "51.18 KiB",
+     "file": "files/a39f4d0854c5/alive001.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Front",
+     "inline": false
+    },
+    {
+     "name": "alive002.jpg",
+     "size": 253971,
+     "listed_size": "248.07 KiB",
+     "file": "files/e5ce5caf188a/alive002.jpg",
+     "link": null,
+     "address": null,
+     "caption": "All Arms",
+     "inline": false
+    },
+    {
+     "name": "alive003.jpg",
+     "size": 299334,
+     "listed_size": "292.37 KiB",
+     "file": "files/5fa375a30bc5/alive003.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Arm and Shoulder",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2228,
+   "author": "Dejay",
+   "date": "2015-04-03T10:44:00Z",
+   "body": "Nice design! I actually thought about this today and I keep coming back to the LISA design for some reason.<br><br>This is a late reply and just a guess. But maybe the scale is simply off because of the pitch of the lead screws? Your lead screw have a pitch of 12.7mm and a 16 tooth GT2 pulley has 32mm. Maybe you have to adjust steps/mm and/or acceleration?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2391,
+   "author": "fidlerro",
+   "date": "2015-04-29T17:49:00Z",
+   "body": "@Dejay<br><br>Good idea and I'll look into that.<br>Work has been crazy busy this year and I haven't had a change to revise this.<br>I am thinking also I might have mis-calculated the pitch used on the Repeater-Host Configuration Tool.<br><a href=\"http://www.repetier.com/firmware/v091/\">http://www.repetier.com/firmware/v091/</a><br><br>I will update this thread when I find my bug in case anyone else is using this firmware with a lead screw delta printer design.<br><br>Thanks again for the ideas?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505070209/http://forum.conceptforge.org/viewtopic.php?f=10&t=171&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=171"
+}

@@ -1,0 +1,46 @@
+{
+ "id": 29,
+ "board": 10,
+ "title": "Danny's Build",
+ "author": "dannydefe",
+ "date": "2013-12-17T23:25:00Z",
+ "posts": [
+  {
+   "id": 151,
+   "author": "dannydefe",
+   "date": "2013-12-17T23:25:00Z",
+   "body": "My build will be similar to what Nicholas has drawn up however I anticipate using more composite components. Here is my conceptual drawing, let's see how close I come on the finished product.<br><br><a href=\"https://lh3.googleusercontent.com/WXmpvMcbhhpMB3ju0RyMrQrzbcS-tmIKHkJmguaVDwc=w144-h87-p-no\">picture on lh3.googleusercontent.com</a><a href=\"https://lh6.googleusercontent.com/6-sk945zyb2UISWm48E7MOBolK-fALxiI0JXuNqTVw=w105-h144-p-no\">picture on lh6.googleusercontent.com</a><a href=\"https://lh3.googleusercontent.com/FPOZNFrEkc3zv62XxcX9fuNYa1XsPz_otguowDY7VQ=w82-h144-p-no\">picture on lh3.googleusercontent.com</a><br>Specifically the side support structure will be carbon fiber sandwich infusion construction. If the initial build is successful I'll probably go back and build finish tooling for the part.<br><br>Here is my first impressions of the 7/16 screw. They look really good and are substantially stiffer than the 3/8 screws by many factors<br><br><a href=\"https://lh4.googleusercontent.com/-U8XT6VAT-ZQ/UrDX6yvRwQE/AAAAAAAAAKM/-Mfweb8qjN4/w209-h142-p/2013121702\">picture on lh4.googleusercontent.com</a><br><br>Here's an update on the screws and the plating process. I was a little disappointed that one of the shipments from Roton (the screws) had some minor surface rust so they needed more work prior to plating process. I initially had to start out and wire brush and polish them.<br><br>This tank set up is specifically for the screws, the first tank is cleaner the second tank copper alkaline solution (blue), in the third tank is nickel (green).<a href=\"https://lh6.googleusercontent.com/gmwPHMw8x6Lc7hj-TWG_sBuDXmSebcgUj0ZOcbC8yDY=w155-h207-p-no\">picture on lh6.googleusercontent.com</a><a href=\"https://lh6.googleusercontent.com/m4nYLfegG8jG--SF6gZGO_IjOl4-HP4hNwvNPBwox64=w155-h207-p-no\">picture on lh6.googleusercontent.com</a><br><br>Although you can build up dimensions with copper, the copper alkaline solution doesn't really build thickness so it's primarily for preparation for the nickel.<br><br>The nickel tank theoretically can build thickness but I'm not quite sure how much we need to . The nuts for the screws we bought seems to have a small amount of backlash which we could eliminate by building nickel.<br><br>The good thing about the nickel tank is we can always go back and build more so for now I'm just doing it for protective coating.<a href=\"https://lh4.googleusercontent.com/PV4OujKNAACkPvqMsg6VWW-IjmPju_EOwjv9LRWPCZQ=w109-h145-p-no\">picture on lh4.googleusercontent.com</a><a href=\"https://lh5.googleusercontent.com/JWiX9VBzkg7q7mR58PlZoWXKTFGF_stuksK1FfQUpe0=w122-h162-p-no\">picture on lh5.googleusercontent.com</a><br><br>Okay, I finally was able to get my big Delta to print accurately and started printing the parts.<a href=\"https://lh5.googleusercontent.com/VsCM7Ux2LtwlDN41evcin8eaNginwIoLYJO4negFm2k=w155-h207-p-no\">picture on lh5.googleusercontent.com</a><a href=\"https://lh3.googleusercontent.com/JSQWHx80L4dr_LrJLlQdLvh5LJTJc06BB_VbACeuOLE=w276-h207-p-no\">picture on lh3.googleusercontent.com</a><br>I posted a video of some of the first rough moves on my build.<br>It's just barely assembled, a lot of the components are loose. qNow I have to sit down and work out the tuning and geometry measurements properly. I think the 7/16 screws are really going to do a great job, they really seem quite stiff.[url]https://plus.google.com/photos/115669878223578382437/albums/5959879119354799361?authkey=CKKs54bp2ZzTbg<br>[/url]<br>12-22-2013<br>Before getting into more details of my build, I want to explain exactly what I'm doing.<br>I believe in rapid and multiple prototyping, that basically means that the first several prototypes are rough and the finish work is left for the next or the final generation.<br>What I'm trying to do with the bearing screw attachment is just the first variant floating in my head. The screws are held captive by pressfit and JB Weld in the aluminum. The bearing is pressfit from underneath and still needs retaining of some kind. The split collar holds the screws from raising up, and also there's a small hole for the Allen screw to attach the stepper motor shaft. I was thinking of some type of motor mount but I was concerned about sound transfer so I came up with this floating assembly which has the blue silicone rubber resting on the frame.<br>The top bearing assemblies are not finished yet ,I have temporary nylon sleeves just for testing, not quite sure what I'm going to do.<br><br><a href=\"https://lh5.googleusercontent.com/cWy1EPoQNGLUepeddK181aZg9xrFcPe7uvWe2ot8DrU=w278-h208-p-no\">picture on lh5.googleusercontent.com</a><a href=\"https://lh6.googleusercontent.com/WTitxkNrCiEOqSv8cL70-P11blLBkiGpcibXmfOrXDg=w278-h208-p-no\">picture on lh6.googleusercontent.com</a><a href=\"https://lh4.googleusercontent.com/4UWVTPF8-O2Io3QH2pwI8tkmqNiykWN_zeu-9bQZgUw=w279-h208-p-no\">picture on lh4.googleusercontent.com</a><a href=\"https://lh6.googleusercontent.com/WL1jU3sLvUYFlAFF0evTRu4e58pl_mjsmdFQY5O_W24=w278-h208-p-no\">picture on lh6.googleusercontent.com</a><br>1/9/2014<br>Sign me up for the first print club. It took me a while to learn Python and the procedure for converting the code, But actually it's quite simple. I'll try to make a video of the whole procedure to help out others.<br>Initially I had problems with the printer cupping similar to the deltas but I believe it was just a corrupt configuration -H file .<br>I'm hoping after several other builds are completed we can start working on additional coding for the end stops and more.<br>The 7/16 screws are quite stable ,however I do notice a little bit of backlash which I have to control somehow.<a href=\"https://www.youtube.com/watch?v=2fPubSZAQFM&amp;feature=youtu.be\">https://www.youtube.com/watch?v=2fPubSZAQFM&amp;feature=youtu.be</a><br><br>3-4-2014<br>After redesigning the arm to function in line instead of offset, I printed one part for testing as you can see in the photo. Everything seems to function normally and when I have time I will print the other two. I've also cleaned up a little bit of the wiring and placed the ramps board underneath, although not ideal it's good enough for now.<img src=\"files/b22fa6762f47/IMG_8902.JPG\" alt=\"Image\" loading=\"lazy\"><img src=\"files/55285bbd6b53/picture.jpg\" alt=\"Image\" loading=\"lazy\"><a href=\"https://lh6.googleusercontent.com/-UwO0k2cWVsI/UwVJgHS1MjI/AAAAAAAAAVY/ZRoUDEaulNY/w712-h534-no/20140219_142107.jpg\">picture on lh6.googleusercontent.com</a><br>I'm very pleased with the rigidity of the corner composite pieces, although doing these in extruded aluminum would also be very interesting.<br><br>So far the only down point I can see is the excessive play in the screw nuts. We need to come up with a way of manufacturing these ourselves as they are quite expensive. The tolerance doesn't seem to be as tight as it should be.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=29",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005719/http://forum.conceptforge.org/viewtopic.php?f=10&t=29&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 156,
+   "author": "owens-bill",
+   "date": "2013-12-18T16:26:00Z",
+   "body": "Wow, that looks sharp with the nickel plating. And the printed parts look like they came out just right. Nice choice of color, that's what our (yet to be assembled) Wally looks like ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=29",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505005719/http://forum.conceptforge.org/viewtopic.php?f=10&t=29&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=29",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505005719/http://forum.conceptforge.org/viewtopic.php?f=10&t=29&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=29"
+}

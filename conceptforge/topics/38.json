@@ -1,0 +1,33 @@
+{
+ "id": 38,
+ "board": 3,
+ "title": "Hair-dryer controller for heated chamber",
+ "author": "Jason Fisher",
+ "date": "2013-12-27T11:33:00Z",
+ "posts": [
+  {
+   "id": 244,
+   "author": "Jason Fisher",
+   "date": "2013-12-27T11:33:00Z",
+   "body": "Mount the sensor mid-way up the chamber, and it will only heat for taller parts. :)<br><br><a href=\"http://hackaday.com/2011/02/25/diy-hot-air-hand-dryer-an-ocd-sufferers-best-friend/\">http://hackaday.com/2011/02/25/diy-hot- ... st-friend/</a><br><br>Wrap the build area in a mylar blanket?<br><br><a href=\"http://www.amazon.com/Emergency-Mylar-Thermal-Blankets-Pack/dp/B000GCRWCG/ref=sr_1_1?ie=UTF8&amp;qid=1388143905&amp;sr=8-1&amp;keywords=mylar+sheets\">http://www.amazon.com/Emergency-Mylar-T ... lar+sheets</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=38",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505093042/http://forum.conceptforge.org/viewtopic.php?f=3&t=38&sid=10e657b37eff6e3180720960376802af",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=38",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505093042/http://forum.conceptforge.org/viewtopic.php?f=3&t=38&sid=10e657b37eff6e3180720960376802af",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=38"
+}

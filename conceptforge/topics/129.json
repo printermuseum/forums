@@ -1,0 +1,623 @@
+{
+ "id": 129,
+ "board": 6,
+ "title": "Boston, MA USA Build Log",
+ "author": "GrahamHolt",
+ "date": "2014-04-08T16:55:00Z",
+ "posts": [
+  {
+   "id": 1311,
+   "author": "GrahamHolt",
+   "date": "2014-04-08T16:55:00Z",
+   "body": "I've been lurking for a while now, but I've decided to make my intentions public. I am working towards building a GUS Simpson. You guys seem like a good group, and I'm pleased to join you.<br><br>About me, let's see, I work in a research lab that studies the brains of children as the develop. There aren't a lot of off the shelf solutions for this sort of work, so I provide creative solutions for creative problems. I grew up on a diet of McGuyver and the A-Team, took things apart and that sort of thing.<br><br>So far I'm in the part gathering stage, with bearings, RAMPS, and some optical switches in hand. More parts are on order.",
+   "attachments": [
+    {
+     "name": "BearingsBoardsSwitches.JPG",
+     "size": null,
+     "listed_size": "544.55 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=228",
+     "caption": "Initial Parts- Bearings, Boards, Optical Switches",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1312,
+   "author": "timrwilliams",
+   "date": "2014-04-08T17:35:00Z",
+   "body": "Welcome-<br>Yes it is a great forum. I am a retired UK medic and got lured in like you.<br>It looks like you have made a good start, you can have fun loading the firmware. I got GUS working with Sprinter, but I wouldn't reccomend it, I am in the middle of switching to Marlin. There are other options.<br>Hope it goes well.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1479,
+   "author": "GrahamHolt",
+   "date": "2014-05-09T13:07:00Z",
+   "body": "Thank you for the welcome Tim. It is certainly reassuring knowing that there are others working on the same thing and I hope to be able to contribute something to the effort.<br><br>It's been a bit slow here lately, but I've been busy collecting parts. Here is a picture of: an order of hardware from Fastenal, push in connectors, guitar tuners, power supply, 9\" mirror build plate, PLA and fishing line.<br><br>I've got the two plates and a bunch of electronics to go, but I'm making good progress. I did place an order for the stepper drivers, so I should be able to start playing around with a salvaged stepper motor soon.<br><br><a href=\"http://gholtblog.files.wordpress.com/2014/05/pileofparts.jpg?w=1000\">picture on gholtblog.files.wordpress.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1483,
+   "author": "Niggle",
+   "date": "2014-05-11T04:54:00Z",
+   "body": "Welcome Graham and I hope you have fun with your build.<br><br>Mounting the optical switches could be a challenge. There is barely room for the microswitches, but I'm sure you'll find a way.<br><br>The pushfits will be even more of a challenge. Take a look at the exploded diagram of the hub. Look closely at the hub screw. The Bowden tube fits inside the screw. An M4 nut is screwed onto the end of the tube and then fits into the nut trap in the end of the hub screw. The hub screw is threaded into the hub bottom until it makes contact with the top of the hop end. There really isn't anywhere in there to put a push fit.<br><br>The filament drive end of the tube depends on what you use for a filament drive. Nicholas' design uses another nut trap but a pushfit might be useful if you pick some other filament drive for your build.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1485,
+   "author": "NeoTheFox",
+   "date": "2014-05-11T12:58:00Z",
+   "body": "<blockquote>There really isn't anywhere in there to put a push fit.</blockquote>Nope, there is. All you have to do is buy M5 pushfits and make hole on the top hub nut bigger. This way instead of screwing a tibe to the nut you'll screw a pushfit. Imrahil have already done it (http://forum.conceptforge.org/viewtopic.php?p=769#p769)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1489,
+   "author": "GrahamHolt",
+   "date": "2014-05-11T23:48:00Z",
+   "body": "@Niggle Thanks for the welcome. I haven't decided upon the filament drive yet, but utilizing a design that uses the push fit connectors is not off the table for me.<br><br>I wasn't sure about the optical switches, but I had them on-hand so I had hoped to use them. If I can't get them to work, I've got a set of salvaged mechanical switches that I can use. The first printer I'm building is more of a wide open design that can use the optical switches without a problem, so they can always go in there. While I've taken a look at the exploded view, I still have some mental connections to make. Once I have all the parts in front of me, I hope that it will make more sense to me.<br><br>@NeoTheFox That's reassuring, thank you for that information. It's nice to know that I'm not crazy in wanting to try this.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1491,
+   "author": "Niggle",
+   "date": "2014-05-12T02:04:00Z",
+   "body": "Sorry, I hadn't paid enough attention to Imrahil's build photo's.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1643,
+   "author": "GrahamHolt",
+   "date": "2014-06-09T13:05:00Z",
+   "body": "Acquisition of parts continues slowly. So far I have everything except the stepper motors, hot end and Bowden tube. These items I can source from QU-BD, but more money going to them is pending the fulfillment of a kickstarter pledge. I really can't print the GUS components until after that point, so the order won't hold up my build.<br><br>I have the build plates cut, and I've sealed the edges, but I need to seal the flat surfaces, prepare for painting, prime and paint. I'm using plain old 1/2\" MDF, so the sealing and painting will be important.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1644,
+   "author": "SimianSteam",
+   "date": "2014-06-09T16:44:00Z",
+   "body": "Ah, so you got caught up in the OneUp/TwoUp mess too, huh? I ended up cancelling mine and ordering the parts to build a Prusa i3 Rework. Twice as much, but much bigger build area. Still haven't received the promised refund. Terrible company. I really wish there was somewhere else to source the parts for a GUS from, because I want to build one of these next. I'll probably just bite the bullet and buy them from QU-BD anyways.<br><br>Looking forward to following your build progress!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1645,
+   "author": "Nicholas Seward",
+   "date": "2014-06-09T16:50:00Z",
+   "body": "I am going to remove all the links to QUBD in the BOM. What parts are you having trouble sourcing elsewhere? I can probably give you a suggestion or two.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1646,
+   "author": "Niggle",
+   "date": "2014-06-09T17:54:00Z",
+   "body": "Stepper motor are easy to find on Ebay. I got a set of four from a guy in CA.<br><br>However, <a href=\"http://www.tridprinting.com/\">http://www.tridprinting.com/</a> is a good one stop shop. The part I had most trouble with was the hobbed gear and that was because shipping was excessive for the gear on its own.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1647,
+   "author": "GrahamHolt",
+   "date": "2014-06-10T14:03:00Z",
+   "body": "Thanks Niggle, that helps.<br>With the stepper motors I'm wondering what the vital stats are for GUS.<br>-Are high torque motors needed for the arms and the extruder?<br>- What would be the minimum torque that I could get away with?<br><br>I'm having trouble finding the same specs as the ones at QU-BD. I've got a few stepper motors that I can play with, but I don't have all the specs on them, though one looks to be a beefy NEMA 17 that could work.<br><br>E-bay is where I got my hobbed pulley, so I'm not adverse to shopping there, I just worry about picking the right motors.<br><br>There are places online to get the Bowden tube, I'm just looking for a reasonable price.<br><br>The hot end will be the hardest one as QU-BD makes the clones. I could get a real ubis hot end or jump into the j-head pool. I'm not sure about the j-head as this is a vital part to be thinking about deviating from considering my lack of experience with them.<br><br>Thoughts?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1648,
+   "author": "brandonh",
+   "date": "2014-06-10T15:49:00Z",
+   "body": "J-heads are tried and tested, just like Ubis hot ends. I've had excellent results with both.<br><br>The nozzle size is harder to change on the J-head vs Ubis, but I think the J-head design potentially can have a sharper heat break (a good thing) due to the greater potential for active cooling. My Printrbot Ubis has jammed twice when I left the hotend on without active cooling, but if you only enable the heater when the print is ready, you shouldn't have any problems there.<br><br>For me though, the big advantage of the J-head is the range and diversity of mounts for these that will match Simpson because of the Kossel-compatible flange, from things like goopyplastics's c-clip (<a href=\"http://www.thingiverse.com/thing:107890\">http://www.thingiverse.com/thing:107890</a>) to Johann's Kossel fan shroud (<a href=\"https://github.com/jcrocholl/kossel/blob/master/hotend_fan.stl\">https://github.com/jcrocholl/kossel/blo ... nd_fan.stl</a>) to Glenn Beer's fan mount (<a href=\"http://www.thingiverse.com/thing:335047\">http://www.thingiverse.com/thing:335047</a>).<br><br>FWIW, SpiderPig's prints were all with a J-head with 0.35 nozzle, using Johann's fan shroud.<br><br>Also, regarding stepper torque, I would go with as high torque as you can find. There's enough friction in the system that a little extra torque would come in handy. My Kysans were near the edge of the passive cooling limit (~1A stepper driving setting) and at the most-extended position would sometimes slip. Ultimachine's web site has the torque specs for these.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1652,
+   "author": "gyronictonic",
+   "date": "2014-06-13T03:50:00Z",
+   "body": "Hey Graham,<br><br>This is Chris, you contacted me through 3DHubs. I usually lurk around here but it's been a while since I browsed the forum. Let me know if you need any parts, I got a bunch. BTW, don't get the anUBIS, it's not that good. I have two and only got one of them working. Too much back pressure when extruding, even on a direct drive setup. Using it for a bowden setup may chew up the filament.<br><br>If you need some assistance in acquiring printed parts, feel free to contact me. I could print a few parts for free but really, I would like to see a working Simpson here in Boston. Nick would be happy!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1684,
+   "author": "GrahamHolt",
+   "date": "2014-06-16T18:03:00Z",
+   "body": "@brandonh @gyronictonic<br>Those are some good arguments for the j-head, and I'm leaning that way. It is very battle tested and the parts are widely avaialable.<br><br>@gyronictonic<br>Thank you for your offer of help. I will definitely call upon you if I get irrevocably stuck and am in need of a few random bits of magic 3D printer parts. With everyone's help here, I think I'll be able to source everything that I need shortly.<br>I will let you know if I get stuck and need some parts printed as well.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1849,
+   "author": "GrahamHolt",
+   "date": "2014-07-02T15:18:00Z",
+   "body": "@brandonh<br>Since I'm planning on printing PLA for now on this machine, I'd definitely need some cooling. A fan adds extra weight there and I'm worried about that since it would be on one of three sides.<br><br>I'm also trying to figure out what needs cooling, is it the fins, the object or both.<br><br>Sorry if that's dumb one, just trying to figure as much of this out ahead of time as possible.<br><br>On the plus side, I'm done with my two base pieces and have ordered all remaining components aside from the hot end. Thanks for your help guys.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1853,
+   "author": "Nicholas Seward",
+   "date": "2014-07-02T17:50:00Z",
+   "body": "My GUS uses a UBIS that doesn't need any active cooling. I do use a big off printer fan to cool the printed part.<br><br>I have used the Anubis hot end. It won't work without some active cooling on the PEEK. I wouldn't suggest it at this time. If you are going to actively cool you might as well get a E3D hot end.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1854,
+   "author": "Niggle",
+   "date": "2014-07-02T18:26:00Z",
+   "body": "As I understand it, and I could easily be mistaken, there are two reasons for using fans.<br><br>The first is that heat from the heater block creeps up the extruder enough to soften the filament before it gets to the heater block. This leads to the filament expanding in the top of the hotend, eventually jamming there. Hotend designers try to mitigate this with a thermal break just above the heater block. Passive cooling (fins) and active cooling (air flow over the upper shaft and any fins) help.<br><br>Another issue is that small fans are gloriously inefficient. Air doesn't like being pushed through small passages so the amount of cooling from a small fan is limited. A shrouded fan (squirrel cage style) is recommended for cooling the hotend because it is far more efficient than a plain fan of the same size. The Makerbots use a shrouded fan with some success.<br><br>The second is to cool the extruded plastic so that it doesn't flow once it fuses with the print. This is an interesting problem since you need to give the extruded filament time to fuse but not time to flow afterwards, doing this without pushing enough air at the print to distort it. Further, you need this to work regardless of the direction the extruder is moving. However, the designs I have seen simply point a fan in the general direction of the tip of the extruder.<br><br>Another issue is that small fans are gloriously inefficient. Air doesn't like being pushed through small passages so the amount of cooling from a small fan is limited. A shrouded fan (squirrel cage style) is recommended for cooling the hotend because it is far more efficient than a plain fan of the same size.<br><br>For the GUS, I would not worry too much about the weight of the hub unless you have weak motors that run warm. Otherwise, you should be able to crank up the power slightly for the arm(s) carrying the extra weight. That is, if you have not already bought your motors, find ones that have more torque than those listed in the BOM.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1861,
+   "author": "GrahamHolt",
+   "date": "2014-07-03T16:30:00Z",
+   "body": "@Niggle<br>OK, that was my understanding of the situation as well with some important missing details added. The motors are purchased, and they are spec'd out just slightly higher than the ones in the BOM.<br><br>My mind keeps going to a system where a larger remote fan could be blowing air through one or more flexible tubes along with the bowden tube. Each would go to a specific section that needed it. I'm pretty sure this won't work as pressure would be needed and that's beyond the scope of my skills/budget/space. If my printer with anubis hot end comes soon then I can take a look at that myself to see if it will work. I'm trying to keep the added complications to a minimum, but I guess that I'll figure it out with either hot end.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1969,
+   "author": "GrahamHolt",
+   "date": "2014-09-03T16:47:00Z",
+   "body": "Quick update on my build. My 3D printing mentor has been printing out the parts, and they are coming out pretty well. So far I have one arm and the hub put together. While I'm waiting for more parts, I'll start to wire things up. At this point I'm pleased with my progress, and hope that it goes smoothly.<br><br>I know that the GUS 2 is cooking, but since I already have the parts, I'm moving forward with this build.",
+   "attachments": [
+    {
+     "name": "GUSArmAndHub.JPG",
+     "size": null,
+     "listed_size": "1.62 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=307",
+     "caption": "1 GUS Arm and Hub are built",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=10",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506022005/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1994,
+   "author": "GrahamHolt",
+   "date": "2014-09-24T13:24:00Z",
+   "body": "Just a quick update. I've stringed all of the arms and populated them with what I have. I need to finish with the end stops though. I am having issues with the hub tube as it seems to come loose from the bottom hub piece quite easily. Any tips on shoring that up?<br><br>I'm excited that this is starting to look like a GUS after all these months.<br><br>I've got a J-head on order as well as some header pins. I need to wire up my RAMPS and start tinkering with software soon. Now that it looks like good, I need to get it to move.<br><br>Thanks for all of the support.",
+   "attachments": [
+    {
+     "name": "IMG_0074.JPG",
+     "size": null,
+     "listed_size": "1.74 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=310",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1995,
+   "author": "Nicholas Seward",
+   "date": "2014-09-24T14:14:00Z",
+   "body": "Teflon tape or an XY scaled up reprint should do the trick. Great work.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1996,
+   "author": "GrahamHolt",
+   "date": "2014-09-25T20:35:00Z",
+   "body": "@Nicholas<br>Thanks, the Teflon tape did the trick. Now the hub is nice and firmly together. More pictures once I've got some more news to share.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1997,
+   "author": "GrahamHolt",
+   "date": "2014-09-26T16:45:00Z",
+   "body": "Added the Teflon tape, installed J-head and mounted the filament drive. It's looking better than it has been, so I'm going to move it from my office annex (a closet), to my office workbench. Hopefully I'll get the rest of the parts soon and be able to get this thing moving.",
+   "attachments": [
+    {
+     "name": "IMG_0100.JPG",
+     "size": null,
+     "listed_size": "1.62 MiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=311",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2002,
+   "author": "GrahamHolt",
+   "date": "2014-10-01T16:27:00Z",
+   "body": "All wired up now. I'm missing one end stop, but that isn't a problem at the moment since I haven't gotten it to move. I've uploaded a modified version of Marlin, though I'm not sure if I've got all settings in there correct as I was going off of the Repetier settings that Nicholas posted. Does anyone have a working set of settings for Marlin?<br><br>About the progress. I can connect to the board, it's reading a temperature, though the temp reading is off by a factor of 2. I can set the temp, but the temperature doesn't increase. I try to get the motors to move using Pronterface, but the motors stay off. I'm sure that many have been down this road before, so I'm going to get to digging on the internet for the answers.<br><br>Thanks,<br>Graham",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2003,
+   "author": "imrahil",
+   "date": "2014-10-01T18:34:00Z",
+   "body": "<blockquote><cite>GrahamHolt wrote:</cite>Does anyone have a working set of settings for Marlin?</blockquote>Look at mine - <a href=\"https://github.com/imrahil/Marlin/blob/Marlin_KOS/Marlin/Configuration.h\">https://github.com/imrahil/Marlin/blob/ ... guration.h</a><blockquote><cite>GrahamHolt wrote:</cite>I try to get the motors to move using Pronterface, but the motors stay off.</blockquote>IMHO you have to home all axes before any movement.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2004,
+   "author": "timrwilliams",
+   "date": "2014-10-01T23:25:00Z",
+   "body": "I agree with Jarek that Pronterface likes to be 'homed' first.<br>But with my version of Pronterface/Marlin the 'home all' button, homes the axes sequentially. This can physically contort GUS!. I think that others have mentioned on the forum that a better alternative is to send gcode G1 x-1000 y-1000 z-1000, which homes the axes simultaneously and GUS seems to prefer!<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2005,
+   "author": "GrahamHolt",
+   "date": "2014-10-02T12:30:00Z",
+   "body": "Thank you everyone. I'll take a look at Imrahil's configuration and see what I can do today. I'll read up on homing and make sure I'm not doing anything that will make things go too crazy.<br><br>Other projects are encroaching, but I'm hoping for some sort of movement before the weekend.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2006,
+   "author": "imrahil",
+   "date": "2014-10-02T15:35:00Z",
+   "body": "I tried to manage this trick with negative values for homing but I had to leave it.<br>If you set variable \"min_software_endstops\" to true you cannot use negative values at all. Even at startup when Marlin doesn't know its position.<br>When you set \"min_software_endstops\" to false it's ok, homing works, but you can easily break whole GUS when you move axis from host or lcd panel (using encoder on panel)<br><br>so I have a habit to leave GUS in 0,0,0 position after use :) (normal homing works fine then)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2007,
+   "author": "GrahamHolt",
+   "date": "2014-10-02T17:40:00Z",
+   "body": "Another lunch period is gone and still no movement. I attempted to home (move an arm to its max position, click home, repeat with other arms) and still no love. I tried Pronterface and Repetier-host. I'm going to talk to the guy downstairs to see if has any ideas.<br><br>I can send a command to start warming up the hot end, but it doesn't start heating. Not sure if I might have a bad RAMPS board or not. I can connect to the printer, I just can't make it do anything beyond that. I'll keep you guys posted.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=20",
+    "captured": "2016-05-06",
+    "archive": "https://web.archive.org/web/20160506020448/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2008,
+   "author": "timrwilliams",
+   "date": "2014-10-02T18:55:00Z",
+   "body": "@imrahil 'so I have a habit to leave GUS in 0,0,0 position after use'<br><br>Thats good practice, the problem is I often forget!<br>I have programmed a Pronterface software button 'Home' to bypass MY memory!<br>I notice that the version of 'Segmentize' I have inserts the negative coordinate patch as a header, so I have kept 'min_software_endstops' as 'false'.<br>I have a LCD/SD connected and can print from SD card, but I really don't rely on encoder/coordinate values.<br><br>@GrahamHolt - Does Pronterface throw up any ERROR messages. Its usually quite good at picking up temperature problems.<br>Can you run mcode to test the endstop switch status (M119) and other variables?<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2011,
+   "author": "GrahamHolt",
+   "date": "2014-10-03T20:15:00Z",
+   "body": "M119 and it says they are all triggered, I guess I need to invert the logic...though when I trigger one of the endstops it still says triggered. This will wait until monday.<br><br>Thanks,<br>Graham",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2013,
+   "author": "GrahamHolt",
+   "date": "2014-10-06T16:58:00Z",
+   "body": "OK, I've got some movement!<br><br>I used the repetier firmware settings and I get a good connection to the printer. The hot end heats and motors actually respond. They don't do what I expect of them, but they move. I can only get them to contract the arms, but not extend them.<br><br>I try clicking the home buttons in Pronterface, and the arms just contract a bit and don't extend towards the limit switch. Any thoughts here?<br><br>I may be misunderstanding the homing process, but I thought it was to find the max position for each of the arms, i.e.: fully extended. Is that not what I'm supposed to do?<br><br>I am new to this if you hadn't noticed. This was supposed to be my second printer, but the first one (a kickstarter project) still isn't here.<br><br>Thanks,<br>Graham",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2014,
+   "author": "timrwilliams",
+   "date": "2014-10-06T17:53:00Z",
+   "body": "I havn't used Repetier, but the movement you describe sounds as if its reading the way you have the limit switches wired and configured as 'triggered', so it will not allow movement in extension, only in contraction which would untrigger them.<br>Homing as I understand and have it operating in Marlin, is as you describe, fully extending the arms to define 0,0,0. Calibration points are then all positive.<br>It sounds as if you are getting there.<br><br>Which Kickstarter project are you expecting.<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2015,
+   "author": "GrahamHolt",
+   "date": "2014-10-06T20:25:00Z",
+   "body": "timrwilliams- Thank you so much. You hit the nail on the head there with the inversion of the switches. I had also been thinking that fully extended would be hitting the max end stop and not the min end stop. After fixing those two things, I can get the arms to contract and extend! Now I need to find someone with a set of large calipers or figure out another way to accurately measure the length of the bolt to bolt distance when extended.<br><br>I'm waiting on the QU-BD Two-Up. I definitely wouldn't have backed the project had I looked into the company a little more than I did. My reward is over 5 months past the schedule, which is fine. The bad thing is the constant terrible communication and deceit. This company doesn't understand the concept of honesty in communicating with their customers.<br><br>I've also backed the Cobblebot (December backer), which, at the rate that QU-BD is going, may arrive first.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2016,
+   "author": "timrwilliams",
+   "date": "2014-10-06T21:17:00Z",
+   "body": "Good news!. I thought you sounded pretty close to a result.<br><br>A set of 300mm digital calipers is useful, especially if you want to check spool eccentricity. But practically that IS what it IS after stringing. You can get a reasonable two point calibration by eye with a good quality steel rule. Thats what I used to start. So don't let that hold you up.<br><br>I too am expecting a UK Kickstarter kit - a Deltatrix.<br>After GUS you will probably find the Kickstarter projects fairly tame!<br><br>Regards",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2017,
+   "author": "GrahamHolt",
+   "date": "2014-10-07T16:35:00Z",
+   "body": "The Deltatrix looks like a robust/workhorse machine. Even better, this group seems to know how to run a Kickstarter campaign. Hopefully you'll be getting your printer soon.<br><br>I do have a set of 150mm digital calipers, so I'll be able to check my spools. I'll use the steel rule for now, but I'm fairly certain that someone around has a set of calipers I can use. I just need to find that person.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2018,
+   "author": "GrahamHolt",
+   "date": "2014-10-09T17:31:00Z",
+   "body": "I finally got my QU-BD TwoUp, so lunch was spent checking that the thousand little parts arrived OK.<br><br>I'm still working on calculating the steps/mm, but I think I'll get it on the next time around. Peeking ahead at Segmentize, I'm wondering how I'll get along with that since I'm just barely dipping my toe into the programming pool now.<br><br>No new progress on GUS until next week.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2034,
+   "author": "GrahamHolt",
+   "date": "2014-11-22T20:12:00Z",
+   "body": "It's been a while without an update. My QU-BD 2-Up finally got up and running when the PrintrBoard developed a fault with one of the stepper drivers. I discovered that there was a problem with the fan pin as well, so that's on the way back for replacement. This meant that I've had to take my RAMPS setup from GUS to get that machine going again. The good news is that I can print things, but it's going to be a while before I get the PrintrBoard back or get a new RAMPS setup.<br><br>On the plus side, I'm much more familiar with RAMPS and I'm liking it a lot. Hopefully things will go smoothly with segmentation once I get another board. It's looking like that won't happen until the new year though.<br><br>On a related note, I show people my Cartesian printer and then GUS, they find a non-functioning GUS way more intriguing. I also met a 3D printing enthusiast at a hack-a-thon, and I think he may be joining the forum someday soon.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2035,
+   "author": "timrwilliams",
+   "date": "2014-11-23T21:19:00Z",
+   "body": "I don't seem to have made much GUS related progress recently, sidetracked by some MicroChip PIC electronics.<br><br>I did have GUS printing this week to demonstrate to some non-technical in-laws who were impressed but bemused, and I have promised a Christmas demo to a ten year old great-nephew who, if past experience is anything to go by, will understand the mechanism perfectly.!<br><br>Regards to all.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=30",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505234147/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2041,
+   "author": "Dpharris",
+   "date": "2014-11-30T21:15:00Z",
+   "body": "My Two-Up finally arrived last week and I am in the process of building it. :-/<br>I have another set of motors, the electronics, and some hot-end bits from QUBD.<br>I plan to build another 3D printer, too. Which of Nicholas's creations I am not sure, yet :-)<br><br>David",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232810/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2058,
+   "author": "tommythorn",
+   "date": "2014-12-05T18:17:00Z",
+   "body": "That mirrors my situation exactly, but I have a ~ 8 month lead on you. I have some experience to share. If you care, send me a personal message. Some of my work is here <a href=\"http://www.thingiverse.com/tommythorn/makes\">http://www.thingiverse.com/tommythorn/makes</a><br>(I strongly recommend an E3D hotend; the anUBIS is an exercise in frustration).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232810/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2214,
+   "author": "GrahamHolt",
+   "date": "2015-03-17T13:38:00Z",
+   "body": "Picking this up again. Wired some endstops and I'm going to re-print the hub parts in ABS, so that is starting this morning. They will be boring old black, but that's OK if I can get it to run.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129&start=40",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505232810/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d&start=40",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505194716/http://forum.conceptforge.org/viewtopic.php?f=6&t=129&sid=84cff064598350e1261e4654eb73de4d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=129"
+}

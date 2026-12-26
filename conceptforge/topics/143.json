@@ -1,0 +1,46 @@
+{
+ "id": 143,
+ "board": 3,
+ "title": "Non-planar FDM",
+ "author": "Matt Michalka",
+ "date": "2014-05-12T20:23:00Z",
+ "posts": [
+  {
+   "id": 1499,
+   "author": "Matt Michalka",
+   "date": "2014-05-12T20:23:00Z",
+   "body": "Here's a slicer that doesn't just slice in planes. Unfortunately it's not out yet.<br><br><a href=\"http://3dprintingindustry.com/2014/04/15/topolabs-god-build-straight-lines/\">http://3dprintingindustry.com/2014/04/1 ... ght-lines/</a><br><br><a href=\"http://www.topolabs.com/\">http://www.topolabs.com/</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=143",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195006/http://forum.conceptforge.org/viewtopic.php?f=3&t=143&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1525,
+   "author": "NeoTheFox",
+   "date": "2014-05-17T15:43:00Z",
+   "body": "This is just perfect for delta robots like GUS!",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=143",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195006/http://forum.conceptforge.org/viewtopic.php?f=3&t=143&sid=ba2d434c6f2b041c42172140723ce7ff",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=3&t=143",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505195006/http://forum.conceptforge.org/viewtopic.php?f=3&t=143&sid=ba2d434c6f2b041c42172140723ce7ff",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=3&t=143"
+}

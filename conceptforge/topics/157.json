@@ -1,0 +1,1701 @@
+{
+ "id": 157,
+ "board": 7,
+ "title": "Ideas for the next Wally.",
+ "author": "Feign",
+ "date": "2014-06-26T18:47:00Z",
+ "posts": [
+  {
+   "id": 1796,
+   "author": "Feign",
+   "date": "2014-06-26T18:47:00Z",
+   "body": "Hi, Concept Forge folks... Bored engineer here with some ideas.<br><br>I've been sort of interested in the Wally printer for a while and have been lurking here for a while, though this is my first post. From the looks of things, getting the z-axis to behave is the root of most of the woes here, and I've come up with a basic idea that I posted to the RepRap board a while ago, but have decided to make a thread about it here to get some discussion going.<br><br>Moving both the arms and the print bed in synch to keep the bed even with the arms in the y direction. In the example picture below, I've added a z-axis arm for the print arms with various belting methods to keep the two arms evenly mirror-imaged to each other as they travel. (the belt is the bold line for clarity in each example)<br><br><img src=\"files/431f261c7f0a/Wally_Z-Axis_Ideas.JPG\" alt=\"You&#x27;ll need to view it full size, for it to show correctly.\" loading=\"lazy\"><br><br>In the left two examples, the z-motor placement is pretty obvious, but they all can use the belt as an idling device, mounting a motor to many other places on the frame to pull the arms in the z-axis whichever way they need to go.<br><br>Any ideas? Could this be applied to existing Wally builds?",
+   "attachments": [
+    {
+     "name": "Wally_Z-Axis_Ideas.JPG",
+     "size": 76235,
+     "listed_size": "81.49 KiB",
+     "file": "files/431f261c7f0a/Wally_Z-Axis_Ideas.JPG",
+     "link": null,
+     "address": null,
+     "caption": "You'll need to view it full size, for it to show correctly.",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1799,
+   "author": "see3d",
+   "date": "2014-06-26T19:18:00Z",
+   "body": "Your ideas are clever and could find practical applications, but according to Nicholas (in last nights post), the Z axis is not causing a problem for Wally current builds. It seems to be a software issue with getting the right equation implemented for the X,Y cartesian to Wally polar mechanics. I don't think it makes sense to try to add such complexity to the current Wally before solving the root problem first. Once Wally works as designed, then its shortcomings can be addressed.<br><br>That being said, I am personally interested in alternative Z axis designs. Your design to have a relative linear Z motion between the head and table with counterbalanced rotary motions is intriguing. :geek:<br><br>Your design has another advantage: The more than doubling of the practical Z motion range for a given 4 bar linkage arm length. I guess we would have to call it a dual 4 bar linkage or an 8 bar linkage. :)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1801,
+   "author": "Nicholas Seward",
+   "date": "2014-06-26T19:27:00Z",
+   "body": "@see3D: One of the reasons I am leaving Wally is that the XY and the Z are problematic. Right now XY is the biggest problem but it would have a chance of being compensated for if the Z wasn't changing all the time also. (Obviously, nothing is impossible but it is a rough design to get calibrated.) My next design will have a boring linear Z but I really like this idea and it will be fun to play with.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1804,
+   "author": "Feign",
+   "date": "2014-06-26T19:40:00Z",
+   "body": "<blockquote><cite>see3d wrote:</cite>Your ideas are clever and could find practical applications, but according to Nicholas (in last nights post), the Z axis is not causing a problem for Wally current builds. It seems to be a software issue with getting the right equation implemented for the X,Y cartesian to Wally polar mechanics. I don't think it makes sense to try to add such complexity to the current Wally before solving the root problem first. Once Wally works as designed, then its shortcomings can be addressed.</blockquote>Hmm, when I initially read that post I thought he said the problem was the x-y being dependant on the z, rereading it really changes the story! Though to be honest, this would make things a lot easier to caibrate, since there are only two polar coordinates to worry about rather than three.<br><br>In either case, the Wally style arms could be replaced with Morgan style arms (or the single arm Nicholas has been mentioning) just as easily.<blockquote><cite>see3d wrote:</cite>Your design has another advantage: The more than doubling of the practical Z motion range for a given 4 bar linkage arm length. I guess we would have to call it a dual 4 bar linkage or an 8 bar linkage. :)</blockquote>Not just doubling the travel for a given bar length, but making it so the build are isn't restricted by the arc of the z-axis arms.<br><br>Actually, with this I was thinking each z-axis arm would be 3 bars rather than 4, since the non-driven bar can be placed in the middle of the carriage on both the top and bottom arms in all cases without affecting the print. This makes it a bit less complicated, and potentially adds stability, eliminating the potential for torque to lock up or break the bars.<br><br>EDIT:<blockquote><cite>Nicholas Seward wrote:</cite>@see3D: One of the reasons I am leaving Wally is that the XY and the Z are problematic.</blockquote>Knowing that you're leaving it make me want to save it more. :lol: I've always had a soft spot for fixing abandoned things. Now of course, I've got my eye on the arms and how I could force the math to get better there too.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1828,
+   "author": "Simspeed",
+   "date": "2014-06-27T21:30:00Z",
+   "body": "I for one am looking forward with great anticipation to Nicholas' one arm scara design. I've been working on a three leg delta frame design that uses the \"boring\" linear slide Z axis ;) .....but I've progressed through many different XY ideas to settle on the one arm scara concept. (See attachment). Many thanks to Nicholas for his support and suggestions to help me get to the current point.<br><br>I originally thought to add the Wally XY axis mechanism to my chassis, but the one arm scara concept is turning out to be more practical in my application. I'm anxious to start my build but I think it best to wait and gather as much from Nicholas' scara as I can before finalizing mine. Every component needs to be set conceptually before beginning the process of acquiring pieces and then scaling it all to fit together.<br><br>Interesting projects all....excited for the next steps. Thanks...TP",
+   "attachments": [
+    {
+     "name": "Delta_Scara_026.JPG",
+     "size": 155119,
+     "listed_size": "158.48 KiB",
+     "file": "files/3c8595066b09/Delta_Scara_026.JPG",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2220,
+   "author": "realthor",
+   "date": "2015-03-31T07:59:44Z",
+   "body": "Hello guys, I have just registered with the forum to express my support for the WALLY project and to state that it was (is?) on of the most promising projects out there as minimum vitamins and specialized parts are concerned. I was pretty disappointed to learn that the math is too heavy or complicated.<br>My questions are:<br>1) is WALLY still a WIP project? I would be as happy with a Morgan XY arm but the Z - apart from some scissor lift ones i've seen in different corners on the web - is the one I am after.<br>2) is the WALLY math already in Merlin firmware?<br>3) is the next WALLY (as i've heard) as low on parts as this one? Also without radial bearings?<br><br>PS: I'm sorry if these questions are already answered somewhere else, I am so new to 3d printing and I don't understand yet too much. But I like the use of the word \"vitamin\" :).",
+   "attachments": [
+    {
+     "name": "screenshot.200.png",
+     "size": 87434,
+     "listed_size": "85.38 KiB",
+     "file": "files/231742797830/screenshot.200.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php",
+    "captured": "2015-04-02",
+    "archive": "https://web.archive.org/web/20150402214545/http://forum.conceptforge.org/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 2221,
+   "author": "Nicholas Seward",
+   "date": "2015-03-31T08:27:00Z",
+   "body": "I am certainly not working on Wally any more. The arms require a ridiculous amount of math which is compounded by the non-linear z which makes calibration a nightmare. Great prints can be made but they are not very accurate. If you could hook up a RaspberryPi and a webcam then you could get it to map the errors in 3D but I haven't gotten around to playing with that level of autocalibration. It was a fun project to explore a few ideas. I am currently starting work on a 1-arm scara that will travel up and down a column (2 rails). All the steppers will be in the base and it will mostly use the Morgan firmware. It will be simple stupid and will have an insane print volume when compared to the Morgan or wally. I really want to get rid of the Z rails but sanity and simplicity and practicality are preventing me at the moment.<br><br>Side note: I have a student working on testing bearingless boltless joints (mostly for an experimental Simpson as if Simpson wasn't experimental enough) to see how good we can make them and how they will hold up under the demands of 3D printing.<br><br>Bottomline: For Wally to survive let me suggest a few changes. Move the steppers to the arm (easy math) or replace the arms with Simpson style arms (stupid easy math). This should make the xy easy to calibrate. The Z need to be linearized. Rails would do it but in the spirit of Wally check out this.<br><a href=\"https://www.youtube.com/embed/oKmy7CMYASA\">embedded media on youtube.com</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2222,
+   "author": "realthor",
+   "date": "2015-03-31T13:19:00Z",
+   "body": "Even though it looks quite overkill with so many needed bearings (compared with just a couple) for the vertical axis linear bearings, it might still be a better option when linear rods are included in the total price.<br>Has anyone considered printing the bearing's housings on a 3D printer and fill it with steel balls? Considering that 3d printing is dealing with low weight plastic parts, they wouldn't get that much of a wear.<br>I am thinking something along these lines: <a href=\"https://www.youtube.com/watch?v=Qw1yGYdkNBk\">https://www.youtube.com/watch?v=Qw1yGYdkNBk</a><br><br>Thank you.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2223,
+   "author": "Nicholas Seward",
+   "date": "2015-03-31T15:50:00Z",
+   "body": "Why even use steel balls? Plastic BBs are super cheap and super round.<br><br>I personally want to look into getting rid of the balls all together. Two spring loaded point contacts can make a very low friction joint. With 3D printing loads we may be able to get ride of all the bolts and the bearings.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2224,
+   "author": "realthor",
+   "date": "2015-03-31T22:45:00Z",
+   "body": "I am very interested in this. Is it too premature to create a separate category for the \"bearingless boltless joints\" project that is going on? I am sure many more would be interested in some CAD/sketches.<br><br>As for my comments on wally, I am pretty sad it is going to be discontinued at some point but hope for better alternatives. I am more of a general idea, exploring possibilities guy with no current experience in 3d printing, thus there is little I can contribute but hey, everybody starts from somewhere.<br><br>Keep up the good work and thanks for your commitment.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2227,
+   "author": "Cozmicray",
+   "date": "2015-04-03T01:26:00Z",
+   "body": "See:<br><br><a href=\"topic:30\">viewtopic.php?f=7&amp;t=30</a><br><br>There are many design suggestions<br>Many new linear Z-axis designs<br><br>Wally Chrome may be up for sale --- interested<br><br><a href=\"topic:28:465\">viewtopic.php?f=7&amp;t=28&amp;start=10#p465</a><br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2241,
+   "author": "realthor",
+   "date": "2015-04-09T23:45:00Z",
+   "body": "Hi guys, apparently I can't give up on wally ... it should have been such a success story ...<br>I have thought about how to keep z movement as simple as possible while maintaining Wally ... on the wall.<br>I am pretty rusty with mechanics and also with design skills for that matter so I have drawn a rough sketch in Inkscape thinking that maybe someone here can take it to the FreeCAD or whatever you geniuses use.<br><br>Would this solution work? I basically duplicated the bed, reversed it, mounted the SCARA arms on this bed / ceiling, and a symmetric movement for both platforms - in opposite directions- should simulate a vertical movement on a linear rail.<br><br>This has the potential to have huge z-axis volume if I am imagining it correctly. I believe though that the platform arms can't be too long without negative effects on precision.<br><br>I have just found and downloaded \"Linkage mechanism simulator\" (<a href=\"http://www.edu-ctr.pref.kanagawa.jp/LinkWeb/index_e.htm\">http://www.edu-ctr.pref.kanagawa.jp/LinkWeb/index_e.htm</a>) and will try to see how it works. What do you guys use for mechanisms movement simulations?",
+   "attachments": [
+    {
+     "name": "screenshot.101.png",
+     "size": 59166,
+     "listed_size": "57.78 KiB",
+     "file": "files/eb5749b5542d/screenshot.101.png",
+     "link": null,
+     "address": null,
+     "caption": "Symmetrical Platform Wally",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2242,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T00:08:00Z",
+   "body": "We played with that. The two issues we had were syncing the top and bottom and driving it linearly. Both can be solved but were initially discarded due to complexity.<br><br>To be clear, I haven't given up of Wally's goals. I am actually starting experiements with computer vision so a machine like this can auto calibrate. (Goals: Simple, precise, accurate. Wally is 2 out of 3 and the accuracy is theoretically possible.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2243,
+   "author": "realthor",
+   "date": "2015-04-10T00:14:00Z",
+   "body": "Considering that the cost of electrical components is 2/3 of the cost of the printer, introducing web cams and faster processors/etc wouldn't just increase the cost of a reprap too much?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2245,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T00:25:00Z",
+   "body": "It might be another $45 for a camera and a RaspberryPi but smart solutions are getting cheaper daily. My goal is to decrease mechanical complexity even if it increases computational complexity.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2246,
+   "author": "realthor",
+   "date": "2015-04-10T13:20:00Z",
+   "body": "Hi Nicholas, I am interested in this design, could you share your solution (here or on email if you don't want to pollute the forums with designs that you wouldn't otherwise consider because of their complexity/etc).<br><br>I am thinking of a belt gear for reversing motion:",
+   "attachments": [
+    {
+     "name": "screenshot.102.png",
+     "size": 61557,
+     "listed_size": "60.11 KiB",
+     "file": "files/2650deade003/screenshot.102.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2247,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T18:58:00Z",
+   "body": "<img src=\"files/c1f8110d6f85/Wally_Bed.png\" alt=\"Wally_Bed.png\" loading=\"lazy\"><br><br>Here is a slight modification of what you are talking about. You hang it from the top instead of mount to a wall. The arms with disks at the end could be spur gears or a DLCJ(Double Lamina Compliant Joint: lash the disks together in a figure-8 pattern. It has low friction and 0 backlash.). You can also replicate the arms to any of the 3 remaining sides of the bed for added rigidity. I think 1 side could be enough.<br><br>This would allow the bed to be driven with a screw or a string from a top mounted static stepper. This will also make the arm motors static or nearly static depending on how you want approach this.",
+   "attachments": [
+    {
+     "name": "Wally_Bed.png",
+     "size": 55078,
+     "listed_size": "53.79 KiB",
+     "file": "files/c1f8110d6f85/Wally_Bed.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2248,
+   "author": "realthor",
+   "date": "2015-04-10T20:45:00Z",
+   "body": "That's clever indeed. However such a design would require a self supported structure that would take Wally off the wall again, making it look just like any other desktop enclosure. I believe a wall mount would confer stability, rigidity against speedy arm movements/etc. Am I wrong?<br><br>I am also quite enthused about the large span the previous design could offer. I am not sure about the real-life necessity of such a large span though or if going that far apart would translate in amplifying the small errors.<br><br>Because I also want to learn to \"predict\" issues with a certain design, could you please give your expert opinion/critique on the flaws of the design i've proposed?<br><br>Thanks a lot.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2249,
+   "author": "see3d",
+   "date": "2015-04-10T21:17:00Z",
+   "body": "Nicholas, I like your design idea for the linear Z.<br><br>Realthor, Your previous design would be difficult to keep stable against the reaction forces of fast arm movements. It would have to be really overbuilt. The Z does not really have any reaction forces. As long as the wall or housing is stable the build platform will be stable.<br><br>Nicholas' design could be turned 90 degrees to lay flat against the wall at the back, but you would need a 90 deg wing on one side to mount a second arm to. You would want to mount the Z stepper to that wing in the middle of the plate below the arms. It could be lead screw, or string. A stepper with an integrated acme lead screw would be accurate but low speed and would hold its position with power off.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2251,
+   "author": "realthor",
+   "date": "2015-04-10T21:35:00Z",
+   "body": "Hi see3d, thanks for answering. Could you explain a bit \"reaction forces of fast arm movements\". I am quite unfamiliar with 3d printers precision issues, have read about backlash but that's about it. I have quite a hard time understanding the specific terms.<br><br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=10",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414080914/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2252,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T21:38:00Z",
+   "body": "@realthor: Your idea would work. I would make the pulleys on the figure-8 bigger. The easiest way to drive bed/top would be a screw driven from the top or bottom plate. In addition to what see3D mentioned, the reason I suggested the other design was to minimize the number of steppers that aren't static. For every stepper that moves there are wires that will be flexing. With careful planning and prep this shouldn't be too much of an issue.<br><br>Note: My last design could be wall mounted. You could also get a Z travel that is almost double your Y before your arms start sticking past the bed. However, you want to keep the arms shorter so they don't have to be as beefy to combat the flex.",
+   "attachments": [
+    {
+     "name": "Wally_Bed2.png",
+     "size": 41826,
+     "listed_size": "40.85 KiB",
+     "file": "files/1088604902f7/Wally_Bed2.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2253,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T21:50:00Z",
+   "body": "@realthor: What see3d is talking about is... Any time you have the effector accelerate toward or away from the wall and the Z arms are not horizontal then the arms will get forced up or down slightly. This is even worse if you tie the top and bottom together which will double the effect.<br><br>mass_effector*max_acceleration_effector=reaction_force<br><br>To engineer this you will model your arm system and apply that reaction_force. You would increase the rigidity of the components until you get an acceptably small amount of flex. I rarely design right at this edge and just go for overkill in the interest of time and standard components.<br><br>Bottomline: the more mass that is static ... the less you have to worry about dynamic consequences.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2254,
+   "author": "see3d",
+   "date": "2015-04-10T22:10:00Z",
+   "body": "At this point, without deviating too much from the original Wally design, I would carefully consider mounting the elbow stepper directly on top of the shoulder pulley. I believe this would considerably simplify the calculations. The fact that the elbow stepper is rotating with the upper arm should not be too bad for inertia and the static load is not in a position to create a bending force, as it would if it were out on the arm a ways. The wires would have a small range of linear motion also.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2255,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T23:15:00Z",
+   "body": "@see3d: I agree.<br><br>To further muddy the waters, here is a completely new approach to the arms. (This is stolen from how I am doing my 1-arm SCARA.) The shoulder pulleys are free wheeling. The elbow pulleys are attached to the forearms. The motor rotation will now be directly controlling the forearm angles. This takes the math down to one trig function and one square root among other simpler operations. The forward kinematics is also now possible.<br><br>However, at this point you might as well have a 1-arm SCARA. Have one stepper drive the shoulder with an attached pulley and have the other stepper go to a free wheeling pulley as shown now. Strangely enough, this makes the math more complex (Barely. Two trig function instead of 1.) but would simplify the mechanics (2 arms instead of 4.) and would increase the build area.",
+   "attachments": [
+    {
+     "name": "WALLY_ARMS.png",
+     "size": 60875,
+     "listed_size": "59.45 KiB",
+     "file": "files/e765595f593c/WALLY_ARMS.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2256,
+   "author": "Nicholas Seward",
+   "date": "2015-04-10T23:30:00Z",
+   "body": "Since I am in the crazy idea share mode... I have thought about making a bot that instead of being mounted to a wall would lay on the ground. The Z could now be made linear by just putting a few rollers on box. People will freak out because you are printing sideways but it is better for many reasons. This will fix the two biggest issues with a bot like this: arm droop, bed droop.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2257,
+   "author": "see3d",
+   "date": "2015-04-11T00:40:00Z",
+   "body": "Hey boss, I like the crazy idea except for two things:<br><br>1. Will the tall heavy print stay attached to the bed?<br>2. Many things become overhangs that used to print fine. Think hollow vase.<br><br>This is kind of like a moving Y with a right angle bed attached to it and then a CoreXZ for the XY, only with a single arm SCARA.<br><br>When I mentioned the motor sitting on top of the shoulder pulley, I was actually describing driving it as a one arm SCARA (thinking of another version of Wally that we had described a while back). The other arms were just for stability (in theory), but perhaps they are not needed in practice. I just know that a card stock paper model held the arms rigid when done Wally style, and it was flimsy with a single arm.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2258,
+   "author": "Nicholas Seward",
+   "date": "2015-04-11T03:17:00Z",
+   "body": "@see3d:<br><br>1) If you have a heated bed that is properly prepared this shouldn't be an issue. However, I want to get away from heated beds. I have seen people do cold glass beds coated in tons of hairspray for PLA and it can stick so good that you have to take the bed to the freezer. I will have to try.<br>2) Turn your print on its side and print a hollow vase. I think you will be surprised that nothing changes. gravity_forces&lt;&lt;plastic_forces.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2259,
+   "author": "see3d",
+   "date": "2015-04-11T04:20:00Z",
+   "body": "Unfortunately, I can't turn my printer on its side. It is balanced against gravity. Z uses gravity to stay down, X and Y assume no gravity bias. I have a really big heavy printer. I attached a PEI sheet to my aluminum heated bed. When it is warm (60C) PLA sticks really well. When it cools down it will release it. It does not wear out.<br><br>The Tiko KS printer claims that they can print PLA and it sticks to their flexible bed well. They give it a twist to remove the print. No heated bed option. They won't say what it is made out of. They are going for the cheapest printer $179 can buy.<br><br>There are some others that are selling plastic bed material that is supposed to work without heat for PLA. Gecko Tec KS is now shipping their thin steel plates with a coating for PLA. This is a \"hot\" area for development right now.<br><br>If we had good FW, I think the single arm + rotary bed design is the sweetest thing I have come up with. I even gathered up a few parts for it in case I decide to build it later on when I have more time. Tiko KS is going to build their own slicer that generates code for the delta motors directly instead of G-code. That way they can cheap out on the FW processor power.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2260,
+   "author": "realthor",
+   "date": "2015-04-11T13:48:00Z",
+   "body": "1)<blockquote><cite>Nicholas Seward wrote:</cite>@realthor: What see3d is talking about is... Any time you have the effector accelerate toward or away from the wall and the Z arms are not horizontal then the arms will get forced up or down slightly.</blockquote>I am thinking that because of the symmetric design, if the top platform and the bottom platforms have similar weights, the effort on the motors will be minimum, as they will balance each other (that is, if the top platform is heavier it will tend to press down, lifting the bottom platform). Considering this, having the weight of the SCARA arm, the extruder, the motors /etc on the top platform would actually render the inertia from fast arm movements less perceptible.<br><br>2)<blockquote>This is even worse if you tie the top and bottom together which will double the effect.</blockquote>I was actually wary about the z-axis resolution due to the double amount of move per motor step. This would mean half the resolution for the same settings. I would need to consider a reduction drive gears and a high number of steps per revolution motors, maybe even microstepping in the motor drivers. I am quite lost in this space, please pitch in with any comment.<br><br>3)<blockquote>To engineer this you will model your arm system and apply that reaction_force. You would increase the rigidity of the components until you get an acceptably small amount of flex. I rarely design right at this edge and just go for overkill in the interest of time and standard components.</blockquote>Placing the weight on the platforms would decrease the inertia and maybe other movement defects but indeed I would need strong arms. In a rep-rap fashion, this would be achieved with a strong filament (carbon-fibre infused) and a truss structure, or, for now, a milled aluminum or even wooden structure.<br><br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2261,
+   "author": "Nicholas Seward",
+   "date": "2015-04-11T21:08:00Z",
+   "body": "@realthor:<br><br>1) The weight of the steppers will help you but the effect will remain. Testing or calculations will have to be done to see if the effect is minimized enough.<br><br>2) A simple screw should do it. Figure out what your target resolution is and make sure you can hit it before you get into microstepping. Microstepping helps but 1/32 microstepping doesn't make your resolution 32 times as good. (The position can be +/- 1/2 step before you have the stepper skip.)<br><br>3) Designing truss structures into printed parts can actually make your parts weaker. This area is counter intuitive to most. A \"solid\" arm can be both lighter and stronger than a part with holes cut in it to make it truss-like.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414031833/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2264,
+   "author": "Cozmicray",
+   "date": "2015-04-12T16:31:00Z",
+   "body": "I would just like to see some simple upgrades to get my Wally chrome working!<br><br>How many Wally's out there gathering dust?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2266,
+   "author": "Nicholas Seward",
+   "date": "2015-04-12T22:21:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>I would just like to see some simple upgrades to get my Wally chrome working!<br><br>How many Wally's out there gathering dust?<br><br>:?:</blockquote><blockquote><cite>Mahatma Gandhi wrote:</cite>Be the change that you wish to see in the world.</blockquote>Wally's two biggest issues have proposed fixes that are waiting on pioneers to test. There are many ways to make the z linear as discussed here. The arm math/calibration can be drastically simplified by moving the steppers from the board to the arms. Happy hacking. I will be glad to help with any endeavor to fix Wally within the bounds of my time and ability.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2267,
+   "author": "realthor",
+   "date": "2015-04-13T19:31:00Z",
+   "body": "Hi guys, where to start looking into changing firmware to add/modify the math for different configurations? I am a total noob and am not sure how difficult this would be.<br><br>Is 1-arm scara code already commited to Merlin? I saw Nicholas is working on a 1-arm scara and I wonder how beefy should the arm be to prevent wobbliness?<br><br>What do you think of the following? I haven't seen any configurations where the cable doesn't come from the top so that the outer arm (is that the right word for it?) can rotate completely under the inner arm.<br><br>I believe that in this configuration, the code would have to account for where the outer arm would hit the inner arm and change to a different configuration to print in that area. This seems much easier in a parralel scara configuration Morgan-style.<br><br>Thanks for your patience on this :)",
+   "attachments": [
+    {
+     "name": "screenshot.110.png",
+     "size": 34671,
+     "listed_size": "33.86 KiB",
+     "file": "files/faaa99e16c03/screenshot.110.png",
+     "link": null,
+     "address": null,
+     "caption": "1-arm scara idea/concept",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2268,
+   "author": "see3d",
+   "date": "2015-04-13T21:03:00Z",
+   "body": "The Morgan is somewhat similar to a rotating beam arm with a linear shuttle that travels along the beam. The geometry is more like a straight polar coordinate system. A straight polar coordinate system is almost as easy as a Cartesian.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2269,
+   "author": "Nicholas Seward",
+   "date": "2015-04-13T21:48:00Z",
+   "body": "For the machine you have drawn, the firmware can steal Morgan's FW with only minor changes. However, there are a few issues. I may try to draw up a diagram later but I will talk you through the issues/ideas.<br><br>1) The forearm motor in the location you have drawn will cause the math to go haywire. Move that motor to the board and use the big free wheeling pulley for redirecting the string to the forearm pulley.<br><br>2) There is a singularity when the arms are co-linear. There will be certain parts of the work area that you can't get to without flipping the elbow from being bent one way to the other. The swap can take time and will probably not return you to the exact same spot. Additionally, you would have to write in a smart way for the FW to do this flip flopping so that they number of flip flops is minimizes. If you don't allow for this life gets easier. You don't have to calibrate as well and you can use Morgan's FW.<br><br>3) The wall. If you limit the elbow to bend only in one direction, the wall prevents you from reaching a lot of the possible work area. Luckily, with 150mm arms you can fit a 200x200 work area and still have lots of room leftover. If you allow for flopping of the elbow, you can have 2 200x200 work areas. Print on one side and then print on the other. (You might have to use the elbow to knock the part off.)<br><br>4) You can actually kill off the DLCJ and just have the bed roll along the wall. This will probably be more accurate and make building easier.<br><br>5) The Morgan FW will have endstop code that will have to be adjusted for our setup.<br><br>Bottomline: Only let the elbow bend one way. Move both arm motors to the wall. Move the arm off to the side. Use the double parallelogram (no DLCJ) to keep the bed level but let if follow the wall.",
+   "attachments": [
+    {
+     "name": "work_area.png",
+     "size": 37355,
+     "listed_size": "36.48 KiB",
+     "file": "files/e688a4482e21/work_area.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2270,
+   "author": "Nicholas Seward",
+   "date": "2015-04-13T23:09:00Z",
+   "body": "@realthor: I steal lingo from the human body.<br><br>shoulder: static pivot next to wall<br>brachium: arm connect to the shoulder<br>elbow: joint between the arms<br>forearm: arm driven from the elbow<br><br>How beefy should the arms be? I know from experience that 25x25mm arms are beefy enough. I also know from math that 2 20x25mm arms are as rigid as 1 25x25mm arm. (The rigidity is proportional to bh^3.) I use solid rectangular profiles so that they are resistant to torsion and shear. Here is what 150mm long arms could look like using the cross sections I mentioned above. Can we reduce the amount of plastic? Absolutely. This is just a good starting place. I just happen to like nice round numbers and over engineered solutions. I suspect that this setup would be good enough to accept a nema17 stepper at the end of the arm.<br><br>Note: 2-arm solutions didn't want to allow for multiple extruders. 1-arm solutions are begging for it.",
+   "attachments": [
+    {
+     "name": "wally_3d_arm.jpg",
+     "size": 19452,
+     "listed_size": "19 KiB",
+     "file": "files/3cef7c7782a7/wally_3d_arm.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "wally_3d_arm_multiple_extrude.jpg",
+     "size": 20318,
+     "listed_size": "19.84 KiB",
+     "file": "files/07b3d81f7f0b/wally_3d_arm_multiple_extrude.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2271,
+   "author": "Nicholas Seward",
+   "date": "2015-04-13T23:11:00Z",
+   "body": "@see3d: A 1-arm SCARA as I proposed is functionally the same as a Morgan. Each motor directly controls the global angle of its arm. Turn the motors in opposite directions and the effector moves toward or away from the central pivot. Turn them together and the effector traces an arc of constant radius.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2272,
+   "author": "realthor",
+   "date": "2015-04-14T09:14:00Z",
+   "body": "@Nicholas:<br><br>1) Will the math go haywire because of the asymmetrical configurations of the string/belt loops? This was actually one of the ideas I liked about the concept, that I would only use 2 pulleys instead of three (in my design, the pulleys were bolted to their arms) making it simpler, using the motor shaft as the elbow joint (or going through a hollow bolt - haven't thought this through though). If this asymmetry is causing the math to become too complex than the 3 pulley solution totally makes sense.<br><br>2) Having two 200x200 printing areas for smaller parts is a genial idea and there is room to use a rectangular longer area for longer parts. Kicking it off the bed is plain brilliant if feasible (I have no printing experience whatsoever). This could be turned into a continuous printing process, by having the arms home alternately to the other side (kicking the part off in the process). However it would be simpler if this constrain would not exist. If a solution could be developed to allow free rotation of the forearm all these could still be achieved without the firmware code overhead. One idea is to feed the filament (ambiguously called \"cable\" in my other post) through a hollow bolt of sorts in the elbow and using a lateral feeding hot-end (unheard of so far). The following sketch shows this concept of filament feeding as well as a configuration that would free the bed for the hot-end, without it risking to hit the mechanics of the lifting mechanism:<br><br>3) Aren't the DCLJs the joints that mirror the rotation of the lower platform arms to the bed arms? Rolling the bed along the wall sounds like I would need liniar rails again.<br><br>Note: In order to come clean on my goals with this design, I must confess that I am on a long business trip that prevents me to have access to decent workshop tools so I will not build this anytime soon. I would be useless anyway having such a low understanding of it all. My background is both in engineering and in IT but my engineering is 10 years back while my IT skills are mostly in the Linux/Unix admin area. My goals here are getting up to speed in both mechanical/linkage concepts, CAD design, firmware alteration, etc but from a pure conceptual side for now. I have a friend here that has bought a used solidoodle to play with so I might end up taking the building of a bot sooner rather than too late (6mo to 1 year before going back home). This is one of the main reasons I must be able to build a printer with as little tools as possible and with as little of specialized parts as possible. I also want no rails, linear bearings (or usual bearings for that matter :) ). I also haven't given up on the mirrored platforms in my original concept that is why a compact XY system that could be taken off the wall and mounted on an upside-down platform is desirable. I am worried about the precision loss due to so many moving parts.<br><br>Having all these said, I apologize for the long rant and I would be ok with moving my posts to a separate thread as this is clearly not the next wally but a particular build.",
+   "attachments": [
+    {
+     "name": "screenshot.111.png",
+     "size": 48629,
+     "listed_size": "47.49 KiB",
+     "file": "files/f264d4179b2e/screenshot.111.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2273,
+   "author": "realthor",
+   "date": "2015-04-14T09:51:00Z",
+   "body": "possible \"filament feed through the elbow\" solution (unless the low radius the loops are forced through is not doable):",
+   "attachments": [
+    {
+     "name": "screenshot.112.png",
+     "size": 93933,
+     "listed_size": "91.73 KiB",
+     "file": "files/a6483ae695e5/screenshot.112.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2274,
+   "author": "Cozmicray",
+   "date": "2015-04-14T15:35:00Z",
+   "body": "This is NOT a <strong>Wally </strong>fix --- total redesign.<br><br>Allow the five <strong>Wally's</strong> that were built rest in peace!<br><br>My Wally Chrome will sit in the 3D printing museum someday.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=30",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414022847/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2275,
+   "author": "realthor",
+   "date": "2015-04-14T16:39:00Z",
+   "body": "yes, quite a redesign ... I am trying to breed a Wally with a Morgan (maybe 1-arm scara) and a bed that doesn't need rails/linear rods/linear bearings. This might even be called something else ... but attaching to a wall still seems a great idea to me. I also explore concepts at this stage as I am far from any means to actually build one.<br>Unfortunately I don't have the necessary skills to fix the existing wally beside suggesting the platform that Nicholas proposed.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2276,
+   "author": "Nicholas Seward",
+   "date": "2015-04-14T17:46:00Z",
+   "body": "@realthor:<br><br>Case 1: both motors on board with a big redirect pulley.<br>Case 2: one static motor concentric with shoulder or a small redirect pulley.<br>Case 3: one motor on brachium<br><br>Case 1 uses existing firmware. Case 3 would be the easiest to build. I will see if I can write down the forward and inverse kinematics. I want to do an analysis to see which one is the simplest to put in firmware and which is the most resilent to calibration error. I suspect that case 1 and 3 are both the simplest mathwise and case 2 is the most susceptible to calibration error.<br><br>Bowden tubes require very gradual bends. As drawn, you would generate too much friction in your tube. Going under the shoulder is possible but I tend to think that all the extra effort is for a small gain. If you prevent the effector from going within 75mm of the shoulder then you only throw away 6.25% of the build area. I also would suggest avoiding the joint for routing. Put a hole through the forearm pull close to the joint and you will get a very similar effect for much cheaper.<br><br>Note: Bending the arm in only 1 direction only throws away 25% of the work area.<br><br>If the arm support is above the bed then and force on the bed will force it into the wall with no rail needed.<br><br>Feel free to make another thread here or anywhere else(reprap). I love it here because it is very relevant to Wally. Let me know if you go so where else. I love talking about this stuff.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2279,
+   "author": "realthor",
+   "date": "2015-04-14T22:51:00Z",
+   "body": "@Nicholas: I am happy with this thread like it is, it is Wally that started my own take based on my own needs/situation.<br><br>1) I guess this latest design (with 3 pulleys) falls within your case no 1. I am quite happy with using existing FW, no need to reinvent the wheel at this point.<br><br>2) What tool do you use to calculate lost surface area and the like? If only that of a small percent is lost than yes, going under the shoulder makes no sense. I thought that maybe full revolutions would be possible but that would twist and stress the filament and the PFTE tube to a breaking point.<br><br>3) Is the positioning of the extruders, placed on top of the motors \"shelf\", ok? It seems to me again that they are bending the filament a little too much at the intake. But in this configuration it seems the perfect placing to keep a small footprint.<br><br>As far as I understand, keeping the two arms on one side while printing makes it basically a Morgan without the guide arms right? The advantage over the Morgan is that I can flip the elbow to the other side and continue with another print, and maybe some less material (?). In this case the Morgan FW should work and only little adjustments need to be made, like how to home to one side and then when a print is done home it to the other side (ready for next print).<br><br>I will follow up with a study of bed sizes/working area and advantages/disadvantages for different needs.",
+   "attachments": [
+    {
+     "name": "screenshot.118.png",
+     "size": 100807,
+     "listed_size": "98.44 KiB",
+     "file": "files/8c01e5d2564b/screenshot.118.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2280,
+   "author": "Nicholas Seward",
+   "date": "2015-04-14T23:07:00Z",
+   "body": "@realthor<br><br>2) I just did the area lost divided by total area. (pi*75^2)/(pi*300^2)~6% It isn't exact but it is pretty close. The real number may be less if you don't allow flip flopping of the elbow or more if you do. Many CAD programs such as AutoCAD can do area calculations but a rough figure is good for this.<br><br>3) Don't worry about filament bending as much as bowden tube bending.<br><br>Yep, this is basically a Morgan. (The reason you can't do a real Morgan for this is that the elbow will hit the wall and you will have very little print area left.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2281,
+   "author": "realthor",
+   "date": "2015-04-15T00:15:00Z",
+   "body": "I wanted to put this in another post because will be quite large. This is a study of bed sizes/working areas and advantages/disadvantages for different needs. I wanted to have a visual of all possibilities that I see in using my design. Could be totally flawed though and that's why I am putting it here for a critical eye.<br><br>Specifics: a 3-nozzle extruder has been considered, causing the clearance to be specific to this case (but I guess it would be proportionately smaller with one nozzle and also it doesn't count much in the grand picture); this clearance is to allow all nozzles to be able to get to the perimeter of the work area - and causing the outer nozzles to leave the perimeter.<br><br>Case 1)<br>Advantages:<br>* The largest working area for a single print.<br>Disadvantages:<br>* Needs new code to allow for elbow flip<br>* Will not be precise with last position<br>* Low precision due to distance from wall, length of the lifting mechanism arms<br>* Needs clearance on the sides if a multiple extruder system is used (like in this example)<br><br>Case 2)<br>Advantages:<br>* 80+ percent more working area than the case1;<br>* Can start a second print as soon as the first one is done (needs a homing routine that homes to the other side so slight modifications of Morgan FW);<br>* Can have a hot-bed on one side and a unheated bed for the other print area at a lower cost than in case1;<br>* Does not need increased platform size for the clearance from the lifting mechanics;<br>Disadvantages:<br>* More than double the bed size for only 80% increase in work area;<br>* Work Area per print is smaller than case1 (probably around 85% - eyeballing);<br>* Needs larger wall support frame (about 80% wider)<br>* Needs beefier lifting arms to support all the added weight<br><br>Case 3)<br>Advantages:<br>* Most stable (precise) as it is closest to the wall, has the shortest lifting arms;<br>* Least expensive from the hot-bed pov but also the lifting mechanism<br>* Wall support is only ~10% larger than case1 and ~25% smaller than case2);<br>Disadvantages:<br>* Small work area but that depends on what is needed (less than 50% of the case1 working area and less than 33% of the case2 working area)<br>* The XY is quite large for such a small printing area and, considering that the price of the XY is many times higher than the platform lift/heated bed/etc, it could make no sense to not build it bigger (assuming the precision loss is not increasing too much)<br><br>What would you choose? Do you have to add anything else or maybe you don't see this useful ? I am eager to see what you think about it.",
+   "attachments": [
+    {
+     "name": "screenshot.122.png",
+     "size": null,
+     "listed_size": "111.36 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=390",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2282,
+   "author": "Cozmicray",
+   "date": "2015-04-15T01:59:00Z",
+   "body": "WHY?<br><br>Why the crazy design?<br>Perhaps you should print on a sphere just to make it harder?<br>What's wrong with X, Y machine? With a linear Z axis<br><br>Perhaps someone should work on a slicer to produce polar g-code<br>so you don't need a Cray computer to do the math to control the machine?<br><br>Yes square wheels -- much better --- go back to cave -- paint on wall!<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2283,
+   "author": "realthor",
+   "date": "2015-04-15T02:30:00Z",
+   "body": "@Cozmicray: because exploring concepts is free, because i need this to understand the factors that influence a good result, because going crazy without much self censoring is creativity food, because going straight to difficult makes much more sense to me than starting easy.<br><br>Morgan, which this design takes almost everything from, is one of the cheapest and easiest to build. I happen to dislike linear rods and linear bearings for obvious reasons. The double parallelogram platform avoids the maths that made Wally a too difficult project.<br><br>An XY machine (Cartesian I assume) I would only consider for CNC, if I'm not proven wrong that a Delta or SCARA can't do it better.<br><br>No need for sarcasm, if everybody would have stayed with XY and Linear Z there would be no Wally, GUS Simpson, DLP, Morgan especially and so on. To each his own, all should be respected for bringing variety and not designing patented stuff.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2284,
+   "author": "Nicholas Seward",
+   "date": "2015-04-15T03:14:00Z",
+   "body": "I did the inverse and forward kinematics for all the cases I listed earlier. The truth is they are all about the same in terms of math complexity and the effect of miscalibration. The GIF above shows the effect of miscalibration from 95%-105% of the ideal calibration.",
+   "attachments": [
+    {
+     "name": "warp.gif",
+     "size": 841006,
+     "listed_size": "821.29 KiB",
+     "file": "files/6e489cc638fa/warp.gif",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2285,
+   "author": "Nicholas Seward",
+   "date": "2015-04-15T03:23:00Z",
+   "body": "Here are the kinematics for all the cases. They are all pretty simple and as I said in the last post the effects of miscalibration all look about the same.<br><br><strong>Variable Definitions</strong><br>L=length of arm<br>ma=mechanical advantage (This is what could be miscalibrated if you drive the machine with string.)<br>(r,theta)=polar coordinates<br>(a,b)=stepper positions<br><br><strong>Inverse Kinematics</strong><br><em>Case 1:</em><br>a=(theta-acos(r/(2*L)))*ma;<br>b=(theta+acos(r/(2*L)))*ma;<br><br><em>Case 2:</em><br>a=(theta-acos(r/(2*L)))*ma;<br>b=theta+(2*ma-1)*acos(r/(2*L));<br><br><em>Case 3:</em><br>a=(theta-acos(r/(2*L)))*ma;<br>b=2*ma*acos(r/(2*L));<br><br><strong>Forward Kinematics</strong> (Needed for end stop detection.)<br><em>Case 1:</em><br>r=2*L*cos((b-a)/(2*ma));<br>theta=(a+b)/(2*ma);<br><br><em>Case 2:</em><br>r=2*L*cos((b*ma-a)/(2*ma*ma));<br>theta=( 2*a*ma-a+b*ma)/(2*ma*ma);<br><br><em>Case 3:</em><br>r=2*L*Math.cos(b/(2*ma));<br>theta=(b+2*a)/(2*ma);",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2286,
+   "author": "Nicholas Seward",
+   "date": "2015-04-15T03:37:00Z",
+   "body": "@realthor: I think I would go for a full half circle build area. There is no need to make it square. You might want square sides for the Z arms to attach to so maybe just trim a little off each side of the half circle. Check out the Morgan Pro new beds.<br><br>Don't worry about resolutions at full arm extension. That is a straight forward design problem.<br><br>Pick the build area you want. -&gt; Calculate smallest arms that will give you that build area. -&gt; Calculate the mechanical advantage you need to get the resolution you want.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=40",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414061724/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=5d6a42096196a50d34a2fdd76efd30fb&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2363,
+   "author": "realthor",
+   "date": "2015-04-24T16:38:00Z",
+   "body": "@Nic: with the redirect pulley I would do a two step process, like I explained:<br>1) from motor shaft to free-wheeling pulley on shoulder: this would be identical with the first setup we have discussed; the free-wheeling pulley will have two sections, an upper half that will do the 1st job and a bottom half that will serve as the connection to the elbow drum.<br><br>2) from the free-wheeling pulley I would create two separate loops to the elbow drum like in the sketch below:<br><br>Actually they will not be closed loops, but they will be bolted to the drums so that 180deg of rotation will be available to each side. What do you think, will this work? Even the tensioning can be configured in the plastic bit that will press the string into the drum.",
+   "attachments": [
+    {
+     "name": "screenshot.155.png",
+     "size": null,
+     "listed_size": "112.97 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=422",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2364,
+   "author": "Nicholas Seward",
+   "date": "2015-04-24T17:52:00Z",
+   "body": "Here is one string arrangement. I couldn't figure out another arrangement that would keep the string between the drums always aimed in the same direction. If the string between the drums starts to change angle then you will lose accuracy.<br><br>I like all your solutions for the free wheel. They are in line with the direction I was/am thinking about going.",
+   "attachments": [
+    {
+     "name": "drums.png",
+     "size": null,
+     "listed_size": "17.19 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=423",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2365,
+   "author": "realthor",
+   "date": "2015-04-24T18:29:00Z",
+   "body": "I did some rough measurements and for our situation with 100mm diam drum it doesn't look quite that bad:<br><br>The free-wheeling drum would gain some 10 more mm perhaps. I was thinking for the free-wheeling drum to elbow drum straps to use poly strap (the plastic ribbons the big packages come strapped with, usually white). it has to be flexible enough to go round the drums, thin enough and strong.",
+   "attachments": [
+    {
+     "name": "screenshot.158.png",
+     "size": null,
+     "listed_size": "33.01 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=424",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2366,
+   "author": "Nicholas Seward",
+   "date": "2015-04-24T19:08:00Z",
+   "body": "I don't think the wraps can work like you have drawn. However, I agree with about how big the pulley/drum has to be.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2367,
+   "author": "realthor",
+   "date": "2015-04-24T20:16:00Z",
+   "body": "It is maybe a bit exagerated but I tested and it seemed to go like that. Anyway this is going to work in principle, can put this behind:).<br><br>On another pressing matter: The Z motor. I have to put it at the back of the SCARA Arm, so going up and down Z can be done in two ways:<br>1) imagine a Delta design and one of the 3 carriages is my whole bot.<br>2) a motor with a winch winding up the string as the bot goes upwards on Z.<br><br>This seems to be the only motor that begs a belt and although I try to avoid expensive parts I can't find a better solution. I don't want to use a screw. A string/belt solution only.<br><br>Also I believe this part must be the sturdiest of all since it will pull itself and the whole Scara Arm with the other steppers and extruders up.<br><br>Can you advice on a better one?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2368,
+   "author": "Nicholas Seward",
+   "date": "2015-04-24T20:51:00Z",
+   "body": "A block and tackle setup could do it cheaper than the belt reduction. (I would keep all the pulleys in one plane similar to the CoreXZ.) You could also use a differential pulley setup.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2369,
+   "author": "realthor",
+   "date": "2015-04-24T21:08:00Z",
+   "body": "dictionary time ...:D ... I would still need to wind up somewhere the cable i'm pulling right? A block and tackle would help with reducing load but the easier it gets to lift the more cable I have to wind up a winch, right? And while this would also increase the Z resolution, the only way I see the winding up of the cable on the winch is the way I have sketched it.<br><br><img src=\"files/9da3efbeffdb/bt4.gif\" alt=\"Image\" loading=\"lazy\">",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2370,
+   "author": "Nicholas Seward",
+   "date": "2015-04-24T21:16:00Z",
+   "body": "Yep, spooling string without causing triangulation error would be challenging. The spool typically has to rotate as it also move axially. The screw nut trick applies here.<br><br>You can also use a gear reduction for your spool. Normally you need to worry about backlash but gravity will always load the gears from the same side.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2371,
+   "author": "realthor",
+   "date": "2015-04-24T21:43:00Z",
+   "body": "aha!!... so I can use gears instead of the belt? I was worried about backlash. So you are saying that because of the gravity the backlash would be less important because the teeth of the gears would always be pressing on one single side on the other gear (backlash is more evident when the rotation goes both ways).<br><br>Ok, that's one less problem then. I can get rid of the belt.<br><br>Next question would be if the gears themselves can be printed if the load on them is not very high (if I will use a compound pulley system I can achieve that reduction in load). Would any gear profile (ex: GUS Simpson's heringbone gears) work better than the others? If I can print them then it means I can use whatever profile without the added cost of manufacturing the metal specialized gears.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2373,
+   "author": "Nicholas Seward",
+   "date": "2015-04-24T22:36:00Z",
+   "body": "For this application, you will want herringbone gears with an involute profile. GUS uses a cycloidal profile specific to rolling contact. Herringbone is important for printed gears to average out a bad print. If you don't have a spiral (helical or herringbone) in your gear, you can see artifacts from the individual teeth hitting that aren't a perfect involute profile or the gears and imperfectly spaced.<br><br>You want herringbone instead of helical so you can balance the axial load on the gears. (This is a small concern.) If you do use herringbone, one side needs to be free axially so you don't force the gears into a misaligned position. (The Vs don't match up.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=90",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416101611/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=90",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2374,
+   "author": "realthor",
+   "date": "2015-04-24T23:56:00Z",
+   "body": "@Nic: I tried to understand the concept of bolt moving axially so that the string would be spooled without any triangulation. Here's what I came up with:<br><br>The big herringbone gear is free to move axially a few mm and I hope can be held in place by the alignment proprieties of herringbone gears to avoid using bearings. It has a nut in the center and by rotating the nut in place the bolt is pulled through.<br><br>I imagine that because the bolt is sucked through the whole (left to right on my drawing), the big gear will tend to advance on the bolt (same principle, right to left movement) and will want to hit the bolt's (or threaded rod's if the case) support but will be kept in place by the herringbone gears proprieties.<br><br>:) any more clever/simple solution out there?<br><br>Advantages: it needs only 3 nuts and a bolt as vitamins (apart the stepper motor), everything else can be printed. I am not sure about the motor coupler though ... this is a quite a heavy load solution.<br>Also some kind of bearing so that the big wheel wouldn't scratch against the rod support if the herringbone gear is not enough to keep it perfectly aligned.<br><br>Just as an example, an M10 rod will only require 8 revolutions to cover the 250mm of My designed max Z.",
+   "attachments": [
+    {
+     "name": "screenshot.162.png",
+     "size": 72302,
+     "listed_size": "70.61 KiB",
+     "file": "files/941e83b3a438/screenshot.162.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2375,
+   "author": "realthor",
+   "date": "2015-04-25T23:48:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite><blockquote><cite>realthor wrote:</cite>For argument sake, let's say we have a 120pulley (50mm radius). To get a mechanical advantage around 15 you would need a small pulley with a 8mm diameter. To accomplish this I might suggest an M8 bolt with string wrapping into the threads. To keep from getting triangulation error as the string walks up and down the bolt, I would suggest mounting the bolt on two fixed nuts. As the bolt turns it will move axially. Now all you need is some sliding coupler for the stepper. Blah, blah, blah. It is a challenge.</blockquote></blockquote>I have shrunk the above Z-winch system to a more compact design needed for the SCARA pulleys.<br>What do you think of this design? This can even be used to increase the Mechanical Advantage at the wheels or to decrease the big pulley sizes and keep the same mechanical advantage.<br><br>I have 2 nuts, one fixed by the printed mount on the motor and the other is kind of fixed, as it is at the center of the larger herringbone gear and is fixed on the bolt but axially is rather free, so if the two gears don't stray apart this would work. One way to help the two gears press into each other is placing the motor between the threaded rod and the big pulley.<br><br>My worry is that I don't think I will be able to have such small herringbone gears 3d printed but I've seen on thingieverse such attempts.",
+   "attachments": [
+    {
+     "name": "screenshot.166.png",
+     "size": 120321,
+     "listed_size": "117.5 KiB",
+     "file": "files/cb83aa6b5585/screenshot.166.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2376,
+   "author": "Nicholas Seward",
+   "date": "2015-04-26T22:38:00Z",
+   "body": "For this to work, both nuts need to be static. This means the gear will want to move axially. Therefore, you have to decouple the gear from the screw axially or you have to use straight gears that can slide against each other axially.<br><br>Bottomline: if two nuts will have a constant separation then they need to have the same rotation (or lack of rotation).",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2377,
+   "author": "realthor",
+   "date": "2015-04-26T23:10:00Z",
+   "body": "Doesn't the herringbone style of gear profile force it to stay aligned to the gear on the motor? Isn't this one of the consequences of herringbone involute profile?<br><br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2378,
+   "author": "Nicholas Seward",
+   "date": "2015-04-26T23:15:00Z",
+   "body": "Yes, herringbone will try to keep them aligned. As the difference in rotation of the nuts adds up you will end of breaking something or the stepper will skip.<br><br>Additionally, if the nut spins then the screw shouldn't. However, a non-spinning screw is not very interesting.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2379,
+   "author": "realthor",
+   "date": "2015-04-26T23:20:00Z",
+   "body": "yes you are right, I just realized, came to delete my post :D ...<br>still can't figure out a simple way to achieve this though.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2380,
+   "author": "Nicholas Seward",
+   "date": "2015-04-26T23:24:00Z",
+   "body": "The simple ways are to use the spiral groove on the large pulley or position the screw a long way away so the triangulation error is minimized.<br><br>Out of curiosity, why are you against a screw on the z?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2381,
+   "author": "realthor",
+   "date": "2015-04-26T23:42:00Z",
+   "body": "I am against a leadscrew for the Z mainly due to cost, threaded rod would be ok but as it has its disadvantages i tried exploring comparable error alternatives. Nothing is settled yet.<br><br>One small grief with any Z that would be fixed to the wall: if I ever take the bot off the wall without its backboard and turn it horizontally for continuous printing, the Z screw would be quite useless and I would still need to find a way to move the bot horizontally. This is dreamworld stuff but I learn as I go, still far away for any production means so exploring concepts is my only option atm :( .<br><br>Sorry for wasting your time with some of my shameful mistakes.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2382,
+   "author": "Nicholas Seward",
+   "date": "2015-04-27T00:06:00Z",
+   "body": "No worries. I love this stuff.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2383,
+   "author": "realthor",
+   "date": "2015-04-27T00:58:00Z",
+   "body": "Some people don't like to play with concepts, that's why I sometimes refrain from even posting an idea. And them sometimes I post and screw big time :))<br><br>Now just to wash away or pile up the shame :D here's another one:",
+   "attachments": [
+    {
+     "name": "screenshot.169.png",
+     "size": 22490,
+     "listed_size": "21.96 KiB",
+     "file": "files/aa13b303b7c1/screenshot.169.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=100",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415094204/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=94973d4b01aa07363bc28f28f22cd651&start=100",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2384,
+   "author": "Nicholas Seward",
+   "date": "2015-04-27T01:04:00Z",
+   "body": "Exactly except you will probably want two static nuts on each side of the spooling region. One of the nuts doesn't need to be axially restrained. (Actually it shouldn't be to prevent binding.)<br><br>You also don't need both wings on your coupler if you want to simplify.<br><br>You can also add gears to this but it starts to get a little busy. The gear will need to bolt through a set of bearings to keep it aligned with the steppers pinion. The big gear can then run the sliding/expanding coupler.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2385,
+   "author": "realthor",
+   "date": "2015-04-27T01:23:00Z",
+   "body": "Yes, one wing would work too, good suggestion. It was more of a mental exercise though, as it is too long for my design.<br><br>Nic, I regarding the pulley redirect, I hope you can understand from my sketch. I was wondering how would this affect the math if I would cross the redirect wires?",
+   "attachments": [
+    {
+     "name": "screenshot.170.png",
+     "size": 55882,
+     "listed_size": "54.57 KiB",
+     "file": "files/b13f1ecd76da/screenshot.170.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2386,
+   "author": "Nicholas Seward",
+   "date": "2015-04-27T01:26:00Z",
+   "body": "@realthor: There is no effect except for reversing the drive direction of a stepper.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2389,
+   "author": "realthor",
+   "date": "2015-04-28T14:50:00Z",
+   "body": "Wouldn't UHMWP be a suitable choice for pulleys or other parts maybe where the movement is minimal? I am thinking linear rod bushings to replace linear bearings and so on.<br><br>I am considering for my Z a winch system and a block and tackle approach to reduce the strain on the steppers due to the carriage weight and realized that the rotation of these pulleys is minimal.<br><br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2390,
+   "author": "Nicholas Seward",
+   "date": "2015-04-28T17:39:00Z",
+   "body": "It is a good material but it typically requires machining. Therefore, it isn't something you are going to print. Therefore, it will probably add to the costs. 20 ways to skin a cat. In the end, the cat is still skinned.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2392,
+   "author": "realthor",
+   "date": "2015-05-03T23:29:00Z",
+   "body": "I need a piece of advice regarding a type of gear that I think I've seen somewhere but can't remember anything more than that.<br>This is a screw-type threaded rod that also has a gear profile on its threads so that another gear can engage it to rotate and advance through the nut, something like this:<br><br>I am sure this does exist. Does it have a name? I am thinking about this as a way to spool without having to rely on sliding/extending couplers.<br>1)Would this be a printable design?<br>2) Would an extended coupler of the type i've previously shown be easier to print/create than this?<br><br>Thank you.",
+   "attachments": [
+    {
+     "name": "screenshot.183.png",
+     "size": 26138,
+     "listed_size": "25.53 KiB",
+     "file": "files/e413a1bb9288/screenshot.183.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2393,
+   "author": "Cozmicray",
+   "date": "2015-05-04T00:43:00Z",
+   "body": "It's a <strong>worm gear</strong><br><br>Search on thinkaverse<br><br><a href=\"http://www.thingiverse.com/thing:18544\">http://www.thingiverse.com/thing:18544</a>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2394,
+   "author": "realthor",
+   "date": "2015-05-04T09:14:00Z",
+   "body": "@Cozmicray: i have briefly studied the wormgears when I was thinking of a solution for my idea but I now realize I was a bit unclear in my question (happens a lot when you lack the technical terminology):<br><br>1) worm gears seem to always have a sort of caved profile with angled teeth for the non-engaging gear (for best possible contact I suppose) and I was not sure that the profile of the non-engaging gear can simply be a straight involuted gear.<br>The profile I mostly see on the web is like this:<br><br><img src=\"files/5be92370398b/Fig-151-Worm-Gear.jpg\" alt=\"Image\" loading=\"lazy\"><br><br>2) My question was actually more about the engaged gear/screw, as it needs to both be engaged in axial rotation (solved by a worm gear too) and translation through a nut (this is going to be a side effect of the rotation if a screw-type thread is also embedded in the design of the profile), hence it has to both have a straight involuted profile and a screw-type thread at the same time.<br><br>Searching deeper on the web I have found the electric worm gear screw jack to be something very similar to what I was thinking, I just need the screw to actually rotate to spool the spectra line.<br>I hope the sketch below can transmit something:",
+   "attachments": [
+    {
+     "name": "screenshot.185.png",
+     "size": 133555,
+     "listed_size": "130.42 KiB",
+     "file": "files/b117fdd118db/screenshot.185.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2396,
+   "author": "realthor",
+   "date": "2015-05-04T21:13:00Z",
+   "body": "One pretty rudimentary solution would be a spur gear of some length (3d printed), fixed to a normal bolt.<br>A wormgear would engage and rotate the spur gear while the bolt, rotating, would also advance through the nuts, spooling the line at the other end.<br><br>I try to use a normal bolt for the benefit of the strength and availability. I don't think 3d printed bolts will replace metal anytime soon.<br><br>For the \"spur gear cylinder\" 3d printing seems to be the only solution (cost/availability for metal/brass spur gear stock would make this a unfeasible solution).<br>Because the contact surfaces between the wormgear and the spur gear can't be optimized for maximum contact (the engaged gear/bolt assembly must be allowed to slide), the plastic might be too weak to take the forces involved (even with MA). This is something I can't give an educated guess for, maybe you can tell from experience.",
+   "attachments": [
+    {
+     "name": "screenshot.190.png",
+     "size": 318099,
+     "listed_size": "310.64 KiB",
+     "file": "files/674bc32bffd7/screenshot.190.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2397,
+   "author": "Nicholas Seward",
+   "date": "2015-05-04T22:45:00Z",
+   "body": "The forces will be pretty small and it would be easy for plastic components to work for this. I like the worm/spur idea better than the spur/spur idea. The reduction of the worm would actually allow you to get away with a huge screw that could be printed easily.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=110",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416092148/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=95f7365154d6030de268f967cb9d0df7&start=110",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2398,
+   "author": "realthor",
+   "date": "2015-05-04T22:52:00Z",
+   "body": "We're still talking metal bolt as a base right?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2399,
+   "author": "Nicholas Seward",
+   "date": "2015-05-04T23:02:00Z",
+   "body": "@realthor: No you could easily print the bolt and the nuts. I would use a nominal diameter of 16mm or bigger. This could be an easy 3 part assembly.<br><br>1) Two integrated nuts and stepper mount<br>2) Worm gear<br>3) Spur gear/ screw thing<br><br>You just size the components so that they are strong enough.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2401,
+   "author": "Cozmicray",
+   "date": "2015-05-05T01:57:00Z",
+   "body": "I suppose it would be good to know what this<br>mechanism has to do?<br>Then a gear or mechanism to accomplish that can be suggested.<br>Even a outlandish complicated mechanism that you like?<br><br>Now that I look at your drawing<br>it is a screw with gear teeth cut axially around the circumference.<br><br>You could take a splined shaft and thread it<br>or<br>take a threaded rod and cut splines (gear teeth) in it.<br><br>But to what end?<br>Rotory to linear movement<br><br>I don't understand \"a way to spool without having to rely on sliding/extending couplers\"<br><br>Sounds like you are trying to combine too many functions together in one?<br><br>Threadless leadscrew with splines?<br><br>Perhaps a fishing reel to spool?<br>A casting / spinning reel<br><br><img src=\"files/61470ca5fb52/spinning_reel.jpg\" alt=\"spinning_reel.jpg\" loading=\"lazy\"><br><br>Baffled?<br>:?:<blockquote><cite>realthor wrote:</cite>I need a piece of advice regarding a type of gear that I think I've seen somewhere but can't remember anything more than that.<br>This is a screw-type threaded rod that also has a gear profile on its threads so that another gear can engage it to rotate and advance through the nut, something like this:<br><br>I am sure this does exist. Does it have a name? I am thinking about this as a way to spool without having to rely on sliding/extending couplers.<br>1)Would this be a printable design?<br>2) Would an extended coupler of the type i've previously shown be easier to print/create than this?<br><br>Thank you.</blockquote>",
+   "attachments": [
+    {
+     "name": "spinning_reel.jpg",
+     "size": 29662,
+     "listed_size": "29.1 KiB",
+     "file": "files/61470ca5fb52/spinning_reel.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2402,
+   "author": "realthor",
+   "date": "2015-05-05T07:59:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>I suppose it would be good to know what this<br>mechanism has to do?</blockquote>We're talking a few pages now about a winch-style Z that will be spooling fishing line without triangulation.<br><br>This Z-axis assembly would be using fishing line instead of a leadscrew or any other complex/difficult to machine/not easily available part. This can be achieved in a CoreXZ style or a winch-style and I went with the winch system. But any whinching would introduce triangulation errors so I am exploring ways to avoid that. One option is an extending/expanding motor coupler (discussed before/images provided/etc), the other is the \"threaded and toothed\" rod actuated by a wormgear.<blockquote><cite>Cozmicray wrote:</cite>Even a outlandish complicated mechanism that you like?</blockquote>It's actually the simplest i got so far. As Nic said, mostly 3d printed components. Even if it would be \"outlandislly\" complicated, if it can be 3d printed it's still in rep-rap teritory and the complication would be in the design. But it's not :)<blockquote><cite>Cozmicray wrote:</cite>Now that I look at your drawing</blockquote>:?<blockquote><cite>Cozmicray wrote:</cite>You could take a splined shaft and thread it<br>it is a screw with gear teeth cut axially around the circumference.<br>or<br>take a threaded rod and cut splines (gear teeth) in it.</blockquote>Yes you got my initial idea right: a threaded rod with spur gear teeth axially cut in it. That single rod would have needed only a stepper with a wormgear and two fixed nuts to build the Z-winch. Where do you see a complicated design?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2403,
+   "author": "realthor",
+   "date": "2015-05-05T23:20:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>@realthor: No you could easily print the bolt and the nuts. I would use a nominal diameter of 16mm or bigger. This could be an easy 3 part assembly.<br><br>1) Two integrated nuts and stepper mount<br>2) Worm gear<br>3) Spur gear/ screw thing<br><br>You just size the components so that they are strong enough.</blockquote>@Nic: do you think we could 3d print such a hybrid spur gear - screw thing? This would make the winch incredibly simple. This is how it would look when integrated with other supporting elements in my sketches:<br><br><img src=\"files/6efe82176cf5/screenshot.194.png\" alt=\"screenshot.194.png\" loading=\"lazy\"><br><br>I have no clue about the math that would render a 3d model of this (I can imagine though threading a spur gear stock or cutting teeth in a threaded rod) but I am sure this is something an OpenScad or SolidWorks user can easily put together.<br><br>Would the strength of such a detailed print be an issue or do we rely on scaling it up until it is strong enough?<br><br>As an advantage, the motor placement and the proximity of the nuts to where the force is applied by the wormgear to the threaded spur stock allows quite a long rod. Moreover, the shear force caused by the spooling is very close to the nut so there is virtually no bending of the plastic rod. The nuts can even get closer to one another by turning the motor 90deg on the Z (pointing the shaft into the wall so to speak).",
+   "attachments": [
+    {
+     "name": "screenshot.194.png",
+     "size": 130662,
+     "listed_size": "127.6 KiB",
+     "file": "files/6efe82176cf5/screenshot.194.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2404,
+   "author": "Cozmicray",
+   "date": "2015-05-06T17:35:00Z",
+   "body": "Original Wally was a Z-lift using string?<br>A pulley on Z-table in a Class 2 or single movable pulley arrangement<br>with end being taken up by screw on stepper motor.<br>2 to 1 advantage helping to hoist the heavy rock table.<br><br>I found the string naturally followed the threads without the need<br>to guide it.<br><br>Why is it so critical to provide precise spooling<br><br>Combining the shaft rotation with shaft feed is over complicating this mechanism.<br>A threaded rod has to freely slide thru two bearings?<br>If it were a good design every winch and fishing reel would using it.<br><br>Perhaps a look at<br><a href=\"http://en.wikipedia.org/wiki/Wire_rope_spooling_technology\">http://en.wikipedia.org/wiki/Wire_rope_ ... technology</a><br><br>and other spooling technology (search \"winch spooling device\" )<br><br>I accept you are anti KISS<br>but what good does a un-makeable, un-useable, un-reliable design really do?<br>You could have built six Wally's in the time?<br><br>Sorry Nick ban me for Veritas!<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2405,
+   "author": "realthor",
+   "date": "2015-05-06T17:59:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Why is it so critical to provide precise spooling.<br>If it were a good design every winch and fishing reel would using it.</blockquote>Winching doesn't suffer from triangulation, the end of the cable is so far away it doesn't really matter. The main concern in a winch is orderly arranged cable so that it doesn't damage due to the high loads and doesn't build a coil that stucks the whole mechanism. Also this design wouldn't work for the jobs winches are used for as they need very long cables that can't be accommodated in a single row. Not the same requirements here.<blockquote><cite>Cozmicray wrote:</cite>I accept you are anti KISS</blockquote>I must have a different concept of KISS then. And then again, your opinion that I am anti-kiss is something you have decided. And then again, you might as well not accept it.:)<blockquote><cite>Cozmicray wrote:</cite>You could have built six Wally's in the time?</blockquote>It is not my immediate goal to build a wally. Wally doesn't work as he is. I am sorry you are so frustrated that your wally doesn't print right. Not my fault, please don't take this on me, I don't want to fill this thread with non-constructive posts, be they as polite as they are.<br><br>I am quite happy to move my posts to a separate thread if that would make you happy.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2406,
+   "author": "Nicholas Seward",
+   "date": "2015-05-06T18:48:00Z",
+   "body": "This could all be 3D printed easily. The design side is a little tricky but not too bad. I would like to prototype this if I can find the time but let me make a few notes for discussion purposes.<br><br>1)The nuts would be printed in the same part that holds the stepper.<br>2) The nuts can be designed to not get close to the root of the screw so that the string can actually wrap around the screw and go through the nut at the same time.<br>3)I would have the string leave the screw between the nuts.<br>4)The screw will have a large enough diameter (20ish mm) so the screw doesn't need travel very far axially. For most desktop printers you can get by with 3-4 rotations.<br><br>Now for a little math... I think the worm/spur ratio could easily be 16+:1. With a 20mm root diameter on the spool and a 45oz-in stepper you will 100+lbs of force and you will get a resolutions of about 20um per full step.<br><br>This setup is prone to backlash but gravity should take care of that. You can also make this a two sided design with the stepper turning a worm that interfaces with two screws. Tensioning the string in the system will remove the backlash.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2407,
+   "author": "realthor",
+   "date": "2015-05-06T20:43:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>This could all be 3D printed easily. The design side is a little tricky but not too bad. I would like to prototype this if I can find the time but let me make a few notes for discussion purposes.<br><br>1)The nuts would be printed in the same part that holds the stepper.<br>2) The nuts can be designed to not get close to the root of the screw so that the string can actually wrap around the screw and go through the nut at the same time.<br>3)I would have the string leave the screw between the nuts.<br>4)The screw will have a large enough diameter (20ish mm) so the screw doesn't need travel very far axially. For most desktop printers you can get by with 3-4 rotations.<br><br>Now for a little math... I think the worm/spur ratio could easily be 16+:1. With a 20mm root diameter on the spool and a 45oz-in stepper you will 100+lbs of force and you will get a resolutions of about 20um per full step.</blockquote>I haven't calculated pretty much anything yet but I have also considered the pulley-based reduction so, cleared of almost everything to better see the Z stuff, my design looks right now like this (excuse the sloppy mechanical design skills):<br><br>I have moved the string to the middle of the bot, between the nuts; I haven't considered it before because I wasn't sure how to go with the string through the nut :). Experience talks in your suggestions.<blockquote><cite>Nicholas Seward wrote:</cite>This setup is prone to backlash but gravity should take care of that. You can also make this a two sided design with the stepper turning a worm that interfaces with two screws. Tensioning the string in the system will remove the backlash.</blockquote>Do you mean having another 2-pulley anchor below the Z carriage? I can't immediately imagine this.",
+   "attachments": [
+    {
+     "name": "screenshot.198.png",
+     "size": 44680,
+     "listed_size": "43.63 KiB",
+     "file": "files/22660b0e19aa/screenshot.198.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2408,
+   "author": "Cozmicray",
+   "date": "2015-05-07T02:48:00Z",
+   "body": "So what is wrong with design<br><br><a href=\"topic:30:255\">viewtopic.php?p=255#p255</a><br><br><em>Postby fabrice » Tue Dec 31, 2013 1:01 pm</em><br><br>with winch or leadscrew?<br><br>What are advantages with your design?<br><br>:?:<br><br>It's really NOT WALLY anymore<br>deserves a new name -- new forum section? Haskel, Beaver, Ward, June, Cleaver<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=120",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002815/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=120",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2410,
+   "author": "realthor",
+   "date": "2015-05-07T07:28:00Z",
+   "body": "more 3d printed parts, less specialized parts.<br>I am happy with a new thread if posting in this one confuses people.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2414,
+   "author": "Nicholas Seward",
+   "date": "2015-05-07T16:53:00Z",
+   "body": "Yeah. Let's start a new thread. You will have to come up with a project name/codename. I would suggest that you clearly state the goals of the project in the first post along with the current state of the project. No sense in having Wally drag you down. :-) The new printer area here would be good or in the Polar/Scara forum on the RepRap forum.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2415,
+   "author": "realthor",
+   "date": "2015-05-07T18:08:00Z",
+   "body": "1) Should I create a new thread or you can move the posts here in a new thread? I will prefer to have it on ConceptForge... will create a RepRap forums thread when I have at least the Z-winch proven to be working and some 3d models of the bot....will have to learn CAD for that.<br><br>2) I am not good with names, I am mostly interested in putting together enough info and knowledge to start a project; for the sake of the naming printers ritual, I'll call mine <strong>Wally da Winchy</strong> lol...",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2416,
+   "author": "Cozmicray",
+   "date": "2015-05-07T18:46:00Z",
+   "body": "The design at<br><a href=\"topic:30:255\">viewtopic.php?f=7&amp;t=30&amp;start=10#p255</a><br><br>is mostly printed parts and parts that are much easier to print than your spool mechanism<br><br>Original Wally used a winch so Wally da winchy doesn't really fit<br><br>I haven't put together a picture your whole design<br>but it is more SCARA than Wally maybe Scara-face? lol<blockquote><cite>realthor wrote:</cite>more 3d printed parts, less specialized parts.<br>I am happy with a new thread if posting in this one confuses people.</blockquote>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2417,
+   "author": "Nicholas Seward",
+   "date": "2015-05-07T18:55:00Z",
+   "body": "@Realthor: I can move the posts over. I will need to create a thread for me to move it to. I will see if I can do that when I get some time. You will have to go back and edit the first post to include introductory material.<br><br>Side note: The 4:1 reduction from the block and tackle you have plus the winch is overkill. It will be able to lift 400+lbs with 5um moves per full step. With the winch you don't need the block and tackle.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2419,
+   "author": "realthor",
+   "date": "2015-05-07T21:54:00Z",
+   "body": "@Cozmicray: the wally variation you show is not \"wall\"y (1st) as there are a lot of components on the back, 2) it's true it uses a motor shaft that acts as a winch but it is not triangulation-free and therefore it's not suitable on a 3d printer unless extensive calibration or software compensation is used (and you know how difficult that can get) and 3) i wish i could 3d print the metal bars but if you take into account the energy expended to make those bars then printing a slightly more complicated plastic component doesn't look that bad (and for God's sake the computer does all the work)<br><br>@Nic:<br>I have updated my first post (<a href=\"topic:157:2220\">http://forum.conceptforge.org/viewtopic.php?f=7&amp;t=157&amp;p=2220#p2220</a>). Let me know it it is ok.<br><br>As naming goes, I suppose you need a name for the thread. Unless a better name than <strong>daWinchy </strong>comes up, I believe that should be it. I tried to stare at the bot configuration sketch (picture in the updated first post) and there are several words that come to mind: transformer, <strong>shape shifting</strong> (SS Wally ?), reprap <strong>mantis</strong>, <strong>lift</strong>-a-bot, <strong>location adaptive bot</strong> (LAB, LA Wally)...<br><br>I am open to relevant variations or suggestions but I really like the daWinchy (also SS Wally) ...<br><br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2420,
+   "author": "Nicholas Seward",
+   "date": "2015-05-07T22:26:00Z",
+   "body": "Hmm. I think the winch won't be a defining feature. In the end, you may not use a winch. Lay down your goals and see if you can come up with a name that embodies those goals. Or just call it Thorbot. :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2421,
+   "author": "realthor",
+   "date": "2015-05-07T22:36:00Z",
+   "body": "I have written down the goals in the post you suggested I update. The best describing feature besides reprap is the shape shifting nature of the bot, the various configurations it can be used in.<br><br>Thorbot sounds cool :))<br><br>PS: I really want to use the intricate gear-bolt thing. The complication is only in the design, once that is solved there is no way this couldn't work. And for the horizontal printing configuration utopia I need to be able to anchor the bot independently from itself so that it pulls himself towards the anchor point while the print grows. That begs for a winch.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2422,
+   "author": "realthor",
+   "date": "2015-05-08T14:26:00Z",
+   "body": "hi, I think I will name my bot Lander, because it can land anywhere, be it flat surface or vertical wall. I got the idea by searching for scientists names from my native country and Erwin Friedlander came up on wikipedia. It was either Erwin for a name or Friedlander but I choose Lander because it is describing some of the features of the bot, although RepRap Erwin could have been a cooler name. What do you guys think? Should I stick to the reprap naming convention and call it Friedlander/Erwin?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2423,
+   "author": "Nicholas Seward",
+   "date": "2015-05-08T14:39:00Z",
+   "body": "The RepRap \"convention\" is to use the name of evolutionary scientist. (I say \"convention\" in quotes because many don't follow the convention.) That said you get to name it however you want. All of your suggestions sound great.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=130",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703230735/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=130",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2424,
+   "author": "realthor",
+   "date": "2015-05-08T15:29:00Z",
+   "body": "ok, then I'll stick with Lander then... it's not like the success of the design depends on the name:) ...<br>Will you create a separate thread and move my posts over or should I create another thread and leave all thse posts here?<br><br>I was wondering if i should start fresh ... but then i'll have posts scattered all over...",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=140",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233805/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=140",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2425,
+   "author": "Nicholas Seward",
+   "date": "2015-05-08T15:54:00Z",
+   "body": "You should start the new post. I will move them over if you want. It is up to you. I think everything will stay sequential. That is why I had you update your first post so it will work in the new thread.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=140",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233805/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=140",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2427,
+   "author": "realthor",
+   "date": "2015-05-08T18:32:00Z",
+   "body": "First post created: <a href=\"topic:198\">http://forum.conceptforge.org/viewtopic.php?f=11&amp;t=198</a>.<br><br>I think there is no need to move the posts over .... maybe the most relevant ones? Nevermind, that would be too much work for you. We'll just take it over from there i guess :)<br><br>Thanks.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=140",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233805/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=140",
+    "via": "page"
+   }
+  },
+  {
+   "id": 2428,
+   "author": "Nicholas Seward",
+   "date": "2015-05-08T19:46:00Z",
+   "body": "That works for me.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157&start=140",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233805/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d&start=140",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 40,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157",
+  "captured": "2016-07-03",
+  "archive": "https://web.archive.org/web/20160703173425/http://forum.conceptforge.org/viewtopic.php?f=7&t=157&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=157"
+}

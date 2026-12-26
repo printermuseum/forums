@@ -1,0 +1,1289 @@
+{
+ "id": 28,
+ "board": 7,
+ "title": "CozmicRay Wally Build",
+ "author": "Cozmicray",
+ "date": "2013-12-17T01:33:00Z",
+ "posts": [
+  {
+   "id": 145,
+   "author": "Cozmicray",
+   "date": "2013-12-17T01:33:00Z",
+   "body": "I'm well into my Wally built<br>without instructions or assembly drawing.<br>Here are some comments and hints on the design / my build.<br><br>1. Check the polymer threaded parts, it is important that the internal threads in the X-Y forearm are formed correctly, and the other threaded parts engage properly, -- it must be printed correctly to hold the the arms together firmly at the hotend.<br><br>2. I am using 13 mm 5 ply birch plywood, this seems to be too thick for the 16mm M3 bolts and I had to countersink them into the back of the board. Check your build boards, you may want to obtain longer bolts. M3x20 vs M3x16 in BOM<br><br>3. I started using M3 stop nuts with nylon inserts, these seem to bind and tend to rotate in the hex hole in the plastic parts, rounding out the hex hole. I have replaced those with regular nuts and it seems to work fine.<br><br>4. I'm using washers between the bearings in the arms, if the arms are just slightly bent they bind, so the washers space them up a bit to allow them to rotate freely. This tends to lock the inner races of the bearings together and provide free rotation.<br><br>5. It also appears that the bolts (M8x70) holding the table arms to the back board, are too short, probably because of the thicker plywood, I will replace those with longer bolts, The M8 captive nuts with the nylon inserts may interfere with the table.<br><br>6. The table is as wide as the opening between the arms, so there is no room on the sides of the table for any type of parts or clamps for attaching heater or build material. I plan on using glass for my build surface, so I will have to put the parts to hold the glass, on the front and the back of the table.<br>Are table levelers required?<br><br>7. I am planning to use an \"AirTripper\" extruder. I have the mechanical parts and am printing the plastic parts. Nick's extruder using UHMW block, where the UHMW will have to be milled.<br><br>8. The wiring hole was nicely covered by the X-Y motors, new holes farther down were drilled. It seems that the wire channels the on the back are really not necessary, and one might just want to use cable ties or clamps. (I am using 4 wire shielded cable on the stepper motors)<br><br>9. There are no set screw holes in the Z axis pulley, I drilled and installed M4 set screws<br><br>That's it for now, hope this is helpful, the BUILD continues<br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 147,
+   "author": "Nicholas Seward",
+   "date": "2013-12-17T17:22:00Z",
+   "body": "Nice!<blockquote>Are table levelers required?</blockquote>I use software leveling. I prefer this to trying to do any physical adjustments.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 187,
+   "author": "Cozmicray",
+   "date": "2013-12-22T02:15:00Z",
+   "body": "Here's Wally Maybe Wally Chrome (Chrome spray paint on boards)<br><br><img src=\"files/5f3234064895/Wally_front_s.jpg\" alt=\"Wally Chrome front\" loading=\"lazy\"><br><br><img src=\"files/4c53457bc392/Wally_Back_s.jpg\" alt=\"Wally chrome back\" loading=\"lazy\"><br><br>Black forearm reprint to get beter internal threads<br><br>Freaduino Mega 2560, RAMPS (all to be replaced --- real pain)<br>Arduino Mega 2560, New RAMPS<br>30A 12V power supply<br>Square hard PC Bed Heater<br>Airtripper extruder (1.75mm)<br>Hotend not in yet<br><br>Have been using Macbook, Repetire-Host, Marlin<br><br>Real hassel with electronics<br><br>:D",
+   "attachments": [
+    {
+     "name": "Wally_front_s.jpg",
+     "size": 82291,
+     "listed_size": "82.11 KiB",
+     "file": "files/5f3234064895/Wally_front_s.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Chrome front",
+     "inline": true
+    },
+    {
+     "name": "Wally_Back_s.jpg",
+     "size": 82824,
+     "listed_size": "82.63 KiB",
+     "file": "files/4c53457bc392/Wally_Back_s.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally chrome back",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 190,
+   "author": "Nicholas Seward",
+   "date": "2013-12-22T02:29:00Z",
+   "body": "Great progress.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 271,
+   "author": "Cozmicray",
+   "date": "2014-01-02T01:27:00Z",
+   "body": "Everything is hooked up<br>and wally is moving<br>J-Head hotend not mounted<br>need 30mm extender to make it same length as Ubis<br><br>I could use some help<br>Marlin settings / parameters<br>Repitier-Host parameters / settings<br><br>How to adjust z-max/min to make up for not having 10mm basalt slab.<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 272,
+   "author": "Nicholas Seward",
+   "date": "2014-01-02T03:01:00Z",
+   "body": "You could put some risers on the bed, lower the arm mounts, raise the bed arm mounts.<br><br>Now that I think about it I would probably raise the bed arms and cut some of the height off the bottom of the backboard.<br><br>Congrats on getting it moving.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 286,
+   "author": "Cozmicray",
+   "date": "2014-01-03T04:17:00Z",
+   "body": "Anyone out there building a Wally with a RAMPS 1.4 electronics?<br><br>running on PC with Win XP-64<br>Replaced Freaduino<br>with genuine Arduino Mega 2560<br>and different RAMPS board and Polulu drivers<br><br>all functions work X,Y,Z, extruder motors, bed heater, Bed temp, Extruder heater, extruder temp<br><br>Need some help setting Marlin and Repetier-Host.<br><br>my (set in Marlin config.h)<br>X 8 steps/mm<br>Y 8 steps/mm<br>Z 166 steps/mm<br>E 100 steps/mm<br><br>Wally on \"Home Z\" pulls bed up 110mm<br>after about 30 sec Z-motor disables and bed drops<br><br>If I home Z and then move bed up/down<br>then Home again home position is forgotten and Z pulls table up 110mm<br>(breaking the string)<br>Motor stop doesn't work on Z-Axis? (must use emergency stop)<br><br>X and Y move but can't correlate to R-H commands<br>best I can see is R-H commands are like deg of rotation of big pulley?<br><br>Scratchin all my hair off trying to figure out!<br>changing marlin code/config and R-H parameters.<br><br>Help?<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 327,
+   "author": "Cozmicray",
+   "date": "2014-01-06T23:21:00Z",
+   "body": "Still looking for Marlin code/settings for Wally<br><br>Also nee Repetier-Host or other software settings for Wally<br><br>Please Help<br><br>:(",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 332,
+   "author": "Nicholas Seward",
+   "date": "2014-01-07T03:14:00Z",
+   "body": "What do you mean R-H?<br><br>I don't use marlin so no dice there.<br><br>It sounds like you have movement and have set the steps/mm. What are you trying to do that you can't do? I am just not following.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 333,
+   "author": "Nicholas Seward",
+   "date": "2014-01-07T03:16:00Z",
+   "body": "BTW, home (0,0,0) is when the bed is at the bottom and the arms are out. When you press home nothing should happen if you have disabled all the endstops. To fix this situation you can call a g92 x0 y0 z0 e0 command to zero everything and then you can run code that has gone through segmentize. Or at least that is the plan. :-)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+    "via": "page"
+   }
+  },
+  {
+   "id": 334,
+   "author": "Nicholas Seward",
+   "date": "2014-01-07T03:17:00Z",
+   "body": "Oh, and there is a setting in repetier's firmware and probably in marlin too that will keep the steppers from turning off after so long.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 342,
+   "author": "Cozmicray",
+   "date": "2014-01-07T19:38:00Z",
+   "body": "<blockquote><cite>Nicholas Seward wrote:</cite>What do you mean R-H?<br><br>I don't use marlin so no dice there.<br><br>It sounds like you have movement and have set the steps/mm. What are you trying to do that you can't do? I am just not following.</blockquote>R-H = Repetier-Host (software on PC to run printer)<br>What software do you use?<br>What firmware do you use? ( I think azteeg is an arduino based board?)<br><br>Yes the default units in Marlin and R-H are mm x-y-z system.<br>What should the limits be? What units?<br>The bed may be physically 200mm x 200mm<br>but in the polar commands it maybe 6000 x 6000 units<br><br>I found the setting in configadv.h to set time out on motor.<br><br>R-H has printer settings for size of printer volume<br>where home is<br>how home is defined z min, max, 0<br>If z=0 is table down then printing must start at z=~140 and move down from there<br>is this a -Z move or a +Z move?<br>What is positive z move --- clockwise or counterclockwise looking at motor<br><br>X and Y is a positive move on X clockwise or counterclockwise from top?<br>is a positive move on Y clockwise or counterclockwise from top?<br><br>How do I set the table up -- move to three positions to level table?<br><br>Are these \"no Brainers\" for beta builders?<br><br>Thanks for all the help<br><br>:D",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 378,
+   "author": "Nicholas Seward",
+   "date": "2014-01-10T05:34:00Z",
+   "body": "Sorry. I have not forgotten you. I am just trying to find the time to get you good info together. I have lost my configuration.h for my wally repetier firmware. I could guess at how it is all setup but I would prefer to reinstall it and verify that I am telling you only things that are true. I also want to make a video of me going through the setup and a first print. I assume this will be tons more valuable than many forum post. Thanks for your patience. I hope to get this done this weekend. I was hoping to get this done last weekend but getting GUS to print something that is 200mm wid was my first project and I just accomplished that tonight so nothing is blocking work on Wally this weekend.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 411,
+   "author": "Cozmicray",
+   "date": "2014-01-12T23:46:00Z",
+   "body": "Z-Axis pulley bracket on Wally Chrome<br>probably should be longer?<br><br>Table mounted out to clear bolts on arms",
+   "attachments": [
+    {
+     "name": "CR_Z-Pulley.jpg",
+     "size": 18610,
+     "listed_size": "20.02 KiB",
+     "file": "files/4e2c3a146ab8/CR_Z-Pulley.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Z-Pulley_Bracket too short?",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 412,
+   "author": "Nicholas Seward",
+   "date": "2014-01-13T02:00:00Z",
+   "body": "On the design that is in my github the pulley is always breaking the back plane of the back board by at least a few millimeters.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 465,
+   "author": "Cozmicray",
+   "date": "2014-01-19T04:27:00Z",
+   "body": "Wally Chrome done? but not fully working?<br><br>5 ply birchply painted chrome<br>Arduino mega 2560 and RAMPS 1.4<br>Hard PC bed heater and glass surface<br>J-Head hotend 1.75mm Airtripper extruder<br>white PVC extender to make it as long as Ubis<br>Repertier Firmware Repetier-Host SW on XP 64 PC<br><br>Only goes up 133mm Z-pulley and extruder limit<br>Have NOT got firmware / software parameters set up right yet<br>Loses knowledge of home and doesn't go all over table<br>Python -- errors out with 133 height<br><br>Waiting for help to catch up<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_Chrome_F.jpg",
+     "size": 19393,
+     "listed_size": "20.78 KiB",
+     "file": "files/9daceaf38ae6/Wally_Chrome_F.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Chrome Front",
+     "inline": false
+    },
+    {
+     "name": "Wally_Chrome_B.jpg",
+     "size": 22122,
+     "listed_size": "23.45 KiB",
+     "file": "files/9a4b77d483b6/Wally_Chrome_B.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Chrome Back",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 472,
+   "author": "Cozmicray",
+   "date": "2014-01-19T20:26:00Z",
+   "body": "Wally Chrome moves<br><br>0.5mm-thin-wall.stl<br>Slic3r with Slic3r wally ini<br>Python segmentize with height set to 130<br>gcode loaded to Repitier-Host and run<br><br>Smashed hard on glass compressing springs -- didn't start squirtin until 125.60mm Z<br><br>Red printed by Wally<br>Blue what it is suppose to be<br><br>scratch scratch scratch<br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_works_1-19-14.jpg",
+     "size": 43211,
+     "listed_size": "44.04 KiB",
+     "file": "files/66edceb09994/Wally_works_1-19-14.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally doing .5mm thin wall cube",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 473,
+   "author": "see3d",
+   "date": "2014-01-19T20:45:00Z",
+   "body": "Congrats on making it make something. Looks better than some of the first efforts I have seen this year on the deltas. ;)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 492,
+   "author": "Cozmicray",
+   "date": "2014-01-20T23:40:00Z",
+   "body": "Another day sumo wrestling with Wally Chrome<br><br>Problems with extruder tube fitting popping out of extruder<br>bad threads!<br><br>Calibration of Z with digital depth gauge. Really shows difference in Z over the arc.<br>It doesn't have a long enough travel to measure entire z travel (30mm stroke on gage)<br><br>I used a 100mm x 100mm calibration square stl.<br>Sliced it with newest Slic3r with Slic3r Wally ini -- only change --- 1.75 mm filiment<br><br>The generated gcode file run thru Python segmentize code<br>with height of 126mm<br><br>Start arms out to stops and bed at 0<br><br>Table came up to 124.9 and X,Y a little behind center of my bed<br>Then rose the bed some more to compress the springs<br>then scooted off bed then back a couple of times until I killed it<br>when it went off bed I had to compress bed to help extruder tip get back on.<br><br>I got something wrong here in setup or setup parameters<br>in Repitier firmware or R-H setup or Python conversion.<br><br>Any special settings I am missing?<br><br>Thanks<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 493,
+   "author": "Nicholas Seward",
+   "date": "2014-01-21T00:00:00Z",
+   "body": "I am rewriting the software tonight. Once I get a good print with the new setup, I plan on making an instructional video.<br><br>Important notes: I got a 12\" caliper that I am going to use to make a lookup table to relate the machine coordinates with real coordinates for the bed height. I was originally going to use a bunch of nasty trig but that would be too easy to get wrong and this new way will apply to any z configuration. BTW, I will use a curve fit algorithm so if all you have is a ruler you should be able to get pretty decent results. I just happen to have the caliper for GUS's arms.<br><br>Thanks for holding in there. We will get your Wally up in running. Right now you are just faster than I am.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "captured": "2016-04-15",
+    "archive": "https://web.archive.org/web/20160415150632/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 538,
+   "author": "Cozmicray",
+   "date": "2014-01-21T23:50:00Z",
+   "body": "Wally Chrome calibration data gather<br><br>Depth gauge measuring Y- offset<br>Digital caliper measuring Z<br><br>Data taken going up and coming down<br>on the zero up on the 5 going down<br><br>How can I use this data ---- Nick can you use it in calculating Arc?<br>or<br>Reduce it to make Wally Chrome better?<br><br>I can send data in excel SS<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_Cal_j.jpg",
+     "size": null,
+     "listed_size": "59.24 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=92",
+     "caption": "Wally Chrome Calibation setup",
+     "inline": false
+    },
+    {
+     "name": "Wally_Cal_2014-01-21.jpg",
+     "size": 141236,
+     "listed_size": "138 KiB",
+     "file": "files/acff7f2a619c/Wally_Cal_2014-01-21.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Chrome Cal data",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 539,
+   "author": "Nicholas Seward",
+   "date": "2014-01-22T00:00:00Z",
+   "body": "Save that data and you can put it in the new version of Segmentize. I have an open 4 hours tonight and not a care in the world so cross your finders that I get it verified. While I am at it I can grab my camera and a tripod.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 558,
+   "author": "Cozmicray",
+   "date": "2014-01-23T16:45:00Z",
+   "body": "Wally Chrome<br>the stop motor and emergency STOP on my Repetier-Host doesn't work<br><br>Anybody know how to make them work.<br><br>Arduino Mega 2560<br>RAMPS 1.4<br>Repetier firmware<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 561,
+   "author": "Nicholas Seward",
+   "date": "2014-01-23T17:35:00Z",
+   "body": "Hopefully someone will have a real answer for you but I often have to hit the reset button directly on the controller.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 563,
+   "author": "Cozmicray",
+   "date": "2014-01-23T19:27:00Z",
+   "body": "I had to add <strong>numpy</strong> and <strong>scipy</strong> to my python<br>I just downloaded the files and ran the exes - Is that correct?<br><br>How do I set if my bed max is at 126mm?<br>Not appearent in new Segmentize.py<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 564,
+   "author": "Nicholas Seward",
+   "date": "2014-01-23T19:47:00Z",
+   "body": "@Cozmicray:<br><br>Assuming you got the right version of numpy and scipy for your version of python then you should be good.<pre><code>#various machine coordinate sets where the effector barely touches the bed\ntouch_points\n\n#calibration data for the bed height\nz_machine_actual\n\n#the z height in machine coordinates where the bed arms are at 90 degrees\nsquare_z\n\n#Using \"G1 X? Y?\" to find the machine coordinates that make the arms are colinear\nstraight_forearms=1021</code></pre>These are all the things you will have to change. I included the values for my machine. Let me know if I need to clarify any of these variables.<br><br>To explicitly answer your question, the touch points will get you your bed level.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 565,
+   "author": "Cozmicray",
+   "date": "2014-01-23T20:26:00Z",
+   "body": "OK<br>I got it I changed the touch points but used an old py.code<br>and it came out with your coords<br><br>Now I have changed the touch points to my measured points<br>used the new py code<br><br>I looks like it works<br><br>I don't understand this<br>#Using \"G1 X? Y?\" to find the machine coordinates that make the arms colinear<br>straight_forearms=1021<br><br>What is format or how do I generate<br>#CALIBRATION DATA FOR THE BED HEIGHT<br><br>tnx<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 566,
+   "author": "Cozmicray",
+   "date": "2014-01-23T20:48:00Z",
+   "body": "Why<br>when I set<br><br>#various machine coordinate sets where the effector barely touches the bed<br>touch_points=[(1000,1000,130.3),(1300,1300,130.7),(800,1400,130.2),(1400,800,130.3),(1200,1200,130.7)]<br><br>Does the first layer print at 125.02?<br><br>Top of Wally segmentize output gcode<br><br>G92 X0 Y0 Z0 E0<br>G21<br>M107<br>M190 S60.0<br>M104 S200.0<br>G28<br>G1 X1184.784 Y1184.784 Z124.1 E0.0 F14740.49<br>M109 S200.0<br>G90<br>G92 E0.0<br>M82<br>G1 E-1.0 F1800.0<br>G92 E0.0<br>G1 X1186.051 Y1186.051 <strong>Z125.02</strong> E0.0 F26276.954<br>G1 X1187.338 Y1187.338 Z125.94 E0.0 F26603.881<br>G1 X1188.645 Y1188.645 Z126.86 E0.0 F26932.299<br><br>Also doesn't print at correct X Y<br>prints at extreme back right corner and doesn't print a cube??<br><br>tnx<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 567,
+   "author": "Nicholas Seward",
+   "date": "2014-01-23T22:20:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>OK<br>I got it I changed the touch points but used an old py.code<br>and it came out with your coords</blockquote>Something sounds stange here. The touch points are in machine coordinates. (Machine coordinates come from the actual rotation of the steppers.) You use Repetier-Host to move to a position where the nozzle barely touches the bed. You record the coordinates and repeat.<blockquote><cite>Cozmicray wrote:</cite>Now I have changed the touch points to my measured points<br>used the new py code<br><br>I looks like it works<br><br>I don't understand this<br>#Using \"G1 X? Y?\" to find the machine coordinates that make the arms colinear<br>straight_forearms=1021</blockquote>For me I had to send..<br>G1 X1021 Y1021<br>to the printer to get the forearms to go colinear. I take that info and back out the mechanical advantage so you don't have to calculate/measure that directly.<blockquote><cite>Cozmicray wrote:</cite>What is format or how do I generate<br>#CALIBRATION DATA FOR THE BED HEIGHT<br><br>tnx<br>:?:</blockquote>Use the same format as the example.<br><br>[(machine1,actual1),(machine2,acutal2),...]",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 569,
+   "author": "Nicholas Seward",
+   "date": "2014-01-23T22:54:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>Why<br>when I set<br><br>#various machine coordinate sets where the effector barely touches the bed<br>touch_points=[(1000,1000,130.3),(1300,1300,130.7),(800,1400,130.2),(1400,800,130.3),(1200,1200,130.7)]<br><br>Does the first layer print at 125.02?</blockquote>Looking at your code below it looks like it stops 5mm from the surface and then is moving in to print.<blockquote><cite>Cozmicray wrote:</cite>Top of Wally segmentize output gcode<br><br>G92 X0 Y0 Z0 E0<br>G21<br>M107<br>M190 S60.0<br>M104 S200.0<br>G28<br>G1 X1184.784 Y1184.784 Z124.1 E0.0 F14740.49<br>M109 S200.0<br>G90<br>G92 E0.0<br>M82<br>G1 E-1.0 F1800.0<br>G92 E0.0<br>G1 X1186.051 Y1186.051 <strong>Z125.02</strong> E0.0 F26276.954<br>G1 X1187.338 Y1187.338 Z125.94 E0.0 F26603.881<br>G1 X1188.645 Y1188.645 Z126.86 E0.0 F26932.299<br><br>Also doesn't print at correct X Y<br>prints at extreme back right corner and doesn't print a cube??<br><br>tnx<br>:?:</blockquote>If...<br>G1 X1186.051 Y1186.051<br>... doesn't get you in the relative vacinity of the center of the board or at least close to the y axis then something is wrong.<br><br>Assume the zero position and then try this out directly in Repetier-Host...<br>G92 X0 Y0 Z0 E0 ;ZERO<br>G1 X1000 Y1000 F10000<br><br>If all is right with the world it should move the effector directly toward the backboard . If it doesn't do that then can you describe what path it takes.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=20",
+    "captured": "2016-04-14",
+    "archive": "https://web.archive.org/web/20160414183917/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=688de40a89458d22df3101ed64dac3a1&start=20",
+    "via": "page"
+   }
+  },
+  {
+   "id": 579,
+   "author": "Cozmicray",
+   "date": "2014-01-24T03:42:00Z",
+   "body": "When I do the gcodes below<br>the X Y moves from Home Arms fully extended<br>to forearms colinear<br>about 50mm in front of the center of my bed<blockquote>Nick---Assume the zero position and then try this out directly in Repetier-Host...<br>G92 X0 Y0 Z0 E0 ;ZERO<br>G1 X1000 Y1000 F10000<br><br>If all is right with the world it should move the effector directly toward the backboard .</blockquote><strong>but </strong>if I run gcode thru new segmentize with my parameters<br>then run it in R-H<br><br>starts:<br>M82<br>G1 E-1.0 F1800.0<br>G92 E0.0<br>G1 X1206.507 Y1206.507 Z126.955 E0.0 F29216.427<br>G1 X1207.972 Y1207.972 Z127.873 E0.0 F29557.628<br><br>then scoots off to: (Back right corner)<br>G1 E1.0 F1800.0<br>G1 X990.134 Y1710.732 Z130.314 E1.027 F2547.146<br>G1 X987.74 Y1711.289 Z130.315 E1.096 F2736.533<br><br>and does a crazy line<br>????<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 580,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T03:55:00Z",
+   "body": "@Cozmicray: I know what your problem is! :-) When you are slicing you need to make sure the 0,0 is the middle and not the bottom right of your build platform. In Slic3r it is...<br><br>Printer Settings -&gt; Print Center",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 586,
+   "author": "Winder",
+   "date": "2014-01-24T13:48:00Z",
+   "body": "The Stop Motor button only works when there are no commands running because it is done with a M18 gcode command. Depending on your version of repetier-host it looks like the e-stop button either resets the board (should be quick) or uses a M114 command.<br><br>I use Marlin, and in particular I've noticed that the stop motor button doesn't go into effect when Marlin is waiting for the bed/nozzle to come up to temperature. But it does shortly after the machine starts going.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 593,
+   "author": "Cozmicray",
+   "date": "2014-01-24T17:27:00Z",
+   "body": "This is where I don't understand the use of Slic3r.Wally_0.3.ini in initial slicing<br>should I change this init file for my printer?<br>and loading this file gives one Slic3r.Wally_0.3 settings for each config tab.<br><br>and<br><br>What must Repetier firmware and Repetier-Host parameters be set to?<br>Bed size, bed left, right etc in Wally units ?<blockquote><cite>Nicholas Seward wrote:</cite>@Cozmicray: I know what your problem is! :-) When you are slicing you need to make sure the 0,0 is the middle and not the bottom right of your build platform. In Slic3r it is...<br><br>Printer Settings -&gt; Print Center</blockquote>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 596,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T18:04:00Z",
+   "body": "@cozmicray:<br><br>The ini files was just what cdsteinkuehler used to print his parts. Change the bed center to 0,0 and make sure your nozzle size matches the hot end you have.<br><br>It sounds like your firmware is mostly good.<br><br>In host I don't really worry about anything. When you run gcode it ignores anything that is set in host.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 610,
+   "author": "Cozmicray",
+   "date": "2014-01-24T20:35:00Z",
+   "body": "Set Slic3r for bed center 100 x 100 mm, ran slice<br>??? Does this have to be in Wally units 1060 x 1060????<br><strong>It still looks like it wants to go over to right back corner?</strong><br><br><strong>Gcode generated by Slic3r center 100mm 100mm (excerpt</strong>)<br><br>; generated by Slic3r 1.0.0RC2 on 2014-01-24 at 15:17:25<br><br>; For Wally<br><br>; layer_height = 0.3<br>; perimeters = 3<br>; top_solid_layers = 3<br>; bottom_solid_layers = 3<br>; fill_density = 0.4<br>; perimeter_speed = 30<br>; infill_speed = 60<br>; travel_speed = 130<br>; nozzle_diameter = 0.3<br>; filament_diameter = 1.71<br>; extrusion_multiplier = 1<br>; perimeters extrusion width = 0.30mm<br>; infill extrusion width = 0.32mm<br>; solid infill extrusion width = 0.32mm<br>; top infill extrusion width = 0.32mm<br>; first layer extrusion width = 0.50mm<br><br>G21 ; set units to millimeters<br>M190 S60 ; wait for bed temperature to be reached<br>M104 S200 ; set temperature<br><br>M109 S200 ; wait for temperature to be reached<br>G90 ; use absolute coordinates<br>G92 E0<br>M82 ; use absolute distances for extrusion<br>G1 F1800.000 E-1.00000<br>G92 E0<br>G1 Z0.250 F7800.000<br>G1 X84.620 Y84.470 F7800.000<br>G1 E1.00000 F1800.000<br>G1 X85.410 Y83.810 E1.05122 F540.000<br>G1 X85.590 Y83.680 E1.06227<br>G1 X86.140 Y83.320 E1.09498<br>G1 X86.920 Y82.930 E1.13837<br>G1 X88.010 Y82.550 E1.19580<br>G1 X88.730 Y82.390 E1.23250<br>G1 X89.470 Y82.310 E1.26953<br>G1 X89.990 Y82.290 E1.29543<br>G1 X110.000 Y82.290 E2.29105<br>G1 X110.520 Y82.310 E2.31695<br>G1 X111.260 Y82.390 E2.35398<br>G1 X112.190 Y82.610 E2.40153<br>G1 X113.070 Y82.930 E2.44812<br>G1 X113.850 Y83.320 E2.49151<br>G1 X114.400 Y83.680 E2.52422<br>G1 X114.580 Y83.810 E2.53527<br>G1 X115.370 Y84.470 E2.58649<br>G1 X115.520 Y84.620 E2.59704<br>G1 X116.180 Y85.410 E2.64826<br>G1 X116.310 Y85.590 E2.65931<br>G1 X116.670 Y86.140 E2.69202<br>G1 X116.970 Y86.720 E2.72451<br>G1 X117.060 Y86.920 E2.73542<br>G1 X117.440 Y88.010 E2.79286<br>G1 X117.580 Y88.600 E2.82303<br>G1 X117.680 Y89.420 E2.86413<br>G1 X117.710 Y90.000 E2.89303<br>G1 X117.710 Y109.990 E3.88766<br>G1 X117.660 Y110.790 E3.92754<br>G1 X117.580 Y111.390 E3.95766<br>G1 X117.380 Y112.190 E3.99869<br>G1 X117.060 Y113.070 E4.04528<br>G1 X116.670 Y113.850 E4.08867<br>G1 X116.310 Y114.400 E4.12138<br>G1 X116.180 Y114.580 E4.13243<br>G1 X115.520 Y115.370 E4.18365<br>G1 X115.370 Y115.520 E4.19420<br>G1 X114.580 Y116.180 E4.24542<br>G1 X114.400 Y116.310 E4.25647<br>G1 X113.850 Y116.670 E4.28918<br>G1 X113.270 Y116.970 E4.32167<br>G1 X113.070 Y117.060 E4.33258<br>G1 X111.980 Y117.440 E4.39002<br>G1 X111.390 Y117.580 E4.42019<br>G1 X110.570 Y117.680 E4.46129<br>G1 X109.990 Y117.710 E4.49019<br>G1 X89.990 Y117.710 E5.48532<br>G1 X89.170 Y117.660 E5.52620<br>G1 X88.580 Y117.570 E5.55589<br>G1 X87.800 Y117.380 E5.59584<br>G1 X86.920 Y117.060 E5.64243<br>G1 X86.140 Y116.670 E5.68582<br>G1 X85.590 Y116.310 E5.71853<br>G1 X85.410 Y116.180 E5.72957<br>G1 X84.620 Y115.520 E5.78079<br>G1 X84.470 Y115.370 E5.79135<br>G1 X83.810 Y114.580 E5.84257<br>G1 X83.680 Y114.400 E5.85362<br>G1 X83.320 Y113.850 E5.88632<br>G1 X82.930 Y113.070 E5.92971<br>G1 X82.550 Y111.980 E5.98715<br>G1 X82.390 Y111.260 E6.02385<br>G1 X82.310 Y110.520 E6.06088<br>G1 X82.290 Y110.000 E6.08678<br>G1 X82.290 Y90.000 E7.08191<br>G1 X82.310 Y89.490 E7.10730<br>G1 X82.390 Y88.740 E7.14483<br>G1 X82.610 Y87.800 E7.19287<br>G1 X82.930 Y86.920 E7.23946<br>G1 X83.320 Y86.140 E7.28285<br>G1 X83.680 Y85.590 E7.31555<br>G1 X83.810 Y85.410 E7.32660<br>G1 X84.572 Y84.518 E7.38494<br>G1 F1800.000 E6.38494<br>G92 E0<br>G1 X89.201 Y89.207 F7800.000<br>G1 E1.00000 F1800.000<br>G1 X89.520 Y88.982 E1.01945 F378.000<br>G1 X90.114 Y88.849 E1.04975<br>G1 X109.769 Y88.849 E2.02768<br>G1 X110.308 Y88.911 E2.05470<br>G1 X110.793 Y89.201 E2.08279<br>G1 X111.097 Y89.722 E2.11284<br>G1 X111.135 Y90.126 E2.13302<br>G1 X111.134 Y109.780 E3.11095<br>G1 X111.089 Y110.308 E3.13731<br>G1 X110.799 Y110.793 E3.16540<br>G1 X110.278 Y111.097 E3.19546<br>G1 X109.874 Y111.135 E3.21563<br>G1 X90.398 Y111.100 E4.18471<br>G1 X90.220 Y111.134 E4.19373<br>G1 X89.692 Y111.089 E4.22008<br>G1 X89.207 Y110.799 E4.24818<br>G1 X88.903 Y110.278 E4.27823<br>G1 X88.865 Y109.874 E4.29840<br>G1 X88.866 Y90.220 E5.27634<br>G1 X88.911 Y89.692 E5.30270<br>G1 X89.166 Y89.266 E5.32738<br>G1 X89.575 Y89.320 F7800.000<br>G1 F1800.000 E4.32738<br>G92 E0<br>G1 Z0.550 F7800.000<br>G1 X89.492 Y88.990 F7800.000<br>G1 E1.00000 F1800.000<br>G1 X90.075 Y88.865 E1.02338 F1260<br>G1 X109.875 Y88.865 E1.79932<br>G1 X110.447 Y88.961 E1.82205<br>G1 X110.775 Y89.177 E1.83744<br>G1 X111.010 Y89.492 E1.85283<br>G1 X111.135 Y90.075 E1.87621<br>G1 X111.129 Y110.065 E2.65958<br>G1 X111.039 Y110.447 E2.67497<br>G1 X110.823 Y110.775 E2.69036<br>G1 X110.508 Y111.010 E2.70575<br>G1 X109.925 Y111.135 E2.72914<br>G1 X90.125 Y111.135 E3.50507<br>G1 X89.553 Y111.039 E3.52780<br>G1 X89.225 Y110.823 E3.54319<br>G1 X88.990 Y110.508 E3.55858<br>G1 X88.865 Y109.925 E3.58197<br>G1 X88.865 Y90.125 E4.35790<br>G1 X88.961 Y89.553 E4.38063<br>G1 X89.177 Y89.225 E4.39602<br>G1 X89.455 Y89.017 E4.40965<br>G1 X89.722 Y89.182 F7800.000<br>G1 F1800.000 E3.40965<br><br><strong>================================================<br>Gcode generated by Python segmentize (excerpt)<br></strong><br><br>G92 X0 Y0 Z0 E0<br>G21<br>M190 S60.0<br>M104 S200.0<br>M109 S200.0<br>G90<br>G92 E0.0<br>M82<br>G1 E-1.0 F1800.0<br>G92 E0.0<br>G1 X1212.739 Y1212.739 Z130.779 E0.0 F35366.421<br>G1 X1212.489 Y1217.24 Z130.776 E0.0 F35290.13<br>G1 X1212.21 Y1221.731 Z130.774 E0.0 F35224.037<br>G1 X1211.902 Y1226.212 Z130.771 E0.0 F35160.574<br>G1 X1211.565 Y1230.683 Z130.768 E0.0 F35099.727<br>G1 X1211.199 Y1235.144 Z130.766 E0.0 F35041.483<br>G1 X1210.804 Y1239.596 Z130.763 E0.0 F34985.826<br>G1 X1210.381 Y1244.038 Z130.761 E0.0 F34932.74<br>G1 X1209.928 Y1248.471 Z130.758 E0.0 F34882.212<br>G1 X1209.447 Y1252.894 Z130.755 E0.0 F34834.224<br>G1 X1208.937 Y1257.309 Z130.753 E0.0 F34788.761<br>G1 X1208.398 Y1261.714 Z130.75 E0.0 F34745.806<br>G1 X1207.831 Y1266.111 Z130.747 E0.0 F34705.342<br>G1 X1207.235 Y1270.499 Z130.745 E0.0 F34667.351<br>G1 X1206.61 Y1274.879 Z130.742 E0.0 F34631.815<br>G1 X1205.957 Y1279.25 Z130.74 E0.0 F34598.717<br>G1 X1205.275 Y1283.613 Z130.737 E0.0 F34568.038<br>G1 X1204.564 Y1287.967 Z130.734 E0.0 F34539.759<br>G1 X1203.826 Y1292.314 Z130.732 E0.0 F34513.86<br>G1 X1203.059 Y1296.652 Z130.729 E0.0 F34490.323<br>G1 X1202.263 Y1300.983 Z130.726 E0.0 F34469.128<br>G1 X1201.439 Y1305.306 Z130.724 E0.0 F34450.254<br>G1 X1200.587 Y1309.621 Z130.721 E0.0 F34433.681<br>G1 X1199.707 Y1313.929 Z130.719 E0.0 F34419.389<br>G1 X1198.799 Y1318.229 Z130.716 E0.0 F34407.357<br>G1 X1197.863 Y1322.522 Z130.713 E0.0 F34397.564<br>G1 X1196.899 Y1326.808 Z130.711 E0.0 F34389.99<br>G1 X1195.906 Y1331.087 Z130.708 E0.0 F34384.612<br>G1 X1194.886 Y1335.358 Z130.705 E0.0 F34381.409<br>G1 X1193.838 Y1339.623 Z130.703 E0.0 F34380.36<br>G1 X1192.763 Y1343.881 Z130.7 E0.0 F34381.444<br>G1 X1191.659 Y1348.133 Z130.697 E0.0 F34384.638<br>G1 X1190.528 Y1352.378 Z130.695 E0.0 F34389.922<br>G1 X1189.37 Y1356.616 Z130.692 E0.0 F34397.273<br>G1 X1188.184 Y1360.848 Z130.69 E0.0 F34406.67<br>G1 X1186.97 Y1365.074 Z130.687 E0.0 F34418.091<br>G1 X1185.729 Y1369.294 Z130.684 E0.0 F34431.516<br>G1 X1184.461 Y1373.507 Z130.682 E0.0 F34446.921<br>G1 X1183.166 Y1377.715 Z130.679 E0.0 F34464.287<br>G1 X1181.843 Y1381.917 Z130.676 E0.0 F34483.591<br>G1 X1180.493 Y1386.112 Z130.674 E0.0 F34504.814<br>G1 X1179.117 Y1390.303 Z130.671 E0.0 F34527.934<br>G1 X1177.713 Y1394.487 Z130.669 E0.0 F34552.93<br>G1 X1176.283 Y1398.666 Z130.666 E0.0 F34579.782<br>G1 X1174.825 Y1402.84 Z130.663 E0.0 F34608.471<br>G1 X1173.341 Y1407.009 Z130.661 E0.0 F34638.976<br>G1 X1171.83 Y1411.172 Z130.658 E0.0 F34671.278<br>G1 X1170.293 Y1415.33 Z130.655 E0.0 F34705.358<br>G1 X1168.729 Y1419.483 Z130.653 E0.0 F34741.198<br>G1 X1167.138 Y1423.631 Z130.65 E0.0 F34778.777<br>G1 X1165.521 Y1427.775 Z130.647 E0.0 F34818.08<br>G1 X1163.878 Y1431.913 Z130.645 E0.0 F34859.088<br>G1 X1162.208 Y1436.047 Z130.642 E0.0 F34901.784<br>G1 X1160.512 Y1440.177 Z130.64 E0.0 F34946.152<br>G1 X1158.79 Y1444.301 Z130.637 E0.0 F34992.176<br>G1 X1157.042 Y1448.422 Z130.634 E0.0 F35039.839<br>G1 X1155.268 Y1452.538 Z130.632 E0.0 F35089.128<br>G1 X1153.468 Y1456.65 Z130.629 E0.0 F35140.027<br>G1 X1151.642 Y1460.758 Z130.626 E0.0 F35192.523<br>G1 X1149.79 Y1464.862 Z130.624 E0.0 F35246.603<br>G1 X1147.912 Y1468.962 Z130.621 E0.0 F35302.254<br>G1 X1146.009 Y1473.058 Z130.619 E0.0 F35359.463<br>G1 X1144.08 Y1477.151 Z130.616 E0.0 F35418.221<br>G1 X1142.125 Y1481.239 Z130.613 E0.0 F35478.516<br>G1 X1140.145 Y1485.325 Z130.611 E0.0 F35540.339<br>G1 X1138.139 Y1489.406 Z130.608 E0.0 F35603.68<br>G1 X1136.108 Y1493.485 Z130.605 E0.0 F35668.531<br>G1 X1134.051 Y1497.56 Z130.603 E0.0 F35734.885<br>G1 X1131.969 Y1501.632 Z130.6 E0.0 F35802.735<br>G1 X1129.861 Y1505.701 Z130.597 E0.0 F35872.075<br>G1 X1127.729 Y1509.767 Z130.595 E0.0 F35942.901<br>G1 X1125.571 Y1513.83 Z130.592 E0.0 F36015.207<br>G1 X1123.388 Y1517.891 Z130.59 E0.0 F36088.992<br>G1 X1121.18 Y1521.948 Z130.587 E0.0 F36164.253<br>G1 X1118.946 Y1526.003 Z130.584 E0.0 F36240.988<br>G1 X1116.688 Y1530.056 Z130.582 E0.0 F36319.198<br>G1 X1114.405 Y1534.106 Z130.579 E0.0 F36398.883<br>G1 X1112.096 Y1538.154 Z130.576 E0.0 F36480.045<br>G1 X1109.763 Y1542.2 Z130.574 E0.0 F36562.687<br>G1 X1107.405 Y1546.244 Z130.571 E0.0 F36646.812<br>G1 X1105.022 Y1550.286 Z130.569 E0.0 F36732.427<br>G1 X1102.613 Y1554.326 Z130.566 E0.0 F36819.538<br>G1 X1100.181 Y1558.365 Z130.563 E0.0 F36908.151<br>G1 X1097.723 Y1562.401 Z130.561 E0.0 F36998.276<br>G1 X1095.24 Y1566.437 Z130.558 E0.0 F37089.923<br>G1 X1092.733 Y1570.471 Z130.555 E0.0 F37183.102<br>G1 X1090.201 Y1574.504 Z130.553 E0.0 F37277.828<br>G1 X1087.644 Y1578.536 Z130.55 E0.0 F37374.114<br>G1 X1085.062 Y1582.566 Z130.548 E0.0 F37471.974<br>G1 X1082.456 Y1586.596 Z130.545 E0.0 F37571.428<br>G1 X1079.825 Y1590.626 Z130.542 E0.0 F37672.491<br>G1 X1077.169 Y1594.654 Z130.54 E0.0 F37775.185<br>G1 X1074.488 Y1598.683 Z130.537 E0.0 F37879.532<br>G1 X1071.783 Y1602.711 Z130.534 E0.0 F37985.553<br>G1 X1069.053 Y1606.739 Z130.532 E0.0 F38093.273<br>G1 X1066.298 Y1610.767 Z130.529 E0.0 F38202.72<br>G1 X1063.518 Y1614.795 Z130.526 E0.0 F38313.92<br>G1 X1060.713 Y1618.823 Z130.524 E0.0 F38426.904<br>G1 X1057.884 Y1622.853 Z130.521 E0.0 F38541.702<br>G1 X1055.03 Y1626.882 Z130.519 E0.0 F38658.347<br>G1 X1052.15 Y1630.913 Z130.516 E0.0 F38776.874<br>G1 X1049.246 Y1634.945 Z130.513 E0.0 F38897.32<br>G1 X1046.317 Y1638.978 Z130.511 E0.0 F39019.72<br>G1 X1043.363 Y1643.012 Z130.508 E0.0 F39144.116<br>G1 X1040.384 Y1647.048 Z130.505 E0.0 F39270.546<br>G1 X1037.38 Y1651.086 Z130.503 E0.0 F39399.053<br>G1 X1034.351 Y1655.126 Z130.5 E0.0 F39529.68<br>G1 X1031.296 Y1659.168 Z130.498 E0.0 F39662.47<br>G1 X1028.217 Y1663.213 Z130.495 E0.0 F39797.466<br>G1 X1025.112 Y1667.26 Z130.492 E0.0 F39934.713<br>G1 X1021.981 Y1671.311 Z130.49 E0.0 F40074.255<br>G1 X1018.826 Y1675.364 Z130.487 E0.0 F40216.134<br>G1 X1015.644 Y1679.422 Z130.484 E0.0 F40360.39<br>G1 X1012.437 Y1683.482 Z130.482 E0.0 F40507.063<br>G1 X1009.205 Y1687.547 Z130.479 E0.0 F40656.188<br>G1 X1005.946 Y1691.616 Z130.476 E0.0 F40807.793<br>G1 X1002.662 Y1695.689 Z130.474 E0.0 F40961.902<br>G1 X999.352 Y1699.767 Z130.471 E0.0 F41118.53<br>G1 X996.016 Y1703.851 Z130.469 E0.0 F41277.681<br>G1 X992.653 Y1707.939 Z130.466 E0.0 F41439.345<br>G1 X989.264 Y1712.033 Z130.463 E0.0 F41603.495<br>G1 E1.0 F1800.0<br>G1 X986.962 Y1712.594 Z130.464 E1.026 F2486.59<br>G1 X984.653 Y1713.13 Z130.464 E1.051 F2486.717<br>G1 X983.61 Y1713.416 Z130.464 E1.062 F2629.813<br>G1 X980.438 Y1714.356 Z130.465 E1.095 F2717.967<br>G1 X975.991 Y1715.935 Z130.465 E1.138 F2921.93<br>G1 X972.921 Y1717.219 Z130.465 E1.167 F3113.368<br>G1 X969.843 Y1718.479 Z130.465 E1.196 F3111.769<br>G1 X965.817 Y1720.355 Z130.465 E1.232 F3251.927<br>G1 X961.715 Y1722.485 Z130.464 E1.27 F3353.557<br>G1 X958.844 Y1724.068 Z130.464 E1.295 F3401.235<br>G1 X953.587 Y1727.044 Z130.463 E1.343 F3423.339<br>G1 X948.305 Y1729.98 Z130.462 E1.39 F3425.164<br>G1 X942.997 Y1732.876 Z130.461 E1.438 F3426.659<br>G1 X937.663 Y1735.727 Z130.46 E1.485 F3427.79<br>G1 X932.301 Y1738.53 Z130.459 E1.532 F3428.524<br>G1 X926.913 Y1741.281 Z130.458 E1.58 F3428.824<br>G1 X921.496 Y1743.977 Z130.457 E1.627 F3428.657<br>G1 X916.051 Y1746.611 Z130.456 E1.675 F3427.987<br>G1 X910.578 Y1749.18 Z130.455 E1.722 F3426.782<br>G1 X905.074 Y1751.678 Z130.454 E1.77 F3425.015<br>G1 X899.54 Y1754.097 Z130.453 E1.817 F3422.666<br>G1 X893.976 Y1756.432 Z130.452 E1.864 F3419.725<br>G1 X888.38 Y1758.673 Z130.451 E1.912 F3416.203<br>G1 X882.752 Y1760.813 Z130.45 E1.959 F3412.131<br>G1 X877.091 Y1762.84 Z130.449 E2.007 F3407.58<br>G1 X871.397 Y1764.744 Z130.448 E2.054 F3402.665<br>G1 X865.669 Y1766.512 Z130.447 E2.101 F3397.569<br>G1 X859.905 Y1768.13 Z130.446 E2.149 F3392.564<br>G1 X854.106 Y1769.582 Z130.445 E2.196 F3388.042<br>G1 X848.27 Y1770.851 Z130.444 E2.244 F3384.549<br>G1 X842.397 Y1771.916 Z130.443 E2.291 F3382.834<br>G1 X839.187 Y1772.506 Z130.443 E2.317 F3386.59<br>G1 X834.628 Y1773.495 Z130.442 E2.354 F3384.04<br>G1 X828.933 Y1775.177 Z130.44 E2.402 F3355.624<br>G1 X823.57 Y1777.19 Z130.438 E2.448 F3303.588<br>G1 X818.842 Y1779.425 Z130.437 E2.492 F3237.764<br>G1 X815.535 Y1781.415 Z130.435 E2.524 F3170.838<br>G1 X814.456 Y1782.127 Z130.435 E2.535 F3145.33<br>G1 X812.103 Y1783.939 Z130.433 E2.561 F3116.057<br>G1 X809.739 Y1785.739 Z130.432 E2.586 F3116.315<br>G1 X808.852 Y1786.57 Z130.431 E2.597 F3095.0<br>G1 X806.926 Y1788.807 Z130.43 E2.623 F3097.069<br>G1 X804.99 Y1791.065 Z130.429 E2.648 F3120.445<br>G1 X804.237 Y1792.12 Z130.428 E2.659 F3151.961<br>G1 X802.166 Y1795.427 Z130.426 E2.692 F3205.17<br>G1 X800.485 Y1799.1 Z130.424 E2.725 F3340.752<br>G1 X799.989 Y1800.412 Z130.424 E2.735 F3453.076<br>G1 X798.992 Y1804.14 Z130.422 E2.764 F3610.836<br>G1 X797.985 Y1808.021 Z130.42 E2.793 F3751.119<br>G1 X797.313 Y1812.479 Z130.418 E2.823 F4014.519<br>G1 X796.981 Y1819.089 Z130.416 E2.864 F4326.556<br>G1 X797.002 Y1824.005 Z130.415 E2.893 F4571.012<br>G1 X797.354 Y1832.815 Z130.412 E2.943 F4763.318<br>G1 X797.679 Y1841.893 Z130.409 E2.992 F4908.19<br>G1 X797.978 Y1851.02 Z130.406 E3.042 F4933.684<br>G1 X798.25 Y1859.899 Z130.404 E3.092 F4798.898<br>G1 X798.494 Y1868.203 Z130.401 E3.142 F4488.643<br>G1 X798.712 Y1875.648 Z130.398 E3.191 F4023.723<br>G1 X798.902 Y1882.039 Z130.396 E3.241 F3454.42<br>G1 X799.066 Y1887.295 Z130.393 E3.291 F2841.402<br>G1 X799.203 Y1891.434 Z130.39 E3.341 F2237.069<br>G1 X799.312 Y1894.535 Z130.387 E3.39 F1676.32<br>G1 X799.395 Y1896.711 Z130.385 E3.44 F1176.611<br>G1 X799.45 Y1898.084 Z130.382 E3.49 F742.597<br>G1 X799.479 Y1898.771 Z130.379 E3.54 F371.352<br>G1 X799.48 Y1898.875 Z130.377 E3.589 F56.369<br>G1 X799.455 Y1898.487 Z130.374 E3.639 F210.22<br>G1 X799.402 Y1897.682 Z130.371 E3.689 F435.73<br>G1 X799.322 Y1896.524 Z130.368 E3.738 F627.013<br>G1 X799.215 Y1895.066 Z130.366 E3.788 F789.872<br>G1 X799.08 Y1893.352 Z130.363 E3.838 F929.17<br>G1 X798.919 Y1891.417 Z130.36 E3.888 F1048.924<br>G1 X799.099 Y1889.496 Z130.358 E3.928 F1300.141<br>G1 X799.502 Y1887.799 Z130.357 E3.958 F1556.162<br>G1 X800.637 Y1885.063 Z130.355 E3.999 F1939.828<br>G1 X802.521 Y1881.582 Z130.353 E4.045 F2282.231<br>G1 X804.865 Y1878.041 Z130.351 E4.089 F2629.784<br>G1 X807.059 Y1875.201 Z130.35 E4.121 F2948.249<br>G1 X807.853 Y1874.225 Z130.349 E4.132 F3060.478<br>G1 X809.882 Y1871.909 Z130.349 E4.158 F3230.071<br>G1 X811.902 Y1869.606 Z130.348 E4.184 F3213.317<br>G1 X812.827 Y1868.636 Z130.348 E4.194 F3411.725<br>G1 X815.275 Y1866.25 Z130.347 E4.22 F3586.708<br>G1 X817.714 Y1863.879 Z130.347 E4.245 F3568.897<br>G1 X818.829 Y1862.852 Z130.346 E4.256 F3687.145<br>G1 X822.238 Y1859.817 Z130.346 E4.289 F3749.298<br>G1 X825.843 Y1856.824 Z130.346 E4.322 F3874.46<br>G1 X827.087 Y1855.827 Z130.346 E4.333 F3924.874<br>G1 X830.486 Y1853.245 Z130.346 E4.361 F3994.13<br>G1 X833.872 Y1850.67 Z130.346 E4.39 F3979.547<br>G1 X837.545 Y1848.036 Z130.346 E4.42 F4025.733<br>G1 X842.66 Y1844.581 Z130.347 E4.461 F4034.535<br>G1 X846.275 Y1842.219 Z130.347 E4.49 F4014.916<br>G1 X852.493 Y1838.237 Z130.348 E4.54 F3987.298<br>G1 X858.669 Y1834.232 Z130.349 E4.59 F3974.792<br>G1 X864.804 Y1830.21 Z130.35 E4.639 F3961.683<br>G1 X870.9 Y1826.173 Z130.351 E4.689 F3948.079<br>G1 X876.957 Y1822.125 Z130.352 E4.739 F3934.085<br>G1 X882.976 Y1818.067 Z130.353 E4.789 F3919.793<br>G1 X888.958 Y1814.003 Z130.354 E4.838 F3905.29<br>G1 X894.904 Y1809.935 Z130.355 E4.888 F3890.65<br>G1 X900.815 Y1805.862 Z130.356 E4.938 F3875.941<br>G1 X906.691 Y1801.788 Z130.357 E4.988 F3861.22<br>G1 X912.533 Y1797.712 Z130.358 E5.038 F3846.538<br>G1 X918.342 Y1793.637 Z130.359 E5.087 F3831.937<br>G1 X924.119 Y1789.562 Z130.36 E5.137 F3817.454<br>G1 X929.864 Y1785.488 Z130.361 E5.187 F3803.118<br>G1 X935.578 Y1781.416 Z130.363 E5.237 F3788.955<br>G1 X941.261 Y1777.346 Z130.364 E5.286 F3774.985<br>G1 X946.915 Y1773.278 Z130.365 E5.336 F3761.224<br>G1 X952.54 Y1769.212 Z130.366 E5.386 F3747.687<br>G1 X958.136 Y1765.149 Z130.367 E5.436 F3734.382<br>G1 X963.704 Y1761.088 Z130.368 E5.485 F3721.318<br>G1 X968.265 Y1757.807 Z130.369 E5.526 F3693.415<br>G1 X971.552 Y1755.493 Z130.369 E5.556 F3636.882<br>G1 X975.906 Y1752.493 Z130.371 E5.596 F3556.375<br>G1 X980.828 Y1749.183 Z130.373 E5.642 F3420.788<br>G1 X985.202 Y1746.312 Z130.374 E5.686 F3239.464<br>G1 X988.297 Y1744.334 Z130.376 E5.719 F3017.95<br>G1 X989.311 Y1743.691 Z130.376 E5.73 F2920.1<br>G1 X991.544 Y1742.301 Z130.378 E5.755 F2758.9<br>G1 X993.769 Y1740.897 Z130.379 E5.781 F2760.541<br>G1 X994.618 Y1740.375 Z130.38 E5.791 F2537.924<br>G1 X996.499 Y1739.254 Z130.381 E5.817 F2296.819<br>G1 X998.372 Y1738.114 Z130.382 E5.843 F2300.234<br>G1 X999.113 Y1737.673 Z130.383 E5.854 F2098.826<br>G1 X1001.171 Y1736.454 Z130.385 E5.886 F1964.226<br>G1 X1003.422 Y1735.167 Z130.387 E5.93 F1605.834<br>G1 X1004.541 Y1734.571 Z130.389 E5.958 F1186.266<br>G1 X1005.651 Y1733.945 Z130.391 E5.987 F1192.303<br>G1 X1006.617 Y1733.448 Z130.393 E6.024 F795.08<br>G1 X1007.143 Y1733.235 Z130.395 E6.061 F411.969<br>G1 X1007.31 Y1733.204 Z130.396 E6.087 F176.827<br>G1 X1007.407 Y1733.23 Z130.399 E6.137 F54.086<br>G1 X1007.478 Y1733.16 Z130.402 E6.186 F53.765<br>G1 X1007.523 Y1732.993 Z130.405 E6.236 F93.347<br>G1 X1007.542 Y1732.728 Z130.407 E6.286 F143.242<br>G1 X1007.535 Y1732.365 Z130.41 E6.336 F195.944<br>G1 X1007.502 Y1731.904 Z130.413 E6.385 F249.786<br>G1 X1007.444 Y1731.344 Z130.415 E6.435 F304.187<br>G1 X1007.359 Y1730.685 Z130.418 E6.485 F358.853<br>G1 X1007.249 Y1729.927 Z130.421 E6.535 F413.593<br>G1 X1007.113 Y1729.07 Z130.424 E6.584 F468.261<br>G1 X1006.952 Y1728.116 Z130.426 E6.634 F522.73<br>G1 X1006.764 Y1727.064 Z130.429 E6.684 F576.885<br>G1 X1006.551 Y1725.916 Z130.432 E6.734 F630.617<br>G1 X1006.312 Y1724.672 Z130.434 E6.783 F683.826<br>G1 X1006.048 Y1723.334 Z130.437 E6.833 F736.415<br>G1 X1005.757 Y1721.904 Z130.44 E6.883 F788.293<br>G1 X1005.441 Y1720.382 Z130.443 E6.933 F839.375<br>G1 X1005.1 Y1718.77 Z130.445 E6.982 F889.581<br>G1 X1004.732 Y1717.071 Z130.448 E7.032 F938.839<br>G1 X1004.339 Y1715.286 Z130.451 E7.082 F987.083<br>G1 X1004.023 Y1714.417 Z130.452 E7.107 F978.024<br>G1 X1003.276 Y1713.286 Z130.454 E7.145 F970.532<br>G1 X1001.682 Y1712.232 Z130.456 E7.193 F1068.686<br>G1 X999.562 Y1711.574 Z130.458 E7.239 F1280.382<br>G1 X997.097 Y1711.295 Z130.46 E7.283 F1536.176<br>G1 X994.893 Y1711.349 Z130.461 E7.316 F1810.691<br>G1 X994.105 Y1711.4 Z130.462 E7.327 F1921.696<br>G1 X991.83 Y1711.709 Z130.462 E7.356 F2112.82<br>G1 X989.548 Y1711.981 Z130.463 E7.385 F2116.112<br>G1 E6.385 F1800.0<br>G92 E0.0",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 612,
+   "author": "Cozmicray",
+   "date": "2014-01-24T20:55:00Z",
+   "body": "After an attempt at run above<br><br>If I command Wally Chrome back to home X 000 Y 000<br>Wally doesn't go back there X slams stop and tries to keep going<br>and Y stops far short of home (Arms fully extended)<br><br>???? What is the tension on X, Y strings ???<br>I can strum mine and get a nice tone????<br><br>Wrap I wrap around Big pulley<br>then a couple of wraps around motor pulley<br>Did that three times.<br>Is that OK?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 616,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T21:31:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>After an attempt at run above<br><br>If I command Wally Chrome back to home X 000 Y 000<br>Wally doesn't go back there X slams stop and tries to keep going<br>and Y stops far short of home (Arms fully extended)<br><br>???? What is the tension on X, Y strings ???<br>I can strum mine and get a nice tone????<br><br>Wrap I wrap around Big pulley<br>then a couple of wraps around motor pulley<br>Did that three times.<br>Is that OK?</blockquote>I get a note about an octave above middle C. The tension just needs to be enough so when you change directions of motion that you don't get any slop.<br><br>I wrap 3 times around the big pulley and it goes through the center of the small pulley around each side and wrapped 10 or so times. I will try to take a picture tonight.<br><br>Slic3r is working in ACTUAL coordinates so you need to set the center of the print bed to 0,0 instead of 100,100. I define 0,0 to be in the middle of the bed that is why when you go to print something it is going to the back right corner.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 618,
+   "author": "Nicholas Seward",
+   "date": "2014-01-24T21:40:00Z",
+   "body": "Moreover, the output that comes out of slic3r should have x and y coordinates in the -100 to 100 range.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 631,
+   "author": "Cozmicray",
+   "date": "2014-01-25T02:36:00Z",
+   "body": "Wally Chrome first print<br>that really looks like something<br><br>Suppose to be thinkaverse item 38096<br><a href=\"http://www.thingiverse.com/thing:38096\">http://www.thingiverse.com/thing:38096</a><br><br>:?:<br><br>Ride along with Wally Chome ---- What the movie at<br><br><a href=\"http://www.youtube.com/watch?v=z6gn7aleE6o&amp;feature=c4-overview&amp;list=UUEv3ECB9xe80juufYwEhtKA\">http://www.youtube.com/watch?v=z6gn7aleE6o&amp;feature=c4-overview&amp;list=UUEv3ECB9xe80juufYwEhtKA</a><br><br>:D",
+   "attachments": [
+    {
+     "name": "Sqr_Circle_j.jpg",
+     "size": 50686,
+     "listed_size": "51.04 KiB",
+     "file": "files/a139cf823849/Sqr_Circle_j.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Chrome print of square circle",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=30",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416221217/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=30",
+    "via": "page"
+   }
+  },
+  {
+   "id": 632,
+   "author": "Nicholas Seward",
+   "date": "2014-01-25T02:48:00Z",
+   "body": "Super!<br><br>Your stringing is much different from mine. Do this test... Try to wiggle the hot end when you are close to the middle of the board. You should expect to be able to push it around but does it return to the exact location every time regardless of the direction you push it.<br><br>I will upload some pics of my stringing shortly.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 633,
+   "author": "Nicholas Seward",
+   "date": "2014-01-25T04:18:00Z",
+   "body": "As promised<br><br>I start with the string going through the small pulley with half of the string on each side. You go through the holes in the small pulley. (You probably have to drill them out.) You wrap each side around the small pulley until you meet in the middle and then you are ready to go out and around the big pulley.",
+   "attachments": [
+    {
+     "name": "WALLY_STRING_1.jpg",
+     "size": 202099,
+     "listed_size": "204.15 KiB",
+     "file": "files/7283bd443b53/WALLY_STRING_1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    },
+    {
+     "name": "WALLY_STRING_2.jpg",
+     "size": 211578,
+     "listed_size": "213.82 KiB",
+     "file": "files/18e75b6ba932/WALLY_STRING_2.jpg",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 648,
+   "author": "Cozmicray",
+   "date": "2014-01-25T19:58:00Z",
+   "body": "What string are you using?<br><br>Your wrap fixes the string with NO possibility of slipping<br><br>Fixed on the motor pulley and fixed on Big_pulley<br>If there is over drive there is nothing but string break, motor stall<br>or pulley collapse.<br><br>If I see it right<br>thru the motor pulley top hole and<br>wrap around the motor pulley many times at top of xy_pulley<br>then out to Big_pulley -- wrap around three times -- wrap around tuner peg many times then<br>back to motor pulley --- wrap around many times around bottom of xy_pulley<br>then thru the bottom hole?<br><br>This is micro surgery!<br><br>This is a pull-pull system<br>with string at top of motor pulley paying out<br>while bottom of string on motor pulley takes up string<br><br>Does the design require this?<br>absolute positive drive with NO give?<br><br>Maybe should have a double motor pulley<br>with divider -- separating top from bottom&gt;<br><br>Looking at xy_pulley carefully I see hole at top and hole at bottom<br>with inside channel between them.<br><br>does this require putting string on prior to putting xy_pully on motor shaft?<br>This would mean dismounting motor to put on pulley.<br><br>Ding ding Design change to allow space between xy-pully and arm bolt above<br>to put ON take OFF motor pulley?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 649,
+   "author": "Nicholas Seward",
+   "date": "2014-01-25T20:11:00Z",
+   "body": "I am using 80lb or 100lb test braided fishing line. Spectra is one of many brands that have it.<br><br>Having the pull/pull as you say it with no possibility of slipping is important for clean prints with no wandering.<br><br>Yes, you have to string the small pulley before you put it on the motor shaft. It isn't as bad as you might thing. Take off the arm at the shoulder and you should have plenty of room to put on and take off the small pulley by design. It is actually a walk in the park when compared to GUS. That requires that you have fine motor control and are one with Zen. This just requires you to take off the arm at the shoulder.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 716,
+   "author": "Cozmicray",
+   "date": "2014-01-28T23:44:00Z",
+   "body": "Wally restrung<br>Did the stringing of X Y system to make Wally Chrome a pull-pull system<br>with spectra fishing line.<br>Swear jar really filled up during stringing process!<br><br>Set up new Segmintize.py with Wally_Chrome settings<br><br>Tried a print<br><br>X Y seems good now ---- Z not so good<br><br>Center X Y position changed??<br><br>Asymtotic progress continues<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_restrung.jpg",
+     "size": 57022,
+     "listed_size": "57.53 KiB",
+     "file": "files/260b33daca24/Wally_restrung.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Chrome post new stringing",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 745,
+   "author": "Cozmicray",
+   "date": "2014-01-30T00:54:00Z",
+   "body": "How is one to calibrate Wally without a 10\" digital caliper?<br><br>Are digital calipers included with beta units?<br><br>One must measure acuratly Z indicated and Z actual<br>to generate the 1mm increment table in Wally_segmentize.py.<br><br>Is there a table generator for less measurements?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 746,
+   "author": "Nicholas Seward",
+   "date": "2014-01-30T01:29:00Z",
+   "body": "You don't have to do it for every mm. (The program will interpolate from whatever measurements you give it.)You could also use a ruler and see what machine coordinates match up with the ruler divisions. If you do it that way then you need bigger increments like every 10mm.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 750,
+   "author": "Cozmicray",
+   "date": "2014-01-30T18:37:00Z",
+   "body": "With Wally<br>MUST!<br>Be in the home position at run start<br>Arms fully extended -- table down.<br><br>Home buttons in Repetier-Host <strong>do not</strong> send the printer HOME<br>but<br>Set the current position X, Y, Z to zero.<br><br>After a print Wally has no idea where it is.<br><br>The motors turn OFF and Z drops to unknown position<br>(un-tensioned string)<br><br>It would be nice if Wally could keep track of where his arms and bed are?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 751,
+   "author": "Nicholas Seward",
+   "date": "2014-01-30T19:51:00Z",
+   "body": "1) You don't have to turn the motors off after a print. You can modify the post code in slic3r.<br>2) Manually homing takes 2 seconds and has great repeatability. I haven't tried to stop a print and restart it. I will have to see how good this does.<br>3) You could add limit switches to the arms and bed if automated homing is desired.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 753,
+   "author": "tommythorn",
+   "date": "2014-01-30T20:52:00Z",
+   "body": "This should very similar to what you have to do with QU-BD's Two Up:<br>- there are no end stops so G28 (\"Home\") doesn't work and will in fact crash the head into the bed<br>- thus edit the Slicer prologue/epilogue sequences to NOT include home<br>- with motors off, manually move the hotend to home position (I use ~ 0.1 mm above the bed, far corner)<br>*and* use G92 (\"Set Home\")<br>- whenever I need to start a print over, I just manually go to 0,0,0. I think you can just use G1 X0 Y0 Z0<br>but I tend to use the UI.<br><br>Remember, just never use the \"Home\" button as it doesn't do the right thing.<br><br>As long as I manually home before turning off power, I can usually just set with a \"Set Home\" and don't have to fiddle to find the right spot.<br><br>Hope this was helpful.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=40",
+    "captured": "2016-04-16",
+    "archive": "https://web.archive.org/web/20160416210158/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=a54916ce1f79478cf1d14eb2eb25b522&start=40",
+    "via": "page"
+   }
+  },
+  {
+   "id": 754,
+   "author": "Cozmicray",
+   "date": "2014-01-30T22:27:00Z",
+   "body": "With Wally<br>Home is off the bed<br>arms fully extended to stops<br>and bed all the way down<br>~131mm down from hotend<br><br>If you put Wally in far corner ~0.1mm from hotend<br>you will break all the stings on Wally, or stall the motors.<br><br>:!:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 755,
+   "author": "see3d",
+   "date": "2014-01-30T23:05:00Z",
+   "body": "Z home is all the way down. So, move Z to bottom home (touching), before removing power. That way it will not crash down, and the string tension will be removed between printing. This is ideal for Z.<br><br>For X/Y, power off the motors wherever you want and manually push them where you want them for storage between prints. It would be best to reduce the string tension when not printing.<br><br>Manually put X/Y to the home position and power up the motors when ready to print.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 756,
+   "author": "tommythorn",
+   "date": "2014-01-30T23:26:00Z",
+   "body": "<blockquote><cite>Cozmicray wrote:</cite>If you put Wally in far corner ~0.1mm from hotend<br>you will break all the stings on Wally, or stall the motors.<br>:!:</blockquote>Yes, this location will not work for Wally. I simply mentioned it for illustration. Sorry for the confusion.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 757,
+   "author": "Nicholas Seward",
+   "date": "2014-01-30T23:51:00Z",
+   "body": "<strong>How do you home in 2 seconds?</strong><br><em>Pull the arms out and put a bit of tension on the bed string by turning the z pulley and doing a controlled release. Done!</em><br><br><strong>I don't think the bed dropping (whack or Twang) is very good?</strong><br><em>There is no reason this should ever happen unless you have a malfunction. In the post code in slic3r enter a \"G1 X0 Y0 Z0\" and you will gracefully return to home and you are ready for another print. You could also redesign the z motion to have some kind of spring assist for the z movement. For me the whack doesn't happen anymore and when it happens from a malfunction it isn't destructive.</em><br><br><strong>How is the Z axis suppose to be strung?</strong><br><em>From the z pulley to the idler and back up to the hole at the top of the slot without having any strings cross.<br></em><br><br><strong>Is the bed hanging on the string all the time?</strong><br><em>Yes.</em>",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 759,
+   "author": "Cozmicray",
+   "date": "2014-01-31T02:51:00Z",
+   "body": "Well just call me malfunction junction.<br><br>131mm Z travel vs 151mm<br>table that free falls all the time<br><br>I am not lifting a big rock either (Basalt bed)<br><br>Are you using stepper motors with brakes?<br>Does Azteeg have motor hold?<br>Is your bed counter balanced?<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 760,
+   "author": "Nicholas Seward",
+   "date": "2014-01-31T03:12:00Z",
+   "body": "Well, it takes awhile to get everything set right so don't feel bad when you have a lot of crashes. I don't know how many hot end crashes and such that I have had when I am trying to figure out the kinematics.<br><br>I am not doing anything extra for my bed. If I turn off my motors then my bed will zoom to the bottom. It will make a pretty good sound but nothing that is destructive. I wouldn't want to do it on purpose but nothing to write home about if you accidentally do it.<br><br>So here are the reasons that you might have the bed drop and some suggested solutions...<br>1) [end of print] Insert a <strong>G1 X0 Y0 Z0</strong> code into the end g-code of slic3r.<br>2) [kill print] In repetier-host set the park position at 0,0,0 and check the box that will send the printer to the park position after job/kill.<br>3) [power/disconnect] Not a lot you can do other than getting a UPS and making sure you have quality data cords so you don't get any cross talk.<br><br>If there is a failure mode I missed let me know.<br><br>Side note: When I home/g28 nothing happens and nothing is zeroed. I have to send a <strong>G92 X0 Y0 Z0 E0</strong> to zero.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 784,
+   "author": "Cozmicray",
+   "date": "2014-02-06T21:54:00Z",
+   "body": "Whats wrong?<br>trying to print 0.5-thin-wall cube on Wally<br>stl -&gt; slic3r(Wally Chrome settings) -&gt; gcode A ---&gt; segmentize -&gt; gcode B -&gt; RH<br><br>Result out of segmentize.py run has <strong>screwy Z axis code</strong><br>my table height, at extruder tip, 126.2mm<br><br>tnx<br>:?:<br><br>Gcode out of my segmentize run (excerpt)<br>G92 X0 Y0 Z0 E0<br>G21<br>M190 S60.0<br>M104 S200.0<br>M109 S200.0<br>G90<br>G92 E0.0<br>M82<br>G1 E-1.0 F1800.0<br>G92 E0.0<br>G1 X1229.534 Y1229.534 <strong>Z33.01</strong> E0.0 F27804.478<br>G1 X1228.06 Y1233.859 Z30.455 E0.0 F41992.329<br>G1 X1226.56 Y1238.173 Z28.03 E0.0 F41480.601<br>G1 X1225.034 Y1242.477 Z25.634 E0.0 F41364.949<br>G1 X1223.481 Y1246.769 Z23.204 E0.0 F41479.606<br>G1 X1221.902 Y1251.052 Z20.763 E0.0 F41517.646<br>G1 X1220.298 Y1255.324 Z18.205 E0.0 F41962.772<br>G1 X1218.667 Y1259.585 Z15.594 E0.0 F42169.63<br>G1 X1217.01 Y1263.836 Z13.149 E0.0 F41524.391<br>G1 X1215.327 Y1268.078 Z10.752 E0.0 F41341.0<br>G1 X1213.619 Y1272.309 Z8.359 E0.0 F41331.482<br>G1 X1211.885 Y1276.53 Z5.966 E0.0 F41329.558<br>G1 X1210.126 Y1280.741 Z3.291 E0.0 F42436.918<br>G1 X1208.341 Y1284.943 Z0.423 E0.0 F43242.196<br>G1 X1206.531 Y1289.135 Z0.0 E0.0 F36782.806<br>G1 X1204.696 Y1293.317 Z0.0 E0.0 F36635.891<br>G1 X1202.835 Y1297.49 Z0.0 E0.0 F36647.658<br>G1 X1200.95 Y1301.653 <strong>Z0.0</strong> E0.0 F36660.969<br>G1 X1199.039 Y1305.807 Z0.0 E0.0 F36675.792<br>G1 X1197.104 Y1309.952 Z0.0 E0.0 F36692.099<br>G1 X1195.143 Y1314.087 Z0.0 E0.0 F36709.862<br>G1 X1193.158 Y1318.214 Z0.0 E0.0 F36729.05<br>G1 E1.0 F1800.0<br>G1 X1195.486 Y1320.489 Z0.0 E1.059 F2165.621<br>G1 X1197.392 Y1322.058 Z0.0 E1.104 F2167.04<br>G1 X1200.311 Y1323.795 Z0.0 E1.165 F2192.175<br>G1 X1203.848 Y1325.394 Z0.0 E1.234 F2216.339<br>G1 X1204.711 Y1325.692 Z0.0 E1.25 F2246.364<br>G1 X1207.383 Y1326.45 Z0.0 E1.298 F2266.51<br>G1 X1211.164 Y1327.01 Z0.0 E1.362 F2325.721<br>G1 X1213.493 Y1327.057 Z0.0 E1.4 F2395.744<br>G1 X1215.818 Y1327.094 Z0.0 E1.439 F2392.162<br>G1 X1216.776 Y1327.032 Z0.0 E1.454 F2442.831<br>G1 X1219.175 Y1326.688 Z0.0 E1.492 F2493.05<br>G1 X1221.571 Y1326.334 Z0.0 E1.531 F2491.288<br>G1 X1225.645 Y1325.265 Z0.0 E1.595 F2562.714<br>G1 X1229.649 Y1323.722 Z0.0 E1.659 F2629.961<br>G1 X1233.848 Y1321.625 Z0.0 E1.728 F2680.053<br>G1 X1237.354 Y1319.51 Z0.0 E1.787 F2713.254<br>G1 X1239.855 Y1317.721 Z0.0 E1.831 F2736.079<br>G1 X1243.116 Y1315.029 Z0.0 E1.892 F2746.305<br>G1 X1246.7 Y1311.764 Z0.0 E1.961 F2747.557<br>G1 X1250.268 Y1308.483 Z0.0 E2.031 F2747.39<br>G1 X1253.821 Y1305.185 Z0.0 E2.1 F2747.241<br>G1 X1257.358 Y1301.87 Z0.0 E2.169 F2747.111<br>G1 X1260.88 Y1298.539 Z0.0 E2.239 F2746.998<br>G1 X1264.386 Y1295.192 Z0.0 E2.308 F2746.903<br>G1 X1267.876 Y1291.829 Z0.0 E2.377 F2746.826<br>G1 X1271.351 Y1288.45 Z0.0 E2.447 F2746.765<br>G1 X1274.809 Y1285.055 Z0.0 E2.516 F2746.723<br>G1 X1278.252 Y1281.643 Z0.0 E2.585 F2746.697<br>G1 X1281.679 Y1278.216 Z0.0 E2.655 F2746.689<br>G1 X1285.09 Y1274.773 Z0.0 E2.724 F2746.697<br>G1 X1288.486 Y1271.314 Z0.0 E2.793 F2746.723<br>G1 X1291.865 Y1267.84 Z0.0 E2.863 F2746.766<br>G1 X1295.228 Y1264.349 Z0.0 E2.932 F2746.826<br>G1 X1298.574 Y1260.843 Z0.0 E3.001 F2746.904<br>G1 X1301.905 Y1257.321 Z0.0 E3.071 F2746.999<br>G1 X1305.219 Y1253.784 Z0.0 E3.14 F2747.112<br>G1 X1308.517 Y1250.231 Z0.0 E3.209 F2747.243<br>G1 X1311.798 Y1246.662 Z0.0 E3.279 F2747.392<br>G1 X1315.063 Y1243.078 Z0.0 E3.348 F2747.559<br>G1 X1317.096 Y1240.662 Z0.0 E3.393 F2746.957<br>G1 X1319.544 Y1237.316 Z0.0 E3.453 F2738.304<br>G1 X1321.658 Y1233.81 Z0.0 E3.512 F2713.262<br>G1 X1323.756 Y1229.611 Z0.0 E3.581 F2680.063<br>G1 X1324.173 Y1228.62 Z0.0 E3.597 F2646.997<br>G1 X1325.298 Y1225.607 Z0.0 E3.645 F2624.151<br>G1 X1326.14 Y1222.552 Z0.0 E3.693 F2570.39<br>G1 X1326.368 Y1221.533 Z0.0 E3.71 F2539.316<br>G1 X1326.721 Y1219.137 Z0.0 E3.748 F2491.311<br>G1 X1327.065 Y1216.738 Z0.0 E3.786 F2493.073<br>G1 X1327.127 Y1215.78 Z0.0 E3.801 F2442.856<br>G1 X1327.09 Y1213.455 Z0.0 E3.84 F2392.19<br>G1 X1327.043 Y1211.126 Z0.0 E3.878 F2395.773<br>G1 X1326.482 Y1207.345 Z0.0 E3.942 F2325.752<br>G1 X1325.427 Y1203.81 Z0.0 E4.007 F2261.346<br>G1 X1323.827 Y1200.273 Z0.0 E4.075 F2216.372<br>G1 X1321.735 Y1196.91 Z0.0 E4.147 F2187.565<br>G1 X1319.744 Y1194.634 Z0.0 E4.201 F2165.301<br>G1 X1318.244 Y1193.185 Z0.765 E4.239 F2305.695<br>G1 X1315.364 Y1190.655 Z5.331 E4.309 F3378.436<br>G1 X1312.465 Y1188.105 Z9.194 E4.378 F3095.141<br>G1 X1309.549 Y1185.534 Z13.063 E4.447 F3108.07<br>G1 X1306.616 Y1182.944 Z17.106 E4.517 F3189.02<br>G1 X1303.664 Y1180.334 Z21.237 E4.586 F3235.014<br>G1 X1300.695 Y1177.704 Z25.176 E4.655 F3167.899<br>G1 X1297.709 Y1175.055 Z29.047 E4.725 F3151.204<br>G1 X1294.706 Y1172.386 Z33.11 E4.794 F3238.615<br>G1 X1291.685 Y1169.697 Z37.198 E4.863 F3258.816<br>G1 X1288.647 Y1166.988 Z41.268 E4.933 F3261.878<br>G1 X1285.593 Y1164.26 Z45.367 E5.002 F3283.749<br>G1 X1282.521 Y1161.513 Z49.43 E5.071 F3279.724<br>G1 X1279.433 Y1158.746 Z53.856 E5.141 F3436.67<br>G1 X1276.328 Y1155.96 Z57.925 E5.21 F3302.819<br>G1 X1273.207 Y1153.155 Z61.82 E5.279 F3244.525<br>G1 X1270.069 Y1150.33 Z65.763 E5.349 F3274.132<br>G1 X1266.915 Y1147.486 Z70.11 E5.418 F3443.908<br>G1 X1263.745 Y1144.623 Z74.15 E5.487 F3332.063<br>G1 X1260.558 Y1141.741 Z78.343 E5.557 F3402.205<br>G1 X1257.356 Y1138.84 Z82.497 E5.626 F3396.881<br>G1 X1254.137 Y1135.92 Z86.694 E5.695 F3424.148<br>G1 X1252.315 Y1134.392 Z89.054 E5.733 F3476.174<br>G1 X1249.695 Y1132.453 Z92.17 E5.785 F3412.646<br>G1 X1246.833 Y1130.797 Z95.198 E5.838 F3336.646<br>G1 X1243.53 Y1129.301 Z98.307 E5.896 F3236.309<br>G1 X1240.118 Y1128.139 Z101.363 E5.954 F3217.443<br>G1 X1237.446 Y1127.522 Z103.653 E5.998 F3193.656<br>G1 X1234.786 Y1127.099 Z105.76 E6.041 F3110.141<br>G1 X1233.785 Y1126.999 Z106.494 E6.057 F3029.493<br>G1 X1231.407 Y1126.954 Z108.093 E6.095 F2947.562<br>G1 X1229.027 Y1126.903 Z109.692 E6.133 F2950.043<br>G1 X1228.068 Y1126.962 Z110.292 E6.149 F2883.868<br>G1 X1225.715 Y1127.309 Z111.647 E6.187 F2815.353<br>G1 X1223.359 Y1127.647 Z113.001 E6.225 F2817.055<br>G1 X1219.475 Y1128.704 Z114.85 E6.29 F2695.127<br>G1 X1215.779 Y1130.242 Z116.165 E6.354 F2582.794<br>G1 X1212.015 Y1132.341 Z117.091 E6.423 F2516.308<br>G1 X1208.369 Y1134.921 Z117.563 E6.494 F2481.806<br>G1 X1205.798 Y1137.31 Z117.459 E6.55 F2480.906<br>G1 X1204.152 Y1139.052 Z117.228 E6.587 F2497.905<br>G1 X1201.103 Y1142.51 Z116.604 E6.66 F2512.503<br>G1 X1198.032 Y1145.948 Z115.98 E6.733 F2511.803<br>G1 X1194.94 Y1149.364 Z115.357 E6.806 F2511.184<br>G1 X1191.825 Y1152.759 Z114.727 E6.879 F2511.098<br>G1 X1188.688 Y1156.133 Z114.088 E6.951 F2511.25<br>G1 X1185.53 Y1159.485 Z113.45 E7.024 F2510.866<br>G1 X1182.35 Y1162.816 Z112.812 E7.097 F2510.559<br>G1 X1179.148 Y1166.125 Z112.174 E7.17 F2510.329<br>G1 X1175.924 Y1169.413 Z111.535 E7.242 F2510.176<br>G1 X1172.679 Y1172.679 Z110.897 E7.315 F2510.1<br>G1 X1169.413 Y1175.924 Z110.259 E7.388 F2510.1<br>G1 X1166.125 Y1179.148 Z109.638 E7.461 F2508.881<br>G1 X1162.816 Y1182.35 Z109.03 E7.533 F2508.172<br>G1 X1159.485 Y1185.53 Z108.421 E7.606 F2508.402<br>G1 X1156.133 Y1188.688 Z107.813 E7.679 F2508.709<br>G1 X1152.759 Y1191.825 Z107.204 E7.752 F2509.094<br>G1 X1149.364 Y1194.94 Z106.596 E7.825 F2509.556<br>G1 X1145.948 Y1198.032 Z105.987 E7.897 F2510.097<br>G1 X1142.51 Y1201.103 Z105.379 E7.97 F2510.717<br>G1 X1139.052 Y1204.152 Z104.763 E8.043 F2511.965<br>G1 X1137.31 Y1205.798 Z104.342 E8.081 F2524.277<br>G1 X1135.063 Y1208.183 Z103.569 E8.133 F2548.558<br>G1 X1133.066 Y1210.835 Z102.423 E8.185 F2613.579<br>G1 X1131.173 Y1213.939 Z100.825 E8.243 F2690.306<br>G1 X1129.599 Y1217.185 Z99.01 E8.301 F2749.845<br>G1 X1128.656 Y1219.761 Z97.466 E8.345 F2813.836<br>G1 X1127.907 Y1222.348 Z95.811 E8.388 F2875.29<br>G1 X1127.683 Y1223.33 Z95.152 E8.404 F2926.334<br>G1 X1127.344 Y1225.686 Z93.423 E8.443 F3025.577<br>G1 X1126.998 Y1228.038 Z91.691 E8.481 F3026.715<br>G1 X1126.939 Y1228.998 Z90.942 E8.496 F3101.702<br>G1 X1126.991 Y1231.378 Z88.943 E8.535 F3197.563<br>G1 X1127.035 Y1233.755 Z86.909 E8.573 F3218.383<br>G1 X1127.603 Y1237.74 Z83.332 E8.637 F3276.558<br>G1 X1128.672 Y1241.597 Z79.695 E8.701 F3314.689<br>G1 X1130.29 Y1245.583 Z75.549 E8.77 F3411.287<br>G1 X1132.016 Y1248.867 Z72.06 E8.83 F3374.602<br>G1 X1133.545 Y1251.174 Z69.423 E8.874 F3402.185<br>G1 X1135.92 Y1254.137 Z65.598 E8.934 F3500.188<br>G1 X1138.971 Y1257.5 Z61.5 E9.007 F3317.301<br>G1 X1142.002 Y1260.846 Z57.423 E9.079 F3298.592<br>G1 X1145.011 Y1264.174 Z53.079 E9.152 F3386.447<br>G1 X1148.0 Y1267.485 Z48.544 E9.224 F3449.463<br>G1 X1150.968 Y1270.778 Z44.291 E9.297 F3331.389<br>G1 X1153.915 Y1274.052 Z40.003 E9.369 F3333.654<br>G1 X1156.841 Y1277.309 Z35.765 E9.441 F3304.422<br>G1 X1159.746 Y1280.548 Z31.466 E9.514 F3316.792<br>G1 X1162.63 Y1283.769 Z27.33 E9.586 F3244.34<br>G1 X1165.492 Y1286.971 Z23.253 E9.659 F3211.334<br>G1 X1168.333 Y1290.155 Z19.073 E9.731 F3239.447<br>G1 X1171.153 Y1293.321 Z14.694 E9.804 F3305.251<br>G1 X1173.952 Y1296.467 Z10.649 E9.876 F3166.408<br>G1 X1176.729 Y1299.595 Z6.61 E9.949 F3153.021<br>G1 X1179.484 Y1302.704 Z2.09 E10.021 F3329.076<br>G1 X1182.218 Y1305.794 Z0.0 E10.094 F2508.0<br>G1 X1184.931 Y1308.865 Z0.0 E10.166 F2221.703<br>G1 X1187.621 Y1311.916 Z0.0 E10.239 F2206.016<br>G1 X1190.289 Y1314.948 Z0.0 E10.311 F2190.241<br>G1 X1192.936 Y1317.96 Z0.0 E10.384 F2174.374<br>G1 E9.384 F1800.0<br>G92 E0.0<br>G1 X1196.506 Y1314.843 Z0.0 E0.0 F38780.079<br>G1 X1200.059 Y1311.709 Z0.0 E0.0 F38771.46<br>G1 X1203.594 Y1308.556 Z0.0 E0.0 F38763.263<br>G1 X1207.113 Y1305.387 Z0.0 E0.0 F38755.479<br>G1 X1210.615 Y1302.199 Z0.0 E0.0 F38748.1<br>G1 X1214.1 Y1298.995 Z0.0 E0.0 F38741.119<br>G1 X1217.568 Y1295.773 Z0.0 E0.0 F38734.531<br>G1 E1.0 F1800.0<br>G1 X1220.156 Y1297.768 Z0.0 E1.059 F1518.201<br>G1 X1221.896 Y1297.927 Z0.0 E1.088 F1656.861<br>G1 X1225.411 Y1296.462 Z0.0 E1.145 F1836.082<br>G1 X1229.022 Y1293.182 Z0.0 E1.216 F1885.731<br>G1 X1232.616 Y1289.885 Z0.0 E1.288 F1885.557<br>G1 X1236.192 Y1286.569 Z0.0 E1.359 F1885.401<br>G1 X1239.751 Y1283.236 Z0.0 E1.43 F1885.263<br>G1 X1243.293 Y1279.884 Z0.0 E1.501 F1885.144<br>G1 X1246.817 Y1276.515 Z0.0 E1.572 F1885.042<br>G1 X1250.324 Y1273.127 Z0.0 E1.643 F1884.959<br>G1 X1253.814 Y1269.722 Z0.0 E1.715 F1884.892<br>G1 X1257.286 Y1266.3 Z0.0 E1.786 F1884.844<br>G1 X1260.74 Y1262.859 Z0.0 E1.857 F1884.812<br>G1 X1264.177 Y1259.401 Z0.0 E1.928 F1884.798<br>G1 X1267.596 Y1255.926 Z0.0 E1.999 F1884.802<br>G1 X1270.998 Y1252.433 Z0.0 E2.07 F1884.823<br>G1 X1274.381 Y1248.923 Z0.0 E2.141 F1884.861<br>G1 X1277.747 Y1245.396 Z0.0 E2.213 F1884.917<br>G1 X1281.095 Y1241.851 Z0.0 E2.284 F1884.991<br><br>Input Gcode (Gcode A excerpt)<br><br>; generated by Slic3r 1.0.0RC2 on 2014-02-06 at 15:22:13<br><br>; For Wally<br><br>; layer_height = 0.4<br>; perimeters = 3<br>; top_solid_layers = 3<br>; bottom_solid_layers = 3<br>; fill_density = 0.4<br>; perimeter_speed = 30<br>; infill_speed = 60<br>; travel_speed = 130<br>; nozzle_diameter = 0.4<br>; filament_diameter = 1.71<br>; extrusion_multiplier = 1<br>; perimeters extrusion width = 0.40mm<br>; infill extrusion width = 0.42mm<br>; solid infill extrusion width = 0.42mm<br>; top infill extrusion width = 0.42mm<br>; first layer extrusion width = 0.60mm<br><br>G21 ; set units to millimeters<br>M190 S60 ; wait for bed temperature to be reached<br>M104 S200 ; set temperature<br><br>M109 S200 ; wait for temperature to be reached<br>G90 ; use absolute coordinates<br>G92 E0<br>M82 ; use absolute distances for extrusion<br>G1 F1800.000 E-1.00000<br>G92 E0<br><strong>G1 Z0.300 F7800.000</strong><br>G1 X17.810 Y9.990 F7800.000<br>G1 E1.00000 F1800.000<br>G1 X17.760 Y10.800 E1.05906 F540.000<br>G1 X17.680 Y11.410 E1.10383<br>G1 X17.470 Y12.220 E1.16472<br>G1 X17.150 Y13.110 E1.23354<br>G1 X17.060 Y13.310 E1.24950<br>G1 X16.760 Y13.900 E1.29767<br>G1 X16.270 Y14.640 E1.36226<br>G1 X15.590 Y15.440 E1.43866<br>G1 X15.440 Y15.590 E1.45410<br>G1 X14.640 Y16.270 E1.53051<br>G1 X13.900 Y16.760 E1.59509<br>G1 X13.110 Y17.150 E1.65920<br>G1 X12.220 Y17.470 E1.72803<br>G1 X11.430 Y17.670 E1.78733<br>G1 X10.830 Y17.760 E1.83148<br>G1 X10.000 Y17.810 E1.89199<br>G1 X-10.010 Y17.810 E3.34813<br>G1 X-10.630 Y17.780 E3.39330<br>G1 X-11.440 Y17.670 E3.45279<br>G1 X-12.230 Y17.470 E3.51209<br>G1 X-13.120 Y17.150 E3.58092<br>G1 X-13.320 Y17.060 E3.59688<br>G1 X-13.910 Y16.760 E3.64504<br>G1 X-14.470 Y16.400 E3.69349<br>G1 X-14.650 Y16.270 E3.70965<br>G1 X-15.450 Y15.590 E3.78605<br>G1 X-15.600 Y15.440 E3.80149<br>G1 X-16.280 Y14.640 E3.87789<br>G1 X-16.770 Y13.900 E3.94248<br>G1 X-17.160 Y13.110 E4.00659<br>G1 X-17.480 Y12.220 E4.07542<br>G1 X-17.710 Y11.270 E4.14655<br>G1 X-17.790 Y10.520 E4.20143<br>G1 X-17.810 Y10.000 E4.23930<br>G1 X-17.810 Y-10.010 E5.69544<br>G1 X-17.790 Y-10.530 E5.73331<br>G1 X-17.720 Y-11.240 E5.78523<br>G1 X-17.570 Y-11.950 E5.83804<br>G1 X-17.330 Y-12.710 E5.89604<br>G1 X-17.020 Y-13.440 E5.95375<br>G1 X-16.730 Y-13.970 E5.99772<br>G1 X-16.410 Y-14.470 E6.04091<br>G1 X-16.280 Y-14.650 E6.05707<br>G1 X-15.600 Y-15.450 E6.13348<br>G1 X-15.450 Y-15.600 E6.14891<br>G1 X-14.650 Y-16.280 E6.22532<br>G1 X-13.910 Y-16.770 E6.28991<br>G1 X-13.120 Y-17.160 E6.35402<br>G1 X-12.230 Y-17.480 E6.42284<br>G1 X-11.280 Y-17.710 E6.49397<br>G1 X-10.520 Y-17.790 E6.54958<br>G1 X-10.000 Y-17.810 E6.58745<br>G1 X10.000 Y-17.810 E8.04287<br>G1 X10.520 Y-17.790 E8.08074<br>G1 X11.230 Y-17.720 E8.13265<br>G1 X11.940 Y-17.570 E8.18546<br>G1 X12.700 Y-17.330 E8.24346<br>G1 X13.430 Y-17.020 E8.30117<br>G1 X13.960 Y-16.730 E8.34514<br>G1 X14.460 Y-16.410 E8.38834<br>G1 X14.640 Y-16.280 E8.40449<br>G1 X15.440 Y-15.600 E8.48090<br>G1 X15.590 Y-15.450 E8.49634<br>G1 X16.270 Y-14.650 E8.57274<br>G1 X16.760 Y-13.910 E8.63733<br>G1 X17.150 Y-13.120 E8.70144<br>G1 X17.470 Y-12.230 E8.77027<br>G1 X17.670 Y-11.440 E8.82957<br>G1 X17.760 Y-10.840 E8.87372<br>G1 X17.810 Y-10.010 E8.93423<br>G1 X17.810 Y9.906 E10.38356<br>G1 F1800.000 E9.38356<br>G92 E0<br>G1 X11.141 Y9.699 F7800.000<br>G1 E1.00000 F1800.000<br>G1 X11.030 Y10.505 E1.05923 F378.000<br>G1 X10.795 Y10.827 E1.08822<br>G1 X10.078 Y11.144 E1.14532<br>G1 X-9.477 Y11.093 E2.56837<br>G1 X-9.699 Y11.141 E2.58484<br>G1 X-10.505 Y11.030 E2.64406<br>G1 X-10.827 Y10.795 E2.67305<br>G1 X-11.144 Y10.078 E2.73016<br>G1 X-11.141 Y-10.122 E4.20011<br>G1 X-10.795 Y-10.827 E4.25721<br>G1 X-10.465 Y-11.049 E4.28620<br>G1 X-9.861 Y-11.150 E4.33074<br>G1 X9.637 Y-11.150 E5.74961<br>G1 X10.505 Y-11.030 E5.81336<br>G1 X10.827 Y-10.795 E5.84234<br>G1 X11.144 Y-10.078 E5.89945<br>G1 X11.141 Y9.615 E7.33250<br>G1 X10.636 Y9.932 F7800.000<br>G1 F1800.000 E6.33250<br>G92 E0<br>G1 Z0.700 F7800.000<br>G1 X11.119 Y10.089 F7800.000<br>G1 E1.00000 F1800.000<br>G1 X10.973 Y10.564 E1.03463 F1260<br>G1 X10.722 Y10.863 E1.06185<br>G1 X10.301 Y11.088 E1.09509<br>G1 X9.900 Y11.134 E1.12319<br>G1 X-9.900 Y11.126 E2.50264<br>G1 X-10.466 Y11.021 E2.54276<br>G1 X-10.863 Y10.722 E2.57739<br>G1 X-11.088 Y10.301 E2.61063<br>G1 X-11.125 Y9.998 E2.63187<br>G1 X-11.125 Y-10.089 E4.03134<br>G1 X-11.027 Y-10.469 E4.05865<br>G1 X-10.804 Y-10.792 E4.08595<br>G1 X-10.488 Y-11.026 E4.11337<br>G1 X-9.998 Y-11.125 E4.14822<br>G1 X10.089 Y-11.125 E5.54769<br>G1 X10.469 Y-11.027 E5.57500<br>G1 X10.792 Y-10.804 E5.60230<br>G1 X11.099 Y-10.304 E5.64323<br>G1 X11.134 Y-9.900 E5.67147<br>G1 X11.119 Y10.029 E7.05989<br>G1 X10.740 Y10.217 F7800.000<br>G1 F1800.000 E6.05989<br>G92 E0<br>G1 Z1.100 F7800.000<br>G1 X11.119 Y10.089 F7800.000<br>G1<br><br>Wally Chrome Segmentize code (excerpt)<br><br>import math,copy,turtle,sys<br><br>try:<br>import numpy<br>except:<br>print \"Download numpy.\"<br>raw_input(\"PRESS ENTER TO EXIT PROGRAM\")<br>sys.exit()<br><br>try:<br>import scipy.optimize<br>import scipy.interpolate<br><br>except:<br>print \"Download scipy.\"<br>raw_input(\"PRESS ENTER TO EXIT PROGRAM\")<br>sys.exit()<br>#for Wally_Chrome 06 Feb 2014<br><br>#various machine coordinate sets where the effector barely touches the bed<br>touch_points=[(1000,1000,126),(1300,1300,127.5),(800,1400,125.1),(1400,800,126.1),(1200,1200,125.8)]<br><br>#CALIBRATION DATA FOR THE BED HEIGHT<br>z_machine_actual=[(0,0.48) , (5,5.06) , (10,10.55) , (15,16.03) ,<br>(20,21.06) , (25,26.44) , (30,31.92) , (35,37.06) ,<br>(40,42.29) , (45,47.46) , (50,52.68) , (55,57.41) ,<br>(60,62.81) , (65,68.31) , (70,73.18) , (75,78.43) ,<br>(80,83.44) , (85,88.61) , (90,93.49) , (95,98.55) ,<br>(100,103.76) , (105,108.53) , (110,113.46) , (115,118.16) ,<br>(120,122.97) , (125,127.85) , (126.3,129.08)]<br><br>#the z height where the bed arms are at 90 degrees<br>square_z=73.00<br>#LENGTH OF ARMS<br>l=150<br><br>#DISTANCE BETWEEN SHOULDERS<br>L=250<br><br>#DISTANCE FROM BED ARM ATTACHMENT TO THE CENTER OF THE BED IN THE Y DIRECTION<br>y_offset=37.5<br><br>#Using \"G1 X? Y?\" to find the machine coordinates that make the arms colinear<br>straight_forearms=1030",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 785,
+   "author": "Nicholas Seward",
+   "date": "2014-02-06T22:21:00Z",
+   "body": "A problem I can fix! :D<br><br>#CALIBRATION DATA FOR THE BED HEIGHT<br>z_machine_actual=[(0,0.48) , (5,5.06) , (10,10.55) , (15,16.03) ,<br>(20,21.06) , (25,26.44) , (30,31.92) , (35,37.06) ,<br>(40,42.29) , (45,47.46) , (50,52.68) , (55,57.41) ,<br>(60,62.81) , (65,68.31) , (70,73.18) , (75,78.43) ,<br>(80,83.44) , (85,88.61) , (90,93.49) , (95,98.55) ,<br>(100,103.76) , (105,108.53) , (110,113.46) , (115,118.16) ,<br>(120,122.97) , (125,127.85) , (<strong>126.3</strong>,129.08)]<br><br>You need the biggest machine coordinate in the table above to be comfortably above the biggest machine coordinate you would need in a print. Since one of your touch points is at (1300,1300,127.5) you need a entry bigger than 127.5 in the table so we can interpolate correctly. I accomplish this by have the arms fully extended when calibrating the bed so it can be raised above the normal print height. (If I have more time, I could have it extrapolate a reasonable position.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 786,
+   "author": "Cozmicray",
+   "date": "2014-02-07T00:33:00Z",
+   "body": "Unfortunetly<br>my caliper jams at max at 127mm<br>with my setup --- need longer caliper or different set up.<br><br>Geez I have measured this beast a dozen times (with NO consistancy)<br><br>So I have to have a Z and real Z entry in the table above extruder contact<br>at 126.2mm<br><br>ARGH!<br>:roll:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 788,
+   "author": "Nicholas Seward",
+   "date": "2014-02-07T00:51:00Z",
+   "body": "Add a fake measurement by manually extrapolating.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=50",
+    "captured": "2016-07-04",
+    "archive": "https://web.archive.org/web/20160704001134/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=50",
+    "via": "page"
+   }
+  },
+  {
+   "id": 799,
+   "author": "Cozmicray",
+   "date": "2014-02-07T23:58:00Z",
+   "body": "Little joy in chromeville<br><br>Wally Chrome not printing very well<br><br><img src=\"files/882cc5e3899b/Wally_2-7-14.jpg\" alt=\"Wally 0,5mm-thin-wall print\" loading=\"lazy\"><br><br>Looks like X-Y is OK<br>Z-wanky?<br><br>Put in an entry for 130mm (130,132.58)<br><br>Segmentize seems to go OK<br><br>Just crappy Z<br><br>Chromeville working on it<br><br>:?",
+   "attachments": [
+    {
+     "name": "Wally_2-7-14.jpg",
+     "size": 55649,
+     "listed_size": "56.19 KiB",
+     "file": "files/882cc5e3899b/Wally_2-7-14.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally 0,5mm-thin-wall print",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 974,
+   "author": "Cozmicray",
+   "date": "2014-02-22T03:55:00Z",
+   "body": "Made up one of the new Z- axis pulley<br><br>but line still gets trapped behind pulley<br><br><img src=\"files/364a6612a302/New_Pulley_1.jpg\" alt=\"New pulley traps string\" loading=\"lazy\"><br><br>This pulley was made with longer tab to get pulley<br>to ride up/down in slot<br><br><img src=\"files/1096362dd82f/New_Pulley_2.jpg\" alt=\"New Pulley in action\" loading=\"lazy\"><br><br>seems like a real pain to get line in groove.<br><br>:?:",
+   "attachments": [
+    {
+     "name": "New_Pulley_1.jpg",
+     "size": 77973,
+     "listed_size": "77.99 KiB",
+     "file": "files/364a6612a302/New_Pulley_1.jpg",
+     "link": null,
+     "address": null,
+     "caption": "New pulley traps string",
+     "inline": true
+    },
+    {
+     "name": "New_Pulley_2.jpg",
+     "size": 57448,
+     "listed_size": "57.95 KiB",
+     "file": "files/1096362dd82f/New_Pulley_2.jpg",
+     "link": null,
+     "address": null,
+     "caption": "New Pulley in action",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 975,
+   "author": "Cozmicray",
+   "date": "2014-02-22T03:58:00Z",
+   "body": "Measure 40 times<br>print well 0<br><br>New measurement rig<br>can now measure full 140mm and more<br><br><img src=\"files/e785ddd4fa50/Measure_2.jpg\" alt=\"DRO setup for Z measurement\" loading=\"lazy\"><br><br>:D",
+   "attachments": [
+    {
+     "name": "Measure_2.jpg",
+     "size": 70813,
+     "listed_size": "71 KiB",
+     "file": "files/e785ddd4fa50/Measure_2.jpg",
+     "link": null,
+     "address": null,
+     "caption": "DRO setup for Z measurement",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 976,
+   "author": "Nicholas Seward",
+   "date": "2014-02-22T04:03:00Z",
+   "body": "The scale looks off on one or the other parts. I sized it so a string is thicker than the gap between the pulley and holder. I usually have to sand the pulley tp get it to turn without touching.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1171,
+   "author": "Cozmicray",
+   "date": "2014-03-17T02:13:50Z",
+   "body": "Wally printing<br>after 4 hotends<br>Now a E3Dv5 hotend<br><br>Something wrong with X-Y<br>things not circular and step along X with layers<br>Got to adjust retraction on no squirt moves<br><br>Sm_cup_875.jpg<br><br>Big_cup_888.jpg<br><br>Big_cup_2_889.jpg<br><br>What's wrong in segmentize or printing<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Sm_cup_875.jpg",
+     "size": 54600,
+     "listed_size": "55.16 KiB",
+     "file": "files/e9cad6e54346/Sm_cup_875.jpg",
+     "link": null,
+     "address": null,
+     "caption": "20mm cup",
+     "inline": false
+    },
+    {
+     "name": "Big_cup_888.jpg",
+     "size": 38905,
+     "listed_size": "39.84 KiB",
+     "file": "files/7de6f8d80c6d/Big_cup_888.jpg",
+     "link": null,
+     "address": null,
+     "caption": "50mm cup",
+     "inline": false
+    },
+    {
+     "name": "Big_cup_2_889.jpg",
+     "size": 27836,
+     "listed_size": "29.03 KiB",
+     "file": "files/7262a76d6e37/Big_cup_2_889.jpg",
+     "link": null,
+     "address": null,
+     "caption": "50mm cup top",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=7&t=28",
+    "captured": "2016-04-13",
+    "archive": "https://web.archive.org/web/20160413134450/http://forum.conceptforge.org/feed.php?f=7&t=28",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 1173,
+   "author": "Nicholas Seward",
+   "date": "2014-03-17T17:35:00Z",
+   "body": "There are things wrong with segmentize that we are trying to correct but that is worse than the tilt that I get. As a guess, I would say that the part should have printed in the middle. Check your value you put in for straight arms.<br><br>Print quality looks pretty good. You might need to increase your retraction but overall very good.<br><br>I am hearing lots of good things about the E3D. The Ubis clones I am getting from QU-BD will need to be actively cooled. I am going to try that out tonight and see if they will stop melting out of the top of the hot end.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1195,
+   "author": "Cozmicray",
+   "date": "2014-03-19T20:10:00Z",
+   "body": "Nick can you please show where these measurements are made?<br><br><strong>#the z height where the bed arms are at 90 degrees<br><br>#LENGTH OF ARMS<br><br>#DISTANCE BETWEEN SHOULDERS<br><br>#DISTANCE FROM BED ARM ATTACHMENT TO THE CENTER OF THE BED IN THE Y DIRECTION<br>y_offset<br><br>#Using \"G1 X? Y?\" to find the machine coordinates that make the arms colinear<br>straight_forearms</strong><br><br>trying to fix wild slant in Z and non square/circle prints (wide Y)<br><br>Tnx<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1197,
+   "author": "Nicholas Seward",
+   "date": "2014-03-19T22:03:00Z",
+   "body": "#the z height where the bed arms are at 90 degrees<br><br>#LENGTH OF ARMS<br>150mm #bolt to bolt on the arms<br><br>#DISTANCE BETWEEN SHOULDERS<br>250mm #bolt to bolt on the shoulders<br><br>#DISTANCE FROM BED ARM ATTACHMENT TO THE CENTER OF THE BED IN THE Y DIRECTION<br>y_offset<br>37.5mm #from the arm attachment on the bed to where you want the center in the y direction<br><br>#Using \"G1 X? Y?\" to find the machine coordinates that make the arms colinear<br>straight_forearms<br><br>For the last one slowly increment X and Y together from the home position until the forearms are in line with each other. If you have the steps/mm right and the X and Y values are the same you should stay on the y-axis.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1233,
+   "author": "Cozmicray",
+   "date": "2014-03-27T21:24:00Z",
+   "body": "I would like to know from where to where measurements are?<br><br>Wally Chrome different than yours.<br><br>Can you show on pix or drawing?<br><br>Wally chrome still printing on angle<br>and changing parameters doesn't do much<br><br>??<br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=60",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703233809/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=60",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1249,
+   "author": "Nicholas Seward",
+   "date": "2014-03-30T02:20:26Z",
+   "body": "CALIBRATION.png<br>See if this helps.",
+   "attachments": [
+    {
+     "name": "CALIBRATION.png",
+     "size": 284283,
+     "listed_size": "277.62 KiB",
+     "file": "files/1913e18b27f5/CALIBRATION.png",
+     "link": null,
+     "address": null,
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=7&t=28",
+    "captured": "2016-04-13",
+    "archive": "https://web.archive.org/web/20160413134450/http://forum.conceptforge.org/feed.php?f=7&t=28",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 1314,
+   "author": "Cozmicray",
+   "date": "2014-04-08T20:54:00Z",
+   "body": "I made all the measurements on Wally Chrome<br>Entered them into python segmentize code<br><br>Still not printing well?<br><br><img src=\"files/b5eb2b6b1ae4/Wally_4-8-14_1016.jpg\" alt=\"Wally Print of thing:13441\" loading=\"lazy\"><br><br><a href=\"http://www.thingiverse.com/thing:13441/#files\">http://www.thingiverse.com/thing:13441/#files</a> (90mm version)<br><br>suppose to be 90mm square and peg straight up<br><br>I have been thinking of ripping Wally chome's heart out (electronics)<br>to put it to better use!<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_4-8-14_1016.jpg",
+     "size": 31564,
+     "listed_size": "32.36 KiB",
+     "file": "files/b5eb2b6b1ae4/Wally_4-8-14_1016.jpg",
+     "link": null,
+     "address": null,
+     "caption": "Wally Print of thing:13441",
+     "inline": true
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1315,
+   "author": "Nicholas Seward",
+   "date": "2014-04-08T22:18:00Z",
+   "body": "Well, it is certainly up to you. I will do my best to get the geometry straightened out. However, this project will require a fair amount of personal debugging. (Wally is not destine to be a RepRap standard. All the lessons learned from GUS and Wally are going toward a 1-Arm SCARA that won't be as problematic as Wally.)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1316,
+   "author": "Cozmicray",
+   "date": "2014-04-09T00:08:00Z",
+   "body": "Well I guess I should have waited for the ultimate Seward design?<br><br>I thought to be part of 20 Wally builds would be neat, but I don't<br>think there will be many Wally's built.<br>Can't figure how your Wally prints decent and Wally Chrome is so bad?<br><br>What happened to LISA another one of a kind design.<br>Expensive Leadscrews?<br>I was hoping for a threadless leadscrew LISA?<br><br>So which Seward design is going to break out and be a many many build system?<br><br>Hope to see \"<strong>Sykes</strong>\" soon.<br>(Sykes --- one armed man from \"the Fugitive\" movie) <em>1-Arm SCARA</em><br><br>:)",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1317,
+   "author": "Nicholas Seward",
+   "date": "2014-04-09T16:31:00Z",
+   "body": "Ultimate Seward design? I hope that will always be a moving target.<br><br>Wally will probably be supplanted by the 1-Arm SCARA. (Name TBD. It may be Lillian Morgan if I collaborate with Quentin Harley.)<br><br>Simpson geometry printers aren't going anywhere. The simplicity and the symmetry are just too good. Some version of a Simpson whether it is from me or someone else will be a future popular model. (I will also be working to make mega Simpson's that can print 10 foot tall objects. I probably wont' be printing in plastic.)<br><br>LISA was more of a joke and she only got built because I had a virtual model of her and my students had the need for a quick project. I like her and will use her but I will never push the design. Others are drawn to LISA so who knows what will happen with her.<br><br>I am working quietly on the electronics side of this so that crazy printer designs can be driven in real time and can autocalibrate. I don't think any of my printers are going to get wide adoption until they have autocalibration. I sincerely hope that the next version of GUS and the 1-arm SCARA will be get wide adoption but what I really care about is providing a cheap easy to use bot. I am just trying to have fun and slowly move the ball down the field.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1432,
+   "author": "hfisselier",
+   "date": "2014-04-25T11:43:00Z",
+   "body": "Yours models are awesome. Congrats a lot for those. I don't know yet if I'll build one... Print results seem not be perfect on other builds than yours.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1536,
+   "author": "Cozmicray",
+   "date": "2014-05-19T18:42:00Z",
+   "body": "Hey Nick<br>When will there be a fix for Wally or Python SW so mine will print decent?<br><br>Tnx<br><br>:?:",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1538,
+   "author": "Nicholas Seward",
+   "date": "2014-05-19T19:21:00Z",
+   "body": "Well, there are at least 3 Wally's that print well but aren't very accurate. (2 that use segmentize) Without working on your machine or having more clues I am not sure what to tell you. I will eventually fix whatever my math error is but that should not prevent your printer from printing fit-to-air stuff.<br><br>To help with the debugging, get various machine coordinate and real coordinate pairs. Throw the real coordinates through segmentize and see what you get out. Doing it point by point may help you track down where it goes off the rails.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28&start=70",
+    "captured": "2016-07-03",
+    "archive": "https://web.archive.org/web/20160703235156/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d&start=70",
+    "via": "page"
+   }
+  },
+  {
+   "id": 1573,
+   "author": "Cozmicray",
+   "date": "2014-05-26T19:37:50Z",
+   "body": "Well Wally Chrome has been asleep for a couple months<br><br>Wally Chrome and / or Python segmentizer FUBAR<br><br>can't get it to work<br><br>Files attached<br><br>Help<br><br>My Python segmentizer code:<br>Wally_Chrome_segmentize_50_4-5-14.txt<br><br>Source Gcode from Slic3r 1.0.1:<br>0.5mm-thin-wall_5-26_gcode.txt<br><br>output gcode from my segmentizer:<br>0.5mm-thin-wall_5-26_wally.txt<br><br>No squirrels for me????<br><br>:?:",
+   "attachments": [
+    {
+     "name": "Wally_Chrome_segmentize_50_4-5-14.txt",
+     "size": 7931,
+     "listed_size": "7.75 KiB",
+     "file": "files/79d4bbb66688/Wally_Chrome_segmentize_50_4-5-14.txt",
+     "link": null,
+     "address": null,
+     "caption": "Wally segmentize code",
+     "inline": false
+    },
+    {
+     "name": "0.5mm-thin-wall_5-26_gcode.txt",
+     "size": 48067,
+     "listed_size": "46.94 KiB",
+     "file": "files/dd6ad67af2a9/0.5mm-thin-wall_5-26_gcode.txt",
+     "link": null,
+     "address": null,
+     "caption": "Slic3r generated Gcode",
+     "inline": false
+    },
+    {
+     "name": "0.5mm-thin-wall_5-26_wally.txt",
+     "size": 222654,
+     "listed_size": "217.44 KiB",
+     "file": "files/c3c510870a6f/0.5mm-thin-wall_5-26_wally.txt",
+     "link": null,
+     "address": null,
+     "caption": "Generated output from segmentizer",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?f=7&t=28",
+    "captured": "2016-04-13",
+    "archive": "https://web.archive.org/web/20160413134450/http://forum.conceptforge.org/feed.php?f=7&t=28",
+    "via": "feed"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28",
+  "captured": "2016-07-04",
+  "archive": "https://web.archive.org/web/20160704002542/http://forum.conceptforge.org/viewtopic.php?f=7&t=28&sid=ff3420c64782ae923975ea0f8d63d49d",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=7&t=28"
+}

@@ -1,0 +1,135 @@
+{
+ "id": 209,
+ "board": 6,
+ "title": "segmentise config error",
+ "author": "ChrisK",
+ "date": "2015-11-05T14:28:00Z",
+ "posts": [
+  {
+   "id": 2489,
+   "author": "ChrisK",
+   "date": "2015-11-05T14:28:12Z",
+   "body": "I've been stuck on setting up segmentise for a bit now.<br>Once I input my gathered up bed co-ordinates and try and run segmentise I get<br>ValueError: math domain error<br><br>I have not entered any other custom values into my segmentise file, is there anything I have missed out?<br>Anyone have any ideas why this is going wrong?<br>Screen grab of error and my segmentise code in following posts",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+    "captured": "2018-11-23",
+    "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9176,
+   "author": "ekaggrat",
+   "date": "2016-03-08T06:02:14Z",
+   "body": "actually what i am attempting is to use segmentize to get the valuses of max_arm_length and shoulder_length accurately so that i can then use those values in the marlin version meant for GUS..<br><br>i modified the python script to just take the points and spit out those values.<br><br>i will try taking the points again in the center .<br><br>thanks..",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/feed.php",
+    "captured": "2016-03-15",
+    "archive": "https://web.archive.org/web/20160315124732/http://forum.conceptforge.org/feed.php",
+    "via": "feed"
+   }
+  },
+  {
+   "id": 9177,
+   "author": "Nicholas Seward",
+   "date": "2016-03-08T06:04:00Z",
+   "body": "I should note that I got this to get me flat prints. Whether the predicted values match reality is quite another matter.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195209/http://forum.conceptforge.org/viewtopic.php?f=6&t=209&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9179,
+   "author": "ekaggrat",
+   "date": "2016-03-08T14:59:00Z",
+   "body": "i tried 2 more times with different point and on the second try i marked the points that you can see in the pic.. still getting math domain error<br><br>i don't understand what is wrong.<br>last set of points<pre><code>(190.00,179.00,151.10),\n         (175.50,194.00,151.10),\n         (145.50,194.60,181.10),\n         (152.50,171.60,196.00), \n         (176.20,146.00,201.40),\n         (196.20,150.00,176.10),</code></pre>",
+   "attachments": [
+    {
+     "name": "1407837143.jpg",
+     "size": null,
+     "listed_size": "109.39 KiB",
+     "file": null,
+     "link": null,
+     "address": "http://forum.conceptforge.org/download/file.php?id=481",
+     "caption": "",
+     "inline": false
+    }
+   ],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195209/http://forum.conceptforge.org/viewtopic.php?f=6&t=209&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9180,
+   "author": "Nicholas Seward",
+   "date": "2016-03-08T16:32:00Z",
+   "body": "What do you have set for BED_Z and MAX_ARM_LENGTH?<br><br>From the looks of it your BED_Z should be about 80. When the nozzle is touching the bed what is the z distance from the shoulder pivot to the hub pivot of an any arm.<br><br>You also might try an underestimated value of MAX_ARM_LENGTH to keep the program away from a domain error.<br><br>You also might to try a dead center zero point.<br><br>If that fails, you can try sending me the code with your values and I can try to track down the point it goes off the rails. Have you verified that segmentize works with the github values. There may be something else afoot.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195209/http://forum.conceptforge.org/viewtopic.php?f=6&t=209&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9181,
+   "author": "ekaggrat",
+   "date": "2016-03-09T15:56:00Z",
+   "body": "i disassemble the arms.. remeasured the max length and readjusted the steps per mm.. then i changed to min end stops instead of max endstops , reversed the motors , and remeasured the points.<br><br>finally i got segmentize to work. i think the mistake was the direction of endstops. does that matter?<br><br>i am doing a dry run now . the values of shoulder height and max length are close to the measured values.<br><br>the measured shoulder height is 50mm. and measured max length is 294.0,294.89,294.25<br><br>the one i got from segmentize are :<br><br>44.2595078901 58.9445660936 53.9588130272 x 292.74892729 y 300.526567252 z 292.364584631<br><br>so now doing a dry run with the segmentized file before i try the marlin with the kinematics in it<br><br>thanks again",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195209/http://forum.conceptforge.org/viewtopic.php?f=6&t=209&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9182,
+   "author": "Nicholas Seward",
+   "date": "2016-03-09T16:38:00Z",
+   "body": "When you hit the end stop the motor position should be the same as max arm length. I did this so the motor position matched reality.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195209/http://forum.conceptforge.org/viewtopic.php?f=6&t=209&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  },
+  {
+   "id": 9183,
+   "author": "ekaggrat",
+   "date": "2016-03-10T06:07:00Z",
+   "body": "okay got it<br><br>:D<br><br>thanks",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209&start=10",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505195209/http://forum.conceptforge.org/viewtopic.php?f=6&t=209&sid=84cff064598350e1261e4654eb73de4d&start=10",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 8,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/feed.php?mode=topics",
+  "captured": "2018-11-23",
+  "archive": "https://web.archive.org/web/20181123051528/http://forum.conceptforge.org/feed.php?mode=topics",
+  "via": "feed"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=6&t=209"
+}

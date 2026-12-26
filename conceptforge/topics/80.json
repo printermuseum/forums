@@ -1,0 +1,46 @@
+{
+ "id": 80,
+ "board": 10,
+ "title": "LISA with constant expanding radius with height",
+ "author": "Jason Fisher",
+ "date": "2014-01-27T18:11:00Z",
+ "posts": [
+  {
+   "id": 679,
+   "author": "Jason Fisher",
+   "date": "2014-01-27T18:11:00Z",
+   "body": "If each of the top of the screws were mounted N% further from center than their distances at the bottom-plate, would you regain a percentage of build area to counteract the rigid arm length?<br><br>Would that math be relatively linear in terms of movement adjustments?",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=80",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015310/http://forum.conceptforge.org/viewtopic.php?f=10&t=80&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  },
+  {
+   "id": 682,
+   "author": "Nicholas Seward",
+   "date": "2014-01-27T18:33:00Z",
+   "body": "I was hoping that something like this would work but if the screws come closer together or go farther apart then the biggest circle you can print gets smaller. (I optimize arm length for screw placement.) If the screws go apart you get a conical shape that is slightly taller than the original cylinder. If the screws come together at the top you also get a conical shape but in this situation it is shorter than the original cylinder.<br><br>I suppose if you want tall cones this this is the way to go. The math won't be linear. The math isn't easy but it isn't much harder than the regular LISA inverse kinematics.",
+   "attachments": [],
+   "source": {
+    "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=80",
+    "captured": "2016-05-05",
+    "archive": "https://web.archive.org/web/20160505015310/http://forum.conceptforge.org/viewtopic.php?f=10&t=80&sid=ce4d72212143ad92f6f2bd233675d406",
+    "via": "page"
+   }
+  }
+ ],
+ "missing": {
+  "count": 0,
+  "ids": []
+ },
+ "source": {
+  "url": "http://forum.conceptforge.org/viewtopic.php?f=10&t=80",
+  "captured": "2016-05-05",
+  "archive": "https://web.archive.org/web/20160505015310/http://forum.conceptforge.org/viewtopic.php?f=10&t=80&sid=ce4d72212143ad92f6f2bd233675d406",
+  "via": "page"
+ },
+ "address": "http://forum.conceptforge.org/viewtopic.php?f=10&t=80"
+}
