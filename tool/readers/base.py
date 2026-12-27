@@ -89,13 +89,13 @@ def parse_date(text, offset=0.0, now=None, day_first=False):
 # ---- addresses
 def split(url):
     """(path, query as a dict) of an address."""
-    u = U.urlsplit(url)
+    u = F.split(url)
     return u.path, dict(U.parse_qsl(u.query, keep_blank_values=True))
 
 
 def relative(url, base):
     """The address below the forum's root, with its query: 'viewtopic.php?t=4'. None if it is not under it."""
-    u, b = U.urlsplit(url), U.urlsplit(base)
+    u, b = F.split(url), F.split(base)
     root = b.path if b.path.endswith('/') else b.path.rsplit('/', 1)[0] + '/'
     path = u.path or '/'
     if not path.startswith(root):
@@ -224,7 +224,7 @@ class Platform:
         if rel is None:     # another host name of the same forum, or a copy under /forum/
             if F.host(url) != F.host(self.base) and F.host(url) not in self.cfg.get('other_hosts', []):
                 return None
-            u = U.urlsplit(url)
+            u = F.split(url)
             inside = re.match(r'/forums?(?:/|$)', u.path)
             rel = u.path[inside.end() if inside else 1:] + ('?' + u.query if u.query else '')
             if not inside and not rel:      # the front page of another host is that host's own site
@@ -240,7 +240,7 @@ class Platform:
 
     def post_of(self, url):
         """The post a link points at, if it says so."""
-        m = re.search(r'[?&;](?:p|pid)=(\d+)', url) or re.search(r'(?:^|[-_])(?:post|p|msg|pid|comment)[-_]?(\d+)$', U.urlsplit(url).fragment, re.I)
+        m = re.search(r'[?&;](?:p|pid)=(\d+)', url) or re.search(r'(?:^|[-_])(?:post|p|msg|pid|comment)[-_]?(\d+)$', F.split(url).fragment, re.I)
         return int(m[1]) if m else None
 
     def topic_of(self, url):
@@ -326,7 +326,7 @@ def quoted(author, kids):
 
 def address(page_url, href):
     try:
-        return U.urljoin(page_url, (href or '').strip())
+        return F.join(page_url, (href or '').strip())
     except ValueError:
         return ''
 
@@ -558,7 +558,7 @@ class Reader:
             return ('text', f'[picture not saved: {url}]') if self.captures else ('link', url)
         if url in self.pics:
             path = self.pics[url]
-            name = os.path.basename(U.urlsplit(url).path) or 'picture'
+            name = os.path.basename(F.split(url).path) or 'picture'
             if not re.search(r'\.(jpe?g|png|gif|webp)$', name, re.I):
                 name = f'picture.{F.image_kind(path)}'
             return ('src', F.put_file(self.out, path, name)[0])

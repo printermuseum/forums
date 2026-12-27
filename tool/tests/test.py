@@ -24,6 +24,12 @@ class Cleaning(unittest.TestCase):
         for href in ('javascript:alert(1)', 'JAVA\tSCRIPT:alert(1)', ' javascript:x', 'data:text/html,x', 'vbscript:x', 'file:///etc/passwd'):
             self.assertNotIn('<a', clean(f'<a href="{href}">x</a>'), href)
 
+    def test_broken_addresses_do_not_stop_a_run(self):
+        for bad in ('http://[img]http://e.org/a.jpg', 'http://[x', '//[b]a.jpg'):
+            self.assertEqual(F.join('http://forum.example.org/t/1', bad), '', bad)
+            self.assertEqual(F.host(bad), '', bad)
+            self.assertNotIn('[', clean(f'<img src="{bad}">'), bad)
+
     def test_no_markup_from_text_or_attributes(self):
         out = clean('&lt;script&gt;x&lt;/script&gt; <a href=\'http://e.org/"><script>\'>y</a>')
         self.assertNotIn('<script', out)

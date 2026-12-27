@@ -70,7 +70,7 @@ class PhpBB(Platform):
         return 't' in split(url)[1]
 
     def topic_address(self, board, topic):
-        return U.urljoin(self.base, f'viewtopic.php?f={board}&t={topic}')
+        return F.join(self.base, f'viewtopic.php?f={board}&t={topic}')
 
     def valid(self, kind, page):
         if kind in ('topic', 'post', 'print'):
@@ -116,7 +116,7 @@ class PhpBB(Platform):
                     a = li.find('a', 'forumtitle')
                     if not a:
                         continue
-                    f = num(q_of(U.urljoin(self.base, a.attrs.get('href', '')))[1].get('f'))
+                    f = num(q_of(F.join(self.base, a.attrs.get('href', '')))[1].get('f'))
                     if not f:
                         continue
                     dtag = li.find('dt')
@@ -144,14 +144,14 @@ class PhpBB(Platform):
         for li in root.find_all('li', 'row'):
             sub = li.find('a', 'forumtitle')
             if sub:
-                s = num(q_of(U.urljoin(self.base, sub.attrs.get('href', '')))[1].get('f'))
+                s = num(q_of(F.join(self.base, sub.attrs.get('href', '')))[1].get('f'))
                 if s:
                     store.board(s, name=sub.text().strip())
                 continue
             a = li.find('a', 'topictitle')
             if not a:
                 continue
-            aq = q_of(U.urljoin(self.base, a.attrs.get('href', '')))[1]
+            aq = q_of(F.join(self.base, a.attrs.get('href', '')))[1]
             t = num(aq.get('t'))
             if not t:
                 continue
@@ -170,7 +170,7 @@ class PhpBB(Platform):
             if r and num(r.text().strip()) is not None:
                 topic['expected'] = max(topic['expected'], num(r.text().strip()) + 1)
             for link in li.find_all('a'):
-                p = num(q_of(U.urljoin(self.base, link.attrs.get('href', '')))[1].get('p'))
+                p = num(q_of(F.join(self.base, link.attrs.get('href', '')))[1].get('p'))
                 if p:
                     store.mention(t, p)
 
@@ -185,7 +185,7 @@ class PhpBB(Platform):
         link = h2.find('a') if h2 else None
         f = None
         if link:
-            hq = q_of(U.urljoin(self.base, link.attrs.get('href', '')))[1]
+            hq = q_of(F.join(self.base, link.attrs.get('href', '')))[1]
             t, f = num(hq.get('t')) or t, num(hq.get('f'))
         if not t:
             return
@@ -193,7 +193,7 @@ class PhpBB(Platform):
         crumbs = root.find('li', 'icon-home')
         if crumbs:
             for a in crumbs.find_all('a'):
-                where, cq = q_of(U.urljoin(self.base, a.attrs.get('href', '')))
+                where, cq = q_of(F.join(self.base, a.attrs.get('href', '')))
                 if where == '/viewforum.php' and num(cq.get('f')):
                     f = num(cq['f'])
                     store.board(f, name=a.text().strip())
@@ -230,7 +230,7 @@ class PhpBB(Platform):
         for n in dl.walk():
             u = n.attrs.get('href') or n.attrs.get('src') or ''
             if 'download/file.php' in u:
-                where, q = q_of(U.urljoin(self.base, u))
+                where, q = q_of(F.join(self.base, u))
                 if num(q.get('id')):
                     ref = ref or num(q['id'])
                     if n.tag == 'img':
@@ -246,7 +246,7 @@ class PhpBB(Platform):
         size = re.search(r'\(([\d.]+ (?:Bytes|KiB|MiB))\)', text)
         cap = next((e.text().strip() for e in dl.find_all('em')), '')
         picture = any(n.tag == 'img' and 'download/file.php' in n.attrs.get('src', '') for n in dl.walk())
-        return {'id': ref, 'picture': picture, 'url': U.urljoin(self.base, 'download/file.php?id=%d' % ref), 'name': F.safe_name(name) if name else '', 'listed_size': size[1] if size else '', 'caption': F.scrub(cap)}
+        return {'id': ref, 'picture': picture, 'url': F.join(self.base, 'download/file.php?id=%d' % ref), 'name': F.safe_name(name) if name else '', 'listed_size': size[1] if size else '', 'caption': F.scrub(cap)}
 
     def lift_inline(self, node, atts):
         """Take phpBB's inline attachment boxes out of a body; pictures stay where they were."""

@@ -77,7 +77,7 @@ class Web:
 
 
 def stem(url):
-    u = U.urlsplit(url)
+    u = F.split(url)
     q = '_'.join(sorted(p for p in u.query.split('&') if not p.lower().startswith(('sid=', 'phpsessid='))))
     s = re.sub(r'[^A-Za-z0-9]+', '_', u.path.strip('/') + '_' + q)
     return s[:90] + '-' + hashlib.sha256(url.encode()).hexdigest()[:8]
@@ -265,7 +265,7 @@ class Fetch:
             if (self.platform.kind_of(url) or ('',))[0] in ('topic', 'post', 'feed'):
                 page = self.held.body(row).decode('utf-8', 'replace')
                 for src in self.platform.pictures(page):
-                    src = U.urljoin(url, html.unescape(src))
+                    src = F.join(url, html.unescape(src))
                     if re.search(r'/(?:smilies|smileys|smiles|emoticons|emoji|styles)/', src, re.I) or not src.startswith(('http://', 'https://')):
                         continue
                     if (self.platform.kind_of(src) or ('',))[0] != 'attachment' or F.host(src) != F.host(self.cfg['address']):

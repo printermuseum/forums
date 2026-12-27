@@ -74,7 +74,7 @@ class Discourse(Platform):
         return c[1][0] if c and c[0] == 'topic' else None
 
     def topic_address(self, board, topic):
-        return U.urljoin(self.base, f't/{topic}')
+        return F.join(self.base, f't/{topic}')
 
     def valid(self, kind, page):
         if kind == 'topic':

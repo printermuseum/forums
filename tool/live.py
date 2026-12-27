@@ -35,7 +35,7 @@ class Robots(urllib.robotparser.RobotFileParser):
 
 def robots(address):
     """robots.txt of the site. A missing file allows everything; any other failure to get it forbids."""
-    rp = Robots(U.urljoin(address, '/robots.txt'))
+    rp = Robots(F.join(address, '/robots.txt'))
     try:
         with urllib.request.urlopen(urllib.request.Request(rp.url, headers={'User-Agent': UA}), timeout=60) as r:
             rp.parse(r.read(1 << 20).decode('utf-8', 'replace').splitlines())
@@ -56,11 +56,11 @@ def links(platform, text, url):
     for a in root.find_all('a'):
         href = a.attrs.get('href')
         if href:
-            yield U.urljoin(url, href.strip())
+            yield F.join(url, href.strip())
     for body in platform.bodies(root):
         for img in body.find_all('img'):
             if img.attrs.get('src'):
-                yield U.urljoin(url, img.attrs['src'].strip())
+                yield F.join(url, img.attrs['src'].strip())
 
 
 class Crawl:
@@ -80,7 +80,7 @@ class Crawl:
         if not url or F.host(url) != F.host(self.cfg['address']):
             return
         kind, key = self.platform.kind_of(url) or (None, None)
-        if re.search(r'\.(?:jpe?g|png|gif|webp)$', U.urlsplit(url).path, re.I) and not re.search(r'/(?:smilies|smileys|smiles|emoticons|styles|templates|themes|images)/', url, re.I):
+        if re.search(r'\.(?:jpe?g|png|gif|webp)$', F.split(url).path, re.I) and not re.search(r'/(?:smilies|smileys|smiles|emoticons|styles|templates|themes|images)/', url, re.I):
             kind, key = 'picture', url
         if kind not in ('index', 'board', 'topic', 'attachment', 'picture') or self.platform.post_of(url) is not None or not self.allowed(url):
             return

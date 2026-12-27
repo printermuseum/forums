@@ -76,7 +76,7 @@ class SMF(Platform):
         return bool(re.search(r';image\b|thumb', url))
 
     def topic_address(self, board, topic):
-        return U.urljoin(self.base, f'index.php?topic={topic}.0')
+        return F.join(self.base, f'index.php?topic={topic}.0')
 
     def valid(self, kind, page):
         if kind in ('topic', 'post'):

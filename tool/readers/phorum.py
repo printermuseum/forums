@@ -13,7 +13,7 @@ SKIP = ('profile.php', 'login.php', 'register.php', 'search.php', 'pm.php', 'con
 
 def args(url):
     """read.php?1,2,3,page=4 -> ('read.php', [1,2,3], {'page': '4'})"""
-    u = U.urlsplit(url)
+    u = F.split(url)
     nums, named = [], {}
     for part in u.query.split(','):
         if part.isdigit():
@@ -49,11 +49,11 @@ class Phorum(Platform):
         return script, tuple(nums[:2]), named.get('page', '')
 
     def post_of(self, url):
-        m = re.match(r'msg-(\d+)', U.urlsplit(url).fragment)
+        m = re.match(r'msg-(\d+)', F.split(url).fragment)
         return int(m[1]) if m else None
 
     def topic_address(self, board, topic):
-        return U.urljoin(self.base, f'read.php?{board},{topic}')
+        return F.join(self.base, f'read.php?{board},{topic}')
 
     def valid(self, kind, page):
         return 'id="phorum"' in page
@@ -126,7 +126,7 @@ class Phorum(Platform):
                         line = next((x for x in lines if named.get('filename', '\0') in x), '')
                         size = re.search(r'\(([\d.]+ ?[KMG]?B)\)', line)
                         atts.append({'id': int(named['file']), 'name': F.safe_name(named.get('filename', '')), 'listed_size': size[1] if size else '',
-                                     'url': U.urljoin(self.base, a.attrs['href'])})
+                                     'url': F.join(self.base, a.attrs['href'])})
             body.kids = [k for k in body.kids if isinstance(k, str) or not ({'attachments', 'message-options', 'message-moderation'} & set(k.cls()))]
             title = re.sub(r'^(?:Re: )+', '', subject)
             if not topic['title'] or pid == t:

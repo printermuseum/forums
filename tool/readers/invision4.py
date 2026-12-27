@@ -143,7 +143,7 @@ class Invision4(Platform):
 
     def profile(self, node):
         """A link to a member's page, also one on the maker's main site: keep the name only."""
-        u = U.urlsplit(address(self.base, node.attrs.get('href')))
+        u = F.split(address(self.base, node.attrs.get('href')))
         parent = '.'.join(F.host(self.base).split('.')[-2:])
         return 'data-mentionid' in node.attrs or bool(
             (u.hostname == parent or (u.hostname or '').endswith('.' + parent))
@@ -194,7 +194,7 @@ class Invision4(Platform):
             key = num(n.attrs.get('data-fileid')) or (k[1] if k and k[0] == 'attachment' else None)
             if not key or key in found or not F.clean_url(url):
                 continue
-            name = words(n) or U.unquote(U.urlsplit(url).path.split('/')[-1])
+            name = words(n) or U.unquote(F.split(url).path.split('/')[-1])
             name = re.sub(r'\.[0-9a-f]{32}\.\w+$', '', name)
             found[key] = dict(id=key, name=F.safe_name(F.scrub(name)), url=url)
         return list(found.values())

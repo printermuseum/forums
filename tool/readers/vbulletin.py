@@ -82,7 +82,7 @@ class VBulletin(Platform):
         return 'thumb' in split(url)[1]
 
     def topic_address(self, board, topic):
-        return U.urljoin(self.base, f'showthread.php?t={topic}')
+        return F.join(self.base, f'showthread.php?t={topic}')
 
     def valid(self, kind, page):
         if kind in ('topic', 'post'):

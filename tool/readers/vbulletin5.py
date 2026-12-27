@@ -137,7 +137,7 @@ class VBulletin5(VBulletin):
         f = int(m[1]) if m else None
         if kind in ('index', 'board'):
             if kind == 'board' and f:
-                path = U.urlsplit(doc.url).path
+                path = F.split(doc.url).path
                 self.remember(address(doc.url, re.sub(r'/page\d+/?$', '', path)), f)
                 store.board(f, name=title)
             self.forums(root, store, str(saved.date()), kind == 'index')

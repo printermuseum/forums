@@ -149,8 +149,24 @@ def clean_url(url):
     return out
 
 
+def join(base, url):
+    """The address a link leads to; '' for one that is no address, such as http://[img]x."""
+    try:
+        return U.urljoin(base, url)
+    except ValueError:
+        return ''
+
+
+def split(url):
+    """The parts of an address; all empty for one that is no address."""
+    try:
+        return U.urlsplit(url)
+    except ValueError:
+        return U.urlsplit('')
+
+
 def host(url):
-    return (U.urlsplit(url).hostname or '').removeprefix('www.')
+    return (split(url).hostname or '').removeprefix('www.')
 
 
 # ---- the cleaner
