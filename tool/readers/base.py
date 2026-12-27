@@ -3,7 +3,7 @@
 A platform is one module in this folder with a class that extends Platform. It says
 which addresses are what (classify), and reads a board or topic page into the store.
 """
-import datetime as dt, glob, gzip, json, os, re, sqlite3, sys, urllib.parse as U, zlib
+import codecs, datetime as dt, glob, gzip, json, os, re, sqlite3, sys, urllib.parse as U, zlib
 
 import forumlib as F
 
@@ -11,6 +11,14 @@ WB = 'https://web.archive.org/web/'
 UTC = dt.timezone.utc
 SESSION = {'sid', 'phpsessid', 's', 'sessionid', 'session_id', 'session'}
 MONTHS = 'january february march april may june july august september october november december'.split()
+
+
+def _stray(e):
+    """A Windows-1252 byte in a page that says nothing, or says UTF-8: read it as what it is."""
+    return e.object[e.start:e.end].decode('cp1252', 'replace'), e.end
+
+
+codecs.register_error('forum-stray', _stray)
 
 
 def num(v):
@@ -116,9 +124,9 @@ class Doc:
         if enc.lower() in ('iso-8859-1', 'latin1'):
             enc = 'cp1252'
         try:
-            return raw.decode(enc, 'replace')
+            return raw.decode(enc, 'forum-stray' if enc.lower() in ('utf-8', 'utf8') else 'replace')
         except LookupError:
-            return raw.decode('utf-8', 'replace')
+            return raw.decode('utf-8', 'forum-stray')
 
 
 # ---- WARC (the live route, or any WARC file put into DATADIR/warc)
@@ -321,6 +329,13 @@ def address(page_url, href):
         return U.urljoin(page_url, (href or '').strip())
     except ValueError:
         return ''
+
+
+def drop_unnumbered(store):
+    """For forums with names in their addresses: forget a board that only a menu named, so its number never showed."""
+    used = {t['board'] for t in store.topics.values()}
+    for f in [f for f in store.boards if f < 0 and f not in used]:
+        del store.boards[f]
 
 
 # ---- the store

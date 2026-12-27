@@ -1,6 +1,6 @@
 """XenForo 1.x: the forum list, forum pages and thread pages.
 
-XenForo 2 has other markup and is not read by this module.
+XenForo 2 uses the address rules here and its own markup in xenforo2.py.
 Addresses are either index.php?threads/name.12/page-2 or threads/name.12/page-2.
 """
 import re, urllib.parse as U
@@ -40,6 +40,8 @@ class XenForo(Platform):
 
     @classmethod
     def detect(cls, page):
+        if re.search(r'id="XF"|data-template="(?:forum_list|forum_view|thread_view)"', page):
+            return False
         return 'id="XenForo"' in page or bool(re.search(r'XenForo\.|data-app="public"|xenforo', page))
 
     def classify(self, path, q):

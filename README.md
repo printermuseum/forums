@@ -13,7 +13,7 @@ Closed-down 3D printing forums as static pages: <https://printermuseum.xyz/forum
 | Software | Reader tried on |
 |---|---|
 | phpBB 3 | a whole forum (ConceptFORGE) |
-| SMF 2, vBulletin 4, XenForo 1, Invision Power Board 3, Discourse | some 20 saved pages of a real forum each, not yet a whole forum |
+| SMF 2, vBulletin 4 and 5, XenForo 1 and 2, Invision Power Board 3, Invision Community 4, PunBB / FluxBB, Discourse | some 15 to 20 saved pages of a real forum each, not yet a whole forum |
 | Phorum 5 | test pages only |
 
 The ConceptFORGE posts come from the Internet Archive's copies. Part of the forum was never saved there; the pages say where posts are missing. E-mail addresses, profiles, signatures and avatars are left out.

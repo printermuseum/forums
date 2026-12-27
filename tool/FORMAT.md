@@ -70,7 +70,7 @@ Only `name` and `url` are needed. A value that is not known is left out. The sea
 | key | meaning |
 |---|---|
 | `id`, `name`, `address`, `about` | as in forum.json; `address` is the forum's root, ending in `/` |
-| `reader` | module in `readers/`: `phpbb`, `smf`, `vbulletin`, `xenforo`, `invision`, `discourse`, `phorum` |
+| `reader` | module in `readers/`: `phpbb`, `smf`, `punbb` (also FluxBB), `vbulletin`, `vbulletin5`, `xenforo`, `xenforo2`, `invision`, `invision4`, `discourse`, `phorum` |
 | `platform` | the software's name, as shown |
 | `route` | `wayback` or `live` |
 | `domain`, `match` | what to ask the Wayback Machine's list for (`match`: `domain` or `prefix`) |

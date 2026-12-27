@@ -290,6 +290,7 @@ class Cleaner:
             return inner
         if not inner.strip():
             inner = html.escape(host(u) if u.startswith('http') else 'link', quote=False)
+        inner = re.sub(r'</?a\b[^>]*>', '', inner)      # a linked picture or video we do not hold: one link, not two
         return f'<a href="{html.escape(u)}">{inner}</a>'
 
     def image(self, n):

@@ -1,6 +1,6 @@
 """vBulletin 4: the forum list, forum pages and thread pages.
 
-vBulletin 3 and 5 have other markup and are not read by this module.
+For vBulletin 5 see vbulletin5.py. Version 3 has other markup.
 Addresses: showthread.php?t=4, showthread.php?4-name/page2, showthread.php/4-name/page2.
 Set "day_first": true in the config for a forum that writes dates as day-month-year.
 """
