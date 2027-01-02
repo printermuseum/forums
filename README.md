@@ -18,7 +18,7 @@ Closed-down 3D printing forums as static pages: <https://printermuseum.xyz/forum
 
 The ConceptFORGE posts come from the Internet Archive's copies. Part of the forum was never saved there; the pages say where posts are missing. E-mail addresses, profiles, signatures and avatars are left out.
 
-Posts and files belong to their authors. The tool is under the [MIT licence](tool/LICENSE).
+Posts and files belong to their authors. The tool is under the [MIT license](tool/LICENSE).
 
 ## Add a forum
 
